@@ -1170,28 +1170,6 @@ const HIGH_STANDARD = [];
    Las rutinas horarias NO deben borrar este arreglo ni meter sus ids en HECHOS. */
 const URGENTES_MANUAL = [
   {
-    "id": "u-1127-1800-carol",
-    "txt": "Vie 27 nov 6:00 PM ⏰ Recordatorio: cumpleaños de Carol el sáb 28 nov, 7:00 PM, Sushi Sama Francisco de Montejo.",
-    "det": "Recordatorio de Apple con alarma (lista CORA's Affairs) · evento del cumpleaños en Google Calendar · pedido por llamada lun 23 nov ~6:25 PM",
-    "urg": "amarillo",
-    "sec": "urgente",
-    "fecha": "2026-11-27",
-    "src": "voz",
-    "pin": true,
-    "hasta": "2026-11-28T23:59:00-06:00"
-  },
-  {
-    "id": "u-1126-1800-carol",
-    "txt": "Jue 26 nov 6:00 PM ⏰ Recordatorio: cumpleaños de Carol el sáb 28 nov, 7:00 PM, Sushi Sama Francisco de Montejo.",
-    "det": "Recordatorio de Apple con alarma (lista CORA's Affairs) · evento del cumpleaños en Google Calendar · pedido por llamada lun 23 nov ~6:25 PM",
-    "urg": "amarillo",
-    "sec": "urgente",
-    "fecha": "2026-11-26",
-    "src": "voz",
-    "pin": true,
-    "hasta": "2026-11-28T23:59:00-06:00"
-  },
-  {
     "id": "u-1116-2030-arely-pago",
     "txt": "Ya le pagué mil pesos a Arely de esta semana.",
     "det": "lun 16 nov 2026 · nota de voz ~8:30 PM (hora Mérida)",
