@@ -14,8 +14,8 @@
   {
    "key": "whatsapp",
    "nombre": "💬 WhatsApp",
-   "ts": "2026-11-28T21:33:04-06:00",
-   "fuente": "ronda WA 21:33 (auto: mtime de wa-hourly-2026-11-28-2126.md)",
+   "ts": "2026-11-30T07:43:00-06:00",
+   "fuente": "seguimiento trabajo 7:43 AM (ChatStorage en vivo tras sync en home's pro LK2TXYMG7R; sin envíos)",
    "modo": "horas",
    "ambar_h": 1.25,
    "rojo_h": 2,
@@ -24,8 +24,8 @@
   {
    "key": "march",
    "nombre": "📌 De March",
-   "ts": "2026-11-28T10:44:00-06:00",
-   "fuente": "último mensaje de March (WhatsApp) sáb 28 nov 10:44 AM",
+   "ts": "2026-11-29T10:44:00-06:00",
+   "fuente": "último mensaje de March (WhatsApp) dom 29 nov 10:44 AM",
    "modo": "horas",
    "ambar_h": 6,
    "rojo_h": 24,
@@ -43,11 +43,11 @@
   {
    "key": "withings",
    "nombre": "⚖️ Salud · Withings",
-   "ts": "2026-11-29T07:30:55-06:00",
+   "ts": "2026-11-30T07:30:45-06:00",
    "fuente": "salud_hoy.json 07:30: revisión OK; último pesaje 2026-11-25 07:59 127.9 kg (auto: mtime)",
    "modo": "chequeo",
    "sel": null,
-   "checked_at": "2026-11-29T07:30:55-06:00",
+   "checked_at": "2026-11-30T07:30:45-06:00",
    "last_weight_at": "2026-11-25T07:59:00-06:00",
    "last_bp_at": "2026-10-19T09:38:00-06:00",
    "ambar_h": 3,
@@ -56,19 +56,19 @@
   {
    "key": "uso",
    "nombre": "🤖 Uso Grok Bot",
-   "ts": "2026-11-29T07:48:58-06:00",
-   "fuente": "CheckSubscriptionUsage 7:48 AM: 16% Ultra",
+   "ts": "2026-11-30T07:48:50-06:00",
+   "fuente": "CheckSubscriptionUsage 7:48 AM: 19.8% Ultra",
    "modo": "horas",
    "ambar_h": 25,
    "rojo_h": 30,
    "sel": "#uso-grokbot-slot",
-   "pct": 16,
-   "nota": "Plan Ultra · 16% del límite semanal (compartido)"
+   "pct": 19.8,
+   "nota": "Plan Ultra · 19.8% del límite semanal (compartido)"
   },
   {
    "key": "correos",
    "nombre": "📬 Correos",
-   "ts": "2026-11-29T07:48:58-06:00",
+   "ts": "2026-11-30T07:48:50-06:00",
    "fuente": "Gmail mau5588, Gmail casa y Hotmail leídos 7:48 AM",
    "modo": "horas",
    "ambar_h": 2,
@@ -78,7 +78,7 @@
   {
    "key": "calendario",
    "nombre": "📅 Calendario",
-   "ts": "2026-11-29T07:48:58-06:00",
+   "ts": "2026-11-30T07:48:50-06:00",
    "fuente": "Google Calendar leído 7:48 AM",
    "modo": "horas",
    "ambar_h": 3,
@@ -88,7 +88,7 @@
   {
    "key": "paquetes",
    "nombre": "📦 Paquetes",
-   "ts": "2026-11-28T21:32:32-06:00",
+   "ts": "2026-11-29T21:32:57-06:00",
    "fuente": "paquetes.json ultima_revision 21:32 (auto)",
    "modo": "horas",
    "ambar_h": 3,
@@ -107,8 +107,8 @@
   {
    "key": "tarjetas",
    "nombre": "💳 Tarjetas (hoja TC)",
-   "ts": "2026-11-29T08:26:54-06:00",
-   "fuente": "Hoja TC leída 8:26 AM (Sheet1)",
+   "ts": "2026-11-30T08:23:45-06:00",
+   "fuente": "Hoja TC leída 8:23 AM (Sheet1)",
    "modo": "horas",
    "ambar_h": 6,
    "rojo_h": 24,
@@ -117,7 +117,7 @@
   {
    "key": "gastos",
    "nombre": "📒 Gastos (Control nov)",
-   "ts": "2026-11-29T07:48:58-06:00",
+   "ts": "2026-11-30T07:48:50-06:00",
    "fuente": "Control_Gastos_Noviembre_2026 (Drive) leído 7:48 AM",
    "modo": "horas",
    "ambar_h": 6,
@@ -127,8 +127,8 @@
   {
    "key": "trabajo",
    "nombre": "💼 Trabajo / Roms",
-   "ts": "2026-11-28T22:32:24-06:00",
-   "fuente": "Roms leído en Chrome del box (chatgpt.com/dots) a las 22:32 (lectura OK). Gmail trabajo re-leído.",
+   "ts": "2026-11-29T21:35:33-06:00",
+   "fuente": "Roms leído en Chrome del box (chatgpt.com/dots) a las 21:35 (lectura OK). Gmail trabajo re-leído.",
    "modo": "horas",
    "ambar_h": 4,
    "rojo_h": 24,
@@ -137,7 +137,7 @@
   {
    "key": "hechos",
    "nombre": "✅ Hechos (ntfy)",
-   "ts": "2026-11-29T07:48:58-06:00",
+   "ts": "2026-11-30T07:48:50-06:00",
    "fuente": "ntfy poll 7:48 AM: sin avisos nuevos",
    "modo": "horas",
    "ambar_h": 2,
@@ -147,8 +147,8 @@
  ],
  "publicacion": {
   "ok": true,
-  "ts": "2026-11-29T07:51:22-06:00",
-  "build": "2026-11-29T13:49:14.707Z",
+  "ts": "2026-11-30T07:50:50-06:00",
+  "build": "2026-11-30T13:49:03.836Z",
   "msg": ""
  },
  "salud_maquina": {
