@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 1 de diciembre de 2026",
-  updated: "mar 1 dic 2026, 2:02 PM (paneles, paquetes, FIX, pagos de la semana, correos, calendario, tarjetas; WhatsApp 1:35 PM; salud según su frescura)",
+  updated: "mar 1 dic 2026, 2:49 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
