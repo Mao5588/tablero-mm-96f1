@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 30 de noviembre de 2026",
-  updated: "mar 1 dic 2026, 9:38 AM (paneles; paquetes 9:40 AM; correos, calendario, tarjetas, gastos, uso, hechos, WhatsApp, salud según su frescura)",
+  updated: "mar 1 dic 2026, 10:14 AM (paneles; correos, calendario, tarjetas, gastos, uso, hechos, WhatsApp, salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -17,14 +17,14 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Luxpowertek web (home's pro LK2TXYMG7R, JS en pestaña monitor w1t2 en segundo plano, sin traer Chrome al frente, sin tocar WhatsApp, sesión abierta) mar 1 dic 9:38 AM: hoy gen 4.5 / cons 8.5 / exp 3.5 / desc 0 · bat 100% · live PV 3339 W (PV1 1615+PV2 807+PV3 917) · consumo 478 W · red 2796 W exportando (pToGrid 2796; pToUser 0) · 224.0 Vac / 60.00 Hz; Información del sistema / deviceTime 09:37:49; mes Dic, Nov y Oct oficiales AÑO yearColumn releyídos 9:38 AM",
-  leido: "mar 1 dic, 9:38 AM (hoy live energy/runtime deviceTime 09:37:49, leído 09:38:20; AÑO/mes oficiales yearColumn 9:38 AM: Dic 4.5/8.5/3.4/0 · Nov 1477.7/1163.2/1170.1/3.3 · Oct 1737.9/1127.7/1430.1/3.6)",
-  hoy:  { generado: 4.5, consumido: 8.5, exportada: 3.5, descargada: 0, nota: "Luxpowertek getInverterEnergyInfo + getInverterRuntime (pestaña monitor w1t2, JS en segundo plano sin traer Chrome al frente, home's pro LK2TXYMG7R) 09:38:20, deviceTime 09:37:49: gen 4.5 / cons 8.5 / exp 3.5 / desc 0 · bat 100% (53.7 Vdc) · PV 3339 W (PV1 1615+PV2 807+PV3 917) · consumo 478 W · red 2796 W exportando (pToGrid 2796; pToUser 0) · 224.0 Vac / 60.00 Hz; instalación 53423E0096; día en curso (parcial 9:38 AM). monthColumn día 1: gen 4.5 / cons 8.5 / exp 3.4 / desc 0." },
+  fuente: "Luxpowertek web (home's pro LK2TXYMG7R, JS en pestaña monitor w1t2 en segundo plano, sin traer Chrome al frente, sin tocar WhatsApp, sesión abierta) mar 1 dic 10:14 AM: hoy 7/8.8/5.6/0 · bat 100% · live PV 5143 W (PV1 2421+PV2 1290+PV3 1432) · consumo 490 W · red 4551 W exportando (pToGrid 4551; pToUser 0) · 227.3 Vac / 60.00 Hz; Información del sistema / deviceTime 10:14:04; mes Dic, Nov y Oct oficiales AÑO yearColumn releyídos 10:14 AM",
+  leido: "mar 1 dic, 10:14 AM (hoy live energy/runtime deviceTime 10:14:04, leído 10:14:48; AÑO/mes oficiales yearColumn 10:14 AM: Dic 6.9/8.8/5.5/0 · Nov 1477.7/1163.2/1170.1/3.3 · Oct 1737.9/1127.7/1430.1/3.6)",
+  hoy:  { generado: 7, consumido: 8.8, exportada: 5.6, descargada: 0, nota: "Luxpowertek getInverterEnergyInfo + getInverterRuntime (pestaña monitor w1t2, JS en segundo plano sin traer Chrome al frente, home's pro LK2TXYMG7R) 10:14:48, deviceTime 10:14:04: 7/8.8/5.6/0 · bat 100% (53.4 Vdc) · PV 5143 W (PV1 2421+PV2 1290+PV3 1432) · consumo 490 W · red 4551 W exportando (pToGrid 4551; pToUser 0) · 227.3 Vac / 60.00 Hz; instalación 53423E0096; día en curso (parcial 10:14 AM). monthColumn día 1: gen 6.5 / cons 8.8 / exp 5.2 / desc 0." },
   ayer: { generado: 22.2, consumido: 24.5, exportada: 17.9, descargada: 0, nota: "lun 30 nov · cierre oficial Luxpowertek monthColumn día 30: gen 22.2 / cons 24.5 / exp 17.9 / desc 0. El dom 29 cerró oficial en gen 44.1 / cons 33.4 / exp 37.9 / desc 0." },
-  mesActual:   { nombre: "Diciembre", dias: "1", gen: 4.5, cons: 8.5, exportada: 3.4, bateriaDescargada: 0, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 12) leídos mar 1 dic 9:38 AM Mérida: Producción solar 4.5 / Consumo 8.5 / Exportada 3.4 / Batería Descargada 0 / AC acoplado/Generador 0 — incluye hoy 1 dic parcial; no suma porDia" },
-  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) releyídos mar 1 dic 9:38 AM Mérida: Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado (el consumo oficial subió de 1153.9 a 1163.2 kWh por la noche del 30 nov; gen/exp/desc sin cambio)" },
+  mesActual:   { nombre: "Diciembre", dias: "1", gen: 6.9, cons: 8.8, exportada: 5.5, bateriaDescargada: 0, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 12) leídos mar 1 dic 10:14 AM Mérida: Producción solar 6.9 / Consumo 8.8 / Exportada 5.5 / Batería Descargada 0 / AC acoplado/Generador 0 — incluye hoy 1 dic parcial; no suma porDia" },
+  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) releyídos mar 1 dic 10:14 AM Mérida: Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado (el consumo oficial subió de 1153.9 a 1163.2 kWh por la noche del 30 nov; gen/exp/desc sin cambio)" },
   porDia: [
-    { dia: 1, gen: 4.5, cons: 8.5, enCurso: true },
+    { dia: 1, gen: 7, cons: 8.8, enCurso: true },
   ],
   bateria: 100
 };
