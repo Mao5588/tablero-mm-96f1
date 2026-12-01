@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 30 de noviembre de 2026",
-  updated: "mar 1 dic 2026, 10:14 AM (paneles; correos, calendario, tarjetas, gastos, uso, hechos, WhatsApp, salud según su frescura)",
+  updated: "mar 1 dic 2026, 10:53 AM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -768,7 +768,7 @@ const SEM41_SHEET = "https://docs.google.com/spreadsheets/d/1KQ6xPrrVTK2FmnDnIMl
 /* 💳 FINANZAS
    vencimientos: semana:true = cae del lun 5 al dom 11 oct · pendiente:true = suma al total "por pagar esta semana" */
 const FINANZAS = {
-  semanaTxt: "lun 23 – dom 29 nov 2026 (semana TC)",
+  semanaTxt: "lun 30 nov – dom 6 dic · Control de Gastos diciembre (30 nov del mes anterior)",
   pagadas: "TC Plata $8,400 y Scotiabank $2,536: tu hoja TC las marca pagadas (lun 19, 2:51 PM, saldo $0). · Totalplay $1,469.82 pagada lun 19 ~9:20 AM (PayPal). · Apple One Premium $529 cobrada lun 19 ~9:39 AM (PayPal → Apple Services). · TC Open: Openbank confirmó pago $2,543.76 a ****9516 (jue 15, 1:16 PM); hoja TC en $0 / próximo 17 nov. · Telcel: pagada el sáb 10 oct, 9:01 AM (correo “Resumen de compra Telcel”, pago de factura exitoso). · Tesla Santander (15 oct) · Mifel (16 oct) · HSBC TDC *5670 ($8,345.62 venció 4 oct): probablemente pagada (hoja TC en $0, siguiente límite 1 nov) — confírmalo en la app. · PLATINUM AMEX $36,700 (vencía 7 oct): la marcaste Hecho el vie 9 oct, 9:23 AM (hoja $0 / próximo 7 nov). · Citibanamex (Juan) $5,350 (vencía jue 8 oct): la marcaste Hecho el vie 9 oct, 12:45 PM (la hoja TC aún dice $5,350).",
   nota: "Saldos “hoja TC” = lo que tú anotaste en tu Google Sheet TC (corte / saldo pendiente). Telmex: recibo nov mail 9:53 AM Total a pagar $204.96 (límite 26 nov, Nº 9999484229). Telcel de noviembre ya quedó pagada el sáb 31 oct, 12:12 PM ($1,548.99, folio 803243). · Vie 6 ~3:31 PM: depósito Banamex $16,200 a PLATINUM BANAMEX**494 (posible pago Control nov Banamex Platinum $16,120 — confirma en app; ≠ PLATINUM AMEX).",
   vencimientos: [
