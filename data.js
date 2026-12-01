@@ -7,8 +7,8 @@
 (function(){
 const META = {
   nombre: "Mau",
-  fecha: "Lunes 30 de noviembre de 2026",
-  updated: "mar 1 dic 2026, 12:51 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
+  fecha: "Martes 1 de diciembre de 2026",
+  updated: "mar 1 dic 2026, 2:02 PM (paneles, paquetes, FIX, pagos de la semana, correos, calendario, tarjetas; WhatsApp 1:35 PM; salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -17,14 +17,14 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Luxpowertek web (home's pro LK2TXYMG7R, JS en pestaña monitor w1t2 en segundo plano, sin traer Chrome al frente, sin tocar WhatsApp, sesión abierta) mar 1 dic 10:14 AM: hoy 7/8.8/5.6/0 · bat 100% · live PV 5143 W (PV1 2421+PV2 1290+PV3 1432) · consumo 490 W · red 4551 W exportando (pToGrid 4551; pToUser 0) · 227.3 Vac / 60.00 Hz; Información del sistema / deviceTime 10:14:04; mes Dic, Nov y Oct oficiales AÑO yearColumn releyídos 10:14 AM",
-  leido: "mar 1 dic, 10:14 AM (hoy live energy/runtime deviceTime 10:14:04, leído 10:14:48; AÑO/mes oficiales yearColumn 10:14 AM: Dic 6.9/8.8/5.5/0 · Nov 1477.7/1163.2/1170.1/3.3 · Oct 1737.9/1127.7/1430.1/3.6)",
-  hoy:  { generado: 7, consumido: 8.8, exportada: 5.6, descargada: 0, nota: "Luxpowertek getInverterEnergyInfo + getInverterRuntime (pestaña monitor w1t2, JS en segundo plano sin traer Chrome al frente, home's pro LK2TXYMG7R) 10:14:48, deviceTime 10:14:04: 7/8.8/5.6/0 · bat 100% (53.4 Vdc) · PV 5143 W (PV1 2421+PV2 1290+PV3 1432) · consumo 490 W · red 4551 W exportando (pToGrid 4551; pToUser 0) · 227.3 Vac / 60.00 Hz; instalación 53423E0096; día en curso (parcial 10:14 AM). monthColumn día 1: gen 6.5 / cons 8.8 / exp 5.2 / desc 0." },
+  fuente: "Luxpowertek web (home's pro LK2TXYMG7R, JS en pestaña monitor w1t2 en segundo plano, sin traer Chrome al frente, sin tocar WhatsApp, sesión abierta) mar 1 dic 2:01 PM: hoy 26.6/11.2/22.7/0 · bat 100% · live PV 8603 W (PV1 3861+PV2 2284+PV3 2458) · consumo 776 W · red 7597 W exportando (pToGrid 7597; pToUser 0) · 230.5 Vac / 59.94 Hz; Información del sistema / deviceTime 14:01:01; mes Dic, Nov y Oct oficiales AÑO yearColumn releyídos 2:02 PM",
+  leido: "mar 1 dic, 2:02 PM (hoy live energy/runtime deviceTime 14:01:01, leído 14:02:01; AÑO/mes oficiales yearColumn 2:02 PM: Dic 26.1/11.1/22.2/0 · Nov 1477.7/1163.2/1170.1/3.3 · Oct 1737.9/1127.7/1430.1/3.6)",
+  hoy:  { generado: 26.6, consumido: 11.2, exportada: 22.7, descargada: 0, nota: "Luxpowertek getInverterEnergyInfo + getInverterRuntime (pestaña monitor w1t2, JS en segundo plano sin traer Chrome al frente, home's pro LK2TXYMG7R) 14:02:01, deviceTime 14:01:01: 26.6/11.2/22.7/0 · bat 100% (53.6 Vdc) · PV 8603 W (PV1 3861+PV2 2284+PV3 2458) · consumo 776 W · red 7597 W exportando (pToGrid 7597; pToUser 0) · 230.5 Vac / 59.94 Hz; instalación 53423E0096; día en curso (parcial 2:01 PM). monthColumn día 1: gen 26.1 / cons 11.1 / exp 22.2 / desc 0. statusText normal; faultCode 0; warningCode 0." },
   ayer: { generado: 22.2, consumido: 24.5, exportada: 17.9, descargada: 0, nota: "lun 30 nov · cierre oficial Luxpowertek monthColumn día 30: gen 22.2 / cons 24.5 / exp 17.9 / desc 0. El dom 29 cerró oficial en gen 44.1 / cons 33.4 / exp 37.9 / desc 0." },
-  mesActual:   { nombre: "Diciembre", dias: "1", gen: 6.9, cons: 8.8, exportada: 5.5, bateriaDescargada: 0, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 12) leídos mar 1 dic 10:14 AM Mérida: Producción solar 6.9 / Consumo 8.8 / Exportada 5.5 / Batería Descargada 0 / AC acoplado/Generador 0 — incluye hoy 1 dic parcial; no suma porDia" },
-  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) releyídos mar 1 dic 10:14 AM Mérida: Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado (el consumo oficial subió de 1153.9 a 1163.2 kWh por la noche del 30 nov; gen/exp/desc sin cambio)" },
+  mesActual:   { nombre: "Diciembre", dias: "1", gen: 26.1, cons: 11.1, exportada: 22.2, bateriaDescargada: 0, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 12) leídos mar 1 dic 2:02 PM Mérida: Producción solar 26.1 / Consumo 11.1 / Exportada 22.2 / Batería Descargada 0 / AC acoplado/Generador 0 — incluye hoy 1 dic parcial; no suma porDia" },
+  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) releyídos mar 1 dic 2:02 PM Mérida: Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado (mismos totales oficiales que a las 10:14 AM)" },
   porDia: [
-    { dia: 1, gen: 7, cons: 8.8, enCurso: true },
+    { dia: 1, gen: 26.6, cons: 11.2, enCurso: true },
   ],
   bateria: 100
 };
@@ -38,9 +38,13 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
-  { id:"r-1130-1745-scotia-juan", urg:"rojo", dia:"hoja TC 28 nov (sigue pendiente)", txt:"Scotia Juan ••••9387: la hoja TC todavía tiene $1,530.69 por pagar (corte $1,530.69, fecha 28 nov). Las cinco tarjetas que vencían hoy ya están en $0, con límite pasado al 28 dic.", det:"Hoja TC Sheet1 re-leída lun 30 nov 5:42 PM", link:TC_SHEET },
-  { id:"r-1201-renta", urg:"amarillo", dia:"mañana mar 1 dic", txt:"Pagar la renta (la hoja TC la tiene para el 1 dic, sin monto en saldo ni corte).", det:"Hoja TC Sheet1 re-leída lun 30 nov 5:42 PM", link:TC_SHEET },
-  { id:"r-1202-erika-etel", urg:"amarillo", dia:"mié 2 dic 10:00 AM", txt:"Erika quedó en ver a Etel el miércoles 2 dic a las 10:00 AM (WhatsApp 5:14 PM). Todavía no está en el calendario.", det:"WhatsApp Erika Lopez Gener · ronda 5:23 PM" },
+  { id:"r-1201-usps-iphone", urg:"rojo", dia:"desde vie 27 nov 9:45 PM", txt:"USPS 9438308106245810620280 (eBay iPhone 18 Pro Max a Laredo) sigue en Awaiting Delivery Scan, 4 días después de haber salido a entrega.", det:"Rastreo USPS leído mar 1 dic 2:01 PM", link:"https://tools.usps.com/go/TrackConfirmAction?tLabels=9438308106245810620280" },
+  { id:"r-1201-hsbc-9904", urg:"rojo", dia:"vencida 30 nov", txt:"Pagar HSBC Viva Plus ••••9904 $4,028.22 (Juan; Control de Gastos diciembre la marca vencida, pago inmediato).", det:"Control_Gastos_Diciembre_2026.xlsx modificado hoy 11:57 AM", link:"https://drive.google.com/file/d/17Ax_KIRoS5qzHZVQkc_W0tDtHc2wX8ei/view" },
+  { id:"r-1201-fn-ups", urg:"amarillo", dia:"HOY 4:45–8:30 PM", txt:"Fashion Nova #201577053 llega hoy por UPS Ground (1ZE3500G0348415751) a Laredo, de 4:45 a 8:30 PM.", det:"Correo UPS mar 1 dic 10:38 AM", link:"https://www.ups.com/track?loc=en_US&tracknum=1ZE3500G0348415751&requester=ST/", gmail:GM("1a23278b7bd38ce0","1a23278b7bd38ce0") },
+  { id:"r-1207-chatgpt", urg:"verde", dia:"lun 7 dic (renovación automática)", txt:"ChatGPT Pro (Apple) se renueva el 7 dic por $1,989.00/mes. Cancela un día antes si no lo quieres conservar.", det:"Apple / Hotmail mar 1 dic 12:46 PM", link:G("1a232ee0b4e68049"), gmail:GM("1a232ee0b4e68049","1a232ee0b4e68049") },
+  { id:"r-1130-1745-scotia-juan", urg:"rojo", dia:"hoja TC 28 nov (sigue pendiente)", txt:"Scotia Juan ••••9387: la hoja TC todavía tiene $1,530.69 por pagar (corte $1,530.69, fecha 28 nov). Las cinco tarjetas que vencían hoy ya están en $0, con límite pasado al 28 dic.", det:"Hoja TC Sheet1 cols A/C/H/I re-leídas mar 1 dic 2:02 PM; también en Control_Gastos diciembre, vence hoy", link:TC_SHEET },
+  { id:"r-1201-renta", urg:"amarillo", dia:"HOY mar 1 dic", txt:"Pagar la renta (la hoja TC la tiene para el 1 dic, sin monto en saldo ni corte).", det:"Hoja TC Sheet1 cols A/C/H/I re-leídas mar 1 dic 2:02 PM", link:TC_SHEET },
+  { id:"r-1202-erika-etel", urg:"amarillo", dia:"mié 2 dic 10:00 AM", txt:"Cita con Etel (Erika) el miércoles 2 dic a las 10:00 AM. Ya está en el calendario.", det:"Google Calendar leído mar 1 dic 2:00 PM (evento u39578lqhci64akeiipstebhsk)", link:CAL("dTM5NTc4bHFoY2k2NGFrZWlpcHN0ZWJoc2sgbWF1NTU4OEBt") },
   { id:"r-1205-vogue", urg:"verde", dia:"sáb 5 dic (renovación automática)", txt:"Vogue – Yearly Subscription (Apple) se renueva automáticamente el 5 dic por $399.00/año. Cancela un día antes si no la quieres conservar.", det:"Apple / Hotmail lun 30 nov 12:46 PM", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA") },
   { id:"r-1126-1400-arely-ahorro", urg:"amarillo", dia:"HOY jue 26 nov (pendiente foto y monto de pago)", txt:"Arely ya contestó a las 3:57 PM que esta semana no va a ahorrar. Todavía faltan la foto de la libreta y que escriba cuánto se le va a pagar esta semana.", det:"WhatsApp Ahorro Areli / Google Calendar", link:CAL("ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjExMjZUMjAwMDAwWiBtYXU1NTg4QG0") },
   { id:"r-1126-tc-sab28", urg:"amarillo", dia:"hoja TC sáb 28 nov 10:40 AM", txt:"AMEX ••••6007: la hoja TC ya la marca saldo $0 y el límite pasó al 28 dic (corte $71,200.29). Siguen con saldo en la hoja, fecha 28 nov: Volaris INVEX $56,856.12, Inbursa Juan $41,747.46, Volaris J $21,798.56, Signature SC $9,500, Rappi $7,233.03 y Scotia Juan $1,530.69. WALMART $2,587.44 aparece al 29 nov. Mauricio confirmó (dom 29 nov ~11:10 PM) que ya pagó AMEX ••••6007 $71,200.29; sale del 30 nov y del pendiente.", det:"Hoja TC Sheet1 re-leída dom 29 nov ~11:15 PM: AMEX Due 28 dic, Corte $71,200.29, Saldo $0. Pago confirmado por Mauricio.", link:TC_SHEET },
@@ -90,6 +94,11 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  { id:"c-1201-1038-ups-fn", urg:"amarillo", de:"UPS (pkginfo@ups.com)", cuenta:"Gmail mau5588", cuando:"hoy mar 1 dic, 10:38 AM", asunto:"Your Package is Coming Today", porque:"UPS avisa que el paquete de Fashion Nova (UPS Ground 1ZE3500G0348415751) llega HOY martes 1 dic entre 4:45 y 8:30 PM, a Amanda Trevino en Laredo TX.", link:G("1a23278b7bd38ce0"), gmail:GM("1a23278b7bd38ce0","1a23278b7bd38ce0") },
+  { id:"c-1201-1130-hsbc-5670", urg:"amarillo", de:"HSBC (HSBC_ClientesMX@hsbc.com.mx)", cuenta:"Gmail mau5588", cuando:"hoy mar 1 dic, 11:30 AM", asunto:"No olvides realizar tu pago.", porque:"HSBC recuerda el pago de la tarjeta terminación 5670. En el Control de Gastos de diciembre, HSBC Viva Plus ••••5670 tiene $1,475.93 por pagar el 6 dic.", link:G("1a232a86dcb2a5ba"), gmail:GM("1a232a86dcb2a5ba","1a232a86dcb2a5ba") },
+  { id:"c-1201-1034-amex-57300", urg:"verde", de:"American Express", cuenta:"Hotmail (también en Gmail mau5588)", cuando:"hoy mar 1 dic, 10:34 AM", asunto:"Un mensaje de servicio de American Express", porque:"AmEx avisó que está en proceso de débito un pago de $57,300.00 a la tarjeta terminación 6007. En la hoja TC esa línea ya aparece en saldo $0 (corte $71,200.29, límite 28 dic). Había un segundo aviso el mismo minuto por $200.00 a la terminación 1008.", link:G("1a232758e363632e"), gmail:GM("1a232758e363632e","1a232758e363632e") },
+  { id:"c-1201-1246-chatgpt", urg:"verde", de:"Apple (no_reply@email.apple.com)", cuenta:"Hotmail (también en Gmail mau5588)", cuando:"hoy mar 1 dic, 12:46 PM", asunto:"Renovación de tu suscripción", porque:"Apple avisa que ChatGPT Pro 100 se renovará el 7 dic 2026 por $1,989.00/mes. Para evitar el cargo hay que cancelar al menos un día antes.", link:G("1a232ee0b4e68049"), gmail:GM("1a232ee0b4e68049","1a232ee0b4e68049") },
+  { id:"c-1201-1047-banamex-edo", urg:"verde", de:"Banamex (estadosdecuenta@banamex.com)", cuenta:"Gmail mau5588", cuando:"hoy mar 1 dic, 9:47 AM", asunto:"Envio de estado de cuenta", porque:"Ya está listo el estado de cuenta de la tarjeta Banamex terminación 3494 (en Control de Gastos, Banamex Platinum ••••3494 vence el 16 dic por $9,278.79).", link:G("1a2324a119a2627c"), gmail:GM("1a2324a119a2627c","1a2324a119a2627c") },
   { id:"c-1130-1624-samuel-herraje", urg:"verde", de:"Bodega Circuito Herramax (cdominguez@herramax.com.mx) / Samuel Can Can", cuenta:"Gmail mau5588 + Hotmail", cuando:"hoy lun 30 nov, 4:24 PM", asunto:"RV: solicitud de herraje", porque:"Samuel Can Can contestó «Ok Enterado» al pedido de Bodega Circuito para Herramax-tienda: 8 juegos JALA590 (Ganchos L-3 GC-03 HEU). Pasa el chofer de Herramax. René te había copiado a las 3:40 PM.", link:G("1a22e8f164a15a4e"), gmail:GM("1a22e8f164a15a4e","1a22e8f164a15a4e") },
   { id:"c-1130-1639-rappi-pago", urg:"verde", de:"RappiCard (no-reply@mailing.rappicard.com.mx)", cuenta:"Hotmail", cuando:"hoy lun 30 nov, 4:39 PM", asunto:"Recibimos el pago de tu Rappicard", porque:"RappiCard confirmó el pago por SPEI de $7,300.00 a las 4:39 PM (tarjeta RappiCard ••••3313). El saldo de la hoja TC ya está en $0, con límite pasado al 28 dic (corte $7,233.03).", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJJRzwAA") },
   { id:"c-1130-1637-scotia-pago", urg:"verde", de:"Scotiabank (avisosScotiabank@scotiabank.com.mx)", cuenta:"Hotmail + Gmail mau5588", cuando:"hoy lun 30 nov, 4:37 PM", asunto:"Alerta ScotiaWeb", porque:"Scotiabank confirmó que recibió $9,500.00 en tu TDC terminación 1586 el 30/11/2026. En la hoja TC esa tarjeta (Signature SC / Scotiabank) ya aparece en $0, límite 28 dic. Después, a las 5:00 PM, llegó una compra de $1,840.00 en REST LAPA LAPA con la misma TDC.", link:G("1a22e9b804999339"), gmail:GM("1a22e9b804999339","1a22e9b804999339"), outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJJRywAA") },
@@ -632,15 +641,16 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1130pm-rossana", txt:"Hoy todavía urge en VA CIRCUITO la lista de material de doña Rossana: Yatziri la pidió a las 5:13 PM para dejarlo pagado (mañana no va) y Ángeles la está armando para cotizar en Alumayab.", urg:"rojo" },
-  { id:"s-1130pm-scotia", txt:"Scotia Juan ••••9387 sigue con $1,530.69 por pagar en la hoja TC (fecha 28 nov). Las cinco que vencían hoy ya están en $0.", urg:"rojo" },
-  { id:"s-1130pm-renta", txt:"Mañana martes 1 dic vence la renta en la hoja TC (sin monto en saldo ni corte).", urg:"amarillo" },
-  { id:"s-1130pm-gema", txt:"Hoy vence el compromiso de pago de Gema Celeste (a más tardar el 30 de noviembre). Confirma si ya te pagó.", urg:"amarillo" },
-  { id:"s-1130pm-limber", txt:"Sigue pendiente pagarle $850 a Limber por el pib (sin espelón).", urg:"amarillo" },
-  { id:"s-1130pm-liz", txt:"Falta pasarle a Liz Caja Chica la hoja o las fotos del pago en efectivo de Juárez Medina (le dijiste «La busco»).", urg:"amarillo" },
-  { id:"s-1130pm-nadya", txt:"Nadya irá al banco mañana a las 9 AM; ya le escribiste que administración les dio hasta mañana para respetar la oferta.", urg:"amarillo" },
-  { id:"s-1130pm-fashion", txt:"El pedido Fashion Nova #201577053 llega mañana mar 1 dic, de 4:45 a 8:30 PM (UPS).", urg:"verde" }
-]
+  { id:"s-1201-usps-iphone", txt:"El iPhone de eBay (#14-15452-89613, USPS 9438308106245810620280 a Laredo) sigue en «Awaiting Delivery Scan» desde el vie 27 nov a las 9:45 PM, después de haber salido a entrega a las 7:10 AM. Van 4 días sin entrega ni correo nuevo.", urg:"rojo" },
+  { id:"s-1201-hsbc-9904", txt:"En el Control de Gastos de diciembre, HSBC Viva Plus ••••9904 de Juan aparece vencida desde el 30 nov por $4,028.22 (pago inmediato).", urg:"rojo" },
+  { id:"s-1201-scotia-9387", txt:"Scotia Travel Oro / Scotia Juan ••••9387 vence HOY: $1,530.69 por pagar (hoja TC y Control de Gastos de diciembre).", urg:"rojo" },
+  { id:"s-1201-renta", txt:"HOY 1 dic vence la renta en la hoja TC (sigue sin monto en saldo ni corte).", urg:"amarillo" },
+  { id:"s-1201-fashion", txt:"Fashion Nova #201577053 (UPS 1ZE3500G0348415751, a Laredo) llega HOY de 4:45 a 8:30 PM, según el correo de UPS de las 10:38 AM.", urg:"amarillo" },
+  { id:"s-1201-walmart", txt:"Walmart INVEX Clásica ••••5072 vence mañana 2 dic: $2,525.76 (Control de Gastos diciembre).", urg:"amarillo" },
+  { id:"s-1201-aeromex", txt:"Aeroméxico Horizon / Inbursa Juan ••••6603 vence el 3 dic: $41,747.46 (hoja TC y Control de Gastos).", urg:"amarillo" },
+  { id:"s-1201-chatgpt", txt:"ChatGPT Pro se renueva el 7 dic por $1,989.00 al mes (aviso de Apple hoy 12:46 PM en Hotmail). Cancela un día antes si no lo quieres conservar.", urg:"verde" }
+];
+
 const SALUD = {
   avisos: [
     "Sin acceso a Apple Watch / Apple Health.",
