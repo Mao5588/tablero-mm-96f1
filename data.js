@@ -645,7 +645,6 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   { id:"s-1201-usps-iphone", txt:"El iPhone de eBay (#14-15452-89613, USPS 9438308106245810620280 a Laredo) sigue en «Awaiting Delivery Scan» desde el vie 27 nov a las 9:45 PM, después de haber salido a entrega a las 7:10 AM. Van 4 días sin entrega ni correo nuevo.", urg:"rojo" },
-  { id:"s-1201-hsbc-9904", txt:"En el Control de Gastos de diciembre, HSBC Viva Plus ••••9904 de Juan aparece vencida desde el 30 nov por $4,028.22 (pago inmediato).", urg:"rojo" },
   { id:"s-1201-renta", txt:"HOY 1 dic vence la renta en la hoja TC (sigue sin monto en saldo ni corte).", urg:"amarillo" },
   { id:"s-1201-fashion", txt:"Fashion Nova #201577053 (UPS 1ZE3500G0348415751, a Laredo) llega HOY de 4:45 a 8:30 PM, según el correo de UPS de las 10:38 AM.", urg:"amarillo" },
   { id:"s-1201-walmart", txt:"Walmart INVEX Clásica ••••5072 vence mañana 2 dic: $2,525.76 (Control de Gastos diciembre).", urg:"amarillo" },
