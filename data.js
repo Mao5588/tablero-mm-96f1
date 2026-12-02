@@ -323,6 +323,9 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1202-1121-arely-abre", urg:"rojo", whatsapp:{ chat:"Sweet home", verificado:true, nota:"grupo" }, txt:"URGENTE — Sweet home 11:21 AM: Arely «M abre» — está en la puerta, ábrele.", det:"wa-hourly-2026-12-02-1122.md" },
+  { id:"w-1202-1054-vero-carls", urg:"amarillo", whatsapp:{ chat:"Match Veronica Mendicuti", verificado:true, nota:"chat" }, txt:"PENDIENTE — Veronica 10:54: ¿vas a ver el local de Carl's Jr? «¿Te veo aquí? ¿O paso por ti?» — sin respuesta.", det:"wa-hourly-2026-12-02-1122.md" },
+  { id:"w-1202-1100-papa-linea", urg:"amarillo", whatsapp:{ chat:"Recordatorio Mac (home's pro)", verificado:true, nota:"recordatorio" }, txt:"URGENTE — Recordatorio 11:00 AM: decirle a tu papá que su línea la tienes que cambiar de compañía.", det:"wa-hourly-2026-12-02-1122.md" },
   { id:"w-1202-1000-calidad-herramax", urg:"rojo", whatsapp:{ chat:"Recordatorio Mac (home's pro)", verificado:true, nota:"recordatorio" }, txt:"URGENTE — Recordatorio 10:00 AM: Calidad, ir a Herramax a pararte ahí 1 hora.", det:"wa-hourly-2026-12-02-1022.md" },
   { id:"w-1202-1029-va-calderon", urg:"amarillo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo" }, txt:"VA CIRCUITO 10:27–10:29: Arq. Miguel Calderón — traer puerta y ventana corrediza a COPO para instalar (ubicación y foto); Ángeles: «Es lo que hay que cotizar».", det:"wa-hourly-2026-12-02-1022.md" },
   { id:"w-1202-1040-cobertizo-areli", urg:"verde", whatsapp:{ chat:"Areli de Jesús campos cruz Help", verificado:true, nota:"chat" }, txt:"Cobertizo ML $6,139: el esposo de Areli lo arma por $1,200; avísale cuando lo compres.", det:"wa-hourly-2026-12-02-1022.md" },
