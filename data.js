@@ -312,6 +312,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1202-0900-renta-alpina", urg:"rojo", whatsapp:{ chat:"Recordatorio Mac (home's pro)", verificado:true, nota:"recordatorio" }, txt:"URGENTE — Recordatorio 9:00 AM: pagar renta de Alpina 29,889 / 22,295 / 7,594.", det:"wa-hourly-2026-12-02-0925.md" },
   { id:"w-1202-0837-va-motul", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo" }, txt:"PENDIENTE — VA CIRCUITO 8:37 AM: Mostrador reenvía fotos + video de marco/puerta de aluminio dañado en Alpina sucursal Motul: «¿Cuándo lo podrían ir a checar?» — falta programar visita.", det:"wa-hourly-2026-12-02-0824.md" },
   { id:"w-1202-0714-paquete-terraza", urg:"rojo", whatsapp:{ chat:"+52 999 189 2761 / Mercado Libre", verificado:true, nota:"chat" }, txt:"📦 Paquete Mercado Libre (Silla Portabebé Prinsel) entregado 7:04 AM; el repartidor lo dejó en la TERRAZA 7:14 AM (foto). Meterlo.", det:"wa-hourly-2026-12-02-0824.md" },
   { id:"w-1130-2026-ronda", urg:"verde", whatsapp:{ chat:"Mau y Juan / Memes / Paca", verificado:true, nota:"ronda" }, txt:"Ronda lun 30 nov 8:26 PM (Juan's): nada urgente. Lo de Santa Fe ya se depositó (pagaré). Juan le escribe a Eldita para que pase mañana por la renta. Sigue esperando tu OK lo de March/VDS.", det:"wa-hourly-2026-11-30-2026.md", ts:"8:28 PM" },
