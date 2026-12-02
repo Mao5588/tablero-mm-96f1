@@ -323,6 +323,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1202-1151-joseluis-9dic", urg:"amarillo", whatsapp:{ chat:"Lic. José Luis Muñoz Primo", verificado:true, nota:"chat" }, txt:"Confirmado con el Lic. José Luis: miércoles 9 dic 7:30 PM — agendarlo.", det:"wa-hourly-2026-12-02-1222.md" },
   { id:"w-1202-1121-arely-abre", urg:"rojo", whatsapp:{ chat:"Sweet home", verificado:true, nota:"grupo" }, txt:"URGENTE — Sweet home 11:21 AM: Arely «M abre» — está en la puerta, ábrele.", det:"wa-hourly-2026-12-02-1122.md" },
   { id:"w-1202-1054-vero-carls", urg:"amarillo", whatsapp:{ chat:"Match Veronica Mendicuti", verificado:true, nota:"chat" }, txt:"PENDIENTE — Veronica 10:54: ¿vas a ver el local de Carl's Jr? «¿Te veo aquí? ¿O paso por ti?» — sin respuesta.", det:"wa-hourly-2026-12-02-1122.md" },
   { id:"w-1202-1100-papa-linea", urg:"amarillo", whatsapp:{ chat:"Recordatorio Mac (home's pro)", verificado:true, nota:"recordatorio" }, txt:"URGENTE — Recordatorio 11:00 AM: decirle a tu papá que su línea la tienes que cambiar de compañía.", det:"wa-hourly-2026-12-02-1122.md" },
