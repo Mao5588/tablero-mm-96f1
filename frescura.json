@@ -4,8 +4,8 @@
   {
    "key": "solar",
    "nombre": "☀️ Solar",
-   "ts": "2026-11-30T17:43:42-06:00",
-   "fuente": "Lux web deviceTime 17:42:13 (energy/runtime + AÑO yearColumn 5:43 PM) home's pro LK2TXYMG7R w1t2 JS en segundo plano: hoy gen 22.2 / cons 15.3 / exp 17.9 / desc 0 · bat 100% · live PV 0 W · consumo 790 W · red 790 W importando (pToUser 790; pToGrid 0) · 216.0 Vac / 59.97 Hz; Nov/Oct oficiales yearColumn 5:43 PM: Nov 1477.7/1153.9/1170.1/3.3 · Oct 1737.9/1127.7/1430.1/3.6",
+   "ts": "2026-12-01T17:28:12-06:00",
+   "fuente": "Lux web deviceTime 17:28:12 (energy/runtime + AÑO yearColumn 5:29 PM) home's pro LK2TXYMG7R w1t2 JS en segundo plano: hoy 30.9/14.5/25.4/0 · bat 100% · live PV 21 W (PV1 8+PV2 4+PV3 9) · consumo 868 W · red 848 W importando (pToGrid 0; pToUser 848) · 219.9 Vac / 59.96 Hz; Dic/Nov/Oct oficiales yearColumn 5:29 PM: Dic 30.9/14.4/25.4/0 · Nov 1477.7/1163.2/1170.1/3.3 · Oct 1737.9/1127.7/1430.1/3.6",
    "modo": "horas",
    "ambar_h": 1.5,
    "rojo_h": 3,
@@ -14,8 +14,8 @@
   {
    "key": "whatsapp",
    "nombre": "💬 WhatsApp",
-   "ts": "2026-11-30T21:36:59-06:00",
-   "fuente": "ronda WA 21:36 (auto: mtime de wa-hourly-2026-11-30-2128.md)",
+   "ts": "2026-12-01T21:30:52-06:00",
+   "fuente": "ronda WA 21:30 (auto: mtime de wa-hourly-2026-12-01-2125.md)",
    "modo": "horas",
    "ambar_h": 1.25,
    "rojo_h": 2,
@@ -24,8 +24,8 @@
   {
    "key": "march",
    "nombre": "📌 De March",
-   "ts": "2026-11-30T18:05:00-06:00",
-   "fuente": "último mensaje de March (WhatsApp) lun 30 nov 6:05 PM",
+   "ts": "2026-12-01T11:06:00-06:00",
+   "fuente": "último mensaje de March (WhatsApp) mar 1 dic 11:06 AM",
    "modo": "horas",
    "ambar_h": 6,
    "rojo_h": 24,
@@ -34,20 +34,20 @@
   {
    "key": "whoop",
    "nombre": "❤️ Salud · Whoop",
-   "ts": "2026-11-30T22:22:00-06:00",
-   "fuente": "salud_hoy.json: última lectura 22:22 recovery 58% / sleep 80% (6:53 de 7:35) / strain 9.4",
+   "ts": "2026-12-01T22:33:00-06:00",
+   "fuente": "salud_hoy.json: última lectura 22:33 recovery 55% / sleep 85% (9:06 de 8:10) / strain 4.9",
    "modo": "dia",
    "sel": null,
-   "fecha": "2026-11-30"
+   "fecha": "2026-12-01"
   },
   {
    "key": "withings",
    "nombre": "⚖️ Salud · Withings",
-   "ts": "2026-12-01T07:30:31-06:00",
-   "fuente": "salud_hoy.json 07:30: revisión OK; último pesaje 2026-11-25 07:59 127.9 kg (auto: mtime)",
+   "ts": "2026-12-02T07:28:35-06:00",
+   "fuente": "salud_hoy.json 07:28: revisión OK; último pesaje 2026-11-25 07:59 127.9 kg (auto: mtime)",
    "modo": "chequeo",
    "sel": null,
-   "checked_at": "2026-12-01T07:30:31-06:00",
+   "checked_at": "2026-12-02T07:28:35-06:00",
    "last_weight_at": "2026-11-25T07:59:00-06:00",
    "last_bp_at": "2026-10-19T09:38:00-06:00",
    "ambar_h": 3,
@@ -56,20 +56,20 @@
   {
    "key": "uso",
    "nombre": "🤖 Uso Grok Bot",
-   "ts": "2026-12-01T07:49:01-06:00",
-   "fuente": "CheckSubscriptionUsage 7:49 AM: 26.6% Ultra",
+   "ts": "2026-12-02T07:51:33-06:00",
+   "fuente": "CheckSubscriptionUsage 7:51 AM: 33.2% Ultra",
    "modo": "horas",
    "ambar_h": 25,
    "rojo_h": 30,
    "sel": "#uso-grokbot-slot",
-   "pct": 26.6,
-   "nota": "Plan Ultra · 26.6% del límite semanal (compartido)"
+   "pct": 33.2,
+   "nota": "Plan Ultra · 33.2% del límite semanal (compartido)"
   },
   {
    "key": "correos",
    "nombre": "📬 Correos",
-   "ts": "2026-12-01T07:49:01-06:00",
-   "fuente": "Gmail mau5588, Gmail casa y Hotmail leídos 7:49 AM",
+   "ts": "2026-12-02T07:51:33-06:00",
+   "fuente": "Gmail mau5588, Gmail casa y Hotmail leídos 7:51 AM",
    "modo": "horas",
    "ambar_h": 2,
    "rojo_h": 4,
@@ -78,8 +78,8 @@
   {
    "key": "calendario",
    "nombre": "📅 Calendario",
-   "ts": "2026-12-01T07:49:01-06:00",
-   "fuente": "Google Calendar leído 7:49 AM",
+   "ts": "2026-12-02T07:51:33-06:00",
+   "fuente": "Google Calendar leído 7:51 AM",
    "modo": "horas",
    "ambar_h": 3,
    "rojo_h": 6,
@@ -88,8 +88,8 @@
   {
    "key": "paquetes",
    "nombre": "📦 Paquetes",
-   "ts": "2026-11-30T21:36:51-06:00",
-   "fuente": "paquetes.json ultima_revision 21:36 (auto)",
+   "ts": "2026-12-01T21:37:31-06:00",
+   "fuente": "paquetes.json ultima_revision 21:37 (auto)",
    "modo": "horas",
    "ambar_h": 3,
    "rojo_h": 6,
@@ -98,16 +98,16 @@
   {
    "key": "fix",
    "nombre": "💵 FIX Banxico",
-   "ts": "2026-11-30T12:00:00-06:00",
-   "fuente": "Banxico FIX 2026-11-30 = 19.7268 (30 nov ~12:00 PM (Banxico tipCamMIAction = 19.7268; leído lun 30 nov 1:48 PM))",
+   "ts": "2026-12-01T12:00:00-06:00",
+   "fuente": "Banxico FIX 2026-12-01 = 19.6533 (1 dic ~12:00 PM (Banxico tipCamMIAction = 19.6533; leído mar 1 dic 1:58 PM; DOF de hoy publicó 19.7268; para obligaciones pagaderas hoy aplica 19.6598))",
    "modo": "habil",
    "sel": null,
-   "fecha": "2026-11-30"
+   "fecha": "2026-12-01"
   },
   {
    "key": "tarjetas",
    "nombre": "💳 Tarjetas (hoja TC)",
-   "ts": "2026-12-01T08:25:44-06:00",
+   "ts": "2026-12-02T08:25:08-06:00",
    "fuente": "Hoja TC leída 8:25 AM (Sheet1)",
    "modo": "horas",
    "ambar_h": 6,
@@ -117,8 +117,8 @@
   {
    "key": "gastos",
    "nombre": "📒 Gastos (Control nov)",
-   "ts": "2026-12-01T07:49:01-06:00",
-   "fuente": "Control_Gastos_Noviembre_2026 (Drive) leído 7:49 AM",
+   "ts": "2026-12-02T07:51:33-06:00",
+   "fuente": "Control_Gastos_Noviembre_2026 (Drive) leído 7:51 AM",
    "modo": "horas",
    "ambar_h": 6,
    "rojo_h": 24,
@@ -127,8 +127,8 @@
   {
    "key": "trabajo",
    "nombre": "💼 Trabajo / Roms",
-   "ts": "2026-11-30T20:10:06-06:00",
-   "fuente": "Roms leído en Chrome del box (chatgpt.com/dots) a las 20:10 (lectura OK). Gmail trabajo re-leído.",
+   "ts": "2026-12-01T23:12:02-06:00",
+   "fuente": "Roms leído en Chrome del box (chatgpt.com/dots) a las 23:12 (lectura OK). Gmail trabajo re-leído.",
    "modo": "horas",
    "ambar_h": 4,
    "rojo_h": 24,
@@ -137,8 +137,8 @@
   {
    "key": "hechos",
    "nombre": "✅ Hechos (ntfy)",
-   "ts": "2026-12-01T07:49:01-06:00",
-   "fuente": "ntfy poll 7:49 AM: sin avisos nuevos",
+   "ts": "2026-12-02T07:51:33-06:00",
+   "fuente": "ntfy poll 7:51 AM: sin avisos nuevos",
    "modo": "horas",
    "ambar_h": 2,
    "rojo_h": 6,
@@ -147,8 +147,8 @@
  ],
  "publicacion": {
   "ok": true,
-  "ts": "2026-12-01T07:51:27-06:00",
-  "build": "2026-12-01T13:49:18.603Z",
+  "ts": "2026-12-02T07:53:56-06:00",
+  "build": "2026-12-02T13:51:47.943Z",
   "msg": ""
  },
  "salud_maquina": {
