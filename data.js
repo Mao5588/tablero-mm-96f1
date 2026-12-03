@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 2 de diciembre de 2026",
-  updated: "jue 3 dic 2026, 10:49 AM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
+  updated: "jue 3 dic 2026, 11:51 AM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -1237,7 +1237,7 @@ const HECHOS = [
   "u-1107-0855-manuf-material",
   "p-zara-1013", "p-amz-morton-1107",
   "u-1109-0931-scotia-consultorio", "u-1109-0931-gio-stock", "u-1109-1000-calidad-herramax", "u-1109-0828-jorge-audio", "u-1107-1025-gio-stock", "u-1106-2255-material-pago",
-  "u-1107-0415-wa-ayusa", "u-1107-0415-rectificar", "u-1106-2255-amex", "r-fix-1106",
+  "u-1107-0415-wa-ayusa", "u-1107-0415-rectificar", "u-1106-2255-amex", "r-fix-1106", "u-1106-2255-danny",
   "w-1103-1527-herramax-mejora", "w-1103-1122-va-plaza", "u-1103-1122-va-ines", "w-1103-0822-va-calderon", "w-1103-0822-gaby-leal", "u-1103-0922-dhl-firma",
   "u-1101-1535-yale", "u-1030-1726-yale", "u-1029-1523-herrajes-archivado", "u-1029-1158-yale", "c-1101-1535-yale-bloqueo", "c-1030-1726-yale-atascada",
   "c-1029-1158-yale-bloqueo", "c-1102-0817-claudia-banco", "c-1029-2218-disney-login", "s-1014-1500-login", "c-1014-1052-xreal", "c-1014-1052-amex-edo",
