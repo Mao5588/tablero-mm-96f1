@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 2 de diciembre de 2026",
-  updated: "mié 2 dic 2026, 5:49 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
+  updated: "mié 2 dic 2026, 6:48 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -323,6 +323,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1202-1830-ronda", urg:"rojo", whatsapp:{ chat:"Mau y Juan / VA CIRCUITO / Paca del Bienestar / Plinio Lavin", verificado:true, nota:"ronda" }, txt:"Ronda mié 2 dic 6:30 PM (home's pro; Juan's ocupada por la lectura solar): NUEVO Mau y Juan 6:30 — Juan ya tiene el dinero de la renta ($13,600; le dijiste 6:15 que está en la cartera azul, no la negra) y te pide revisar que el Tesla quede bien cerrado. VA CIRCUITO 6:46: Mostrador solo «Gracias» a Ángeles (tallas mañana). Paca y Plinio: social, sin acción. Siguen: Freddy/Daniel Poot (herrajes en efectivo), Crio mar 8 dic 10 AM (curso, EPP, tallas, uniformes), FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM.", det:"wa-hourly-2026-12-02-1830.md", ts:"6:46 PM" },
+  { id:"w-1202-1830-tesla", urg:"amarillo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo" }, txt:"PENDIENTE — Juan 6:30 PM: «Ya tengo el dinero. Solo checa que sí esté bien cerrado el Tesla, porfa». Revisa en la app de Tesla que esté cerrado.", det:"wa-hourly-2026-12-02-1830.md", ts:"6:30 PM" },
   { id:"w-1202-1729-ronda", urg:"rojo", whatsapp:{ chat:"O. Freddy Castillo / Mau y Juan / VA CIRCUITO / Manufactura VAC / O. Gina", verificado:true, nota:"ronda" }, txt:"Ronda mié 2 dic 5:29 PM (home's pro): NUEVO Freddy 5:45 — háblale a Daniel Poot para que los herrajes se paguen en efectivo sin factura (y ya pagó el aluminio a Elda). Mau y Juan 5:59 — Juan paga la renta a las 6:30 y pregunta «¿13600?» (contestaste «Sip»). VA CIRCUITO/Crio: Ángeles propone mar 8 dic 10 AM; Emmanuel calza 6.5; faltan uniformes de Emmanuel y Yael y las tallas de todos (Ángeles mañana). Mañana jue 3: Seminario 8:30 Jesús, Berel Motul 9:30 Armando, Cumbres 3 PM Jesús, Gran Plaza 9:30 PM Armando. Cerrado: Gina pasa los $800 de limpieza a Yatz/Lizet; Herramax Brüken «ya quedó». Siguen: FV Call Center (sucursal), franela para Areli, audio de jorge lavador, alarma Sentra.", det:"wa-hourly-2026-12-02-1729.md", ts:"6:04 PM" },
   { id:"w-1202-1745-freddy-poot", urg:"rojo", whatsapp:{ chat:"O. Freddy Castillo", verificado:true, nota:"chat" }, txt:"PENDIENTE — Freddy 5:45 PM: «Por favor le puede hablar a Daniel Poot» para que los herrajes que pasó se paguen en efectivo sin factura, aprovechando que tiene el dinero.", det:"wa-hourly-2026-12-02-1729.md", ts:"5:45 PM" },
   { id:"w-1202-1721-va-crio-8dic", urg:"amarillo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo" }, txt:"VA CIRCUITO — Crio: Ángeles propone instalar el mar 8 dic 10 AM (antes de la auditoría del 10). Faltan: curso de seguridad (Santiago), EPP/tallas (Emmanuel 6.5) y uniformes de Emmanuel y Yael (Ángeles 5:01).", det:"wa-hourly-2026-12-02-1729.md", ts:"5:21 PM" },
