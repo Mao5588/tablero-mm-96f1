@@ -764,8 +764,7 @@ const SUGERENCIAS = [
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
-    "Withings (mié 14, ~7:30 AM): último peso 134.6 kg (lun 12 oct, 6:22 PM), grasa 44.8 kg; hace ~30 días 137.0 kg (18 sep) → −2.4 kg en 24 días. Presión 126/79, pulso 84 (lun 12, 5:05 PM). Sueño 13 oct 11:22 h, score 83; SpO2 94%; pasos 13 oct 2,515. Sin pesaje ni presión nuevos el 13 ni 14.",
-    "Oura: la web fue retirada; sin datos de Oura."
+    "Withings (mié 14, ~7:30 AM): último peso 134.6 kg (lun 12 oct, 6:22 PM), grasa 44.8 kg; hace ~30 días 137.0 kg (18 sep) → −2.4 kg en 24 días. Presión 126/79, pulso 84 (lun 12, 5:05 PM). Sueño 13 oct 11:22 h, score 83; SpO2 94%; pasos 13 oct 2,515. Sin pesaje ni presión nuevos el 13 ni 14."
   ],
   cita: { txt:"Cita con internista Isaí", cuando:"HOY mar 6 oct, 2:00 PM", hasta:"2026-10-06T15:00:00-06:00" },
   tarjetas: [
