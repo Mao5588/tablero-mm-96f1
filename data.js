@@ -7,7 +7,7 @@
 (function(){
 const META = {
   nombre: "Mau",
-  fecha: "Miércoles 2 de diciembre de 2026",
+  fecha: "Sábado 5 de diciembre de 2026",
   updated: "sáb 5 dic 2026, 10:54 AM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
