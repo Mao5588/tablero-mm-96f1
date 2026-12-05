@@ -858,22 +858,31 @@ const SALUD = {
   tendencia3mGapDias: 10,
   tendencia3mResumen: "Peso: 134.5–138.5 kg en julio → 129.2 kg (17 nov, el más bajo de la serie) · Grasa: ~42.1–45 kg",
   tendencia3mNota: "Fuente: báscula Withings (app.withings.com), 12 jul–17 nov 2026. Días sin medición no se muestran.",
-  labs: { fecha:"13 jul 2026", items:[
-    ["TG",482,"alto"],["Colesterol",279,"alto"],["HDL",35,"bajo"],["LDL",152,"alto"],["ALT",56,"alto"],
-    ["HbA1c","5.50","ok"],["Glucosa",97,"ok"],["Vitamina D","16.9","bajo","deficiente"],["eGFR",117,"ok"] ] },
+  labs: { fecha:"2 dic 2026",
+    nota:"Biomédicos Circuito · sin ayuno. Cambio vs 13 jul: TG 482→220.9 · colesterol 279→224.3 · HDL 35→38.0 · LDL 152→155.0 · ALT 56→68.9 · vitamina D 16.9→24.1 · glucosa 97→88.2.",
+    items:[
+    ["TG","220.9","alto","antes 482 (13 jul)"],
+    ["Colesterol","224.3","alto","antes 279 (13 jul)"],
+    ["HDL","38.0","bajo","antes 35 (13 jul)"],
+    ["LDL","155.0","alto","antes 152 (13 jul)"],
+    ["no-HDL","186.3","alto"],
+    ["ALT","68.9","alto","antes 56 (13 jul)"],
+    ["AST","28.9","ok"],
+    ["Vitamina D","24.1","bajo","insuficiente · antes 16.9 (13 jul)"],
+    ["Glucosa","88.2","ok","antes 97 (13 jul)"] ] },
   conclusiones: [
-    "Sueño: anoche fue muy largo (Withings 11:22 h, score 83; Whoop 10:28 h, 76%; Ultrahuman 11 h 23 m, sleep 84). Recupera la noche casi en blanco del domingo (Whoop 0:55 h), pero tantas horas seguidas también indican cansancio acumulado.",
-    "Recuperación: Whoop 55% (amarillo) y Ultrahuman 72; HRV 35 ms en Ultrahuman, por debajo del 47 de ayer. Día de esfuerzo bajo (strain 7.8).",
-    "Actividad: solo 2,515 pasos hoy (Withings, 10:26 PM), muy lejos de 7,000. FC media de día 92, alta para un día tranquilo; la de la noche (71) es normal.",
-    "Peso 134.4 kg (mié 14, 6:19 PM; grasa 42.5 kg): −2.6 kg vs 18 sep (137.0 kg), el pesaje más cercano a hace 30 días. Es el más reciente y no se cambia por uno más viejo.",
-    "Presión 126/79, pulso 84 (lun 12): controlada con tus pastillas (el 7 oct fue 149/89). SpO2 94% dormido y 96% despierto."
+    "Sueño: la sesión más reciente es 10 h 8 min (Apple, fuente WHOOP; de jue 3 dic, 10:21 PM a vie 4 dic, 8:53 AM; en cama 10 h 31 min). Whoop del jue 3 dic: 7:54 h de 7:37 (89%). Withings del lun 1 dic: 8:52 h, score 81. Todavía no hay sesión de la noche del 4 al 5 dic.",
+    "Pulso en reposo: 78 lpm el vie 4 dic (Apple); hoy sáb 5 dic va 85 lpm (parcial, Apple). Whoop del jue 3 dic: 75 lpm. HRV (SDNN): 44 ms el vie 4 dic (Apple); hoy 27 ms (parcial, Apple). Whoop del jue 3 dic: 34 ms. SpO2: 94.1% el vie 4 dic (Apple, mín 90 · máx 100); hoy 95% (parcial, Apple). Withings del mié 2 dic: 94%. Whoop, jue 3 dic: recuperación 55%, esfuerzo 6.5.",
+    "Pasos: ayer vie 4 dic, 6,506 (Apple). Hoy sáb 5 dic, 80 (parcial, Apple, leído sáb 5 dic, 12:53 AM).",
+    "Peso: último pesaje 129.6 kg el vie 4 dic, 9:03 AM (Withings; IMC 34.8), −0.5 kg vs el 2 dic. Apple Salud trae 130.1 kg el mié 2 dic (promedio del día), anterior al de Withings.",
+    "Presión: Apple Salud no trae medición. La última real es 127/81, pulso 72, el lun 19 oct a las 9:38 AM (Withings). Labs: los más recientes son del 2 dic 2026, Biomédicos Circuito (sin ayuno): TG 220.9, colesterol 224.3, HDL 38.0, LDL 155.0, no-HDL 186.3, ALT 68.9, AST 28.9, vitamina D 24.1, glucosa 88.2. Contra el 13 jul: TG 482→220.9, colesterol 279→224.3, HDL 35→38.0, LDL 152→155.0, ALT 56→68.9, vitamina D 16.9→24.1, glucosa 97→88.2."
   ],
   sugerencias: [
-    "Esta noche duérmete a una hora normal (no después de medianoche) para no repetir otra noche de 11 h; mañana mié 14 te levantas a las 6:00.",
-    "Mañana camina 20–30 min (p. ej. después de la llamada con Michael o en la mañana) para pasar de ~2,500 a 7,000+ pasos.",
-    "Toma tu pastilla de la presión mañana temprano y mídela a la misma hora que el lun 12 (≈5:00 PM).",
-    "Pésate mañana en ayunas al despertar: el último pesaje es del lun 12 y confirmarías la tendencia (−2.4 kg en 24 días).",
-    "FC de día en 92 y HRV 35: toma agua, baja café/energéticos por la tarde. Si sigue alta varios días en reposo, coméntalo con Isaí (cita pendiente en Doctoralia; lleva los labs del 13 jul)."
+    "Todavía no hay sesión de sueño de la noche del 4 al 5 dic en Apple Salud.",
+    "Pasos: ayer vie 4 dic, 6,506 (Apple). Hoy sáb 5 dic, 80 (parcial, Apple, leído sáb 5 dic, 12:53 AM).",
+    "Último pesaje: 129.6 kg el vie 4 dic, 9:03 AM (Withings).",
+    "Última presión registrada: 127/81, pulso 72, el lun 19 oct (Withings). Apple Salud no trae presión.",
+    "Labs más recientes: 2 dic 2026, Biomédicos Circuito (sin ayuno). Ya no aplican los de julio."
   ]
 };
 
