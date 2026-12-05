@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 2 de diciembre de 2026",
-  updated: "vie 4 dic 2026, 7:51 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
+  updated: "vie 4 dic 2026, 8:50 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -327,6 +327,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1204-2027-ronda", urg:"amarillo", whatsapp:{ chat:"Ronda 8:27 · Restaurante Nol / Mau y Juan / reunión", verificado:true, nota:"ronda" }, txt:"Ronda vie 4 dic 9:01 PM (Juan's MacBook): IMPORTANTE (nada urgente). NUEVO Restaurante Nol — preguntaste cuánto cuesta el menú (8:18), sin respuesta. Mau y Juan — «Ay no she» (8:46) tras tu «Me late» + audio; foto 8:34 y audio de 34 s sin ver aquí. Tía Gaby mandó un video de Facebook (7:50). Arely recoge mañana sus auriculares. Reunión: Jose Sabido llega ~9 tras el gym, Geraldine 9:30 con las velas, Saul en camino, Rosali ya está, Ricardo Allen no va. Cerrado: Rosali «¿hoy o mañana?», audio de Geraldine («ya quedó»).", det:"wa-hourly-2026-12-04-2027.md", ts:"9:01 PM" },
   { id:"w-1204-1930-ronda", urg:"rojo", whatsapp:{ chat:"Ronda 7:30 · Rosali ¿hoy o mañana? / Geraldine audio", verificado:true, nota:"ronda" }, txt:"Ronda vie 4 dic 7:44 PM (Juan's MacBook): NUEVO Paca del Bienestar 6:52 — Rosali pregunta «¿Tons si hoy o mañana? 👀» sobre la reunión de hoy 8:30 PM; nadie le ha contestado. Geraldine mandó nota de voz de 2 s (6:47) sin oír. Tía Gaby te llamó 7:40 (contestada en tu teléfono). Siguen: llamada pendiente de Jose Sabido, bajar el repelente de Juan, nota de voz de Gabs (36 s). Corrección: el «no podré ir» de las 5:41 fue de Ruben Aldana.", det:"wa-hourly-2026-12-04-1930.md", ts:"7:44 PM" },
   { id:"w-1204-1826-ronda", urg:"amarillo", whatsapp:{ chat:"Ronda 6:26 · Jose Sabido / Gabs / repelente / ⚠️ mensaje solar", verificado:true, nota:"ronda" }, txt:"Ronda vie 4 dic 6:47 PM (home's pro; Juan's ocupada por otra tarea): NUEVO Jose Sabido (5:42–5:45) duda de la reunión («no sé si sea buena idea / tengo que contarte algo adicional») y quedó de llamarte. Juan (6:05) dejó las llaves de VDS y el repelente en tu coche — baja el repelente. Gabs: nota de voz de 36 s (6:32) sin oír. Paca no va a la reunión. Tía Gaby sugiere Hyatt u Oasis para Cancún. ⚠️ A las 6:33 salió a «Mau y Juan» un reporte solar (214%/287%) desde Juan's MacBook, de otra tarea del asistente.", det:"wa-hourly-2026-12-04-1826.md", ts:"6:47 PM" },
   { id:"w-1204-1826-cerrado", urg:"verde", whatsapp:{ chat:"Geraldine / Veronica (Liverpool) / Eddie / Sweet home", verificado:true, nota:"ronda" }, txt:"Cerrado 6:26: Liverpool $7,820 → $6,256 con descuento; Veronica te transfirió $6,256 (6:14) y tú le pagaste a Geraldine $62.56 + $6,193.44 = $6,256 (6:29–6:34). Eddie «Oki» al comprobante de Actinver (5:32). Arely mete los tenis (6:33). VA: ventana de Fernelly el lunes a primera hora (operativo).", det:"wa-hourly-2026-12-04-1826.md", ts:"6:34 PM" },
