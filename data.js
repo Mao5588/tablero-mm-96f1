@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 2 de diciembre de 2026",
-  updated: "vie 4 dic 2026, 6:53 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
+  updated: "vie 4 dic 2026, 7:51 PM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -17,17 +17,17 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Lectura de Personal (solo lectura, instalación 53423E0096, deviceTime 10:15:22) vie 4 dic 10:15 AM: hoy 11.8/11.6/9.3/0 · bat 100% · live PV 5084 W (PV1 2326+PV2 1358+PV3 1400) · consumo 786 W · red 4,165 W exportando · 224.4 Vac / 60.00 Hz; Dic oficial yearColumn 150.4/100.8/126/0; 3 dic monthColumn 54.4/25.4/47.1/0; 2 dic monthColumn 53.5/39.2/44.4/0; 1 dic monthColumn 30.9/24.6/25.4/0; Nov oficial yearColumn reconfirmado 1477.7/1163.2/1170.1/3.3; Oct se mantiene 1737.9/1127.7/1430.1/3.6",
-  leido: "vie 4 dic, 10:15 AM (hoy live energy/runtime deviceTime 10:15:22; Dic oficial yearColumn 150.4/100.8/126/0; Nov 1477.7/1163.2/1170.1/3.3; Oct 1737.9/1127.7/1430.1/3.6)",
-  hoy:  { generado: 11.8, consumido: 11.6, exportada: 9.3, descargada: 0, nota: "Lectura de Personal (solo lectura, instalación 53423E0096) vie 4 dic 10:15:22, deviceTime 10:15:22: 11.8/11.6/9.3/0 · bat 100% (54.0 Vdc, 0 W; detalle 54.03 V, SOH 100%) · PV 5084 W (PV1 2326 W / 348.3 V + PV2 1358 W / 318.2 V + PV3 1400 W / 370.4 V) · consumo 786 W · red 4,165 W exportando · 224.4 Vac / 60.00 Hz; día en curso (parcial 10:15 AM). Carga e importación de hoy no aparecieron en la página. EPS 0 W. Estado Normal, sin fallas ni alertas. El BMS no permite carga y sí descarga. monthColumn del día 4 iba un poco atrás (11.6/11.6/9.1/0); se usan los kWh en vivo." },
-  ayer: { generado: 54.4, consumido: 25.4, exportada: 47.1, descargada: 0, nota: "jue 3 dic cerrado oficial monthColumn: gen 54.4 / cons 25.4 / exp 47.1 / desc 0 (el cons 18.2 publicado anoche a las 8:26 PM era parcial; el día cerró en 25.4). El 2 dic cerró oficial monthColumn en gen 53.5 / cons 39.2 / exp 44.4 / desc 0. El 1 dic cerró oficial monthColumn en gen 30.9 / cons 24.6 / exp 25.4 / desc 0." },
-  mesActual:   { nombre: "Diciembre", dias: "1–4", gen: 150.4, cons: 100.8, exportada: 126, bateriaDescargada: 0, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 12) leídos vie 4 dic 10:15 AM Mérida, deviceTime 10:15:22 (incluye el día en curso): Producción solar 150.4 / Consumo 100.8 / Exportada 126 / Batería Descargada 0 / AC acoplado/Generador 0. monthColumn 1 dic 30.9/24.6/25.4/0, 2 dic 53.5/39.2/44.4/0, 3 dic 54.4/25.4/47.1/0, 4 dic energy 11.8/11.6/9.3/0. Sin alarmas (estado Normal)." },
-  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) reconfirmados por la lectura de Personal vie 4 dic 10:15 AM Mérida (sin cambio vs lecturas previas): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
+  fuente: "Lectura de Personal (solo lectura, instalación 53423E0096, deviceTime 18:18:10) vie 4 dic 6:18 PM: hoy 51.6/18/43.3/0 · bat 100% · live PV 0 W · consumo 848 W · red 848 W (probable importación); 3 dic cerrado 54.4/25.4/47.1/0; Dic yearColumn sin lectura nueva (oficial 10:15 AM se mantiene 150.4/100.8/126/0); 2 dic monthColumn (sin cambio) 53.5/39.2/44.4/0; 1 dic monthColumn (sin cambio) 30.9/24.6/25.4/0; Nov yearColumn sin cambio 1477.7/1163.2/1170.1/3.3; Oct se mantiene 1737.9/1127.7/1430.1/3.6",
+  leido: "vie 4 dic, 6:18 PM (hoy energy/runtime deviceTime 18:18:10; Dic yearColumn sin lectura nueva, se mantiene la oficial de las 10:15 AM 150.4/100.8/126/0; Nov 1477.7/1163.2/1170.1/3.3; Oct 1737.9/1127.7/1430.1/3.6)",
+  hoy:  { generado: 51.6, consumido: 18, exportada: 43.3, descargada: 0, nota: "Lectura de Personal (solo lectura, instalación 53423E0096) vie 4 dic 18:18:10, deviceTime 18:18:10: 51.6/18/43.3/0 · bat 100% · PV 0 W · consumo 848 W · red 848 W (probable importación); día en curso (parcial 6:18 PM). No vinieron Vac, Hz, desglose de strings PV ni voltios/vatios de batería en esta lectura. La red a 848 W se anotó como probable importación (PV 0 W, consumo 848 W, batería 100%)." },
+  ayer: { generado: 54.4, consumido: 25.4, exportada: 47.1, descargada: 0, nota: "jue 3 dic cerrado oficial monthColumn, reconfirmado a las 6:18 PM: gen 54.4 / cons 25.4 / exp 47.1 / desc 0 (el cons 18.2 publicado anoche a las 8:26 PM era parcial; el día cerró en 25.4). El 2 dic cerró oficial monthColumn en gen 53.5 / cons 39.2 / exp 44.4 / desc 0 (sin lectura nueva). El 1 dic cerró oficial monthColumn en gen 30.9 / cons 24.6 / exp 25.4 / desc 0 (sin lectura nueva)." },
+  mesActual:   { nombre: "Diciembre", dias: "1–4", gen: 150.4, cons: 100.8, exportada: 126, bateriaDescargada: 0, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 12) SIN LECTURA NUEVA a las 6:18 PM; se mantienen los de vie 4 dic 10:15 AM Mérida (entonces incluían el día en curso 11.8/11.6/9.3/0): Producción solar 150.4 / Consumo 100.8 / Exportada 126 / Batería Descargada 0 / AC acoplado/Generador 0. monthColumn 1 dic 30.9/24.6/25.4/0, 2 dic 53.5/39.2/44.4/0, 3 dic 54.4/25.4/47.1/0, 4 dic energy 51.6/18/43.3/0 (parcial 6:18 PM). El total oficial de diciembre no se actualizó y por eso no suma el avance de hoy después de las 10:15 AM." },
+  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva a las 6:18 PM (se mantienen, sin reconfirmar): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
     { dia: 2, gen: 53.5, cons: 39.2 },
     { dia: 3, gen: 54.4, cons: 25.4 },
-    { dia: 4, gen: 11.8, cons: 11.6, enCurso: true },
+    { dia: 4, gen: 51.6, cons: 18, enCurso: true },
   ],
   bateria: 100
 };
