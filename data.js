@@ -338,6 +338,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1207-1357-liz", urg:"rojo", whatsapp:{ chat:"Liz Caja Chica", verificado:true, nota:"chat" }, txt:"NUEVO 1:57 PM: Liz te pide apoyo con «estos dos pendientes» y manda foto de un documento de pagos: «Ya está pagando diciembre y no he reportado noviembre». Revísalo con ella.", det:"wa-hourly-2026-12-07-1427.md", ts:"1:57 PM" },
   { id:"w-1207-1311-liz", urg:"rojo", whatsapp:{ chat:"Liz Caja Chica", verificado:true, nota:"chat" }, txt:"NUEVO 1:11 PM: Liz pregunta si le puede dejar a Ángeles el dinero (renta y tu comisión) y mandó foto (1:21). Ya le confirmaste que abone 30 mil a Mari. Contéstale.", det:"wa-hourly-2026-12-07-1322.md", ts:"1:11 PM" },
   { id:"w-1207-1306-juan", urg:"amarillo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"chat" }, txt:"NUEVO 1:06 PM: Juan pregunta «¿en la casa o VIPS?» para verse a las 2:30. Contéstale.", det:"wa-hourly-2026-12-07-1322.md", ts:"1:06 PM" },
   { id:"w-1207-1322-eddie", urg:"verde", whatsapp:{ chat:"Eddie Manuel Mendicuti", verificado:true, nota:"chat" }, txt:"1:22 PM: Eddie ya le pagó a tu tía Fátima (champagne pulido). Puedes avisarle a Freddy.", det:"wa-hourly-2026-12-07-1322.md", ts:"1:22 PM" },
