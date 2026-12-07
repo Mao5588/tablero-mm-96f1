@@ -338,6 +338,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1207-1618-rodrigo", urg:"rojo", whatsapp:{ chat:"Rodrigo Martinez Martínez", verificado:true, nota:"chat" }, txt:"NUEVO 4:18 PM: Rodrigo dice que tu gente de Herramax no le entiende y que «están duro y dale con un reporte de algo para ti». Aclárale qué reporte necesitas.", det:"wa-hourly-2026-12-07-1630.md", ts:"4:18 PM" },
   { id:"w-1207-1529-amanda", urg:"rojo", whatsapp:{ chat:"Amanda Paqueteria Cruce Laredo", verificado:true, nota:"chat" }, txt:"NUEVO 3:29 PM: Amanda mandó el recibo DHL del envío del teléfono (≈ $1,094.55 MXN) y por su servicio te cobra 80 USD. Págale.", det:"wa-hourly-2026-12-07-1529.md", ts:"3:29 PM" },
   { id:"w-1207-1501-biomedicos", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"NUEVO 3:01 PM: Ángeles avisa que la cotización de Biomédicos no se ha pasado (la visita fue hace 2 semanas) y pregunta si hay dudas. Falta mandarla o responder.", det:"wa-hourly-2026-12-07-1529.md", ts:"3:01 PM" },
   { id:"w-1207-1357-liz", urg:"rojo", whatsapp:{ chat:"Liz Caja Chica", verificado:true, nota:"chat" }, txt:"NUEVO 1:57 PM: Liz te pide apoyo con «estos dos pendientes» y manda foto de un documento de pagos: «Ya está pagando diciembre y no he reportado noviembre». Revísalo con ella.", det:"wa-hourly-2026-12-07-1427.md", ts:"1:57 PM" },
