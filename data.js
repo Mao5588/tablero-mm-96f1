@@ -338,6 +338,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1207-1229-liz", urg:"rojo", whatsapp:{ chat:"Liz Caja Chica", verificado:true, nota:"chat" }, txt:"NUEVO 12:29 PM: Liz tiene lista la renta (tus 10 mil + 500 pendientes). Le quedan $37,500 y pregunta si lo deja para los gastos de la quincena o se lo abona a Mari por las cajas que se pagaron. Ya le respondiste «?» (12:30). Decide.", det:"wa-hourly-2026-12-07-1222.md", ts:"12:29 PM" },
   { id:"w-1207-1107-redes", urg:"rojo", whatsapp:{ chat:"REDES VA PRIVADO ", verificado:true, nota:"chat" }, txt:"NUEVO 11:07 AM: Ruben Aldana te avisa que el martes pasado mandaron a tu correo la factura de VA para aprobación de pago. Revísala y apruébala.", det:"wa-hourly-2026-12-07-1125.md", ts:"11:07 AM" },
   { id:"w-1207-1055-fatima", urg:"rojo", whatsapp:{ chat:"Fatima Mendicuti", verificado:true, nota:"chat" }, txt:"NUEVO 10:55 AM: le mandaste la nota del champagne pulido (total a mano $112,968.02) y te dice «Oki. Puedes pasar a pagar». Ve a pagar para que Elda surta (lo que preguntó Freddy).", det:"wa-hourly-2026-12-07-1125.md", ts:"10:55 AM" },
   { id:"w-1207-1041-herrajes", urg:"amarillo", whatsapp:{ chat:"Herrajes obras especiales", verificado:true, nota:"chat" }, txt:"NUEVO 10:41 AM: Hector Martinez Alumayab reenvió correo de bodega Herramax: muchos productos básicos sin existencia y un artículo no disponible; pide a Moises Serrano «dale una checada». Revisa existencias.", det:"wa-hourly-2026-12-07-1125.md", ts:"10:41 AM" },
