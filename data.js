@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 9 de diciembre de 2026",
-  updated: "mié 9 dic 2026, 12:05 PM (Glass: correos, calendario, tarjetas/gastos, WhatsApp 11:24, paquetes, suscripciones, uso, hechos, Oura, sugerencias; salud/solar según su frescura)",
+  updated: "mié 9 dic 2026, 1:02 PM (Glass: correos, calendario, tarjetas/gastos, WhatsApp 12:26, paquetes, uso, hechos, Oura, sugerencias; salud/solar según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -347,6 +347,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1209-1233-fredy-direccion", urg:"rojo", whatsapp:{ chat:"Fredy Castillo", verificado:true, nota:"chat directo" }, txt:"NUEVO 12:33 PM: Fredy: «La dirección de dónde van a ver lo de la mesa de cristal templado de tu prima». Espera que le mandes la dirección de tu prima Marisol Luna.", det:"wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)", ts:"12:33 PM" },
+  { id:"w-1209-1221-va-seminario", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"NUEVO 12:04–12:21 PM: visita al Seminario Mayor mañana jue 10 dic ~10–10:30 AM con Fredy, por confirmar con la ing. Judith. Ángeles (12:21 PM): «Lo checo con ella sin problema».", det:"wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)", ts:"12:21 PM" },
   { id:"w-1209-1144-va-peliculas", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"NUEVO 11:44 AM: le pediste a Ángeles coordinar con Santiago la entrega de las películas de las ventanas de proyectos agrícolas para mañana jue 10 dic antes de las 4:00 PM (García Gineres; la dirección exacta se manda cuando la tengas). Pediste que confirme si la entrega de mañana es posible; espera respuesta de Ángeles/equipo.", det:"wa-hourly-2026-12-09-1124.md (ronda 11:24 AM, lectura 11:25–11:48)", ts:"11:44 AM" },
   { id:"w-1209-1644-va-marisol", urg:"amarillo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"Escritorio de cristal de tu prima Marisol Luna (ayer mar 8 dic 4:44 PM): pediste respuesta hoy; la ronda de las 11:24 AM no vio respuesta.", det:"wa-hourly-2026-12-09-1124.md (ronda 11:24 AM)", ts:"ayer 4:44 PM" },
   { id:"w-1209-1005-fredy-ahorro", urg:"rojo", whatsapp:{ chat:"Manufactura VAC", verificado:true, nota:"chat" }, txt:"NUEVO 10:05 AM: Fredy: «me urge que le digan si alguien va a ahorrar; necesito entregarlo hoy antes de las 2 PM». Nadie ha contestado: decide o avisa antes de las 2:00 PM.", det:"wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)", ts:"10:05 AM" },
@@ -826,15 +828,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1209-fredy-ahorro", txt:"Antes de las 2:00 PM de hoy: Fredy (Manufactura VAC) necesita saber quién va a ahorrar para entregarlo hoy; nadie le ha contestado (ronda WA 10:56 AM).", urg:"rojo" },
-  { id:"s-1209-va-peliculas", txt:"VA CIRCUITO: confirmar con Ángeles y Santiago la entrega de las películas de proyectos agrícolas mañana jue 10 dic antes de las 4:00 PM en la García Gineres (pedido 11:44 AM, sin respuesta todavía).", urg:"rojo" },
-  { id:"s-1209-costco", txt:"Costco Banamex ••••4862 vencía el lun 7 dic: $5,301.68 y no tiene marca de pago en Control de Gastos diciembre. Si ya la pagaste, márcala Hecho.", urg:"rojo" },
-  { id:"s-1209-amex42005", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"amarillo" },
-  { id:"s-1209-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March).", urg:"amarillo" },
-  { id:"s-1209-seguridad", txt:"Revisa si fuiste tú: anoche 9:14 PM se desactivó Find My en el iPhone Mendi 2 y el Apple Watch, y AMEX ••••6007 salió de Apple Pay.", urg:"amarillo" },
-  { id:"s-1209-unani", txt:"Hoy 12:00–2:00 PM: Unani, clase en vivo con David Duarte.", urg:"verde" },
-  { id:"s-1210-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"verde" }
-
+  { id:"s-1209-1302-fredy-direccion", txt:"Fredy Castillo (12:33 PM) espera la dirección de tu prima Marisol Luna para ver la mesa de cristal templado. Mándasela hoy.", urg:"rojo" },
+  { id:"s-1209-1302-seminario", txt:"Mañana jue 10 dic ~10–10:30 AM: visita al Seminario Mayor con Fredy. Ángeles dijo que lo checa con la ing. Judith; confirma si quedó.", urg:"rojo" },
+  { id:"s-1209-1302-ventanas", txt:"Mañana jue 10 dic antes de las 4:00 PM: entrega de las ventanas de proyectos agrícolas en la García Gineres. Coordinar con Santiago (pedido 11:44 AM, sin confirmación en la ronda de las 12:26).", urg:"rojo" },
+  { id:"s-1209-1302-costco", txt:"Costco Banamex ••••4862 vencía el lun 7 dic: $5,301.68, sin marca de pago en Control de Gastos diciembre. Si ya la pagaste, márcala Hecho.", urg:"rojo" },
+  { id:"s-1209-1302-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"amarillo" },
+  { id:"s-1209-1302-fredy-ahorro", txt:"Antes de las 2:00 PM de hoy: Fredy (Manufactura VAC) necesita saber quién va a ahorrar para entregarlo hoy.", urg:"amarillo" },
+  { id:"s-1209-1302-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March).", urg:"amarillo" },
+  { id:"s-1209-1302-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"verde" }
 ];
 
 const SALUD = {
