@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 9 de diciembre de 2026",
-  updated: "Actualizado mié 9 dic 2026, 3:53 PM (Glass: WhatsApp 3:34 PM, correos, calendario, tarjetas, paquetes, uso 74.7%, Oura 3:51 PM, sugerencias)",
+  updated: "Actualizado mié 9 dic 2026, 4:57 PM (Glass: WhatsApp 4:33 PM, correos, calendario, tarjetas, paquetes, uso 75.1%, Oura 4:52 PM, sugerencias)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -830,14 +830,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1209-1550-veronica", txt:"Veronica (Match) te preguntó a las 3:27 PM si le llevas unos papeles a casa de tía Gaby; contéstale.", urg:"amarillo" },
-  { id:"s-1209-1550-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
-  { id:"s-1209-1550-agenda-va", txt:"Mañana jue 10 dic, agenda de VA: Jesús en Seminario Mayor 8:30–9:00 AM, Santiago en Proyectos Agrícolas 10:00 AM, Armando con Adrián Uc desde 8:30 AM y Ángeles en Seminario Mayor 10:30 AM (con Fredy).", urg:"amarillo" },
-  { id:"s-1209-1550-ventanas", txt:"Mañana jue 10 dic antes de las 4:00 PM: entrega de las ventanas de proyectos agrícolas en la García Gineres. Coordinar con Santiago (VA CIRCUITO).", urg:"rojo" },
-  { id:"s-1209-1550-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
-  { id:"s-1209-1550-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March), junto con tu OK a la nómina Herramax de la semana 50.", urg:"amarillo" },
-  { id:"s-1209-1550-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
-  { id:"s-1209-1550-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" }
+  { id:"s-1209-1655-veronica", txt:"Veronica (Match) te preguntó a las 3:27 PM si le llevas unos papeles a casa de tía Gaby; contéstale.", urg:"amarillo" },
+  { id:"s-1209-1655-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
+  { id:"s-1209-1655-agenda-va", txt:"Mañana jue 10 dic, agenda de VA: Jesús en Seminario Mayor 8:30–9:00 AM, Santiago en Proyectos Agrícolas 10:00 AM, Armando con Adrián Uc desde 8:30 AM y Ángeles en Seminario Mayor 10:30 AM (con Fredy). Lizzzeth pidió una camioneta a las 11 AM para entregar una cubierta.", urg:"amarillo" },
+  { id:"s-1209-1655-ventanas", txt:"Mañana jue 10 dic antes de las 4:00 PM: entrega de las ventanas de proyectos agrícolas en la García Gineres. Coordinar con Santiago (VA CIRCUITO).", urg:"rojo" },
+  { id:"s-1209-1655-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
+  { id:"s-1209-1655-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March), junto con tu OK a la nómina Herramax de la semana 50.", urg:"amarillo" },
+  { id:"s-1209-1655-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
+  { id:"s-1209-1655-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" }
 ];
 
 const SALUD = {
