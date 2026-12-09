@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 9 de diciembre de 2026",
-  updated: "Actualizado mié 9 dic 2026, 2:05 PM (Glass: 62 hechos 1:14–1:23 PM, WhatsApp 1:32, correos, calendario, tarjetas, paquetes, uso 73.5%, Oura, sugerencias)",
+  updated: "Actualizado mié 9 dic 2026, 3:01 PM (Glass: WhatsApp 2:37 PM con agenda de mañana, correos, calendario, tarjetas, paquetes, uso 74.1%, Oura 3:00 PM, sugerencias)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -347,6 +347,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1209-1431-va-agenda-jue10", urg:"amarillo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo; agenda también en Manufactura VAC 2:30 PM" }, txt:"Agenda de mañana jue 10 dic (foto de Ángeles/Yatziri «Pendientes de mañana», VA CIRCUITO 2:22 PM y Manufactura VAC 2:30 PM): Jesús, Seminario Mayor 8:30–9:00 AM; Santiago, Proyectos Agrícolas 10:00 AM; Armando, Adrián Uc 8:30 AM–?; Ángeles, Seminario Mayor 10:30 AM (con Fredy).", det:"wa-hourly-2026-12-09-1431.md (ronda 2:31–2:37 PM)", ts:"2:22 PM" },
   { id:"w-1209-1233-fredy-direccion", urg:"rojo", whatsapp:{ chat:"Fredy Castillo", verificado:true, nota:"chat directo" }, txt:"NUEVO 12:33 PM: Fredy: «La dirección de dónde van a ver lo de la mesa de cristal templado de tu prima». Espera que le mandes la dirección de tu prima Marisol Luna.", det:"wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)", ts:"12:33 PM" },
   { id:"w-1209-1221-va-seminario", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"NUEVO 12:04–12:21 PM: visita al Seminario Mayor mañana jue 10 dic ~10–10:30 AM con Fredy, por confirmar con la ing. Judith. Ángeles (12:21 PM): «Lo checo con ella sin problema».", det:"wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)", ts:"12:21 PM" },
   { id:"w-1209-1144-va-peliculas", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"NUEVO 11:44 AM: le pediste a Ángeles coordinar con Santiago la entrega de las películas de las ventanas de proyectos agrícolas para mañana jue 10 dic antes de las 4:00 PM (García Gineres; la dirección exacta se manda cuando la tengas). Pediste que confirme si la entrega de mañana es posible; espera respuesta de Ángeles/equipo.", det:"wa-hourly-2026-12-09-1124.md (ronda 11:24 AM, lectura 11:25–11:48)", ts:"11:44 AM" },
@@ -828,13 +829,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1209-1405-ventanas", txt:"Mañana jue 10 dic antes de las 4:00 PM: entrega de las ventanas de proyectos agrícolas en la García Gineres. Coordinar con Santiago (VA CIRCUITO, desde 11:44 AM).", urg:"rojo" },
-  { id:"s-1209-1405-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
-  { id:"s-1209-1405-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March).", urg:"amarillo" },
-  { id:"s-1209-1405-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
-  { id:"s-1209-1405-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
-  { id:"s-1209-1405-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" },
-  { id:"s-1209-1405-nomina-s50", txt:"March espera tu OK a la nómina Herramax de la semana 50 antes de mandarle el borrador a Lizeth. Revisaste el aviso y lo dejaste pendiente.", urg:"amarillo" }
+  { id:"s-1209-1500-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
+  { id:"s-1209-1500-agenda-va", txt:"Mañana jue 10 dic, agenda de VA: Jesús en Seminario Mayor 8:30–9:00 AM, Santiago en Proyectos Agrícolas 10:00 AM, Armando con Adrián Uc desde 8:30 AM y Ángeles en Seminario Mayor 10:30 AM (con Fredy).", urg:"amarillo" },
+  { id:"s-1209-1500-ventanas", txt:"Mañana jue 10 dic antes de las 4:00 PM: entrega de las ventanas de proyectos agrícolas en la García Gineres. Coordinar con Santiago (VA CIRCUITO).", urg:"rojo" },
+  { id:"s-1209-1500-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
+  { id:"s-1209-1500-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March), junto con tu OK a la nómina Herramax de la semana 50.", urg:"amarillo" },
+  { id:"s-1209-1500-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
+  { id:"s-1209-1500-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" }
 ];
 
 const SALUD = {
