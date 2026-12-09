@@ -4,8 +4,8 @@
   {
    "key": "solar",
    "nombre": "☀️ Solar",
-   "ts": "2026-12-07T10:10:35-06:00",
-   "fuente": "Lectura de Chess deviceTime 10:10:35 lun 7 dic 10:10 AM: hoy 12.7/17.4/10.0/0 · bat 100% (0 W, llena, en reposo) · live PV 9,768 W (PV1 4,420 / PV2 2,548 / PV3 2,800) · consumo 751 W · red 8,735 W exportando (dirección deducida porque FV >> carga); de la red hoy 15 kWh (de madrugada); carga de batería de hoy no vino; Vbat/Vac/Hz no vinieron en esta lectura. dom 6 dic: esta lectura no trae el cierre oficial; última conocida de Chess anoche deviceTime 18:21:17: gen 53.4 (FV ya en 0 W, producción prácticamente cerrada) / cons 54.7 (aún subía hasta medianoche, no es cierre oficial) / exp 16.7 (el 10.7/16.8/6.6 de las 10:04 AM era parcial de la mañana). 5 dic cierre oficial (sin reconfirmar) 47.1/49.7/37.7/0 / de la red 41.5 / carga 1.2. Dic yearColumn no se releyó (se mantienen, sin reconfirmar, los de sáb 5 dic 10:09 AM, ya desactualizados: solar 200 / exportada 167.5 / de la red 116.6 / carga 5.3 / desc 0, que incluían el 5 dic parcial); importada dic 1–6 no se releyó (última cifra de la mañana del 6 dic: 158.2, con el 6 dic parcial de 13). 4 dic (sin cambio) gen 51.6 / exp 43.3 / de la red 32.4 / carga 1.2 / desc 0 (consumo de cierre sin valor exacto); 3 dic (sin cambio) 54.4/25.4/47.1/0; 2 dic (sin cambio) 53.5/39.2/44.4/0; 1 dic (sin cambio) 30.9/24.6/25.4/0. Nov yearColumn (sin cambio, sin reconfirmar): 1477.7/1163.2/1170.1/3.3. Oct sin cambio: 1737.9/1127.7/1430.1/3.6. Histórico solar 14.48 MWh, exportado 11.71 MWh.",
+   "ts": "2026-12-08T10:06:41-06:00",
+   "fuente": "Lectura de Chess (Personal/Luxpowertek, solo lectura, instalación 53423E0096, deviceTime 10:06:41) mar 8 dic 10:06 AM: hoy 14.4/14.1/10.9/0 (gen/cons/exp/desc) · bat 100% (53.8 Vdc, 0 W; BMS carga «Prohibido», llena) · live PV 9,530 W (PV1 4,259 / PV2 2,527 / PV3 2,744) · consumo 543 W · red presente 228.1 Vac 60 Hz, exportando (dirección deducida porque FV 9.5 kW >> carga 543 W); EPS 0 W; no se ha descargado la batería hoy (0 kWh). lun 7 dic: la lectura de las 10:10 AM del 7 dic daba 12.7/17.4/10.0/0 (parcial); el mensaje de atardecer del 7 dic usó cifras de Chess de las 6:25 PM: gen 43.9 / cons 27 (no cierre oficial); sin cierre oficial del 7 dic. dom 6 dic: sin cierre oficial en las lecturas previas; última conocida de Chess anoche deviceTime 18:21:17: gen 53.4 (FV ya en 0 W, producción prácticamente cerrada) / cons 54.7 (aún subía hasta medianoche, no es cierre oficial) / exp 16.7 (el 10.7/16.8/6.6 de las 10:04 AM era parcial de la mañana). 5 dic cierre oficial (sin reconfirmar) 47.1/49.7/37.7/0 / de la red 41.5 / carga 1.2. Dic yearColumn no se releyó (se mantienen, sin reconfirmar, los de sáb 5 dic 10:09 AM, ya desactualizados: solar 200 / exportada 167.5 / de la red 116.6 / carga 5.3 / desc 0, que incluían el 5 dic parcial); importada dic 1–6 no se releyó (última cifra de la mañana del 6 dic: 158.2, con el 6 dic parcial de 13). 4 dic (sin cambio) gen 51.6 / exp 43.3 / de la red 32.4 / carga 1.2 / desc 0 (consumo de cierre sin valor exacto); 3 dic (sin cambio) 54.4/25.4/47.1/0; 2 dic (sin cambio) 53.5/39.2/44.4/0; 1 dic (sin cambio) 30.9/24.6/25.4/0. Nov yearColumn (sin cambio, sin reconfirmar): 1477.7/1163.2/1170.1/3.3. Oct sin cambio: 1737.9/1127.7/1430.1/3.6. Histórico solar 14.48 MWh, exportado 11.71 MWh.",
    "modo": "horas",
    "ambar_h": 1.5,
    "rojo_h": 3,
@@ -14,8 +14,8 @@
   {
    "key": "whatsapp",
    "nombre": "💬 WhatsApp",
-   "ts": "2026-12-07T21:34:41-06:00",
-   "fuente": "ronda WA 21:34 (auto: mtime de wa-hourly-2026-12-07-2126.md)",
+   "ts": "2026-12-08T21:40:22-06:00",
+   "fuente": "ronda WA 21:40 (auto: mtime de wa-hourly-2026-12-08-2129.md)",
    "modo": "horas",
    "ambar_h": 1.25,
    "rojo_h": 2,
@@ -24,8 +24,8 @@
   {
    "key": "march",
    "nombre": "📌 De March",
-   "ts": "2026-12-07T11:38:00-06:00",
-   "fuente": "último mensaje de March (WhatsApp) lun 7 dic 11:38 AM",
+   "ts": "2026-12-08T14:02:00-06:00",
+   "fuente": "último mensaje de March (WhatsApp) mar 8 dic 2:02 PM",
    "modo": "horas",
    "ambar_h": 6,
    "rojo_h": 24,
@@ -43,11 +43,11 @@
   {
    "key": "withings",
    "nombre": "⚖️ Salud · Withings",
-   "ts": "2026-12-08T07:25:24-06:00",
-   "fuente": "salud_hoy.json 07:25: revisión OK; último pesaje 2026-12-04 09:03 129.6 kg (auto: mtime)",
+   "ts": "2026-12-09T08:25:27-06:00",
+   "fuente": "salud_hoy.json 08:25: revisión OK; último pesaje 2026-12-04 09:03 129.6 kg (auto: mtime)",
    "modo": "chequeo",
    "sel": null,
-   "checked_at": "2026-12-08T07:25:24-06:00",
+   "checked_at": "2026-12-09T08:25:27-06:00",
    "last_weight_at": "2026-12-04T09:03:00-06:00",
    "last_bp_at": "2026-10-19T09:38:00-06:00",
    "ambar_h": 3,
@@ -65,29 +65,29 @@
   {
    "key": "oura",
    "nombre": "💍 Oura",
-   "ts": "2026-12-07T09:18:48-06:00",
-   "fuente": "oura_hoy.json: Oura API leído 09:18 (auto: leido)",
+   "ts": "2026-12-08T09:35:06-06:00",
+   "fuente": "oura_hoy.json: Oura API leído 09:35 (auto: leido)",
    "modo": "dia",
    "sel": "#oura-salud",
-   "fecha": "2026-12-07"
+   "fecha": "2026-12-08"
   },
   {
    "key": "uso",
    "nombre": "🤖 Uso Grok Bot",
-   "ts": "2026-12-08T07:51:21-06:00",
-   "fuente": "CheckSubscriptionUsage 7:51 AM: 51.4% Ultra",
+   "ts": "2026-12-09T07:48:16-06:00",
+   "fuente": "CheckSubscriptionUsage 7:48 AM: 62.4% Ultra",
    "modo": "horas",
    "ambar_h": 25,
    "rojo_h": 30,
    "sel": "#uso-grokbot-slot",
-   "pct": 51.4,
-   "nota": "Plan Ultra · 51.4% del límite semanal (compartido)"
+   "pct": 62.4,
+   "nota": "Plan Ultra · 62.4% del límite semanal (compartido)"
   },
   {
    "key": "correos",
    "nombre": "📬 Correos",
-   "ts": "2026-12-08T07:51:21-06:00",
-   "fuente": "Gmail mau5588, Gmail casa y Hotmail leídos 7:51 AM",
+   "ts": "2026-12-09T07:48:16-06:00",
+   "fuente": "Gmail mau5588, Gmail casa y Hotmail leídos 7:48 AM",
    "modo": "horas",
    "ambar_h": 2,
    "rojo_h": 4,
@@ -96,8 +96,8 @@
   {
    "key": "calendario",
    "nombre": "📅 Calendario",
-   "ts": "2026-12-08T07:51:21-06:00",
-   "fuente": "Google Calendar leído 7:51 AM",
+   "ts": "2026-12-09T07:48:16-06:00",
+   "fuente": "Google Calendar leído 7:48 AM",
    "modo": "horas",
    "ambar_h": 3,
    "rojo_h": 6,
@@ -106,7 +106,7 @@
   {
    "key": "paquetes",
    "nombre": "📦 Paquetes",
-   "ts": "2026-12-07T21:39:01-06:00",
+   "ts": "2026-12-08T21:39:41-06:00",
    "fuente": "paquetes.json ultima_revision 21:39 (auto)",
    "modo": "horas",
    "ambar_h": 3,
@@ -116,17 +116,17 @@
   {
    "key": "fix",
    "nombre": "💵 FIX Banxico",
-   "ts": "2026-12-04T12:00:00-06:00",
-   "fuente": "Banxico FIX 2026-12-04 = 19.7427 (4 dic ~12:00 PM (Banxico tipCamMIAction = 19.7427; leído sáb 5 dic 2:59 AM America/Merida en https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp). Columna 1 de 04/12/2026; verificadas 03/12/2026=19.6772 y 02/12/2026=19.6127 iguales al historial.)",
+   "ts": "2026-12-08T12:00:00-06:00",
+   "fuente": "Banxico FIX 2026-12-08 = 19.9158 (8 dic ~12:00 PM (Banxico tipCamMIAction = 19.9158; verificado mié 9 dic 8:26 AM; DOF 9 dic = 19.9158))",
    "modo": "habil",
    "sel": null,
-   "fecha": "2026-12-04"
+   "fecha": "2026-12-08"
   },
   {
    "key": "tarjetas",
    "nombre": "💳 Tarjetas (hoja TC)",
-   "ts": "2026-12-08T08:23:21-06:00",
-   "fuente": "Hoja TC leída 8:23 AM (Sheet1)",
+   "ts": "2026-12-09T08:29:46-06:00",
+   "fuente": "Hoja TC leída 8:29 AM (Sheet1)",
    "modo": "horas",
    "ambar_h": 6,
    "rojo_h": 24,
@@ -135,8 +135,8 @@
   {
    "key": "gastos",
    "nombre": "📒 Gastos (Control dic)",
-   "ts": "2026-12-08T07:51:21-06:00",
-   "fuente": "Control_Gastos_Noviembre_2026 (Drive) leído 7:51 AM",
+   "ts": "2026-12-09T07:48:16-06:00",
+   "fuente": "Control_Gastos_Noviembre_2026 (Drive) leído 7:48 AM",
    "modo": "horas",
    "ambar_h": 6,
    "rojo_h": 24,
@@ -145,8 +145,8 @@
   {
    "key": "trabajo",
    "nombre": "💼 Trabajo / Roms",
-   "ts": "2026-12-07T23:17:12-06:00",
-   "fuente": "Roms leído en Chrome del box (chatgpt.com/dots) a las 23:17 (lectura OK). Gmail trabajo re-leído.",
+   "ts": "2026-12-08T13:09:17-06:00",
+   "fuente": "Roms leído en Chrome del box (chatgpt.com/dots) a las 13:09 (lectura OK). Gmail trabajo re-leído.",
    "modo": "horas",
    "ambar_h": 4,
    "rojo_h": 24,
@@ -155,8 +155,8 @@
   {
    "key": "hechos",
    "nombre": "✅ Hechos (ntfy)",
-   "ts": "2026-12-08T07:51:21-06:00",
-   "fuente": "ntfy poll 7:51 AM: sin avisos nuevos",
+   "ts": "2026-12-09T07:48:16-06:00",
+   "fuente": "ntfy poll 7:48 AM: sin avisos nuevos",
    "modo": "horas",
    "ambar_h": 2,
    "rojo_h": 6,
@@ -165,8 +165,8 @@
  ],
  "publicacion": {
   "ok": true,
-  "ts": "2026-12-08T07:54:09-06:00",
-  "build": "2026-12-08T13:51:56.000Z",
+  "ts": "2026-12-09T08:28:25-06:00",
+  "build": "2026-12-09T14:26:13.180Z",
   "msg": ""
  },
  "salud_maquina": {
