@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 9 de diciembre de 2026",
-  updated: "Actualizado mié 9 dic 2026, 4:57 PM (Glass: WhatsApp 4:33 PM, correos, calendario, tarjetas, paquetes, uso 75.1%, Oura 4:52 PM, sugerencias)",
+  updated: "Actualizado mié 9 dic 2026, 5:57 PM (Glass: WhatsApp 5:29 PM, correos, calendario, tarjetas, paquetes, uso 75.5%, Oura 5:54 PM, sugerencias)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -46,6 +46,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  { id:"r-1218-nol", urg:"verde", dia:"vie 18 dic 9:00 PM", txt:"Reservación en NOL restaurante (Mérida): mesa para 10, confirmación 1366. Falta avisar si será a la carta o degustación.", det:"Hotmail OpenTable (8 dic 6:09 PM) leído mié 9 dic 6:05 PM (hora de Mérida)", hasta:"2026-12-18T23:30:00-06:00" },
   { id:"r-1207-remax", urg:"amarillo", dia:"lun 7 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (quién falta/llega tarde; justificar el inventario que pasa de bodega a tienda).", det:"Google Calendar re-leído mié 9 dic 12:00 PM (hora de Mérida)", link:CAL("bmNmOG0wMXA4Ym4wOGVvaTg0dWZycmVhaDggbWF1NTU4OEBt"), hasta:"2026-12-07T10:30:00-06:00" },
   { id:"r-1207-unani", urg:"verde", dia:"lun 7 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO).", det:"Google Calendar leído sáb 5 dic 9:52 AM (hora de Mérida)", link:CAL("Z2s2cWZzcXB1NHA2NzB1czFrazhtY3BrbzQgbWF1NTU4OEBt"), hasta:"2026-12-07T14:00:00-06:00" },
   { id:"r-1208-remax", urg:"amarillo", dia:"mar 8 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (segundo evento del calendario).", det:"Google Calendar leído sáb 5 dic 9:52 AM (hora de Mérida)", link:CAL("dWF0amdtZ3BldjlqaXUydWpxbHVpZ252bW8gbWF1NTU4OEBt"), hasta:"2026-12-08T10:30:00-06:00" },
@@ -117,6 +118,7 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  { id:"c-1209-1238-odoo-dsi-inv01117", urg:"amarillo", de:"Hugo Carmona · DISEÑO DE SOLUCIONES INTELIGENTES (Odoo)", cuenta:"Gmail mau5588", cuando:"hoy mié 9 dic, 12:38 PM · sin leer", asunto:"Factura (Ref INV/2026/01117)", porque:"DSI envió la factura INV/2026/01117 (ref. S04306) a Armadora Mexicana de Aluminio por $2,039.98. Pendiente revisar/pagar.", link:G("1a25c19418100068"), gmail:GM("1a25c19418100068","1a25c19418100068") },
   { id:"c-1205-1118-uala-edocta", urg:"verde", de:"Ualá (notificaciones@uala.mx)", cuenta:"Gmail mau5588", cuando:"hoy sáb 5 dic, 11:18 AM", asunto:"¡Conoce tu estado de cuenta aquí!, Noviembre 2026", porque:"Informativo: Ualá avisa que ya está disponible tu estado de cuenta de noviembre 2026. Sin acción urgente.", link:G("1a24736f6d2ebaed"), gmail:GM("1a24736f6d2ebaed","1a24736f6d2ebaed") },
   { id:"c-1205-0959-sap-ariba-started", urg:"amarillo", de:"SAP CloudSupport Alerts (sapcloudsupport@alerts.ondemand.com)", cuenta:"Gmail mau5588", cuando:"hoy sáb 5 dic, 9:59 AM", asunto:"STARTED - SAP Ariba Website Certificate Renewal EVB17585552 (EVC4830052)", porque:"Pendiente: SAP avisa que ya empezó la renovación del certificado del sitio SAP Ariba (EVB17585552 / EVC4830052) y pide distribuir este mensaje al área de TI/red/seguridad de CORAH.", link:G("1a247134d7b9d10d"), gmail:GM("1a247134d7b9d10d","1a247134d7b9d10d") },
   { id:"c-1204-1641-bbva-dictamen", urg:"rojo", de:"Aclaraciones BBVA (aclaraciones2.mx@bbva.mx)", cuenta:"Gmail mau5588", cuando:"ayer vie 4 dic, 4:41 PM · sin leer", asunto:"DICTAMEN_ACLARACION_0000018024095", porque:"BBVA dictaminó que tu aclaración del 28 nov (caso 0000018024095, abono del 27/11/2026 por $40,000.00) PROCEDE, pero no pudo depositarte porque excediste el máximo mensual de depósitos. Para el reembolso hay que llamar a Línea BBVA (55 5226 2663, lun–dom 8:00–22:00), generar un nuevo folio de aclaración y recoger un cheque de caja por $40,000.00 en una sucursal con identificación oficial vigente.", link:G("1a243386af76896a"), gmail:GM("1a243386af76896a","1a243386af76896a") },
@@ -347,6 +349,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1209-1738-va-mantenimiento", urg:"amarillo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo; re-marcado como no leído" }, txt:"NUEVO 4:38 PM: VAC mandó una foto y preguntó «¿Cuándo podrían hacer este mantenimiento?» (cliente pide fecha). Nadie ha contestado. Además Ángeles 4:32 PM le presta la camioneta a Lizzzeth mañana después de que Santiago entregue en Proyectos Agrícolas.", det:"wa-hourly-2026-12-09-1722.md (ronda 5:23–5:28 PM)", ts:"4:38 PM" },
+  { id:"w-1209-1721-dany-taller", urg:"verde", whatsapp:{ chat:"Dany Dany Pot", verificado:true, nota:"chat directo" }, txt:"Dany quedó en pasar a tu taller; le preguntaste 5:21 PM «¿vienes?» y aún no responde.", det:"wa-hourly-2026-12-09-1722.md (ronda 5:23–5:28 PM)", ts:"5:21 PM" },
   { id:"w-1209-1529-veronica-match", urg:"amarillo", whatsapp:{ chat:"Match Veronica Mendicuti", verificado:true, nota:"chat directo; re-marcado como no leído" }, txt:"NUEVO 3:27 PM: Veronica: «iré a casa de tía Gaby a ver lo de mis papeles… no sé si quieres dar la vuelta y me lo llevas allá?». Espera tu respuesta.", det:"wa-hourly-2026-12-09-1529.md (ronda 3:29–3:34 PM)", ts:"3:27 PM" },
   { id:"w-1209-1431-va-agenda-jue10", urg:"amarillo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo; agenda también en Manufactura VAC 2:30 PM" }, txt:"Agenda de mañana jue 10 dic (foto de Ángeles/Yatziri «Pendientes de mañana», VA CIRCUITO 2:22 PM y Manufactura VAC 2:30 PM): Jesús, Seminario Mayor 8:30–9:00 AM; Santiago, Proyectos Agrícolas 10:00 AM; Armando, Adrián Uc 8:30 AM–?; Ángeles, Seminario Mayor 10:30 AM (con Fredy).", det:"wa-hourly-2026-12-09-1431.md (ronda 2:31–2:37 PM)", ts:"2:22 PM" },
   { id:"w-1209-1233-fredy-direccion", urg:"rojo", whatsapp:{ chat:"Fredy Castillo", verificado:true, nota:"chat directo" }, txt:"NUEVO 12:33 PM: Fredy: «La dirección de dónde van a ver lo de la mesa de cristal templado de tu prima». Espera que le mandes la dirección de tu prima Marisol Luna.", det:"wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)", ts:"12:33 PM" },
@@ -830,14 +834,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1209-1655-veronica", txt:"Veronica (Match) te preguntó a las 3:27 PM si le llevas unos papeles a casa de tía Gaby; contéstale.", urg:"amarillo" },
-  { id:"s-1209-1655-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
-  { id:"s-1209-1655-agenda-va", txt:"Mañana jue 10 dic, agenda de VA: Jesús en Seminario Mayor 8:30–9:00 AM, Santiago en Proyectos Agrícolas 10:00 AM, Armando con Adrián Uc desde 8:30 AM y Ángeles en Seminario Mayor 10:30 AM (con Fredy). Lizzzeth pidió una camioneta a las 11 AM para entregar una cubierta.", urg:"amarillo" },
-  { id:"s-1209-1655-ventanas", txt:"Mañana jue 10 dic antes de las 4:00 PM: entrega de las ventanas de proyectos agrícolas en la García Gineres. Coordinar con Santiago (VA CIRCUITO).", urg:"rojo" },
-  { id:"s-1209-1655-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
-  { id:"s-1209-1655-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March), junto con tu OK a la nómina Herramax de la semana 50.", urg:"amarillo" },
-  { id:"s-1209-1655-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
-  { id:"s-1209-1655-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" }
+  { id:"s-1209-1757-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
+  { id:"s-1209-1757-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March), junto con tu OK a la nómina Herramax de la semana 50.", urg:"amarillo" },
+  { id:"s-1209-1757-vac-mant", txt:"VA CIRCUITO (4:38 PM): un cliente pregunta cuándo pueden hacer un mantenimiento (con foto); nadie ha contestado.", urg:"amarillo" },
+  { id:"s-1209-1757-veronica", txt:"Veronica (Match) te preguntó a las 3:27 PM si le llevas unos papeles a casa de tía Gaby; contéstale.", urg:"amarillo" },
+  { id:"s-1209-1757-agenda-va", txt:"Mañana jue 10 dic, agenda de VA: Seminario Mayor 8:30 y 10:30 AM, Proyectos Agrícolas 10:00 AM (Santiago entrega antes de las 4 PM) y camioneta para Lizzzeth a las 11 AM.", urg:"amarillo" },
+  { id:"s-1209-1757-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
+  { id:"s-1209-1757-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
+  { id:"s-1209-1757-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" }
 ];
 
 const SALUD = {
