@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 5 de diciembre de 2026",
-  updated: "mié 9 dic 2026, 10:51 AM (correos, calendario, tarjetas, gastos, uso, hechos; paneles/WhatsApp/salud según su frescura)",
+  updated: "mié 9 dic 2026, 11:35 AM (Glass: correos, calendario, tarjetas/gastos, uso, hechos, Oura, sugerencias; WhatsApp/salud/solar según su frescura)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -49,7 +49,7 @@ const RECORDATORIOS = [
   { id:"r-1207-remax", urg:"amarillo", dia:"lun 7 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (quién falta/llega tarde; justificar el inventario que pasa de bodega a tienda).", det:"Google Calendar leído sáb 5 dic 9:52 AM (hora de Mérida)", link:CAL("bmNmOG0wMXA4Ym4wOGVvaTg0dWZycmVhaDggbWF1NTU4OEBt"), hasta:"2026-12-07T10:30:00-06:00" },
   { id:"r-1207-unani", urg:"verde", dia:"lun 7 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO).", det:"Google Calendar leído sáb 5 dic 9:52 AM (hora de Mérida)", link:CAL("Z2s2cWZzcXB1NHA2NzB1czFrazhtY3BrbzQgbWF1NTU4OEBt"), hasta:"2026-12-07T14:00:00-06:00" },
   { id:"r-1208-remax", urg:"amarillo", dia:"mar 8 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (segundo evento del calendario).", det:"Google Calendar leído sáb 5 dic 9:52 AM (hora de Mérida)", link:CAL("dWF0amdtZ3BldjlqaXUydWpxbHVpZ252bW8gbWF1NTU4OEBt"), hasta:"2026-12-08T10:30:00-06:00" },
-  { id:"r-1209-unani", urg:"verde", dia:"mié 9 dic 12:00–2:00 PM", txt:"Unani: clase en vivo con David Duarte.", det:"Google Calendar leído sáb 5 dic 9:52 AM (hora de Mérida)", link:CAL("OTkzNWw3Ym85aW4zbjM1aDloY2p1NmhlaWsgbWF1NTU4OEBt"), hasta:"2026-12-09T14:00:00-06:00" },
+  { id:"r-1209-unani", urg:"verde", dia:"mié 9 dic 12:00–2:00 PM", txt:"Unani: clase en vivo con David Duarte.", det:"Google Calendar re-leído mié 9 dic 11:33 AM (hora de Mérida)", link:CAL("OTkzNWw3Ym85aW4zbjM1aDloY2p1NmhlaWsgbWF1NTU4OEBt"), hasta:"2026-12-09T14:00:00-06:00" },
   { id:"r-1210-arely", urg:"amarillo", dia:"jue 10 dic 2:00 PM", txt:"Arely: pedirle cuánto ahorra y cuánto se le paga (chat «Ahorro Areli») + foto cada hora los jueves.", det:"Google Calendar leído sáb 5 dic 9:52 AM (hora de Mérida)", link:CAL("ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjEyMTBUMjAwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-10T14:15:00-06:00" },
   { id:"r-1202-walmart", urg:"rojo", dia:"HOY mié 2 dic", txt:"Pagar Walmart INVEX Clásica ••••5072 $2,525.76 (vence hoy; Control de Gastos diciembre).", det:"Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM", link:"https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view" },
   { id:"r-1202-unani", urg:"amarillo", dia:"hoy mié 2 dic 12:00–2:00 PM", txt:"Unani, clase en vivo con David Duarte, de 12:00 p.m. a 2:00 p.m.", det:"Google Calendar re-leído mié 2 dic 10:22 AM (evento 4guiucqgp2eu9jo20953pd7bms)", link:CAL("NGd1aXVjcWdwMmV1OWpvMjA5NTNwZDdibXMgbWF1NTU4OEBt") },
@@ -340,6 +340,11 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1209-1005-fredy-ahorro", urg:"rojo", whatsapp:{ chat:"Manufactura VAC", verificado:true, nota:"chat" }, txt:"NUEVO 10:05 AM: Fredy: «me urge que le digan si alguien va a ahorrar; necesito entregarlo hoy antes de las 2 PM». Nadie ha contestado: decide o avisa antes de las 2:00 PM.", det:"wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)", ts:"10:05 AM" },
+  { id:"w-1209-march-scrypted", urg:"amarillo", whatsapp:{ chat:"March", verificado:false, nota:"chat no encontrado tras revincular" }, txt:"Siguen abiertos con March: la prueba de Scrypted termina hoy 8:33 PM y falta tu OK a la nómina de la semana 50.", det:"wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)", ts:"10:55 AM" },
+  { id:"w-1209-liz-cajachica", urg:"amarillo", whatsapp:{ chat:"Liz Caja Chica", verificado:true, nota:"chat" }, txt:"Pendiente verte hoy con Liz (caja chica).", det:"wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)", ts:"10:55 AM" },
+  { id:"w-1209-cutae-hydrafacial", urg:"amarillo", whatsapp:{ chat:"Cutae Central", verificado:true, nota:"chat" }, txt:"Cutae Spa: falta decidir si aceptas o no las 2 Hydrafacial Plus.", det:"wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)", ts:"10:37 AM" },
+  { id:"w-1209-1001-mesa-prima", urg:"verde", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"Emmanuel va con don Enrique 12:30–1:00 PM a ver la mesa de cristal de tu prima; espera el resultado. Rossana: instalación vie 11 y sáb 12.", det:"wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)", ts:"10:01 AM" },
   { id:"w-1207-1618-rodrigo", urg:"rojo", whatsapp:{ chat:"Rodrigo Martinez Martínez", verificado:true, nota:"chat" }, txt:"NUEVO 4:18 PM: Rodrigo dice que tu gente de Herramax no le entiende y que «están duro y dale con un reporte de algo para ti». Aclárale qué reporte necesitas.", det:"wa-hourly-2026-12-07-1630.md", ts:"4:18 PM" },
   { id:"w-1207-1529-amanda", urg:"rojo", whatsapp:{ chat:"Amanda Paqueteria Cruce Laredo", verificado:true, nota:"chat" }, txt:"NUEVO 3:29 PM: Amanda mandó el recibo DHL del envío del teléfono (≈ $1,094.55 MXN) y por su servicio te cobra 80 USD. Págale.", det:"wa-hourly-2026-12-07-1529.md", ts:"3:29 PM" },
   { id:"w-1207-1501-biomedicos", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"chat" }, txt:"NUEVO 3:01 PM: Ángeles avisa que la cotización de Biomédicos no se ha pasado (la visita fue hace 2 semanas) y pregunta si hay dudas. Falta mandarla o responder.", det:"wa-hourly-2026-12-07-1529.md", ts:"3:01 PM" },
@@ -812,15 +817,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1202-usps-iphone", txt:"El iPhone de eBay (#14-15452-89613, USPS 9438308106245810620280 a Laredo) sigue sin entregar (Awaiting Delivery Scan desde el vie 27 nov 9:45 PM). El vendedor abrió investigación con USPS en Laredo (solicitud 5391597727). eBay puede intervenir desde el sáb 5 dic.", urg:"rojo" },
-  { id:"s-1202-walmart", txt:"Walmart INVEX Clásica ••••5072 vence HOY 2 dic: $2,525.76 (Control de Gastos diciembre).", urg:"rojo" },
-  { id:"s-1202-nrfinance", txt:"NR Finance no pudo cobrar ayer la mensualidad del contrato 992025061824014 ($4,182.23) por falta de fondos; van a reintentar. Deja saldo en la cuenta domiciliada o paga por sus medios oficiales.", urg:"rojo" },
-  { id:"s-1202-aeromex", txt:"Aeroméxico Horizon ••••6603 (Juan) vence mañana 3 dic: $41,747.46 (Control de Gastos diciembre).", urg:"amarillo" },
-  { id:"s-1202-unani", txt:"Hoy 12:00–2:00 PM: Unani, clase en vivo con David Duarte.", urg:"amarillo" },
-  { id:"s-1202-inbursa", txt:"Inbursa Clásica ••••9142 vence el 4 dic: $2,587.44 (Control de Gastos diciembre).", urg:"amarillo" },
-  { id:"s-1202-princesa", txt:"Amazon.com.mx #701-1235249-3197837 (Ropa de Vestir de Princesa para Niñas) estaba para llegar HOY 2 dic; aún no hay correo de entrega.", urg:"amarillo" },
-  { id:"s-1202-renta", txt:"La renta venció ayer 1 dic (en la hoja TC, sin monto en saldo ni corte).", urg:"amarillo" },
-  { id:"s-1202-chatgpt", txt:"ChatGPT Pro se renueva el 7 dic por $1,989.00 al mes (aviso de Apple el 1 dic). Cancela un día antes si no lo quieres conservar.", urg:"verde" }
+  { id:"s-1209-fredy-ahorro", txt:"Antes de las 2:00 PM de hoy: Fredy (Manufactura VAC) necesita saber quién va a ahorrar para entregarlo hoy; nadie le ha contestado (ronda WA 10:56 AM).", urg:"rojo" },
+  { id:"s-1209-costco", txt:"Costco Banamex ••••4862 vencía el lun 7 dic: $5,301.68 y no tiene marca de pago en Control de Gastos diciembre. Si ya la pagaste, márcala Hecho.", urg:"rojo" },
+  { id:"s-1209-amex42005", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"amarillo" },
+  { id:"s-1209-bbva", txt:"BBVA $40,000 (aclaración 0000018024095): llama a Línea BBVA 55 5226 2663 (8:00–22:00) para el nuevo folio y el cheque de caja.", urg:"amarillo" },
+  { id:"s-1209-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March).", urg:"amarillo" },
+  { id:"s-1209-unani", txt:"Hoy 12:00–2:00 PM: Unani, clase en vivo con David Duarte.", urg:"verde" },
+  { id:"s-1209-recuperacion", txt:"Whoop marca recuperación de 39% hoy: día ligero y meta de acostarte antes de la 1:00 AM.", urg:"verde" },
+  { id:"s-1210-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"verde" }
 ];
 
 const SALUD = {
