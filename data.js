@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 9 de diciembre de 2026",
-  updated: "Actualizado mié 9 dic 2026, 7:58 PM (Glass: WhatsApp 7:27 PM, correos, calendario, tarjetas, paquetes, uso 77.3%, Oura 7:55 PM, sugerencias)",
+  updated: "Actualizado mié 9 dic 2026, 8:57 PM (Glass: WhatsApp 8:34 PM, correos, calendario, tarjetas, paquetes, uso 77.6%, Oura 8:56 PM, sugerencias)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -835,14 +835,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1209-1958-scrypted", txt:"La prueba de Scrypted termina hoy a las 8:33 PM: decide si la conservas (pendiente con March), junto con tu OK a la nómina Herramax de la semana 50.", urg:"rojo" },
-  { id:"s-1209-1958-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
-  { id:"s-1209-1958-vac-calidad", txt:"VA CIRCUITO: la entrega de mañana tiene queja de calidad (polvo en las películas, aluminio rayado y sucio); pide repasar y limpiar antes de entregar. Sigue sin contestar el mantenimiento que preguntó VAC (4:38 PM) y la hora del sábado con doña Yuli (11–12 o 1 PM).", urg:"rojo" },
-  { id:"s-1209-1958-veronica", txt:"Veronica (Match) te preguntó a las 3:27 PM si le llevas unos papeles a casa de tía Gaby; contéstale.", urg:"amarillo" },
-  { id:"s-1209-1958-agenda-va", txt:"Mañana jue 10 dic, agenda de VA: Seminario Mayor 8:30 y 10:30 AM, Proyectos Agrícolas 10:00 AM (Santiago entrega antes de las 4 PM) y camioneta para Lizzzeth a las 11 AM.", urg:"amarillo" },
-  { id:"s-1209-1958-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
-  { id:"s-1209-1958-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
-  { id:"s-1209-1958-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" }
+  { id:"s-1209-2057-scrypted", txt:"La prueba de Scrypted venció hoy a las 8:33 PM: confirma con March si se conserva, junto con tu OK a la nómina Herramax de la semana 50.", urg:"rojo" },
+  { id:"s-1209-2057-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
+  { id:"s-1209-2057-vac-calidad", txt:"VA CIRCUITO: la entrega de mañana tiene queja de calidad (polvo en las películas, aluminio rayado y sucio); pide repasar y limpiar antes de entregar. Sigue sin contestar el mantenimiento que preguntó VAC (4:38 PM) y la hora del sábado con doña Yuli (11–12 o 1 PM).", urg:"rojo" },
+  { id:"s-1209-2057-veronica", txt:"Veronica (Match) te preguntó a las 3:27 PM si le llevas unos papeles a casa de tía Gaby; contéstale.", urg:"amarillo" },
+  { id:"s-1209-2057-agenda-va", txt:"Mañana jue 10 dic, agenda de VA: Seminario Mayor 8:30 y 10:30 AM, Proyectos Agrícolas 10:00 AM (Santiago entrega antes de las 4 PM) y camioneta para Lizzzeth a las 11 AM.", urg:"amarillo" },
+  { id:"s-1209-2057-arely", txt:"Mañana jue 10 dic 2:00 PM: pedirle a Arely cuánto va a ahorrar y cuánto se le paga, y la foto de cada hora.", urg:"amarillo" },
+  { id:"s-1209-2057-owala", txt:"El termo Owala de Mercado Libre llega mañana jue 10 dic.", urg:"verde" },
+  { id:"s-1209-2057-sueno", txt:"Esta noche: acostarte a las 9:45 PM para levantarte a las 7:30 AM (horario de sueño sugerido, anclado a tu meta de las 7:30 AM).", urg:"verde" }
 ];
 
 const SALUD = {
