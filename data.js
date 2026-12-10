@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 9 de diciembre de 2026",
-  updated: "Actualizado mié 9 dic 2026, 8:57 PM (Glass: WhatsApp 8:34 PM, correos, calendario, tarjetas, paquetes, uso 77.6%, Oura 8:56 PM, sugerencias)",
+  updated: "Actualizado mié 9 dic 2026, 9:58 PM (Glass: WhatsApp 9:30 PM, correos, calendario, tarjetas, paquetes, uso 78%, Oura 9:52 PM, Scrypted $824.38, sugerencias)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -835,7 +835,7 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1209-2057-scrypted", txt:"La prueba de Scrypted venció hoy a las 8:33 PM: confirma con March si se conserva, junto con tu OK a la nómina Herramax de la semana 50.", urg:"rojo" },
+  { id:"s-1209-2157-scrypted", txt:"Scrypted ya cobró $40 USD (MXN $824.38, licencia anual de 4 cámaras) al terminar la prueba a las 8:33 PM; si no se iba a conservar, pide cancelación/reembolso a billing@scrypted.app. Confirma con March y da tu OK a la nómina Herramax de la semana 50.", urg:"rojo" },
   { id:"s-1209-2057-amex", txt:"Mañana jue 10 dic vence AmEx Platinum ••••42005: $8,666.80 (Control de Gastos diciembre).", urg:"rojo" },
   { id:"s-1209-2057-vac-calidad", txt:"VA CIRCUITO: la entrega de mañana tiene queja de calidad (polvo en las películas, aluminio rayado y sucio); pide repasar y limpiar antes de entregar. Sigue sin contestar el mantenimiento que preguntó VAC (4:38 PM) y la hora del sábado con doña Yuli (11–12 o 1 PM).", urg:"rojo" },
   { id:"s-1209-2057-veronica", txt:"Veronica (Match) te preguntó a las 3:27 PM si le llevas unos papeles a casa de tía Gaby; contéstale.", urg:"amarillo" },
@@ -1183,6 +1183,7 @@ const SUSCRIPCIONES = [
 { id:"u-nso",     servicio:"Nintendo Switch Online + Expansion (familiar)", monto:1489.37, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"fin de periodo s/d", nota:"$79.99 USD × FIX 18.6192 ≈ $1,489.37 MXN · para apagar la renovación: antes del 28 oct, 10:50 PM Mérida", gmail:GM("1a0eb83b72491e35","1a0eb83b72491e35"), link:G("1a0eb83b72491e35") },
 { id:"u-imprint-apple", servicio:"Imprint: Visual Micro Learning Family (Apple yearly)", monto:1399, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"20 nov (vence)", nota:"NUEVA · Apple avisó jue 5 nov 3:46 PM: Yearly Family $1,399.00/año vence 20 nov — renovar o dejar expirar", gmail:GM("1a1adaddc10d6c20","1a1adaddc10d6c20"), link:G("1a1adaddc10d6c20") },
 { id:"u-applecare-mini", servicio:"AppleCare+ Mac mini (acuerdo 279324622927)", monto:1049, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"s/d (se renueva anualmente)", nota:"NUEVA · Scotiabank TDC 1586 cargo automático $1,049.00 «APPLECARE MEX» mié 11 nov 12:16 PM · Apple Support 12:28 PM prueba de cobertura (Mac mini, serie JV9MDW0NR2)", link:"https://outlook.live.com/mail/0/inbox" },
+{ id:"u-scrypted-nvr", servicio:"Scrypted NVR Camera License (Stripe · TDC Scotiabank 1586)", monto:824.38, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"9 dic 2027", nota:"NUEVO cargo mié 9 dic ~8:33 PM al terminar la prueba: recibo Scrypted #2085-7779 por $40.00 USD (cobrado MXN $824.38, 1 USD = 20.6095; licencia 4 cámaras, 9 dic 2026 – 9 dic 2027) · Scotiabank alerta «SCRYPTED* TRIAL OVER» $824.38 · si no la querías, cancela/pide reembolso a billing@scrypted.app", gmail:GM("1a25e05ed3f7c3fe","1a25e05ed3f7c3fe"), link:G("1a25e05ed3f7c3fe") },
 { id:"u-applecare-watch", servicio:"AppleCare+ Apple Watch Ultra 4 (acuerdo 279324622555)", monto:799, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"s/d (se renueva anualmente)", nota:"NUEVA · Scotiabank TDC 1586 cargo automático $799.00 «APPLECARE MEX» mié 11 nov 12:17 PM · Apple Support 12:26 PM prueba de cobertura (Watch Ultra 4, serie DWV33V6423)", link:"https://outlook.live.com/mail/0/inbox" },
 { id:"u-casa-one", servicio:"Apple One Premium (casamendicutiensenat)", monto:724, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"13 dic", nota:"cobrado dom 15 nov, 3:38 PM: PayPal $43.03 USD a Apple Services (casa) · antes: cobrado mar 13 oct, 2:38 PM: $43.03 USD con impuestos (recibo PayPal) · $39.95 USD ≈ $724 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · recibo 13 sep $39.95 + impuestos ≈$43.03 PayPal · distinta de Apple One Premier MXN", gmail:GMCASA("1a136fcda944df63","1a136fcda944df63"), link:GCASA("1a136fcda944df63") },
 { id:"u-netflix", servicio:"Netflix (PayPal)",             monto:651.28,moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d", nota:"$34.98 USD × FIX 18.6192 ≈ $651.28 MXN · cobrado jue 12 nov 3:31 AM (PayPal, Id. 0FT056031C481291J); antes 12 sep", gmail:GM("1a094bc736f9b8c2","1a094bc736f9b8c2"), link:G("1a094bc736f9b8c2") },
