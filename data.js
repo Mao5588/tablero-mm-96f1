@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 10 de diciembre de 2026",
-  updated: "Actualizado jue 10 dic 2026, 12:52 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 12:30 PM, uso 85.4%, Oura 12:52 PM; Whoop 9:25 AM y solar 9:57 AM sin lectura nueva)",
+  updated: "Actualizado jue 10 dic 2026, 1:58 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 12:30 PM, uso 85.9%, Oura 1:54 PM; Whoop 9:25 AM y solar 9:57 AM sin lectura nueva)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -845,7 +845,7 @@ const SUGERENCIAS = [
   { id:"s-1210-1257-armando", txt:"Armando Borges (aluminiero) espera desde las 11:54 AM que le expliques cómo funciona el descuento de pintura por nómina; contéstale hoy.", urg:"rojo" },
   { id:"s-1210-1257-va-abiertos", txt:"VA CIRCUITO: siguen abiertos los puntos 3, 4, 8, 9 y 10 de tu lista (hora de doña Yuli para el sábado, fecha del mantenimiento, cotizaciones del Arq. Calderón y Biomédicos, puertas de la escuela).", urg:"rojo" },
   { id:"s-1210-1257-nomina-inst", txt:"Manufactura VAC: falta que confirmes la nómina de los instaladores. Limbert te espera en la oficina para firmar una carta.", urg:"amarillo" },
-  { id:"s-1210-1257-poot", txt:"CORAH: Daniel Poot pidió a las 12:33 PM otra entrada por sobrante (23 pzas de silicón multiusos Unipega, Herramax tienda); tú estás en copia, valida con Tatiana López si te toca.", urg:"amarillo" },
+  { id:"s-1210-1358-poot", txt:"CORAH (correo): Daniel Poot mandó a las 1:00 PM la lista de faltas de Herramax Ventas a RH (Yazmin Cauich jue 10, José Rolando Ek sáb 5, etc.) y Tatiana López envió a la 1:17 PM la clave correcta del sobrante (23 pzas silicón Unipega) pidiendo confirmar de recibido; estás en copia.", urg:"amarillo" },
   { id:"s-1210-1257-tarde", txt:"Hoy 1:30 PM llamar a Plumado y 2:00 PM pedirle a Arely cuánto ahorra y cuánto se le paga en «Ahorro Areli» (foto cada hora los jueves).", urg:"amarillo" },
   { id:"s-1210-1257-pagos", txt:"Tarjetas: AmEx Platinum ••••2005 $8,666.80 vencía hoy 10 dic y Costco Banamex ••••4862 $5,301.68 el 7 dic; confirma en Control de Gastos si ya están pagadas. Mañana 9:00 AM: Platinum y recibo Telmex $899.", urg:"rojo" },
   { id:"s-1210-1257-paquetes", txt:"Llegan hoy: cepillo Olivia Garden (Amazon) y termo Owala (Mercado Libre, 2:30–6:00 PM); avisa en casa para recibirlos.", urg:"verde" },
