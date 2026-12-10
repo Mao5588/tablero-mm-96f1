@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 10 de diciembre de 2026",
-  updated: "Actualizado jue 10 dic 2026, 1:58 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 12:30 PM, uso 85.9%, Oura 1:54 PM; Whoop 9:25 AM y solar 9:57 AM sin lectura nueva)",
+  updated: "Actualizado jue 10 dic 2026, 2:58 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 2:29 PM, uso 86.2%, Oura 2:51 PM; Whoop 9:25 AM y solar 9:57 AM sin lectura nueva)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -352,6 +352,10 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1210-1438-maujuan-arely", urg:"rojo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo; re-marcado como no leído" }, txt:"NUEVO 2:38 PM: Juan te dijo que no le han dicho a Arely que no le entregue nada a nadie si ustedes no se lo dicen primero, y no sabe si ya le platicaste lo de la carpeta de la casa de Vero. Espera tu respuesta.", det:"wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)", cuando:"jue 10 dic 2:38 PM", ts:"2:38 PM" },
+  { id:"w-1210-1443-jose-sabido", urg:"amarillo", whatsapp:{ chat:"Jose Sabido", verificado:true, nota:"chat 1:1; no abierto en la ronda" }, txt:"NUEVO 2:43 PM: 3 mensajes sin leer de Jose Sabido (el último dice «O como va a funcionar?»). No se abrió en la ronda.", det:"wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)", cuando:"jue 10 dic 2:43 PM", ts:"2:43 PM" },
+  { id:"w-1210-1436-mary-noche", urg:"amarillo", whatsapp:{ chat:"Mary Llamadas", verificado:true, nota:"chat; re-marcado como no leído" }, txt:"NUEVO 2:36 PM: le preguntaste qué hacer en la noche y Mary contestó «Ver a Alex si puede Vero» y «Y taquitos». Falta que le respondas.", det:"wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)", cuando:"jue 10 dic 2:36 PM", ts:"2:36 PM" },
+  { id:"w-1210-1258-reparto-tornillos", urg:"amarillo", whatsapp:{ chat:"Reparto de tienda", verificado:true, nota:"grupo" }, txt:"12:58 PM: a la pieza de Mari le faltan tornillos (Rolando Ek). 2:07 PM: faltó una jaladera en el pedido de Juan Ramón y un monopunto en el de Hernán Peón. Contestaste a los choferes 2:26 PM; falta que alguien revise el material antes de salir.", det:"wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)", cuando:"jue 10 dic 2:26 PM", ts:"2:26 PM" },
   { id:"w-1210-1154-armando-pintura", urg:"amarillo", whatsapp:{ chat:"Armando Borges Aluminiero", verificado:true, nota:"chat directo; sin leer al empezar la ronda 12:30" }, txt:"NUEVO 11:54 AM: Armando Borges (aluminiero) preguntó si la pintura que necesite se le puede descontar vía nómina; le dijiste «Claro que sí, ahora te digo cómo funciona». Te falta explicarle cómo funciona.", det:"wa-hourly-2026-12-10-1230.md (ronda 12:30 PM)", cuando:"jue 10 dic 11:54 AM", ts:"11:54 AM" },
   { id:"w-1210-1117-va-lista-abiertos", urg:"rojo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo; Ángeles respondió la lista de las 10:48" }, txt:"NUEVO 11:17 AM: Ángeles marcó realizados el 1, 2, 5, 6 y 7 de tu lista. Siguen ABIERTOS el 3, 4, 8, 9 y 10: la hora de doña Yuli para el sábado, la fecha del mantenimiento que preguntó VAC, la cotización del Arq. Calderón, la cotización de Biomédicos y las puertas de la escuela.", det:"wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)", cuando:"jue 10 dic 11:17 AM", ts:"11:17 AM" },
   { id:"w-1210-1118-manufactura-nomina", urg:"rojo", whatsapp:{ chat:"Manufactura VAC", verificado:true, nota:"grupo; re-marcado como no leído" }, txt:"NUEVO 11:18 AM: Ángeles respondió «1 realizado» (agenda de hoy). Falta el punto 2: confirmar la nómina de los instaladores (lo preguntaste a las 11:00 AM).", det:"wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)", cuando:"jue 10 dic 11:18 AM", ts:"11:18 AM" },
@@ -842,14 +846,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1210-1257-armando", txt:"Armando Borges (aluminiero) espera desde las 11:54 AM que le expliques cómo funciona el descuento de pintura por nómina; contéstale hoy.", urg:"rojo" },
-  { id:"s-1210-1257-va-abiertos", txt:"VA CIRCUITO: siguen abiertos los puntos 3, 4, 8, 9 y 10 de tu lista (hora de doña Yuli para el sábado, fecha del mantenimiento, cotizaciones del Arq. Calderón y Biomédicos, puertas de la escuela).", urg:"rojo" },
-  { id:"s-1210-1257-nomina-inst", txt:"Manufactura VAC: falta que confirmes la nómina de los instaladores. Limbert te espera en la oficina para firmar una carta.", urg:"amarillo" },
-  { id:"s-1210-1358-poot", txt:"CORAH (correo): Daniel Poot mandó a las 1:00 PM la lista de faltas de Herramax Ventas a RH (Yazmin Cauich jue 10, José Rolando Ek sáb 5, etc.) y Tatiana López envió a la 1:17 PM la clave correcta del sobrante (23 pzas silicón Unipega) pidiendo confirmar de recibido; estás en copia.", urg:"amarillo" },
-  { id:"s-1210-1257-tarde", txt:"Hoy 1:30 PM llamar a Plumado y 2:00 PM pedirle a Arely cuánto ahorra y cuánto se le paga en «Ahorro Areli» (foto cada hora los jueves).", urg:"amarillo" },
-  { id:"s-1210-1257-pagos", txt:"Tarjetas: AmEx Platinum ••••2005 $8,666.80 vencía hoy 10 dic y Costco Banamex ••••4862 $5,301.68 el 7 dic; confirma en Control de Gastos si ya están pagadas. Mañana 9:00 AM: Platinum y recibo Telmex $899.", urg:"rojo" },
-  { id:"s-1210-1257-paquetes", txt:"Llegan hoy: cepillo Olivia Garden (Amazon) y termo Owala (Mercado Libre, 2:30–6:00 PM); avisa en casa para recibirlos.", urg:"verde" },
-  { id:"s-1210-1257-salud", txt:"Whoop recuperación 43% (dormiste 9:24 h): día de actividad moderada; camina o trota por intervalos suaves. Para despertar a las 7:30 AM mañana, duerme a las 10:00 PM.", urg:"verde" }
+  { id:"s-1210-1458-juan-arely", txt:"Contéstale a Juan en «Mau y Juan» (desde las 2:38 PM): si Arely no debe entregar nada sin que ustedes se lo digan, y lo de la carpeta de la casa de Vero.", urg:"rojo" },
+  { id:"s-1210-1458-armando", txt:"Armando Borges (aluminiero) espera desde las 11:54 AM que le expliques cómo funciona el descuento de pintura por nómina.", urg:"rojo" },
+  { id:"s-1210-1458-va-abiertos", txt:"VA CIRCUITO: siguen abiertos los puntos 3, 4, 8, 9 y 10 (doña Yuli sábado, fecha del mantenimiento, cotizaciones Arq. Calderón y Biomédicos, puertas de la escuela). Mañana el trabajo de VAC debe ser a las 11 o después.", urg:"rojo" },
+  { id:"s-1210-1458-reparto", txt:"Reparto de tienda: pide que revisen el material antes de salir (tornillos de la pieza de Mari, jaladera de Juan Ramón, monopunto de Hernán Peón).", urg:"amarillo" },
+  { id:"s-1210-1458-mary", txt:"Mary Llamadas te propone ver a Alex en la noche y taquitos; falta tu respuesta.", urg:"verde" },
+  { id:"s-1210-1458-pagos", txt:"Tarjetas: confirma en Control de Gastos si AmEx Platinum ••••2005 $8,666.80 (vencía hoy) y Costco Banamex ••••4862 $5,301.68 ya están pagadas. Mañana 9:00 AM: Platinum y recibo Telmex $899.", urg:"rojo" },
+  { id:"s-1210-1458-paquetes", txt:"Llegan hoy: cepillo Olivia Garden (Amazon) y termo Owala (Mercado Libre, 2:30–6:00 PM); avisa en casa.", urg:"verde" },
+  { id:"s-1210-1458-salud", txt:"Whoop recuperación 43% (dormiste 9:24 h): actividad moderada, caminata o trote por intervalos suaves. Para despertar a las 7:30 AM mañana, duerme a las 10:00 PM.", urg:"verde" }
 ];
 
 const SALUD = {
