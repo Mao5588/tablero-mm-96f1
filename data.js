@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 10 de diciembre de 2026",
-  updated: "Actualizado jue 10 dic 2026, 10:45 PM (Glass · botón iPhone: Oura 10:41 PM, Whoop 10:27 PM, correos 3 cuentas, calendario, tarjetas, paquetes, uso 4.1%; WhatsApp ronda 9:43 PM)",
+  updated: "Actualizado jue 10 dic 2026, 10:53 PM (Glass · refresco horario: Oura 10:50 PM, Whoop 10:27 PM, correos 3 cuentas, calendario, tarjetas, paquetes, uso 4.8%; WhatsApp ronda 9:43 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -47,6 +47,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  { id:"r-1211-festival-alex", urg:"amarillo", dia:"vie 11 dic 4:30 PM (llegar desde 4:00 PM)", txt:"Festival «El Taller de Santa» de Alex: empieza 4:30 PM (se puede llegar desde las 4:00 PM, hora de Mérida). Rodolfo va a estar abajo con los boletos.", det:"WhatsApp Mendicuti Enseñat Arjona (pedido por Mauricio vía Chief jue 10 dic 10:43 PM)", hasta:"2026-12-11T19:00:00-06:00" },
   { id:"r-1217-gaby-negocio", urg:"verde", dia:"vie 18 dic 3:00 PM (aviso jue 17 dic 12:00 PM)", txt:"Cita con Gaby, 3 PM: situación del negocio.", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("bWVvNDNrajYyYjEwMHZ2M2IzdmV0NzJyZmsgbWF1NTU4OEBt"), hasta:"2026-12-17T12:15:00-06:00" },
   { id:"r-1218-nol", urg:"verde", dia:"vie 18 dic 9:00 PM", txt:"Reservación en NOL restaurante (Mérida): mesa para 10, confirmación 1366. Falta avisar si será a la carta o degustación.", det:"Hotmail OpenTable (8 dic 6:09 PM) leído mié 9 dic 6:05 PM (hora de Mérida)", hasta:"2026-12-18T23:30:00-06:00" },
   { id:"r-1207-remax", urg:"amarillo", dia:"lun 7 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (quién falta/llega tarde; justificar el inventario que pasa de bodega a tienda).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("bmNmOG0wMXA4Ym4wOGVvaTg0dWZycmVhaDggbWF1NTU4OEBt"), hasta:"2026-12-07T10:30:00-06:00" },
