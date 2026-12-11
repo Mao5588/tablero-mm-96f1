@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 8:05 AM (Glass · refresco horario: Oura 7:58 AM, Whoop jue 10 (Chess 7:23 AM, hoy sin score), correos 3 cuentas, calendario, tarjetas, paquetes (Joy), uso 7.7%; WhatsApp ronda 9:43 PM de ayer)",
+  updated: "Actualizado vie 11 dic 2026, 8:58 AM (Glass · refresco horario: Oura 8:53 AM, Whoop jue 10 (sin score hoy), correos 3 cuentas 8:56 AM, calendario, uso 8.3%, WhatsApp ronda 8:23 AM de Chief; paquetes: snapshot Joy 10 dic 11:16 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -49,6 +49,7 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
   { id:"r-1211-festival-alex", urg:"amarillo", dia:"vie 11 dic 4:30 PM (llegar desde 4:00 PM)", txt:"Festival «El Taller de Santa» de Alex: empieza 4:30 PM (se puede llegar desde las 4:00 PM, hora de Mérida). Rodolfo va a estar abajo con los boletos.", det:"WhatsApp Mendicuti Enseñat Arjona (pedido por Mauricio vía Chief jue 10 dic 10:43 PM)", hasta:"2026-12-11T19:00:00-06:00" },
+  { id:"r-1211-tia-gaby-sin-confirmar", urg:"verde", dia:"Sin confirmar (sin fecha ni lugar)", txt:"Posible evento con la tía Gaby (sin confirmar): Juan avisó que «va a haber algo con la tía Gaby», todavía sin fecha ni lugar.", det:"WhatsApp Mau y Juan (jue 10 dic 5:58 PM · ronda Chief vie 11 dic 8:23 AM)", hasta:"2026-12-20T23:59:00-06:00" },
   { id:"r-1217-gaby-negocio", urg:"verde", dia:"vie 18 dic 3:00 PM (aviso jue 17 dic 12:00 PM)", txt:"Cita con Gaby, 3 PM: situación del negocio.", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("bWVvNDNrajYyYjEwMHZ2M2IzdmV0NzJyZmsgbWF1NTU4OEBt"), hasta:"2026-12-17T12:15:00-06:00" },
   { id:"r-1218-nol", urg:"verde", dia:"vie 18 dic 9:00 PM", txt:"Reservación en NOL restaurante (Mérida): mesa para 10, confirmación 1366. Falta avisar si será a la carta o degustación.", det:"Hotmail OpenTable (8 dic 6:09 PM) leído mié 9 dic 6:05 PM (hora de Mérida)", hasta:"2026-12-18T23:30:00-06:00" },
   { id:"r-1207-remax", urg:"amarillo", dia:"lun 7 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (quién falta/llega tarde; justificar el inventario que pasa de bodega a tienda).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("bmNmOG0wMXA4Ym4wOGVvaTg0dWZycmVhaDggbWF1NTU4OEBt"), hasta:"2026-12-07T10:30:00-06:00" },
@@ -358,6 +359,10 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1211-0751-juan-renta", urg:"rojo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo" }, txt:"7:51 AM: Juan dice que anoche cayó el pago de la renta del consultorio y que le avises a la doctora que ya está en firme en su cuenta. Juan espera.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 7:51 AM", ts:"7:51 AM" },
+  { id:"w-1211-0651-plinio-audio", urg:"amarillo", whatsapp:{ chat:"Plinio Lavin", verificado:true, nota:"chat 1:1" }, txt:"6:51 AM: Plinio te mandó un audio de 46 s y la tarjeta de contacto de «Eduardo Conde» (respuesta a tu pregunta de anoche sobre cómo funciona Conde). Falta escuchar el audio.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 6:51 AM", ts:"6:51 AM" },
+  { id:"w-1211-0621-tesla-app", urg:"amarillo", whatsapp:{ chat:"Tesla", verificado:true, nota:"chat" }, txt:"6:21 AM: hay un mensaje nuevo de Tesla; WhatsApp no muestra el contenido, hay que verlo en la app de Tesla.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 6:21 AM", ts:"6:21 AM" },
+  { id:"w-1211-0742-paca-posada", urg:"verde", whatsapp:{ chat:"Paca del Bienestar", verificado:true, nota:"grupo" }, txt:"7:22–7:42 AM: Saul propone para la posada/intercambio que los invitados extra no cuenten para regalos y que cada quien lleve postre, botana, refresco o entrada; espera opiniones.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 7:42 AM", ts:"7:42 AM" },
   { id:"w-1210-2130-festival-alex", urg:"amarillo", whatsapp:{ chat:"Mendicuti Enseñat Arjona", verificado:true, nota:"grupo; re-marcado como no leído" }, txt:"NUEVO 7:22 PM: mañana vie 11 dic es el festival «El Taller de Santa» de Alex: empieza 4:30 PM, llegar desde las 4:00 PM. Rodolfo estará abajo con los boletos.", det:"wa-hourly-2026-12-10-2130.md", ts:"7:22 PM" },
   { id:"w-1210-1723-sweet-erika", urg:"amarillo", whatsapp:{ chat:"Sweet home", verificado:true, nota:"grupo" }, txt:"NUEVO 5:23 PM: le dijiste a Areli (4:55) «todavía no quites lo del cuarto de Erika, regresa el lunes»; ella contestó que ya lo quitó. Tú decides si lo vuelve a poner antes del lunes. También pediste programar lavar sábanas la próxima semana.", det:"wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)", cuando:"jue 10 dic 5:23 PM", ts:"5:23 PM" },
   { id:"w-1210-1848-vac-pendientes-manana", urg:"amarillo", whatsapp:{ chat:"Manufactura VAC", verificado:true, nota:"grupo; re-marcado como no leído" }, txt:"NUEVO 6:48 PM: VAC mandó la foto «Pendientes para mañana» (no se pudo ver qué dice). Sigue sin confirmarse la nómina de los instaladores.", det:"wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)", cuando:"jue 10 dic 6:48 PM", ts:"6:48 PM" },
@@ -857,6 +862,8 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
+  { id:"s-1211-0858-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-0858-tesla-plinio", txt:"Pendientes rápidos de la mañana: ver el mensaje nuevo en la app de Tesla y escuchar el audio de 46 s de Plinio sobre Conde.", urg:"amarillo" },
   { id:"s-1211-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, empieza 4:30 PM (puedes llegar desde 4:00 PM); Rodolfo tiene los boletos.", urg:"amarillo" },
   { id:"s-1211-tc-platinum", txt:"Hoy 9:00 AM es el aviso de pago TC Platinum (vence dom 13). El domingo 13 toca aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
   { id:"s-1211-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum.", urg:"amarillo" },
