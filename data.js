@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 11:00 AM (Glass · refresco horario: Oura 10:56 AM, correos 3 cuentas 11:00 AM, calendario 11:00 AM, uso 10.2%, WhatsApp ronda 10:23 saltada (candado))",
+  updated: "Actualizado vie 11 dic 2026, 11:57 AM (Glass · refresco horario: Oura 11:50, correos 3 cuentas 11:52, calendario 11:53, uso 11.2%, WhatsApp ronda 11:25)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -48,6 +48,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  { id:"r-1214-unani-dinamica", urg:"verde", dia:"lun 14 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO). Después inician las vacaciones del programa (14 dic–12 ene aprox.).", det:"Google Calendar leído vie 11 dic 11:55 AM (hora de Mérida)", hasta:"2026-12-14T14:00:00-06:00" },
   { id:"r-1211-festival-alex", urg:"amarillo", dia:"vie 11 dic 4:30 PM (llegar desde 4:00 PM)", txt:"Festival «El Taller de Santa» de Alex: empieza 4:30 PM (se puede llegar desde las 4:00 PM, hora de Mérida). Rodolfo va a estar abajo con los boletos.", det:"WhatsApp Mendicuti Enseñat Arjona (pedido por Mauricio vía Chief jue 10 dic 10:43 PM)", hasta:"2026-12-11T19:00:00-06:00" },
   { id:"r-1211-tia-gaby-sin-confirmar", urg:"verde", dia:"Sin confirmar (sin fecha ni lugar)", txt:"Posible evento con la tía Gaby (sin confirmar): Juan avisó que «va a haber algo con la tía Gaby», todavía sin fecha ni lugar.", det:"WhatsApp Mau y Juan (jue 10 dic 5:58 PM · ronda Chief vie 11 dic 8:23 AM)", hasta:"2026-12-20T23:59:00-06:00" },
   { id:"r-1217-gaby-negocio", urg:"verde", dia:"vie 18 dic 3:00 PM (aviso jue 17 dic 12:00 PM)", txt:"Cita con Gaby, 3 PM: situación del negocio.", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("bWVvNDNrajYyYjEwMHZ2M2IzdmV0NzJyZmsgbWF1NTU4OEBt"), hasta:"2026-12-17T12:15:00-06:00" },
@@ -124,6 +125,8 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  { id:"c-1211-1105-freelance-facturas", urg:"amarillo", de:"Freelance (team@freelancemid.com)", cuenta:"Gmail mau5588", cuando:"vie 11 dic, 11:05 AM · sin leer", asunto:"FACTURA/REDES SOCIALES HERRAMAX Y VDS", porque:"Freelance comparte las facturas de diciembre por administración de redes sociales de Herramax y VDS (con copia a CORAH). Pendiente revisar y pagar.", link:G("1a266117554f53a8"), gmail:GM("1a266117554f53a8","1a266117554f53a8") },
+  { id:"c-1211-1145-plata-edc", urg:"verde", de:"Banco Plata (Plata@bancoplata.mx)", cuenta:"Hotmail", cuando:"vie 11 dic, 11:45 AM · sin leer", asunto:"Tu estado de cuenta ya está disponible", porque:"Banco Plata avisa que ya está disponible el estado de cuenta del mes (el correo no trae montos; la TC Plata vence el 20 dic, aviso de pago jue 18).", link:"https://outlook.live.com/mail/0/inbox", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJtqMdOAAA") },
   { id:"c-1210-1619-cfe-aviso-771150306481", urg:"amarillo", de:"CFE (cfecontigo@cfe.mx)", cuenta:"Hotmail", cuando:"jue 10 dic, 4:19 PM · sin leer", asunto:"Aviso de Factura", porque:"CFE manda aviso de factura del RPU 771150306481 (el correo trae solo enlaces a PDF/XML, sin monto ni fecha límite). Revísalo en la app CFE Contigo.", link:"https://outlook.live.com/mail/0/inbox", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJtqLDGQAA") },
   { id:"c-1211-0602-tesla-fsd-5d", urg:"verde", de:"Tesla (noreply@tesla.com)", cuenta:"Hotmail", cuando:"vie 11 dic, 6:02 AM · sin leer", asunto:"La suscripción a Full Self-Driving (Supervisado) se renueva en 5 días", porque:"Aviso: FSD (Supervisado) se renueva automático el 16 dic (MXN $2,299/mes). Sin acción salvo que quieras cancelar.", link:"https://outlook.live.com/mail/0/inbox", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJtqMHnwAA") },
   { id:"c-1211-0600-paypal-myus", urg:"verde", de:"PayPal (service@paypal.com.mx)", cuenta:"Gmail mau5588", cuando:"vie 11 dic, 6:00 AM · sin leer", asunto:"Autorizó un pago para Access USA Shipping", porque:"Pago autorizado de $9.99 USD a Access USA Shipping (MyUS). Informativo; verifica si lo reconoces.", gmail:GM("1a264fa175e494ae","1a264fa175e494ae"), link:"https://mail.google.com/mail/u/0/#inbox/1a264fa175e494ae" },
@@ -359,6 +362,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1211-1130-prestamo-2500", urg:"amarillo", whatsapp:{ chat:"+52 999 388 5571", verificado:true, nota:"chat 1:1; no abierto (solo vista previa)" }, txt:"~11:3x AM: el +52 999 388 5571 te pide un préstamo de $2,500 («Hola Mau buenos días, oye una preguntota…»). Solo se vio la vista previa; sigue no leído. Tú decides.", det:"wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)", cuando:"vie 11 dic ~11:30 AM", ts:"11:3x AM" },
+  { id:"w-1211-1003-plinio-trofeos", urg:"amarillo", whatsapp:{ chat:"Eduardo Conde Plinioo", verificado:true, nota:"chat 1:1" }, txt:"10:03 AM: Eduardo Conde pregunta si necesitas unos trofeos (se lo dijo Plinio). Le contestaste a las 10:44 pero aún no le dices qué trofeos necesitas.", det:"wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)", cuando:"vie 11 dic 10:03 AM", ts:"10:03 AM" },
   { id:"w-1211-0751-juan-renta", urg:"rojo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo" }, txt:"7:51 AM: Juan dice que anoche cayó el pago de la renta del consultorio y que le avises a la doctora que ya está en firme en su cuenta. Juan espera.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 7:51 AM", ts:"7:51 AM" },
   { id:"w-1211-0651-plinio-audio", urg:"amarillo", whatsapp:{ chat:"Plinio Lavin", verificado:true, nota:"chat 1:1" }, txt:"6:51 AM: Plinio te mandó un audio de 46 s y la tarjeta de contacto de «Eduardo Conde» (respuesta a tu pregunta de anoche sobre cómo funciona Conde). Falta escuchar el audio.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 6:51 AM", ts:"6:51 AM" },
   { id:"w-1211-0621-tesla-app", urg:"amarillo", whatsapp:{ chat:"Tesla", verificado:true, nota:"chat" }, txt:"6:21 AM: hay un mensaje nuevo de Tesla; WhatsApp no muestra el contenido, hay que verlo en la app de Tesla.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 6:21 AM", ts:"6:21 AM" },
@@ -862,15 +867,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-1100-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-1100-tesla-plinio", txt:"Pendientes rápidos de la mañana: ver el mensaje nuevo en la app de Tesla y escuchar el audio de Plinio.", urg:"amarillo" },
-  { id:"s-1211-1100-vac-cristal", txt:"VA CIRCUITO: Lizzeth pidió revisar si hay cristal de 10 mm (~20 piezas de 2.00 m) y Angeles preguntó en qué color; responde para cerrar el pedido.", urg:"rojo" },
-  { id:"s-1211-1100-nomina-jueves", txt:"VAC: desde la próxima semana la nómina se hace los jueves antes de las 2 PM; no programes salidas los jueves en la mañana.", urg:"amarillo" },
-  { id:"s-1211-1100-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, 4:00–4:30 PM; Rodolfo tiene los boletos.", urg:"amarillo" },
-  { id:"s-1211-1100-tc-platinum", txt:"Hoy 9:00 AM es el aviso de pago TC Platinum (vence dom 13). Mañana sáb 12 y el domingo 13 toca aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
-  { id:"s-1211-1100-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum (el recibo ya llegó al correo).", urg:"amarillo" },
-  { id:"s-1211-1100-tesla-fsd", txt:"Tesla FSD (Supervisado) se renueva en 5 días (miércoles 16 dic). Decide antes si lo conservas.", urg:"verde" },
-  { id:"s-1211-1100-sueno", txt:"Meta de sueño: levantarte a las 7:30 AM; acuéstate antes de la 1:00 AM y mañana sáb 12 mantén horario parecido.", urg:"verde" }
+  { id:"s-1211-1155-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-1155-prestamo", txt:"El +52 999 388 5571 te pide un préstamo de $2,500; decide si respondes (el chat sigue sin abrir).", urg:"amarillo" },
+  { id:"s-1211-1155-trofeos", txt:"Eduardo Conde preguntó por los trofeos: dile cuáles necesitas.", urg:"amarillo" },
+  { id:"s-1211-1155-freelance", txt:"Llegaron las facturas de diciembre de redes sociales de Herramax y VDS (Freelance); revísalas para pagarlas.", urg:"amarillo" },
+  { id:"s-1211-1155-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, 4:00–4:30 PM; Rodolfo tiene los boletos.", urg:"amarillo" },
+  { id:"s-1211-1155-tc-platinum", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); mañana y el domingo hay aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
+  { id:"s-1211-1155-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum.", urg:"amarillo" },
+  { id:"s-1211-1155-sueno", txt:"Disposición de hoy 55/100 («Suave»): mantén caminata suave y acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM.", urg:"verde" }
 ];
 
 const SALUD = {
