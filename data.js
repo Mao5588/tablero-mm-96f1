@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 2:52 PM (Glass · refresco horario: Oura, correos 3 cuentas y uso 12.5% 2:52)",
+  updated: "Actualizado vie 11 dic 2026, 4:05 PM (Glass · refresco horario: Oura, correos 3 cuentas, calendario, ronda WA 3:25 y uso 13.1%)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -48,6 +48,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  { id:"r-1217-pedido-jamon-queso", urg:"amarillo", dia:"jue 17 dic ~7:00 PM (dijiste «7»; probable PM)", txt:"Entrega a domicilio del pedido de 2 kg (rellena de jamón y queso con crema de champiñones, $480/kg, ~$960) con el +52 999 339 1145. Dirección dada: Calle 3A 244, Campestre; ella avisa cuando vaya en camino.", det:"WhatsApp ronda vie 11 dic 3:25 PM (hora de Mérida)", hasta:"2026-12-17T21:00:00-06:00" },
   { id:"r-1214-unani-dinamica", urg:"verde", dia:"lun 14 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO). Después inician las vacaciones del programa (14 dic–12 ene aprox.).", det:"Google Calendar leído vie 11 dic 11:55 AM (hora de Mérida)", hasta:"2026-12-14T14:00:00-06:00" },
   { id:"r-1211-festival-alex", urg:"amarillo", dia:"vie 11 dic 4:30 PM (llegar desde 4:00 PM)", txt:"Festival «El Taller de Santa» de Alex: empieza 4:30 PM (se puede llegar desde las 4:00 PM, hora de Mérida). Rodolfo va a estar abajo con los boletos.", det:"WhatsApp Mendicuti Enseñat Arjona (pedido por Mauricio vía Chief jue 10 dic 10:43 PM)", hasta:"2026-12-11T19:00:00-06:00" },
   { id:"r-1211-tia-gaby-sin-confirmar", urg:"verde", dia:"Sin confirmar (sin fecha ni lugar)", txt:"Posible evento con la tía Gaby (sin confirmar): Juan avisó que «va a haber algo con la tía Gaby», todavía sin fecha ni lugar.", det:"WhatsApp Mau y Juan (jue 10 dic 5:58 PM · ronda Chief vie 11 dic 8:23 AM)", hasta:"2026-12-20T23:59:00-06:00" },
@@ -362,6 +363,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1211-1525-ronda", urg:"amarillo", whatsapp:{ chat:"Ronda 3:25 PM · VAC nómina antes de 2 PM / Match Veronica / cotización trofeos", verificado:true, nota:"ronda" }, txt:"Ronda 3:25 PM (home's pro): VAC avisó que desde el próximo jueves la nómina de los instaladores es antes de las 2 PM, sin excepción; Manufactura VAC mandó «Pendientes de mañana» (foto no legible). Siguen abiertos: cotización de trofeos de 20 cm de Eduardo Conde (hoy en la tarde), Match Veronica sin contestar lo de la cobranza (desde 10:13 AM), Lizzeth RH (comisiones Herramax la próxima semana, falta consolidado de Rodrigo) y confirmar con Paca del Bienestar lo que llevas.", det:"wa-hourly-2026-12-11-1525.md (ronda 3:25 PM)", cuando:"vie 11 dic 3:25 PM", ts:"3:25 PM" },
   { id:"w-1211-1130-prestamo-2500", urg:"amarillo", whatsapp:{ chat:"+52 999 388 5571", verificado:true, nota:"chat 1:1; no abierto (solo vista previa)" }, txt:"~11:3x AM: el +52 999 388 5571 te pide un préstamo de $2,500 («Hola Mau buenos días, oye una preguntota…»). Solo se vio la vista previa; sigue no leído. Tú decides.", det:"wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)", cuando:"vie 11 dic ~11:30 AM", ts:"11:3x AM" },
   { id:"w-1211-1003-plinio-trofeos", urg:"amarillo", whatsapp:{ chat:"Eduardo Conde Plinioo", verificado:true, nota:"chat 1:1" }, txt:"10:03 AM: Eduardo Conde pregunta si necesitas unos trofeos (se lo dijo Plinio). Le contestaste a las 10:44 pero aún no le dices qué trofeos necesitas.", det:"wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)", cuando:"vie 11 dic 10:03 AM", ts:"10:03 AM" },
   { id:"w-1211-0751-juan-renta", urg:"rojo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo" }, txt:"7:51 AM: Juan dice que anoche cayó el pago de la renta del consultorio y que le avises a la doctora que ya está en firme en su cuenta. Juan espera.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 7:51 AM", ts:"7:51 AM" },
@@ -867,14 +869,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-1155-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-1155-prestamo", txt:"El +52 999 388 5571 te pide un préstamo de $2,500; decide si respondes (el chat sigue sin abrir).", urg:"amarillo" },
-  { id:"s-1211-1155-trofeos", txt:"Eduardo Conde preguntó por los trofeos: dile cuáles necesitas.", urg:"amarillo" },
-  { id:"s-1211-1155-freelance", txt:"Llegaron las facturas de diciembre de redes sociales de Herramax y VDS (Freelance); revísalas para pagarlas.", urg:"amarillo" },
-  { id:"s-1211-1155-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, 4:00–4:30 PM; Rodolfo tiene los boletos.", urg:"amarillo" },
-  { id:"s-1211-1155-tc-platinum", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); mañana y el domingo hay aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
-  { id:"s-1211-1155-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum.", urg:"amarillo" },
-  { id:"s-1211-1155-sueno", txt:"Disposición de hoy 55/100 («Suave»): mantén caminata suave y acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM.", urg:"verde" }
+  { id:"s-1211-1605-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-1605-festival", txt:"Ahora: festival «El Taller de Santa» de Alex, llega desde las 4:00 PM (empieza 4:30); Rodolfo tiene los boletos.", urg:"amarillo" },
+  { id:"s-1211-1605-tc-platinum", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Tesla Santander vence el 15.", urg:"amarillo" },
+  { id:"s-1211-1605-vac-nomina", txt:"VAC: desde el próximo jueves la nómina de instaladores va antes de las 2 PM; revisa los «Pendientes de mañana» que mandó Manufactura VAC.", urg:"amarillo" },
+  { id:"s-1211-1605-trofeos", txt:"Eduardo Conde te mandará hoy la cotización de los trofeos de 20 cm; respóndele qué trofeos necesitas.", urg:"amarillo" },
+  { id:"s-1211-1605-vero", txt:"Match Veronica sigue sin respuesta sobre la cobranza desde las 10:13 AM.", urg:"amarillo" },
+  { id:"s-1211-1605-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
+  { id:"s-1211-1605-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
 ];
 
 const SALUD = {
