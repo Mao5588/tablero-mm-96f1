@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 9:58 AM (Glass · refresco horario: Oura 9:38 AM, Whoop 9:28 AM (recovery 70%), correos 3 cuentas 9:58 AM, calendario 9:58 AM, uso 8.7%, WhatsApp ronda 9:22 AM de Chief; paquetes: snapshot Joy 9:17 AM)",
+  updated: "Actualizado vie 11 dic 2026, 11:00 AM (Glass · refresco horario: Oura 10:56 AM, correos 3 cuentas 11:00 AM, calendario 11:00 AM, uso 10.2%, WhatsApp ronda 10:23 saltada (candado))",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -50,14 +50,14 @@ const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4
 const RECORDATORIOS = [
   { id:"r-1211-festival-alex", urg:"amarillo", dia:"vie 11 dic 4:30 PM (llegar desde 4:00 PM)", txt:"Festival «El Taller de Santa» de Alex: empieza 4:30 PM (se puede llegar desde las 4:00 PM, hora de Mérida). Rodolfo va a estar abajo con los boletos.", det:"WhatsApp Mendicuti Enseñat Arjona (pedido por Mauricio vía Chief jue 10 dic 10:43 PM)", hasta:"2026-12-11T19:00:00-06:00" },
   { id:"r-1211-tia-gaby-sin-confirmar", urg:"verde", dia:"Sin confirmar (sin fecha ni lugar)", txt:"Posible evento con la tía Gaby (sin confirmar): Juan avisó que «va a haber algo con la tía Gaby», todavía sin fecha ni lugar.", det:"WhatsApp Mau y Juan (jue 10 dic 5:58 PM · ronda Chief vie 11 dic 8:23 AM)", hasta:"2026-12-20T23:59:00-06:00" },
-  { id:"r-1217-gaby-negocio", urg:"verde", dia:"vie 18 dic 3:00 PM (aviso jue 17 dic 12:00 PM)", txt:"Cita con Gaby, 3 PM: situación del negocio.", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("bWVvNDNrajYyYjEwMHZ2M2IzdmV0NzJyZmsgbWF1NTU4OEBt"), hasta:"2026-12-17T12:15:00-06:00" },
+  { id:"r-1217-gaby-negocio", urg:"verde", dia:"vie 18 dic 3:00 PM (aviso jue 17 dic 12:00 PM)", txt:"Cita con Gaby, 3 PM: situación del negocio.", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("bWVvNDNrajYyYjEwMHZ2M2IzdmV0NzJyZmsgbWF1NTU4OEBt"), hasta:"2026-12-17T12:15:00-06:00" },
   { id:"r-1218-nol", urg:"verde", dia:"vie 18 dic 9:00 PM", txt:"Reservación en NOL restaurante (Mérida): mesa para 10, confirmación 1366. Falta avisar si será a la carta o degustación.", det:"Hotmail OpenTable (8 dic 6:09 PM) leído mié 9 dic 6:05 PM (hora de Mérida)", hasta:"2026-12-18T23:30:00-06:00" },
-  { id:"r-1207-remax", urg:"amarillo", dia:"lun 7 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (quién falta/llega tarde; justificar el inventario que pasa de bodega a tienda).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("bmNmOG0wMXA4Ym4wOGVvaTg0dWZycmVhaDggbWF1NTU4OEBt"), hasta:"2026-12-07T10:30:00-06:00" },
-  { id:"r-1207-unani", urg:"verde", dia:"lun 7 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("Z2s2cWZzcXB1NHA2NzB1czFrazhtY3BrbzQgbWF1NTU4OEBt"), hasta:"2026-12-07T14:00:00-06:00" },
-  { id:"r-1208-remax", urg:"amarillo", dia:"mar 8 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (segundo evento del calendario).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("dWF0amdtZ3BldjlqaXUydWpxbHVpZ252bW8gbWF1NTU4OEBt"), hasta:"2026-12-08T10:30:00-06:00" },
-  { id:"r-1209-unani", urg:"verde", dia:"mié 9 dic 12:00–2:00 PM", txt:"Unani: clase en vivo con David Duarte.", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("OTkzNWw3Ym85aW4zbjM1aDloY2p1NmhlaWsgbWF1NTU4OEBt"), hasta:"2026-12-09T14:00:00-06:00" },
-  { id:"r-1210-1330-plumado", urg:"amarillo", dia:"jue 10 dic 1:30 PM", txt:"Llamar a Plumado.", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("NzB2bGZpdGU0cDhqY3NtNnVlOTVpa21jM2sgbWF1NTU4OEBt"), hasta:"2026-12-10T13:45:00-06:00" },
-  { id:"r-1210-arely", urg:"amarillo", dia:"jue 10 dic 2:00 PM", txt:"Arely: pedirle cuánto ahorra y cuánto se le paga (chat «Ahorro Areli») + foto cada hora los jueves.", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjEyMTBUMjAwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-10T14:15:00-06:00" },
+  { id:"r-1207-remax", urg:"amarillo", dia:"lun 7 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (quién falta/llega tarde; justificar el inventario que pasa de bodega a tienda).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("bmNmOG0wMXA4Ym4wOGVvaTg0dWZycmVhaDggbWF1NTU4OEBt"), hasta:"2026-12-07T10:30:00-06:00" },
+  { id:"r-1207-unani", urg:"verde", dia:"lun 7 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("Z2s2cWZzcXB1NHA2NzB1czFrazhtY3BrbzQgbWF1NTU4OEBt"), hasta:"2026-12-07T14:00:00-06:00" },
+  { id:"r-1208-remax", urg:"amarillo", dia:"mar 8 dic 10:00–10:30 AM", txt:"Junta de Remax: faltas de Manuel (segundo evento del calendario).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("dWF0amdtZ3BldjlqaXUydWpxbHVpZ252bW8gbWF1NTU4OEBt"), hasta:"2026-12-08T10:30:00-06:00" },
+  { id:"r-1209-unani", urg:"verde", dia:"mié 9 dic 12:00–2:00 PM", txt:"Unani: clase en vivo con David Duarte.", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("OTkzNWw3Ym85aW4zbjM1aDloY2p1NmhlaWsgbWF1NTU4OEBt"), hasta:"2026-12-09T14:00:00-06:00" },
+  { id:"r-1210-1330-plumado", urg:"amarillo", dia:"jue 10 dic 1:30 PM", txt:"Llamar a Plumado.", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("NzB2bGZpdGU0cDhqY3NtNnVlOTVpa21jM2sgbWF1NTU4OEBt"), hasta:"2026-12-10T13:45:00-06:00" },
+  { id:"r-1210-arely", urg:"amarillo", dia:"jue 10 dic 2:00 PM", txt:"Arely: pedirle cuánto ahorra y cuánto se le paga (chat «Ahorro Areli») + foto cada hora los jueves.", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjEyMTBUMjAwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-10T14:15:00-06:00" },
   { id:"r-1202-walmart", urg:"rojo", dia:"HOY mié 2 dic", txt:"Pagar Walmart INVEX Clásica ••••5072 $2,525.76 (vence hoy; Control de Gastos diciembre).", det:"Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM", link:"https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view" },
   { id:"r-1202-unani", urg:"amarillo", dia:"hoy mié 2 dic 12:00–2:00 PM", txt:"Unani, clase en vivo con David Duarte, de 12:00 p.m. a 2:00 p.m.", det:"Google Calendar re-leído mié 2 dic 10:22 AM (evento 4guiucqgp2eu9jo20953pd7bms)", link:CAL("NGd1aXVjcWdwMmV1OWpvMjA5NTNwZDdibXMgbWF1NTU4OEBt") },
   { id:"r-1202-nrfinance", urg:"rojo", dia:"ayer 7:51 PM (reintento pendiente)", txt:"NR Finance no pudo cobrar la mensualidad del contrato 992025061824014 ($4,182.23) por falta de fondos. Van a reintentar; deja saldo en la cuenta domiciliada o paga por sus medios oficiales.", det:"Hotmail, Información Cobranza NRFM, 1 dic 7:51 PM" },
@@ -112,13 +112,13 @@ const RECORDATORIOS = [
   { id:"r-1120-0900-santj", urg:"verde", dia:"vie 20 nov 9:00 AM", txt:"Calendario: aviso Pagar TC Santander J (vence ~22)", det:"Google Calendar" },
   { id:"r-1106-2255-igome", urg:"verde", dia:"jue 3 dic 6:30 PM", txt:"IGOME Encuentro Comunidad 2026 — Rodium Business Center (registro previo)", det:"correo Esther Rodríguez" },
   { id:"r-1107-1923-festejos", urg:"verde", dia:"27 nov / 13, 20 y 24 dic", txt:"Familia: 27 nov Thanksgiving · 13 dic desayuno López y Enseñat · 20 dic posada con intercambio · 24 dic cena de Navidad (Tía Gaby 18:37; todos invitados)", det:"WhatsApp FAMILIA" },
-  { id:"r-1211-0900-tc-platinum", urg:"amarillo", dia:"vie 11 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Platinum (aviso 2 días antes; vence día 13).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("cGU3YnE5MW52dTFrOW40ajZrZmwzdHM0cDBfMjAyNjEyMTFUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-11T10:00:00-06:00" },
-  { id:"r-1213-0900-tc-tesla-santander", urg:"amarillo", dia:"dom 13 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Tesla Santander (aviso 2 días antes; vence día 15).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("bGhyN3AzanBhZjVuaWltdDlpbGE0OWtzZmdfMjAyNjEyMTNUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-13T10:00:00-06:00" },
-  { id:"r-1214-unani-vacaciones", urg:"verde", dia:"lun 14 dic", txt:"Unani: empiezan las vacaciones del Programa Paso a Paso BÁSICO (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("Y2RsZmY0aW9xNDkxNTNkNnA2b3RvaG10OWMgbWF1NTU4OEBt"), hasta:"2026-12-14T23:59:00-06:00" },
-  { id:"r-1214-0900-tc-mifel", urg:"amarillo", dia:"lun 14 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Mifel mía (aviso 2 días antes; vence día 16).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("MTZuc2FwcXFuN3Bmb3MzN2hza2Vlc21rcG9fMjAyNjEyMTRUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-14T10:00:00-06:00" },
-  { id:"r-1214-0900-tc-totalplay", urg:"amarillo", dia:"lun 14 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Totalplay (aviso 2 días antes; vence día 16).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("YWF0b2xwcmFsZ3ZjZGhrZmhxZjRrZTZvcDRfMjAyNjEyMTRUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-14T10:00:00-06:00" },
-  { id:"r-1214-1200-unani-dinamica", urg:"verde", dia:"lun 14 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO, 8ª Gen., Grupo A).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("dXM1aGxkbGU4aXJqNmh1a2U0NGZucTJ1dWMgbWF1NTU4OEBt"), hasta:"2026-12-14T14:00:00-06:00" },
-  { id:"r-1215-0900-tc-open", urg:"amarillo", dia:"mar 15 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Open (aviso 2 días antes; vence día 17).", det:"Google Calendar leído jue 10 dic 10:42 PM (hora de Mérida)", link:CAL("NGc0ODdobzE5bTZhbWMwcDA5cDJpdWxrb2NfMjAyNjEyMTVUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-15T10:00:00-06:00" },
+  { id:"r-1211-0900-tc-platinum", urg:"amarillo", dia:"vie 11 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Platinum (aviso 2 días antes; vence día 13).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("cGU3YnE5MW52dTFrOW40ajZrZmwzdHM0cDBfMjAyNjEyMTFUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-11T10:00:00-06:00" },
+  { id:"r-1213-0900-tc-tesla-santander", urg:"amarillo", dia:"dom 13 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Tesla Santander (aviso 2 días antes; vence día 15).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("bGhyN3AzanBhZjVuaWltdDlpbGE0OWtzZmdfMjAyNjEyMTNUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-13T10:00:00-06:00" },
+  { id:"r-1214-unani-vacaciones", urg:"verde", dia:"lun 14 dic", txt:"Unani: empiezan las vacaciones del Programa Paso a Paso BÁSICO (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("Y2RsZmY0aW9xNDkxNTNkNnA2b3RvaG10OWMgbWF1NTU4OEBt"), hasta:"2026-12-14T23:59:00-06:00" },
+  { id:"r-1214-0900-tc-mifel", urg:"amarillo", dia:"lun 14 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Mifel mía (aviso 2 días antes; vence día 16).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("MTZuc2FwcXFuN3Bmb3MzN2hza2Vlc21rcG9fMjAyNjEyMTRUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-14T10:00:00-06:00" },
+  { id:"r-1214-0900-tc-totalplay", urg:"amarillo", dia:"lun 14 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Totalplay (aviso 2 días antes; vence día 16).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("YWF0b2xwcmFsZ3ZjZGhrZmhxZjRrZTZvcDRfMjAyNjEyMTRUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-14T10:00:00-06:00" },
+  { id:"r-1214-1200-unani-dinamica", urg:"verde", dia:"lun 14 dic 12:00–2:00 PM", txt:"Unani: clase dinámica con asesores (Paso a Paso BÁSICO, 8ª Gen., Grupo A).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("dXM1aGxkbGU4aXJqNmh1a2U0NGZucTJ1dWMgbWF1NTU4OEBt"), hasta:"2026-12-14T14:00:00-06:00" },
+  { id:"r-1215-0900-tc-open", urg:"amarillo", dia:"mar 15 dic 9:00 AM", txt:"Calendario: aviso Pagar TC — Open (aviso 2 días antes; vence día 17).", det:"Google Calendar leído vie 11 dic 11:00 AM (hora de Mérida)", link:CAL("NGc0ODdobzE5bTZhbWMwcDA5cDJpdWxrb2NfMjAyNjEyMTVUMTUwMDAwWiBtYXU1NTg4QG0"), hasta:"2026-12-15T10:00:00-06:00" },
 ];;
 
 
@@ -862,15 +862,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-0958-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-0958-tesla-plinio", txt:"Pendientes rápidos de la mañana: ver el mensaje nuevo en la app de Tesla y escuchar el audio de Plinio.", urg:"amarillo" },
-  { id:"s-1211-0958-vac-cristal", txt:"VA CIRCUITO: Lizzeth pidió revisar si hay cristal de 10 mm (~20 piezas de 2.00 m) y Angeles preguntó en qué color; responde para cerrar el pedido.", urg:"rojo" },
-  { id:"s-1211-0958-nomina-jueves", txt:"VAC: desde la próxima semana la nómina se hace los jueves antes de las 2 PM; no programes salidas los jueves en la mañana.", urg:"amarillo" },
-  { id:"s-1211-0958-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, 4:00–4:30 PM; Rodolfo tiene los boletos.", urg:"amarillo" },
-  { id:"s-1211-0958-tc-platinum", txt:"Hoy 9:00 AM es el aviso de pago TC Platinum (vence dom 13). Mañana sáb 12 y el domingo 13 toca aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
-  { id:"s-1211-0958-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum (el recibo ya llegó al correo).", urg:"amarillo" },
-  { id:"s-1211-0958-tesla-fsd", txt:"Tesla FSD (Supervisado) se renueva en 5 días (miércoles 16 dic). Decide antes si lo conservas.", urg:"verde" },
-  { id:"s-1211-0958-sueno", txt:"Meta de sueño: levantarte a las 7:30 AM; acuéstate antes de la 1:00 AM y mañana sáb 12 mantén horario parecido.", urg:"verde" }
+  { id:"s-1211-1100-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-1100-tesla-plinio", txt:"Pendientes rápidos de la mañana: ver el mensaje nuevo en la app de Tesla y escuchar el audio de Plinio.", urg:"amarillo" },
+  { id:"s-1211-1100-vac-cristal", txt:"VA CIRCUITO: Lizzeth pidió revisar si hay cristal de 10 mm (~20 piezas de 2.00 m) y Angeles preguntó en qué color; responde para cerrar el pedido.", urg:"rojo" },
+  { id:"s-1211-1100-nomina-jueves", txt:"VAC: desde la próxima semana la nómina se hace los jueves antes de las 2 PM; no programes salidas los jueves en la mañana.", urg:"amarillo" },
+  { id:"s-1211-1100-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, 4:00–4:30 PM; Rodolfo tiene los boletos.", urg:"amarillo" },
+  { id:"s-1211-1100-tc-platinum", txt:"Hoy 9:00 AM es el aviso de pago TC Platinum (vence dom 13). Mañana sáb 12 y el domingo 13 toca aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
+  { id:"s-1211-1100-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum (el recibo ya llegó al correo).", urg:"amarillo" },
+  { id:"s-1211-1100-tesla-fsd", txt:"Tesla FSD (Supervisado) se renueva en 5 días (miércoles 16 dic). Decide antes si lo conservas.", urg:"verde" },
+  { id:"s-1211-1100-sueno", txt:"Meta de sueño: levantarte a las 7:30 AM; acuéstate antes de la 1:00 AM y mañana sáb 12 mantén horario parecido.", urg:"verde" }
 ];
 
 const SALUD = {
@@ -1433,5 +1433,325 @@ const URGENTES_MANUAL = [
 
 const HECHOS = ["tc-pago-2005-2026-12-10", "tc-pago-9387-2026-12-01", "tc-pago-5072-2026-12-02", "tc-pago-9142-2026-12-04", "tc-pago-5670-2026-12-06", "tc-pago-4862-2026-12-07", "w-1205-1228-inbursa", "w-1209-1005-fredy-ahorro", "w-1202-1000-calidad-herramax", "w-1204-1431-actinver", "w-1209-1221-va-seminario", "w-1203-1840-arely-noahorro", "w-1207-1529-amanda", "w-1202-0714-paquete-terraza", "w-1209-liz-cajachica", "w-1204-2027-mauyjuan", "w-1203-1259-alpina-maquila", "w-1205-1228-etelvina", "w-1207-0932-freddy", "w-1207-1023-giovanni", "w-1207-1012-hector", "c-1118-1702-openbank-vencido", "c-1119-1840-profuturo", "c-1117-1220-openbank-limite", "c-1113-1001-bancoplata-pago", "c-1110-1104-freelance-facturas", "c-1106-0953-telmex-recibo", "c-1121-1453-scotia-slowbar", "c-1201-1038-ups-fn", "c-1120-1550-ebay-cancelado", "c-1117-1047-ebay-beats-reparto", "c-1106-1152-sobre-inventario", "c-1106-0935-poot-descuentos", "c-1120-1551-klar-linea", "c-1105-1546-apple-imprint", "c-1119-2054-netflix-extra", "c-1113-2305-openbank-9516", "c-1107-1207-amz-morton", "c-1106-2200-amz-aquatru", "c-1205-0959-sap-ariba-started", "c-1205-0934-rene-transferencias", "tc-amexp", "tc-bbva", "tc-sig", "p-dhl-5598595041", "p-dhl-8450271336", "p-telmex-059470654", "p-amazonmx-waterwipes-planea-20261214", "m-1127-1044-amex-inbursa", "m-1129-1044-semana", "m-1202-1106-inbursa-credito", "m-1202-1202-nissan-remolque", "m-1203-1106-aguinaldos", "m-1203-2001-viernes4", "m-1204-0946-faltas-nomina", "m-1204-1106-ebay-subasta", "m-1205-0946-whoop-login", "m-1125-iphone-ebay", "m-1206-1137-bbva-cheque", "m-1207-nomina-3dec", "m-1207-paquetes", "m-1207-netflix-disp", "m-1208-1303-bbva-llamada", "w-1209-1233-fredy-direccion", "tc-pago-6603-2026-12-03", "r-1203-aeromex", "w-1204-1628-reunion", "w-1202-1100-papa-linea", "w-1205-0829-veronica", "r-1205-vogue", "r-1202-nrfinance", "r-1107-1155-ytm-cobro", "u-1204-1930-rosali", "u-1204-1312-calderon", "u-1204-1826-gabs-repelente", "u-1204-1613-reunion", "u-1204-1431-actinver", "v-renta-1101", "v-vol-1102", "v-amexp-1027", "v-sig-1128", "v-telmex", "x-1105-1032-fb-tuxtla", "x-1105-0911-fb-merida", "x-1101-1535-yale-bloqueo", "x-1029-1158-yale-bloqueo", "x-1025-1242-disney-houston", "x-1024-1653-fb-llave", "x-1019-2000-yale-bloqueo", "x-google", "x-1108-0618-buro-scotia", "x-1107-1820-paramount-lewes", "x-1101-0805-cuota-falso", "x-1101-falsos-hotmail", "x-1030-1736-cloudstorage-falso", "x-1030-0829-netflix-falso", "x-1028-1721-ig-tizimin", "x-1022-1055-ig-tuxtla", "c-1122-1542-telmex-nov", "c-1201-1951-nrfm-pago", "c-1117-2044-openbank-hoy", "c-1117-0005-openbank-hoy", "c-1202-0842-ebay-usps", "c-1121-1255-ebay-iphone-compra", "c-1201-1130-hsbc-5670", "c-1127-1005-freddy-nomina-vac", "c-1130-0421-giuseppe-vds", "c-1123-0700-scotia-fashionnova", "c-1110-0836-lizeth-comisiones", "c-1126-0846-tatiana-vtc", "w-1203-1035-va-riel3", "w-1202-1745-freddy-poot", "w-1203-2001-march-viernes", "w-1203-1500-angeles-nomina", "t-1106-1027-rene-telas", "u-1116-2030-arely-pago", "c-1121-1247-totalplay-paypal", "c-1109-1118-rh-incidencias", "c-1113-1546-banamex-4120", "c-1118-1648-tesla-conect-renov", "c-1114-1956-banamex-6831", "c-1111-1557-lizeth-gracias", "c-1115-0646-mifel-actualizacion", "c-1112-1057-tatiana-entrada", "c-1116-0924-banamex-dep", "c-1117-1041-banamex-3404", "w-1109-1341-liz-cajachica", "w-1108-0822-gotas", "c-1117-1119-santander-deposito", "w-1116-0832-miriam-bibiana", "w-1108-1022-amazon", "c-1117-1119-santander-30000", "w-1107-2030-vero", "w-1110-1727-areli-help", "w-1122-1839-familia", "w-1116-1223-paca", "c-1119-1149-telcel-pago", "c-1118-1323-juan-cda", "w-1109-0828-jorge-audio", "w-1111-1029-lizzeth", "w-1116-0924-klar", "w-1116-1132-mary", "c-1116-1325-liverpool-reembolso", "c-1123-0457-apple-substack", "c-1112-0733-amex-platinum-edc", "c-1109-0824-corah-sueldo", "w-1116-1631-saul", "w-1113-0801-gema", "w-1109-1527-zamen-maleta", "u-1107-1025-mejora-hora", "u-1107-1126-gina-plan", "r-1118-0900-plata", "u-grok", "u-1107-0855-manuf-material", "p-zara-1013", "p-amz-morton-1107", "u-1109-0931-scotia-consultorio", "u-1109-0931-gio-stock", "u-1109-1000-calidad-herramax", "u-1109-0828-jorge-audio", "u-1107-1025-gio-stock", "u-1106-2255-material-pago", "u-1107-0415-wa-ayusa", "u-1107-0415-rectificar", "u-1106-2255-amex", "r-fix-1106", "u-1106-2255-danny", "w-1103-1527-herramax-mejora", "w-1103-1122-va-plaza", "u-1103-1122-va-ines", "w-1103-0822-va-calderon", "w-1103-0822-gaby-leal", "u-1103-0922-dhl-firma", "u-1101-1535-yale", "u-1030-1726-yale", "u-1029-1523-herrajes-archivado", "u-1029-1158-yale", "c-1101-1535-yale-bloqueo", "c-1030-1726-yale-atascada", "c-1029-1158-yale-bloqueo", "c-1102-0817-claudia-banco", "c-1029-2218-disney-login", "s-1014-1500-login", "c-1014-1052-xreal", "c-1014-1052-amex-edo", "c-1014-0856-amazon-diaper", "c-1014-0805-disney", "c-1013-1858-appleone", "c-comisiones-1012", "c-tradein-1013", "c-herramax-promos-1009", "c-1014-1400-icloud-eddie", "w-1101-1523-roddolfo-codigo", "u-1101-1523-roddolfo-codigo", "w-1101-1523-ronda", "w-1101-1425-eladio-pib", "w-1101-1425-ronda", "w-1101-1425-roddolfo-vpn", "w-1031-1330-arely-bano", "w-1031-1427-ronda", "s-1031-1455-candy", "s-1031-1455-arely", "u-1029-1128-jorge-lavador", "u-1029-0930-va-jesus", "u-1028-1431-miriam-efectivo", "w-1029-0930-va-jesus", "w-1028-1431-miriam-efectivo", "s-1029-0957-jesus", "s-1029-0855-miriam", "u-1027-1825-mercadolibre", "w-1027-1825-mercadolibre", "s-1028-1855-mercadolibre", "u-1028-1131-fatima-firmas", "u-1028-1028-herramax-calidad", "r-1026-herramax-calidad", "w-1027-1527-mary-prestamo", "c-1025-1242-disney-houston", "u-1027-1227-erika", "w-1027-1227-erika-llamar", "u-1027-1028-liz-600", "u-1027-1028-giovanni-stock", "w-1026-1430-giovanni-inventario", "u-1024-1029-giovanni-archivo", "w-1024-1922-jose-sabido", "w-1024-1922-vero-bolsa", "w-1024-1728-ronda", "w-1022-1727-roddolfo", "w-1023-1528-vac-medida", "w-1023-1229-analau", "w-1023-1229-ronda", "w-1023-1126-nabile", "w-1021-2023-matchvero", "r-1021-mercado", "u-1020-1520-jorgeb", "u-1019-2055-yale", "w-zamen-1008", "w-sara-rifa", "r-isai", "c-nrf", "c-trade", "c-amazon", "c-unani", "c-subs", "c-audible", "c-edocta", "c-login", "c-plata", "w-areli", "w-gabriel", "w-vero", "w-esperando", "s-inbursa", "s-nrf", "s-pastilla", "s-areli", "s-angeles", "s-solar", "u2", "u3", "u5", "u6", "f-nrf", "f-nrf2", "f-hsbc", "w-inbursa", "v-hsbc", "v-inbursa", "v-nrf", "c-google", "u1", "u8", "s-pdf", "u7", "r-plinio8", "w-dany", "w-vac", "w-angeles", "w-giovanni", "w-klar", "u9", "c-lizeth", "t-lizeth", "u11", "r-amexp", "v-amexp", "w-fernando", "s-herrajes", "w-yatziri", "r-mjbday", "t-freddy", "w-technsports-1007", "r-rhom", "r-plinio7", "w-ginna-1007", "r-leticia-1008", "r-chatarra-1008", "r-tortas", "w-leticia-1008", "u-1008-chatarra", "c-withings-1008", "w-giovanni-diego-1008", "w-musa", "w-memorae", "w-jenny-predial-1007", "w-sweet-owalas-1007", "w-arely-jueves-1008", "w-ginna-1008b", "w-vero-1008", "w-eddie-1008", "w-fredy-1008", "w-plata-1008", "w-rappi-1008", "w-impresion-1008", "w-josue-1007", "w-miriam", "w-alex-1007b", "w-yatziri-josue-1007", "w-vac-espejo-1007", "w-nol-1007", "c-amex6007", "u-1008-giovanni", "u-1008-ginna", "r-eddie", "r-diana", "c-amz-ibesky-1008", "c-amzreemb-1007", "c-apple-1007", "u-1008-arely", "s-1008-1448-giovanni", "s-1008-1448-ginna", "u-1009-0825-ginna", "u-1009-0825-google", "u-1009-0825-amexp", "u-1009-0825-nrf", "w-ginna-monte-1008", "s-1009-0925-amexp", "w-marisol-1008", "u-1009-1015-giovanni", "u-1009-0825-citij", "u-1009-0825-cfe", "u-1009-0825-trade", "u-1009-0825-angeles", "c-openbank-1009", "c-cfe-1008", "c-amz-problema-1008", "w-giovanni-oscar-1009", "w-veronica-inv-1009", "w-angeles-vidrios-1008", "w-vac-material-1008", "w-nol-comensales-1008", "s-1009-1155-giovanni", "s-1009-1155-citij", "s-1009-1155-angeles", "s-1009-1155-veronica", "v-citij-1008", "v-apple7", "r-citij-1008", "p-trade", "u-1010-arely", "u-1010-telcel", "r-telcel", "w-josue-spark-1009", "w-vac-roce-1009", "p-bento2", "c-freelancemid-1010", "r-areli-1010", "w-arely-resp-1008", "w-arely-salud-1009", "v-telcel", "w-mauyjuan-papi-1010", "u-1010-ortopedia", "w-amazon-pedido-1008", "s-1011-1152-paquete", "u-1012-0911-plat", "u-1012-0911-arely", "u-1012-0911-ortopedia", "u-1012-0911-angeles", "u-1012-0911-sensor", "r-arelypago-1012", "c-netflix-paypal-1012", "c-apple-recibo-1012", "c-nomina-angeles-1009", "c-meta-cancel-1011", "c-amz-senecesli-1011", "c-paramount-pv-1011", "c-paypal-apple-1011", "c-rappi-edc-1011", "c-tesla-fsd-1011", "s-1012-0911-plat", "s-1012-0911-arely", "s-1012-0911-ortopedia", "s-1012-0911-sensor", "w-1012-sensor", "w-1012-angeles-lista", "w-1012-ortopedia", "w-1012-veronica", "w-1012-nacho", "w-1012-arely-hablar", "w-1012-amazon", "w-1012-tesla-app", "w-1012-rc", "w-1012-viva-pablo", "w-1012-liz-deuda", "w-1012-giovanni", "w-1012-ginna", "w-1012-areli-manejo", "w-1012-miriam", "w-1012-jenny", "w-1012-josue-audio", "v-caminoreal-0917", "e-arcos-0926", "e-ortopedia-1012", "w-1012-1610-surtido", "s-1012-1650-michael", "s-1012-1650-comisiones", "s-1012-1650-calderon", "s-1012-1650-angeles", "s-1012-1650-erika", "s-1012-1650-buenfin", "s-1012-1650-manana", "s-1012-1650-salud", "u-1012-1610-michael", "u-1012-1610-calderon", "u-1012-1610-cumbres", "u-1012-1610-comisiones", "u-1012-1610-vacpuerta", "u-1012-1610-buenfin", "u-1012-1610-unani", "u-1012-1610-inbursa", "u-1012-1915-michael", "r-michael-1012", "w-1012-1610-michael", "t-connor", "s-1012-1920-michael", "w-1013-2148-juan-tc", "r-1013-2148-juan-tc", "t-dsi-1009", "u-1014-1052-berel", "u-1014-1052-angeles", "r-1014-1131-arely-abre", "r-1014-1131-angelzupo", "r-1014-1250-fredy-armadora", "r-1013-1334-dany", "r-1014-1052-berel", "r-1014-1052-fatima", "w-1014-1131-arely-abre", "w-1014-1250-fredy-armadora", "w-1014-1131-angelzupo", "w-1013-1334-dany", "s-1014-1250-arely", "s-1014-1250-fredy", "s-1014-1250-angel", "u-1014-1131-arely-abre", "u-1014-1250-dany", "u-1014-1250-angelzupo", "r-1014-1052-veronica", "u-1014-1250-fredy", "w-1014-1052-berel", "w-1014-1052-fatima", "w-1014-1052-veronica", "s-1014-1555-login", "u-1014-1855-findmy", "u-1014-1500-login", "u-1014-1950-domo", "u-1014-2155-paca-lagos", "s-1015-0915-seguridad", "s-1015-0915-salvador", "r-1014-1730-domo", "w-1014-1730-domo", "r-1014-2155-paca-lagos", "w-1014-2155-paca-lagos", "x-1014-1855-findmy", "c-1014-1842-findmy", "x-1014-1855-amex-applepay", "x-1014-1500-fb-tuxtla", "x-1014-1500-rappi", "r-1015-salvador", "f-salv", "u-1015-1015-berel-cancel", "u-1015-1648-matchveronica", "r-1015-1648-matchveronica", "w-1015-1622-matchveronica-err", "s-1015-1755-matchveronica", "w-1015-1722-gabriel", "s-1016-0950-cumplealex", "r-1016-1058-yazmin", "c-1016-1040-yazmin-lizeth", "c-1015-1950-yazmin", "s-1016-1058-yazmin", "w-1013-1334-bertha", "p-amz-disfraz-1016", "p-amz-siafu-1014", "w-1016-0928-cumplealex-err", "r-1016-0950-cumplealex", "r-1015-dhl", "r-totalplay-1016", "r-1019-gema", "r-1019-tiagaby", "c-1013-1401-buenfin", "c-dhl-1013", "w-1015-1722-grety", "w-1015-1622-ferrara", "w-1013-1235-nabile-buenfin", "s-1019-1255-dhl", "s-1019-1255-buenfin", "s-1019-1255-deducible", "u-1019-1012-grety", "u-1019-1012-ortopedia", "u-1019-1012-klar", "s-1019-1555-gema", "s-1019-1555-ortopedia", "w-1019-1319-gema", "r-1015-1755-grety", "r-1015-1648-klar", "w-1015-1622-klar", "c-1019-2000-yale-bloqueo", "p-dhl-3366208075", "u-1019-1012-dhl", "r-1015-1158-amazon-hoy", "r-1021-cumple-natalia", "r-1021-unani", "w-1021-1130-sweethome", "w-1021-1100-berel", "w-1021-1024-anapaola", "w-1021-0926-berel", "c-1021-1333-amz-caminadora", "c-1021-1340-apple-loora", "c-1021-0941-duolingo", "c-1020-1327-x-xai-login", "s-1021-2050-vero", "s-1021-arely-sale", "s-1021-2050-areli", "s-1021-2050-gabriel", "w-1023-1126-valorum", "w-1023-1126-juan", "w-1024-1029-arely-abre", "u-1024-1029-arely-abre", "w-1024-1227-mario-recibos", "u-1024-1227-mario-recibos", "w-1023-1330-nabile-banderas", "r-1024-1400-familia", "u-1027-0834-giovanni", "u-1024-1653-fb-llave", "u-1024-0823-juan-compu", "u-1023-1830-juan-idea", "u-1023-1728-danny", "u-1023-1622-zoclos", "u-1023-1622-chan", "u-1023-1548-lizzeth-llamada", "u-1023-1505-liz-efectivo", "u-1023-1150-rene-mueble", "u-1022-0924-viniles", "w-1027-0834-giovanni", "w-1024-1029-giovanni-archivo", "w-1026-1730-danny-dinero", "w-1023-1728-danny", "w-1026-0829-rene-aparador", "w-1023-1126-rene-mueble", "r-1026-0826-rene-aparador", "w-1024-1728-fb-llave", "w-1024-0823-juan-compu", "w-1023-1830-juan-idea", "w-1023-1622-zoclos", "w-1023-1622-chan", "w-1023-1528-lizzeth", "w-1102-1027-mauyjuan-error", "e-1013-bertha-1103", "r-fix-1104", "r-1105-arely-ahorro", "r-1105-applecare", "r-1105-viva-regreso", "r-fix-1105"];
 
-window.DASH_DATA = { HECHOS, META, SOLAR, RECORDATORIOS, CORREOS, WHATSAPP, SUGERENCIAS, SALUD, FINANZAS, SUSCRIPCIONES, PAQUETES, PAQUETES_NOTA, TRABAJO, EVENTOS, EVENTOS_NOTA, DOCUMENTOS, SEGURIDAD, URGENTES, HIGH_STANDARD, URGENTES_MANUAL, CONTROL_SEP, TARJETAS_TC };
+/* athletedata.health — Analíticas + Ejercicio de hoy (11 dic 2026, leído ~10:30 AM vía Personal). Copia de referencia: el build incrusta athletedata.json. */
+const ATHLETEDATA = {
+  "fuente": "athletedata.health",
+  "via": "Personal (Chess)",
+  "leido": "vie 11 dic 2026, ~10:30 AM (hora de Mérida)",
+  "leido_iso": "2026-12-11T10:30:00-06:00",
+  "sync": "sincronizado hace 3 min al leer",
+  "resumen": [
+    {
+      "k": "ctl",
+      "label": "Forma física · CTL",
+      "valor": "23",
+      "sub": "último año de 5 a 50",
+      "nota": "~159 TSS/sem mantiene CTL",
+      "dir": "up",
+      "ind": "↑ subir",
+      "tono": "amber",
+      "sem": "amarillo",
+      "flecha": "↑ subir",
+      "ideal": "≥30–40",
+      "ideal_nota": "mantener ~159 TSS/sem"
+    },
+    {
+      "k": "atl",
+      "label": "Fatiga · ATL",
+      "valor": "15",
+      "sub": "7 días móviles",
+      "nota": "",
+      "dir": "ok",
+      "ind": "✓ bajo / controlado",
+      "tono": "green",
+      "sem": "amarillo",
+      "flecha": "↑ subir suave",
+      "ideal": "18–30",
+      "ideal_nota": "subir forma sin sobrecarga (0.8–1.3× CTL)"
+    },
+    {
+      "k": "tsb",
+      "label": "Forma · TSB",
+      "valor": "+5",
+      "sub": "Fresco · 11 dic",
+      "nota": "días óptimos +5 a +25",
+      "dir": "ok",
+      "ind": "✓ en rango",
+      "tono": "green",
+      "sem": "verde",
+      "flecha": "✓ en rango",
+      "ideal": "-10 a +5",
+      "ideal_nota": "entrenando · +5 a +25 fresco"
+    },
+    {
+      "k": "tss7",
+      "label": "Carga · 7d · TSS",
+      "valor": "95",
+      "sub": "últimos 7 días",
+      "nota": "~159 mantiene CTL",
+      "dir": "up",
+      "ind": "↑ subir",
+      "tono": "amber",
+      "sem": "rojo",
+      "flecha": "↑ subir",
+      "ideal": "160–200/sem",
+      "ideal_nota": "~159 mantiene CTL"
+    },
+    {
+      "k": "vol7",
+      "label": "Volumen · 7d",
+      "valor": "4 h",
+      "sub": "12 sesiones",
+      "nota": "",
+      "dir": "up",
+      "ind": "↑ subir",
+      "tono": "amber",
+      "sem": "amarillo",
+      "flecha": "↑ subir",
+      "ideal": "5–6 h/sem",
+      "ideal_nota": "plan 5.3 h"
+    },
+    {
+      "k": "peso",
+      "label": "Peso",
+      "valor": "129.6 kg",
+      "sub": "última lectura",
+      "nota": "",
+      "dir": "down",
+      "ind": "↓ bajar",
+      "tono": "coral",
+      "sem": "rojo",
+      "flecha": "↓ bajar",
+      "ideal": "bajar gradual",
+      "ideal_nota": "tendencia ↓"
+    }
+  ],
+  "hoy": [
+    {
+      "titulo": "Preparación athletedata",
+      "valor": "55/100",
+      "pct": 55,
+      "etiqueta": "Suave",
+      "barra": "naranja",
+      "dir": "up",
+      "ind": "↑ subir",
+      "tono": "amber",
+      "metricas": [
+        {
+          "label": "HRV",
+          "valor": "30 ms",
+          "sub": "11 dic",
+          "dir": "up",
+          "ind": "↑ subir",
+          "tono": "amber",
+          "sem": "rojo",
+          "flecha": "↑ subir",
+          "ideal": "≥45 ms",
+          "ideal_nota": "subir sobre tu base"
+        },
+        {
+          "label": "RHR",
+          "valor": "67 bpm",
+          "sub": "11 dic",
+          "dir": "down",
+          "ind": "↓ bajar",
+          "tono": "coral",
+          "sem": "amarillo",
+          "flecha": "↓ bajar",
+          "ideal": "<60 bpm",
+          "ideal_nota": ""
+        },
+        {
+          "label": "Deuda de sueño",
+          "valor": "2 h 14 min",
+          "sub": "4 noches",
+          "dir": "down",
+          "ind": "↓ bajar",
+          "tono": "coral",
+          "sem": "rojo",
+          "flecha": "↓ bajar",
+          "ideal": "0 h (<30 min)",
+          "ideal_nota": ""
+        }
+      ],
+      "sem": "amarillo",
+      "flecha": "↑ subir",
+      "ideal": "≥75/100",
+      "ideal_nota": ""
+    },
+    {
+      "titulo": "Indicador de carga",
+      "valor": "7/100",
+      "pct": 7,
+      "etiqueta": "Baja",
+      "barra": "gradiente",
+      "dir": "ok",
+      "ind": "✓ baja (puede subir moderadamente)",
+      "tono": "green",
+      "metricas": [
+        {
+          "label": "Factores principales",
+          "valor": "",
+          "sub": "Menos sueño de lo habitual y balance de carga"
+        }
+      ],
+      "sem": "amarillo",
+      "flecha": "↑ subir moderado",
+      "ideal": "25–65/100",
+      "ideal_nota": "zona productiva"
+    },
+    {
+      "titulo": "Balance de carga",
+      "valor": "0.78",
+      "etiqueta": "Poco entrenado",
+      "sub": "Ratio de carga 0.8–1.3 seguro",
+      "dir": "up",
+      "ind": "↑ subir hacia 0.8–1.3",
+      "tono": "amber",
+      "deportes": [
+        {
+          "label": "Caminata",
+          "pct": 52
+        },
+        {
+          "label": "Otro",
+          "pct": 48
+        }
+      ],
+      "sem": "amarillo",
+      "flecha": "↑ subir",
+      "ideal": "0.8–1.3",
+      "ideal_nota": "rango seguro"
+    }
+  ],
+  "plan": {
+    "objetivo": "Forma física general (“Better shape and higher VO2max”)",
+    "hoy": {
+      "fecha": "vie 11 dic 2026",
+      "estado": "planificado · pendiente",
+      "titulo": "Caminata aeróbica 50 min",
+      "tipo": "Caminata",
+      "carga_objetivo": 25,
+      "bloques": [
+        {
+          "min": "10 min",
+          "txt": "calentamiento en Z1",
+          "zona": "<143 bpm"
+        },
+        {
+          "min": "30 min",
+          "txt": "constantes en Z2",
+          "zona": "143–157 bpm"
+        },
+        {
+          "min": "10 min",
+          "txt": "vuelta a la calma en Z1",
+          "zona": "<143 bpm"
+        }
+      ],
+      "coach": "Bloque 1 (semana 1): sesión aeróbica suave tras las 7.0 h y 162 de carga de la semana pasada, manteniendo el pulso controlado."
+    },
+    "zonas": [
+      {
+        "z": "Z1",
+        "rango": "<143"
+      },
+      {
+        "z": "Z2",
+        "rango": "143–157"
+      },
+      {
+        "z": "Z3",
+        "rango": "157–165"
+      },
+      {
+        "z": "Z4",
+        "rango": "165–174"
+      },
+      {
+        "z": "Z5",
+        "rango": ">174"
+      }
+    ],
+    "zonas_nota": "LTHR est. 176 bpm",
+    "progreso": [
+      {
+        "label": "Fácil (Z1–Z2)",
+        "valor": "0 min",
+        "extra": "+35 planificados",
+        "meta": "meta 120–150 min"
+      },
+      {
+        "label": "Intenso (Z4+)",
+        "valor": "0 min",
+        "extra": "",
+        "meta": "meta 10–30 min"
+      },
+      {
+        "label": "Fuerza",
+        "valor": "0 sesiones",
+        "extra": "",
+        "meta": "meta 60–90 min"
+      }
+    ],
+    "semana": {
+      "titulo": "Resto de la semana (7–13 dic)",
+      "dias": [
+        {
+          "dia": "Sáb 12",
+          "txt": "Trote suave por intervalos",
+          "dur": "35 min"
+        },
+        {
+          "dia": "Dom 13",
+          "txt": "Caminata larga aeróbica",
+          "dur": "75 min"
+        }
+      ]
+    },
+    "proxima": {
+      "titulo": "Próxima semana (14–20 dic · 5.3 h)",
+      "dias": [
+        {
+          "dia": "Lun",
+          "txt": "Descanso",
+          "dur": ""
+        },
+        {
+          "dia": "Mar",
+          "txt": "Carrera larga trote-caminata",
+          "dur": "45 min"
+        },
+        {
+          "dia": "Mié",
+          "txt": "Caminata recuperación",
+          "dur": "45 min"
+        },
+        {
+          "dia": "Jue",
+          "txt": "Caminata intervalos Z3",
+          "dur": "55 min"
+        },
+        {
+          "dia": "Vie",
+          "txt": "Caminata aeróbica",
+          "dur": "55 min"
+        },
+        {
+          "dia": "Sáb",
+          "txt": "Trote suave intervalos",
+          "dur": "40 min"
+        },
+        {
+          "dia": "Dom",
+          "txt": "Caminata larga aeróbica",
+          "dur": "80 min"
+        }
+      ]
+    }
+  },
+  "semaforo_nota": "Semáforo según rangos de referencia de entrenamiento (carga/forma estilo TrainingPeaks-Coggan) y los rangos que muestra athletedata."
+};
+
+window.DASH_DATA = { ATHLETEDATA, HECHOS, META, SOLAR, RECORDATORIOS, CORREOS, WHATSAPP, SUGERENCIAS, SALUD, FINANZAS, SUSCRIPCIONES, PAQUETES, PAQUETES_NOTA, TRABAJO, EVENTOS, EVENTOS_NOTA, DOCUMENTOS, SEGURIDAD, URGENTES, HIGH_STANDARD, URGENTES_MANUAL, CONTROL_SEP, TARJETAS_TC };
 })();
