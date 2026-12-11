@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 8:58 AM (Glass · refresco horario: Oura 8:53 AM, Whoop jue 10 (sin score hoy), correos 3 cuentas 8:56 AM, calendario, uso 8.3%, WhatsApp ronda 8:23 AM de Chief; paquetes: snapshot Joy 10 dic 11:16 PM)",
+  updated: "Actualizado vie 11 dic 2026, 9:58 AM (Glass · refresco horario: Oura 9:38 AM, Whoop 9:28 AM (recovery 70%), correos 3 cuentas 9:58 AM, calendario 9:58 AM, uso 8.7%, WhatsApp ronda 9:22 AM de Chief; paquetes: snapshot Joy 9:17 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -862,15 +862,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-0858-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-0858-tesla-plinio", txt:"Pendientes rápidos de la mañana: ver el mensaje nuevo en la app de Tesla y escuchar el audio de 46 s de Plinio sobre Conde.", urg:"amarillo" },
-  { id:"s-1211-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, empieza 4:30 PM (puedes llegar desde 4:00 PM); Rodolfo tiene los boletos.", urg:"amarillo" },
-  { id:"s-1211-tc-platinum", txt:"Hoy 9:00 AM es el aviso de pago TC Platinum (vence dom 13). El domingo 13 toca aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
-  { id:"s-1211-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum.", urg:"amarillo" },
-  { id:"s-1211-lizzeth", txt:"Lizzeth (RH) preguntó ayer si este mes aplican comisiones extras para Herramax tienda; contéstale temprano si sigue pendiente.", urg:"rojo" },
-  { id:"s-1211-vac", txt:"VA CIRCUITO: revisa la agenda de hoy (Sra. Aida Barrera, ventanas) y la nómina de instaladores pendientes de ayer.", urg:"rojo" },
-  { id:"s-1211-tesla-fsd", txt:"Tesla FSD (Supervisado) se renueva el miércoles 16 dic (MXN $2,299). Decide antes si lo conservas.", urg:"verde" },
-  { id:"s-1211-sueno", txt:"Meta de sueño: levantarte a las 7:30 AM; acuéstate antes de la 1:00 AM y mañana sáb 12 mantén horario parecido.", urg:"verde" }
+  { id:"s-1211-0958-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-0958-tesla-plinio", txt:"Pendientes rápidos de la mañana: ver el mensaje nuevo en la app de Tesla y escuchar el audio de Plinio.", urg:"amarillo" },
+  { id:"s-1211-0958-vac-cristal", txt:"VA CIRCUITO: Lizzeth pidió revisar si hay cristal de 10 mm (~20 piezas de 2.00 m) y Angeles preguntó en qué color; responde para cerrar el pedido.", urg:"rojo" },
+  { id:"s-1211-0958-nomina-jueves", txt:"VAC: desde la próxima semana la nómina se hace los jueves antes de las 2 PM; no programes salidas los jueves en la mañana.", urg:"amarillo" },
+  { id:"s-1211-0958-festival", txt:"Hoy vie 11 dic: festival «El Taller de Santa» de Alex, 4:00–4:30 PM; Rodolfo tiene los boletos.", urg:"amarillo" },
+  { id:"s-1211-0958-tc-platinum", txt:"Hoy 9:00 AM es el aviso de pago TC Platinum (vence dom 13). Mañana sáb 12 y el domingo 13 toca aviso de Tesla Santander (vence el 15).", urg:"amarillo" },
+  { id:"s-1211-0958-telmex", txt:"Hoy vie 11 dic es el límite para pagar el recibo de Telmex Infinitum (el recibo ya llegó al correo).", urg:"amarillo" },
+  { id:"s-1211-0958-tesla-fsd", txt:"Tesla FSD (Supervisado) se renueva en 5 días (miércoles 16 dic). Decide antes si lo conservas.", urg:"verde" },
+  { id:"s-1211-0958-sueno", txt:"Meta de sueño: levantarte a las 7:30 AM; acuéstate antes de la 1:00 AM y mañana sáb 12 mantén horario parecido.", urg:"verde" }
 ];
 
 const SALUD = {
