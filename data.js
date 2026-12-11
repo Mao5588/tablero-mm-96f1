@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 5:05 PM (Glass · refresco horario: Oura, correos 3 cuentas, calendario, ronda WA 4:29 y uso 13.3%)",
+  updated: "Actualizado vie 11 dic 2026, 5:58 PM (Glass · refresco horario: Oura, correos 3 cuentas, calendario, ronda WA 5:25, Whoop 5:31 y Solar 5:03 de Chess, uso 14.1%)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -17,12 +17,12 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Lectura de Chess (Personal/Luxpowertek, solo lectura, instalación 53423E0096, deviceTime 2026-12-11 09:58:17 America/Merida) vie 11 dic 9:58 AM: hoy 12.8/11.9/10.2 (gen/cons/exp) · descarga batería hoy 0 · SOC 100% · PV 9,997 W (PV1 4,392 / PV2 2,651 / PV3 2,954) · carga 312 W · batería 0 W · red 9,487 W (234.6 Vac, 60 Hz; exportando por balance PV vs carga). jue 10 dic cierre (barra día 10 de «Energético (2026-12)»): gen 44.6 / cons 35.6 / exp 31 / desc 0 / AC acoplado-Generador 0. Diciembre acumulado oficial («Energético (2026)» vista Año, columna 12 — 1–11 dic): gen 496.9 / cons 450 / exp 373.3 / batería descargada 1.1 / AC acoplado-Generador 0. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
-  leido: "vie 11 dic, 9:58 AM (deviceTime 09:58:17, Chess Personal/Luxpowertek; jue 10 dic cierre 44.6/35.6/31, desc 0; Dic oficial yearColumn 496.9/450/373.3/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 12.8, consumido: 11.9, exportada: 10.2, descargada: 0, nota: "Lectura de Chess (Personal/Luxpowertek, solo lectura, instalación 53423E0096) vie 11 dic 9:58 AM, deviceTime 2026-12-11 09:58:17 America/Merida: hoy 12.8/11.9/10.2 (gen/cons/exp) · descarga batería hoy 0 · SOC 100% · PV 9,997 W (PV1 4,392 / PV2 2,651 / PV3 2,954) · carga 312 W · batería 0 W · red 9,487 W (234.6 Vac, 60 Hz; exportando por balance PV vs carga). Sin fallas." },
+  fuente: "Lectura de Chess (Personal/Luxpowertek, solo lectura, instalación 53423E0096, deviceTime 2026-12-11 17:03:12 America/Merida) vie 11 dic 5:03 PM: hoy 51.4/16.9/43.4 (gen/cons/exp) · descarga batería hoy 0 · SOC 100% (55.3 Vdc, 0 W) · PV 252 W (PV1 148 / PV2 49 / PV3 55) · carga 807 W · red 559 W (222.3 Vac, 59.9 Hz). jue 10 dic cierre: gen 44.6 / cons 35.6 / exp 31 / desc 0 / AC acoplado-Generador 0. Diciembre acumulado oficial («Energético (2026)» vista Año, columna 12 — 1–11 dic): gen 529.5 / cons 455.0 / exp 406.5 / batería descargada 1.1 / AC acoplado-Generador 0. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
+  leido: "vie 11 dic, 5:03 PM (deviceTime 17:03:12, Chess Personal/Luxpowertek; jue 10 dic cierre 44.6/35.6/31, desc 0; Dic oficial yearColumn 529.5/455.0/406.5/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
+  hoy:  { generado: 51.4, consumido: 16.9, exportada: 43.4, descargada: 0, nota: "Lectura de Chess (Personal/Luxpowertek, solo lectura, instalación 53423E0096) vie 11 dic 5:03 PM, deviceTime 2026-12-11 17:03:12 America/Merida: hoy 51.4/16.9/43.4 (gen/cons/exp) · descarga batería hoy 0 · SOC 100% (55.3 Vdc, 0 W) · PV 252 W (PV1 148 / PV2 49 / PV3 55) · carga 807 W · red 559 W (222.3 Vac, 59.9 Hz). Sin fallas." },
   ayer: { generado: 44.6, consumido: 35.6, exportada: 31, descargada: 0, nota: "jue 10 dic, día cerrado actualizado (Chess, barra día 10 de «Energético (2026-12)», leído vie 11 dic 9:58 AM, deviceTime 09:58:17): gen 44.6 / cons 35.6 / exp 31 / desc 0 / AC acoplado-Generador 0. El cierre leído a las 12:46 AM daba cons 33.5. mié 9 dic cerrado: gen 47 / cons 50.2 / exp 38.7 / de la red 43.1 / desc 0." },
-  mesActual:   { nombre: "Diciembre", dias: "1–11", gen: 496.9, cons: 450, exportada: 373.3, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek «Energético (2026)» vista Año, columna 12 (mes 12, mes en curso), leídos por Chess vie 11 dic 9:58 AM, deviceTime 2026-12-11 09:58:17 America/Merida (1–11 dic): Producción solar 496.9 / Consumo 450 / Exportada 373.3 / Batería Descargada 1.1 / AC acoplado/Generador 0. No se suman los días (regla: los totales del mes salen solo del yearColumn oficial)." },
-  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva a las 10:10 AM (se mantienen, sin reconfirmar): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
+  mesActual:   { nombre: "Diciembre", dias: "1–11", gen: 529.5, cons: 455.0, exportada: 406.5, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek «Energético (2026)» vista Año, columna 12 (mes 12, mes en curso), leídos por Chess vie 11 dic 5:03 PM, deviceTime 2026-12-11 17:03:12 America/Merida (1–11 dic): Producción solar 529.5 / Consumo 455.0 / Exportada 406.5 / Batería Descargada 1.1 / AC acoplado/Generador 0. No se suman los días (regla: los totales del mes salen solo del yearColumn oficial)." },
+  mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
     { dia: 2, gen: 53.5, cons: 39.2 },
@@ -34,7 +34,7 @@ const SOLAR = {
     { dia: 8, gen: 57.7, cons: 52.8 },
     { dia: 9, gen: 47, cons: 50.2 },
     { dia: 10, gen: 44.6, cons: 35.6, exportada: 31, descargada: 0 },
-    { dia: 11, gen: 12.8, cons: 11.9, exportada: 10.2, descargada: 0, enCurso: true },
+    { dia: 11, gen: 51.4, cons: 16.9, exportada: 43.4, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
@@ -363,7 +363,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  { id:"w-1211-1629-ronda", urg:"amarillo", whatsapp:{ chat:"Ronda 4:29 PM · Areli sueldo / VAC puerta Bastarrachea / trofeos", verificado:true, nota:"ronda" }, txt:"Ronda 4:29 PM (home's pro): Areli preguntó a las 4:00 si ya tienes su sueldo («anda corta»); le contestaste 4:23 y quedaste de verla a las 5 PM en la casa. VAC: el despacho Bastarrachea pide revisar lo antes posible una puerta que ya no abre (atienden L–V 9–5) y VAC pide confirmar cuándo; Enrique lleva la camioneta de Josué al taller (clutch). Siguen abiertos: cotización de trofeos de Eduardo Conde, Match Veronica sin contestar lo de la cobranza, Lizzeth RH (comisiones Herramax, falta consolidado de Rodrigo) y confirmar con Paca del Bienestar lo que llevas. VA CIRCUITO tiene 1 mensaje nuevo de Ángeles sin leer.", det:"wa-hourly-2026-12-11-1629.md (ronda 4:29 PM)", cuando:"vie 11 dic 4:29 PM", ts:"4:29 PM" },
+  { id:"w-1211-1725-ronda", urg:"amarillo", whatsapp:{ chat:"Ronda 5:25 PM · Rodrigo / VAC puerta Bastarrachea / Areli sueldo", verificado:true, nota:"ronda" }, txt:"Ronda 5:25 PM (home's pro): VAC: Ángeles (4:36 PM) responde «Sería el lunes por favor», o sea que la revisión de la puerta del despacho Bastarrachea quedaría el lunes 14 dic (lo lleva el equipo). Rodrigo preguntó si necesitas Herramax noviembre y las automatizaciones del grupo; le contestaste «Si pf» (5:01 PM): falta que te mande el archivo. Areli: ibas en camino a la casa para su sueldo (5:08 PM). Siguen abiertos: cotización de trofeos de Eduardo Conde, Match Veronica (papeles de la cobranza), Lizzeth RH (comisiones Herramax / consolidado de Rodrigo), confirmar con Paca del Bienestar y avisar a la doctora de la renta del consultorio. No se pudo ver: fotos y la mayoría de los 18 mensajes del grupo Viaje a San Francisco.", det:"wa-hourly-2026-12-11-1725.md (ronda 5:25 PM)", cuando:"vie 11 dic 5:25 PM", ts:"5:25 PM" },
   { id:"w-1211-1130-prestamo-2500", urg:"amarillo", whatsapp:{ chat:"+52 999 388 5571", verificado:true, nota:"chat 1:1; no abierto (solo vista previa)" }, txt:"~11:3x AM: el +52 999 388 5571 te pide un préstamo de $2,500 («Hola Mau buenos días, oye una preguntota…»). Solo se vio la vista previa; sigue no leído. Tú decides.", det:"wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)", cuando:"vie 11 dic ~11:30 AM", ts:"11:3x AM" },
   { id:"w-1211-1003-plinio-trofeos", urg:"amarillo", whatsapp:{ chat:"Eduardo Conde Plinioo", verificado:true, nota:"chat 1:1" }, txt:"10:03 AM: Eduardo Conde pregunta si necesitas unos trofeos (se lo dijo Plinio). Le contestaste a las 10:44 pero aún no le dices qué trofeos necesitas.", det:"wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)", cuando:"vie 11 dic 10:03 AM", ts:"10:03 AM" },
   { id:"w-1211-0751-juan-renta", urg:"rojo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo" }, txt:"7:51 AM: Juan dice que anoche cayó el pago de la renta del consultorio y que le avises a la doctora que ya está en firme en su cuenta. Juan espera.", det:"wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)", cuando:"vie 11 dic 7:51 AM", ts:"7:51 AM" },
@@ -869,14 +869,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-1705-areli-sueldo", txt:"Quedaste con Areli a las 5:00 PM en la casa: llévale lo de su sueldo (anda corta).", urg:"rojo" },
-  { id:"s-1211-1705-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-1705-vac-puerta", txt:"VAC: confirma cuándo se revisa la puerta del despacho Bastarrachea (la piden lo antes posible; atienden L–V 9–5) y lee el último mensaje de Ángeles en VA CIRCUITO.", urg:"amarillo" },
-  { id:"s-1211-1705-tc", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Mifel y Totalplay vencen el 16, Open el 17.", urg:"amarillo" },
-  { id:"s-1211-1705-trofeos", txt:"Eduardo Conde te mandará la cotización de los trofeos de 20 cm; respóndele qué trofeos necesitas.", urg:"amarillo" },
-  { id:"s-1211-1705-vero", txt:"Match Veronica sigue sin respuesta sobre la cobranza desde las 10:13 AM.", urg:"amarillo" },
-  { id:"s-1211-1705-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
-  { id:"s-1211-1705-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
+  { id:"s-1211-1756-areli-sueldo", txt:"Areli: ibas en camino a la casa a las 5:08 PM con su sueldo; confirma que quedó entregado.", urg:"amarillo" },
+  { id:"s-1211-1756-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-1756-vac-puerta", txt:"VAC: Ángeles propone revisar la puerta del despacho Bastarrachea el lunes 14 dic; confirma que quede agendado (atienden L–V 9–5).", urg:"amarillo" },
+  { id:"s-1211-1756-rodrigo", txt:"Rodrigo te mandará Herramax noviembre y las automatizaciones del grupo (ya dijiste «Si pf»); revísalo para las comisiones de Lizzeth RH.", urg:"amarillo" },
+  { id:"s-1211-1756-tc", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Mifel y Totalplay vencen el 16, Open el 17.", urg:"amarillo" },
+  { id:"s-1211-1756-trofeos", txt:"Eduardo Conde te mandará la cotización de los trofeos de 20 cm; respóndele qué trofeos necesitas.", urg:"amarillo" },
+  { id:"s-1211-1756-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
+  { id:"s-1211-1756-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
 ];
 
 const SALUD = {
