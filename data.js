@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 10 de diciembre de 2026",
-  updated: "Actualizado jue 10 dic 2026, 8:03 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 7:22 PM, uso 3.3%, Oura 7:58 PM y Whoop 7:23 PM; solar 9:57 AM sin lectura nueva)",
+  updated: "Actualizado jue 10 dic 2026, 9:00 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 8:35 PM, uso 3.5%, Oura 8:52 PM y Whoop 7:23 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -852,14 +852,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1210-2000-lizzeth", txt:"Lizzeth (RH) te preguntó 3:24 PM si este mes aplican las comisiones extras para Herramax tienda; contéstale esta noche o a primera hora mañana.", urg:"rojo" },
-  { id:"s-1210-2000-vac-aida", txt:"VA CIRCUITO: confirma horario de mañana para la Sra. Aida Barrera (Ángeles propuso 10 AM) y revisa la foto «Pendientes para mañana» de Manufactura VAC (6:48 PM) con la confirmación de nómina de instaladores.", urg:"rojo" },
-  { id:"s-1210-2000-juan-arely", txt:"Contéstale a Juan en «Mau y Juan» (desde las 2:38 PM) sobre Arely y la carpeta de la casa de Vero.", urg:"rojo" },
-  { id:"s-1210-2000-pagos", txt:"Tarjetas: confirma en Control de Gastos si AmEx Platinum ••••2005 $8,666.80 y Costco Banamex ••••4862 $5,301.68 ya están pagadas. Mañana 9:00 AM: aviso de pago Platinum (vence sáb 13).", urg:"rojo" },
-  { id:"s-1210-2000-armando", txt:"Armando Borges (aluminiero) espera que le expliques el descuento de pintura por nómina.", urg:"amarillo" },
-  { id:"s-1210-2000-erika", txt:"Sweet home: Areli ya quitó lo del cuarto de Erika; decide si lo vuelve a poner antes del lunes.", urg:"amarillo" },
-  { id:"s-1210-2000-paquete", txt:"Amazon marcó entregado tu Olivia Garden Finger Brush (5:39 PM) y Mercado Libre tu termo Owala (3:19 PM); si no los has recogido, revísalos en casa.", urg:"verde" },
-  { id:"s-1210-2000-salud", txt:"Whoop recuperación 43% (Oura Readiness 72): mañana actividad moderada, caminata o trote por intervalos suaves. Para despertar a las 7:30 AM, acuéstate a las 10:00 PM.", urg:"verde" }
+  { id:"s-1210-2100-lizzeth", txt:"Lizzeth (RH) te preguntó 3:24 PM si este mes aplican las comisiones extras para Herramax tienda; contéstale esta noche o a primera hora mañana.", urg:"rojo" },
+  { id:"s-1210-2100-vac-aida", txt:"VA CIRCUITO: confirma el horario de mañana para la Sra. Aida Barrera (Ángeles propuso 10 AM) y revisa la foto «Pendientes para mañana» de Manufactura VAC (6:48 PM); sigue sin confirmarse la nómina de instaladores.", urg:"rojo" },
+  { id:"s-1210-2100-juan-arely", txt:"Contéstale a Juan en «Mau y Juan» (desde las 2:38 PM) sobre Arely y la carpeta de la casa de Vero.", urg:"rojo" },
+  { id:"s-1210-2100-pagos", txt:"Tarjetas: Costco Banamex ••••4862 $5,301.68 (vencía lun 7) y AmEx Platinum ••••2005 $8,666.80 siguen por pagar según Control de Gastos; mañana 9:00 AM aviso de Platinum (vence sáb 13) y vence el límite del recibo Telmex Infinitum $899.", urg:"rojo" },
+  { id:"s-1210-2100-armando", txt:"Armando Borges (aluminiero) espera que le expliques el descuento de pintura por nómina.", urg:"amarillo" },
+  { id:"s-1210-2100-erika", txt:"Sweet home: Areli ya quitó lo del cuarto de Erika; decide si lo vuelve a poner antes del lunes.", urg:"amarillo" },
+  { id:"s-1210-2100-salud", txt:"Whoop recuperación 43% (Oura Readiness 72): mañana actividad moderada, caminata o trote por intervalos suaves. Para despertar a las 7:30 AM, acuéstate a las 10:00 PM.", urg:"verde" }
 ];
 
 const SALUD = {
