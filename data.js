@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 10 de diciembre de 2026",
-  updated: "Actualizado jue 10 dic 2026, 9:00 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 8:35 PM, uso 3.5%, Oura 8:52 PM y Whoop 7:23 PM)",
+  updated: "Actualizado jue 10 dic 2026, 10:00 PM (Glass: correos 3 cuentas, calendario, tarjetas, paquetes, WhatsApp ronda 9:30 PM, uso 3.9%, Oura 9:55 PM y Whoop 7:23 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -354,6 +354,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1210-2130-festival-alex", urg:"amarillo", whatsapp:{ chat:"Mendicuti Enseñat Arjona", verificado:true, nota:"grupo; re-marcado como no leído" }, txt:"NUEVO 7:22 PM: mañana vie 11 dic es el festival «El Taller de Santa» de Alex: empieza 4:30 PM, llegar desde las 4:00 PM. Rodolfo estará abajo con los boletos.", det:"wa-hourly-2026-12-10-2130.md", ts:"7:22 PM" },
   { id:"w-1210-1723-sweet-erika", urg:"amarillo", whatsapp:{ chat:"Sweet home", verificado:true, nota:"grupo" }, txt:"NUEVO 5:23 PM: le dijiste a Areli (4:55) «todavía no quites lo del cuarto de Erika, regresa el lunes»; ella contestó que ya lo quitó. Tú decides si lo vuelve a poner antes del lunes. También pediste programar lavar sábanas la próxima semana.", det:"wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)", cuando:"jue 10 dic 5:23 PM", ts:"5:23 PM" },
   { id:"w-1210-1848-vac-pendientes-manana", urg:"amarillo", whatsapp:{ chat:"Manufactura VAC", verificado:true, nota:"grupo; re-marcado como no leído" }, txt:"NUEVO 6:48 PM: VAC mandó la foto «Pendientes para mañana» (no se pudo ver qué dice). Sigue sin confirmarse la nómina de los instaladores.", det:"wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)", cuando:"jue 10 dic 6:48 PM", ts:"6:48 PM" },
   { id:"w-1210-1524-lizzeth-comisiones", urg:"rojo", whatsapp:{ chat:"Lizzeth RH", verificado:true, nota:"chat; re-marcado como no leído" }, txt:"NUEVO 3:24 PM: Lizzeth (RH) pregunta si este mes aplican las comisiones extras para Herramax tienda. Espera tu respuesta.", det:"wa-hourly-2026-12-10-1524.md (ronda 3:24 PM)", cuando:"jue 10 dic 3:24 PM", ts:"3:24 PM" },
@@ -852,13 +853,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1210-2100-lizzeth", txt:"Lizzeth (RH) te preguntó 3:24 PM si este mes aplican las comisiones extras para Herramax tienda; contéstale esta noche o a primera hora mañana.", urg:"rojo" },
-  { id:"s-1210-2100-vac-aida", txt:"VA CIRCUITO: confirma el horario de mañana para la Sra. Aida Barrera (Ángeles propuso 10 AM) y revisa la foto «Pendientes para mañana» de Manufactura VAC (6:48 PM); sigue sin confirmarse la nómina de instaladores.", urg:"rojo" },
-  { id:"s-1210-2100-juan-arely", txt:"Contéstale a Juan en «Mau y Juan» (desde las 2:38 PM) sobre Arely y la carpeta de la casa de Vero.", urg:"rojo" },
-  { id:"s-1210-2100-pagos", txt:"Tarjetas: Costco Banamex ••••4862 $5,301.68 (vencía lun 7) y AmEx Platinum ••••2005 $8,666.80 siguen por pagar según Control de Gastos; mañana 9:00 AM aviso de Platinum (vence sáb 13) y vence el límite del recibo Telmex Infinitum $899.", urg:"rojo" },
-  { id:"s-1210-2100-armando", txt:"Armando Borges (aluminiero) espera que le expliques el descuento de pintura por nómina.", urg:"amarillo" },
-  { id:"s-1210-2100-erika", txt:"Sweet home: Areli ya quitó lo del cuarto de Erika; decide si lo vuelve a poner antes del lunes.", urg:"amarillo" },
-  { id:"s-1210-2100-salud", txt:"Whoop recuperación 43% (Oura Readiness 72): mañana actividad moderada, caminata o trote por intervalos suaves. Para despertar a las 7:30 AM, acuéstate a las 10:00 PM.", urg:"verde" }
+  { id:"s-1210-2200-festival", txt:"Mañana vie 11 dic: festival «El Taller de Santa» de Alex, 4:30 PM (llega desde las 4:00 PM); Rodolfo tiene los boletos.", urg:"amarillo" },
+  { id:"s-1210-2200-lizzeth", txt:"Lizzeth (RH) te preguntó 3:24 PM si este mes aplican las comisiones extras para Herramax tienda; contéstale a primera hora mañana.", urg:"rojo" },
+  { id:"s-1210-2200-vac", txt:"VA CIRCUITO / Manufactura VAC: revisa la foto «Pendientes para mañana» (6:48 PM) y confirma la nómina de instaladores.", urg:"rojo" },
+  { id:"s-1210-2200-juan-arely", txt:"Contéstale a Juan en «Mau y Juan» sobre Arely y la carpeta de la casa de Vero.", urg:"rojo" },
+  { id:"s-1210-2200-pagos", txt:"Mañana vie 11 dic 9:00 AM: aviso de pago TC Platinum (vence sáb 13). Sigue pendiente Costco Banamex ••••4862 según Control de Gastos.", urg:"rojo" },
+  { id:"s-1210-2200-erika", txt:"Sweet home: decide si Areli vuelve a poner lo del cuarto de Erika antes del lunes.", urg:"amarillo" },
+  { id:"s-1210-2200-salud", txt:"Whoop recuperación 43%: mañana actividad moderada (caminata o trote por intervalos suaves). Para despertar a las 7:30 AM, acuéstate a las 10:00 PM.", urg:"verde" }
 ];
 
 const SALUD = {
