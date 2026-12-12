@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 12 de diciembre de 2026",
-  updated: "Actualizado sáb 12 dic 2026, 12:08 PM (Glass · refresco completo: correos, calendario, tarjetas, Trabajo, Sugerencias, WA ronda 11:22 AM, Oura 12:07 PM, uso 18.5%, Salud Chess 11:30 AM)",
+  updated: "Actualizado sáb 12 dic 2026, 12:58 PM (Glass · refresco completo: correos, calendario, tarjetas, Trabajo, Sugerencias, WA ronda 12:23 PM, Oura 12:52 PM, uso 18.7%, Salud Chess 12:21 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -367,7 +367,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  { id:"w-1212-1027-cancun-hotel", urg:"amarillo", whatsapp:{ chat:"toptravelmexico Lozardo", verificado:true, nota:"chat 1:1" }, txt:"10:18–10:26 AM: le dijiste a toptravelmexico que serán 8 adultos y un niño de 3 y que estás entre el Crown y el Hilton; preguntaste si el bebé cuesta. Esperas su respuesta para elegir hotel (Cancún 19–22 feb 2027).", det:"wa-hourly-2026-12-12-1027.md (ronda 10:27 AM)", cuando:"sáb 12 dic 10:26 AM", ts:"10:26 AM" },
+  { id:"w-1212-1223-hertz", urg:"amarillo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo" }, txt:"11:49 AM: tu otra cuenta reenvió «reserva Hertz Cuernavaca» con el PDF «Hertz CVA 2026.pdf» (2 páginas). No se abrió el PDF, así que no se ven fechas; parece renta de coche en Cuernavaca, quizá para el viaje a CDMX del 20 dic (sin confirmar). Revisa el PDF.", det:"wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)", cuando:"sáb 12 dic 11:49 AM", ts:"11:49 AM" },
+  { id:"w-1212-1027-cancun-hotel", urg:"amarillo", whatsapp:{ chat:"toptravelmexico Lozardo", verificado:true, nota:"chat 1:1" }, txt:"11:51 AM: toptravelmexico ya mandó precios para 8 adultos y un menor en 4 habitaciones: Crown Paradise $65,140 (menor gratis), Hilton Cancún $79,833, Wyndham $81,724, Planet Hollywood $96,992, Fiesta Americana Condesa $99,873. Le pediste que sea en Cancún; espera que elijas hotel (19–22 feb 2027).", det:"wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)", cuando:"sáb 12 dic 11:51 AM", ts:"11:51 AM" },
   { id:"w-1212-1103-areli-sueldo", urg:"amarillo", whatsapp:{ chat:"Sweet home", verificado:true, nota:"grupo" }, txt:"11:03 AM: Areli sigue en el hospital con su nuera (todavía no nace) y hoy no vino; pide que le transfieras «lo de mi sueldo». Le contestaste y le deseaste lo mejor; falta hacer la transferencia.", det:"wa-hourly-2026-12-12-1122.md (ronda 11:22 AM)", cuando:"sáb 12 dic 11:03 AM", ts:"11:03 AM" },
   { id:"w-1211-1725-ronda", urg:"amarillo", whatsapp:{ chat:"Ronda 5:25 PM · Rodrigo / VAC puerta Bastarrachea / Areli sueldo", verificado:true, nota:"ronda" }, txt:"Ronda 5:25 PM (home's pro): VAC: Ángeles (4:36 PM) responde «Sería el lunes por favor», o sea que la revisión de la puerta del despacho Bastarrachea quedaría el lunes 14 dic (lo lleva el equipo). Rodrigo preguntó si necesitas Herramax noviembre y las automatizaciones del grupo; le contestaste «Si pf» (5:01 PM): falta que te mande el archivo. Areli: ibas en camino a la casa para su sueldo (5:08 PM). Siguen abiertos: cotización de trofeos de Eduardo Conde, Match Veronica (papeles de la cobranza), Lizzeth RH (comisiones Herramax / consolidado de Rodrigo), confirmar con Paca del Bienestar y avisar a la doctora de la renta del consultorio. No se pudo ver: fotos y la mayoría de los 18 mensajes del grupo Viaje a San Francisco.", det:"wa-hourly-2026-12-11-1725.md (ronda 5:25 PM)", cuando:"vie 11 dic 5:25 PM", ts:"5:25 PM" },
   { id:"w-1211-1130-prestamo-2500", urg:"amarillo", whatsapp:{ chat:"+52 999 388 5571", verificado:true, nota:"chat 1:1; no abierto (solo vista previa)" }, txt:"~11:3x AM: el +52 999 388 5571 te pide un préstamo de $2,500 («Hola Mau buenos días, oye una preguntota…»). Solo se vio la vista previa; sigue no leído. Tú decides.", det:"wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)", cuando:"vie 11 dic ~11:30 AM", ts:"11:3x AM" },
@@ -874,12 +875,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1212d-areli-sueldo", txt:"Transfiérele a Areli «lo de mi sueldo» (lo pidió 11:03 AM; hoy no vino porque sigue en el hospital con su nuera).", urg:"amarillo" },
-  { id:"s-1212d-cancun-hotel", txt:"Cancún: elige entre el Crown y el Hilton con toptravelmexico (8 adultos y un niño de 3; preguntaste si el bebé cuesta).", urg:"amarillo" },
-  { id:"s-1212d-tc", txt:"TC: mañana dom 13, 9:00 AM, aviso Pagar Tesla Sabtander (vence 15). Revisa si ya pagaste Costco Banamex ••••4862 ($5,301.68, vencía 7 dic) y AmEx Platinum ••••42005 ($8,666.80, 10 dic): el Control de Gastos los marca por pagar.", urg:"amarillo" },
-  { id:"s-1212d-trote", txt:"Entrenamiento de hoy (Athletedata): trote suave por intervalos de 35 min (6 min calentamiento, 5×3 min en Z2, 6 min vuelta a la calma). Whoop de hoy: recuperación 69%.", urg:"verde" },
-  { id:"s-1212d-lun", txt:"Lunes 14 dic: manda el correo a Lizeth pidiendo incidencias (Claude Duet ya lo dejó en tus borradores) y a las 12:00 PM tienes la clase dinámica de Unani; después empiezan las vacaciones del programa.", urg:"verde" },
-  { id:"s-1212d-sueno", txt:"Meta: despertar 7:30 AM mañana domingo; acuéstate antes de la 1:00 AM esta noche.", urg:"verde" }
+  { id:"s-1212e-areli-sueldo", txt:"Transfiérele a Areli «lo de mi sueldo» (lo pidió 11:03 AM; hoy no vino porque sigue en el hospital con su nuera).", urg:"amarillo" },
+  { id:"s-1212e-cancun-hotel", txt:"Cancún: toptravelmexico ya mandó 5 cotizaciones (Crown $65,140, Hilton $79,833, Wyndham $81,724…); elige hotel y respóndele.", urg:"amarillo" },
+  { id:"s-1212e-hertz", txt:"Abre el PDF «Hertz CVA 2026» (reserva Hertz Cuernavaca reenviada 11:49 AM) para ver fechas; podría ligarse al viaje a CDMX del 20 dic.", urg:"amarillo" },
+  { id:"s-1212e-tc", txt:"TC: mañana dom 13, 9:00 AM, aviso Pagar Tesla Sabtander; lun 14: Mifel mía y Totalplay. Revisa si ya pagaste Costco Banamex ••••4862 ($5,301.68) y AmEx Platinum ••••42005 ($8,666.80): el Control de Gastos los marca por pagar.", urg:"amarillo" },
+  { id:"s-1212e-trote", txt:"Entrenamiento de hoy (Athletedata): trote suave por intervalos de 35 min (6 min calentamiento, 5×3 min en Z2, 6 min vuelta a la calma). Whoop de hoy: recuperación 69%.", urg:"verde" },
+  { id:"s-1212e-lun", txt:"Lunes 14 dic: a las 12:00 PM tienes la clase dinámica de Unani; después empiezan las vacaciones del programa.", urg:"verde" },
+  { id:"s-1212e-sueno", txt:"Meta: despertar 7:30 AM mañana domingo; acuéstate antes de la 1:00 AM esta noche.", urg:"verde" }
 ];
 
 const SALUD = {
