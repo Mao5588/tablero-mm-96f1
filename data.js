@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 9:57 PM (Glass · refresco horario: Oura 9:56, correos 3 cuentas y calendario 9:57, uso 15.6%; WA ronda 9:23 PM; Whoop 12:23 PM y Solar 5:03 PM sin lectura nueva de Chess)",
+  updated: "Actualizado vie 11 dic 2026, 10:58 PM (Glass · refresco horario: Oura 10:5x, correos 3 cuentas y calendario 10:5x, uso 15.8%; WA ronda 9:23 PM; Whoop 12:23 PM y Solar 5:03 PM sin lectura nueva de Chess)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -869,14 +869,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-2058-cancun-hotel", txt:"Cancún: toptravelmexico Lozardo espera tu decisión de hotel desde las 8:16 PM (3 habitaciones; desde $49,576 Flamingo hasta $70,427 Wyndham; dijiste «No está bien», hay opciones de 3 estrellas más baratas).", urg:"amarillo" },
-  { id:"s-1211-2058-areli-sueldo", txt:"Areli: confirma que su sueldo quedó entregado (la ronda de 8:29 PM no lo vio cerrado).", urg:"amarillo" },
-  { id:"s-1211-2058-juan-renta", txt:"Avisa a la doctora que la renta del consultorio ya cayó; Juan lo espera desde las 7:51 AM.", urg:"rojo" },
-  { id:"s-1211-2058-vac-puerta", txt:"VAC: lunes 14 dic se revisa la puerta del despacho Bastarrachea; el equipo lo lleva.", urg:"verde" },
-  { id:"s-1211-2058-tc", txt:"TC: AmEx Platinum $8,666.80 y Costco Banamex $5,301.68 siguen por pagar esta semana; Mifel y Totalplay vencen el 14 (aviso), Open el 15.", urg:"amarillo" },
-  { id:"s-1211-2058-rh", txt:"Lizzeth RH: pendientes las comisiones de Herramax y el consolidado de Rodrigo (corte de noviembre).", urg:"amarillo" },
-  { id:"s-1211-2058-lun", txt:"Lunes 14 dic 12:00 PM: Unani clase dinámica con asesores. Jueves 17 dic ~7 PM llega el pedido de 2 kg.", urg:"verde" },
-  { id:"s-1211-2058-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
+  { id:"s-1211-2258-cancun-hotel", txt:"Cancún: toptravelmexico Lozardo espera tu decisión de hotel desde las 8:16 PM (3 habitaciones; desde $49,576 Flamingo hasta $70,427 Wyndham; dijiste «No está bien», hay opciones de 3 estrellas más baratas).", urg:"amarillo" },
+  { id:"s-1211-2258-areli-sueldo", txt:"Areli: confirma que su sueldo quedó entregado (la ronda de 8:29 PM no lo vio cerrado).", urg:"amarillo" },
+  { id:"s-1211-2258-juan-renta", txt:"Avisa a la doctora que la renta del consultorio ya cayó; Juan lo espera desde las 7:51 AM.", urg:"rojo" },
+  { id:"s-1211-2258-vac-puerta", txt:"VAC: lunes 14 dic se revisa la puerta del despacho Bastarrachea; el equipo lo lleva.", urg:"verde" },
+  { id:"s-1211-2258-tc", txt:"TC: AmEx Platinum $8,666.80 y Costco Banamex $5,301.68 siguen por pagar esta semana; Mifel y Totalplay vencen el 14 (aviso), Open el 15.", urg:"amarillo" },
+  { id:"s-1211-2258-rh", txt:"Lizzeth RH: pendientes las comisiones de Herramax y el consolidado de Rodrigo (corte de noviembre).", urg:"amarillo" },
+  { id:"s-1211-2258-lun", txt:"Lunes 14 dic 12:00 PM: Unani clase dinámica con asesores. Jueves 17 dic ~7 PM llega el pedido de 2 kg.", urg:"verde" },
+  { id:"s-1211-2258-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
 ];
 
 const SALUD = {
@@ -1255,7 +1255,7 @@ const SUSCRIPCIONES = [
 { id:"u-ytm",     servicio:"YouTube Music Premium (Apple)",monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"cobrado sáb 7 nov ~11:02 AM PayPal $169 MXN → Apple Services LATAM (Id. 3V2232889H986533X); recibo Apple oficial 5:01 PM Order MVS3DLJ2LH Document 772215901909 Renews 7 December 2026 $169.00; próxima 7 dic · antes cobrado 7 oct", gmail:GM("1a1b6f618417c19e","1a1b593939381532"), link:G("1a1b6f618417c19e") },
 { id:"u-scribd",  servicio:"Scribd (PayPal)",              monto:149,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"13 dic (aprox., mensual)", nota:"último cobro vie 13 nov 1:30 PM ($149.00 MXN, recibo PayPal Id. 0JG6782453507683J); antes 13 oct y 13 sep", gmail:GM("1a1d663724476281","1a1d663724476281"), link:G("1a1d663724476281") },
 { id:"u-tesla-conect", servicio:"Tesla Conectividad Premium (Model Y)", monto:149, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"18 dic", nota:"RENOVÓ mié 18 nov 4:48 PM (correo Tesla Hotmail): periodo 18 nov–18 dic, $149/mes sin impuestos, tarjeta terminación 9516 · antes: Tesla avisó vie 13 nov 6:02 AM que renueva en 5 días (18 nov) · renovada dom 18 oct, 4:48 PM (correo Tesla): periodo 18 oct–18 nov, $149/mes sin impuestos, tarjeta terminación 9516", gmail:GM("1a13523ff4701419","1a13523ff4701419"), link:G("1a13523ff4701419") },
-{ id:"u-primev-paramount", servicio:"Paramount+ (canal Prime Video · Hotmail)", monto:149, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d", nota:"NUEVA · aviso de Prime Video mié 11 nov 8:42 PM: se renovará pronto por un mes más, precio 149,00 MXN (la fecha exacta no se vio en el aviso)", link:"https://outlook.live.com/mail/0/inbox" },
+{ id:"u-primev-paramount", servicio:"Paramount+ (canal Prime Video · Hotmail)", monto:149, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"18 dic", nota:"Aviso de Prime Video vie 11 dic 9:02 PM (Hotmail): Paramount+ se renovará el 18 dic 2026 por un mes más, 149,00 MXN (antes aviso 11 nov)", link:"https://outlook.live.com/mail/0/inbox" },
 { id:"u-netflix-extra", servicio:"Netflix miembro extra (PayPal)", monto:142.62,moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d", nota:"$7.66 USD × FIX 18.6192 ≈ $142.62 MXN · autorizado jue 19 nov 8:58 PM (PayPal); cupo de miembro extra", gmail:GM("1a1f6e49e8063ad3","1a1f6e49e8063ad3"), link:G("1a1f6e49e8063ad3") },
 { id:"u-oura",    servicio:"Oura (PayPal)",                monto:135,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"6 dic", nota:"Cobrado vie 6 nov 4:29 AM PayPal $135.00 MXN (txn 32W51808T6741321A) · renovación mensual", gmail:GM("1a1b06851705a44b","1a1b06851705a44b"), link:G("1a1b06851705a44b") },
 { id:"u-substack", servicio:"Substack “Predictive History” (Apple)", monto:135, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"12 nov", nota:"Apple Hotmail renovación vie 6 nov ~3:47 PM: Predictive History Monthly $135.00/mes renueva desde 12 nov 2026 — cancela ≥1 día antes si no · aviso previo era 12 oct", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAA1pgAA"), gmail:GM("1a1109d681b2f2eb","1a1109d681b2f2eb"), link:G("1a1109d681b2f2eb") },
