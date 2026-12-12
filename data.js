@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 5:58 PM (Glass · refresco horario: Oura, correos 3 cuentas, calendario, ronda WA 5:25, Whoop 5:31 y Solar 5:03 de Chess, uso 14.1%)",
+  updated: "Actualizado vie 11 dic 2026, 6:58 PM (Glass · refresco horario: Oura 6:54, correos 3 cuentas, calendario, Whoop 6:24 de Chess, uso 14.8%; WA ronda 6:26 saltada, Solar sigue 5:03 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -869,14 +869,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-1756-areli-sueldo", txt:"Areli: ibas en camino a la casa a las 5:08 PM con su sueldo; confirma que quedó entregado.", urg:"amarillo" },
-  { id:"s-1211-1756-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-1756-vac-puerta", txt:"VAC: Ángeles propone revisar la puerta del despacho Bastarrachea el lunes 14 dic; confirma que quede agendado (atienden L–V 9–5).", urg:"amarillo" },
-  { id:"s-1211-1756-rodrigo", txt:"Rodrigo te mandará Herramax noviembre y las automatizaciones del grupo (ya dijiste «Si pf»); revísalo para las comisiones de Lizzeth RH.", urg:"amarillo" },
-  { id:"s-1211-1756-tc", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Mifel y Totalplay vencen el 16, Open el 17.", urg:"amarillo" },
-  { id:"s-1211-1756-trofeos", txt:"Eduardo Conde te mandará la cotización de los trofeos de 20 cm; respóndele qué trofeos necesitas.", urg:"amarillo" },
-  { id:"s-1211-1756-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
-  { id:"s-1211-1756-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
+  { id:"s-1211-1858-areli-sueldo", txt:"Areli: ibas en camino a la casa a las 5:08 PM con su sueldo; confirma que quedó entregado.", urg:"amarillo" },
+  { id:"s-1211-1858-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-1858-vac-puerta", txt:"VAC: Ángeles propone revisar la puerta del despacho Bastarrachea el lunes 14 dic; confirma que quede agendado (atienden L–V 9–5).", urg:"amarillo" },
+  { id:"s-1211-1858-rodrigo", txt:"Rodrigo te mandará Herramax noviembre y las automatizaciones del grupo (ya dijiste «Si pf»); revísalo para las comisiones de Lizzeth RH.", urg:"amarillo" },
+  { id:"s-1211-1858-tc", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Mifel y Totalplay vencen el 16, Open el 17.", urg:"amarillo" },
+  { id:"s-1211-1858-trofeos", txt:"Eduardo Conde te mandará la cotización de los trofeos de 20 cm; respóndele qué trofeos necesitas.", urg:"amarillo" },
+  { id:"s-1211-1858-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
+  { id:"s-1211-1858-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
 ];
 
 const SALUD = {
