@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 12 de diciembre de 2026",
-  updated: "Actualizado sáb 12 dic 2026, 5:05 PM (Glass · refresco completo: correos 4:58 PM, calendario, tarjetas sin cambios, WA ronda 4:25 PM, Oura 4:55 PM, uso 19.7%)",
+  updated: "Actualizado sáb 12 dic 2026, 5:55 PM (Glass · refresco completo: correos 5:55 PM, calendario, tarjetas sin cambios, WA ronda 5:29 PM, Oura 5:51 PM, uso 20.1%)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -370,6 +370,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  { id:"w-1212-1731-eduardo-conde", urg:"amarillo", whatsapp:{ chat:"Eduardo Conde Plinioo", verificado:true, nota:"chat 1:1" }, txt:"5:31 PM: Eduardo Conde mandó «Olí», «Mira» y un video (parece un trofeo de los premios de las categorías). Espera tu respuesta tras tu «Te puedo pagar en efectivo?» de 2:15 PM.", det:"wa-hourly-2026-12-12-1729.md", dia:"sáb 12 dic" },
   { id:"w-1212-1448-alexander-tejeiro", urg:"verde", whatsapp:{ chat:"Alexander Tejeiro", verificado:true, nota:"chat 1:1; ya lo leíste" }, txt:"2:48 PM: Alexander Tejeiro solo escribió «Mau»; ya lo leíste desde tu teléfono. Falta ver qué quiere.", det:"wa-hourly-2026-12-12-1625.md (ronda 4:25 PM)", cuando:"sáb 12 dic 2:48 PM", ts:"2:48 PM" },
   { id:"w-1212-1223-hertz", urg:"amarillo", whatsapp:{ chat:"Mau y Juan", verificado:true, nota:"grupo" }, txt:"11:49 AM: tu otra cuenta reenvió «reserva Hertz Cuernavaca» con el PDF «Hertz CVA 2026.pdf» (2 páginas). No se abrió el PDF, así que no se ven fechas; parece renta de coche en Cuernavaca, quizá para el viaje a CDMX del 20 dic (sin confirmar). Revisa el PDF.", det:"wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)", cuando:"sáb 12 dic 11:49 AM", ts:"11:49 AM" },
   { id:"w-1212-1027-cancun-hotel", urg:"amarillo", whatsapp:{ chat:"toptravelmexico Lozardo", verificado:true, nota:"chat 1:1" }, txt:"11:51 AM: toptravelmexico ya mandó precios para 8 adultos y un menor en 4 habitaciones: Crown Paradise $65,140 (menor gratis), Hilton Cancún $79,833, Wyndham $81,724, Planet Hollywood $96,992, Fiesta Americana Condesa $99,873. Le pediste que sea en Cancún; espera que elijas hotel (19–22 feb 2027).", det:"wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)", cuando:"sáb 12 dic 11:51 AM", ts:"11:51 AM" },
