@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 12 de diciembre de 2026",
-  updated: "Actualizado sáb 12 dic 2026, 10:02 AM (Glass · refresco completo: correos, calendario, tarjetas, Trabajo, Sugerencias, WA ronda 9:26 AM, Oura 9:54 AM, uso 17.4% 9:57 AM, Salud Chess 9:22 AM)",
+  updated: "Actualizado sáb 12 dic 2026, 10:59 AM (Glass · refresco completo: correos, calendario, tarjetas, Trabajo, Sugerencias, WA ronda 10:27 AM, Oura 10:58 AM, uso 18.3%, Salud Chess 10:26 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -367,7 +367,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  { id:"w-1212-0926-va-coche-enrique", urg:"amarillo", whatsapp:{ chat:"VA CIRCUITO", verificado:true, nota:"grupo" }, txt:"9:20–9:26 AM: VAC le pide el Spark a Ángeles porque «a las 10 tiene una cita don Enrique». Ángeles dice que lo pidió desde ayer y ofrece prestar la Changan, que está disponible ahora. Hay que decidir qué coche se usa para la cita de las 10.", det:"wa-hourly-2026-12-12-0926.md (ronda 9:26 AM)", cuando:"sáb 12 dic 9:26 AM", ts:"9:26 AM" },
+  { id:"w-1212-1027-cancun-hotel", urg:"amarillo", whatsapp:{ chat:"toptravelmexico Lozardo", verificado:true, nota:"chat 1:1" }, txt:"10:18–10:26 AM: le dijiste a toptravelmexico que serán 8 adultos y un niño de 3 y que estás entre el Crown y el Hilton; preguntaste si el bebé cuesta. Esperas su respuesta para elegir hotel (Cancún 19–22 feb 2027).", det:"wa-hourly-2026-12-12-1027.md (ronda 10:27 AM)", cuando:"sáb 12 dic 10:26 AM", ts:"10:26 AM" },
   { id:"w-1212-0922-conde-trofeo", urg:"amarillo", whatsapp:{ chat:"Eduardo Conde Plinioo", verificado:true, nota:"chat 1:1" }, txt:"9:17–9:22 AM: Eduardo Conde va a imprimir un prototipo del trofeo y pediste que sea dorado, con una categoría como «El abogado del diablo». A las 9:28–9:29 mandó audios nuevos (0:37) que quedaron sin escuchar.", det:"wa-hourly-2026-12-12-0926.md (ronda 9:26 AM)", cuando:"sáb 12 dic 9:29 AM", ts:"9:29 AM" },
   { id:"w-1212-0000-areli-hospital", urg:"amarillo", whatsapp:{ chat:"Sweet home", verificado:true, nota:"grupo" }, txt:"Areli avisó (12:00 AM) que está en el hospital por su nuera y que «si puedo voy mañana» (hoy sábado). Falta confirmar si hoy viene o no.", det:"wa-hourly-2026-12-12-0827.md y 0926 (rondas 8:27 y 9:26 AM)", cuando:"sáb 12 dic 12:00 AM", ts:"12:00 AM" },
   { id:"w-1211-1725-ronda", urg:"amarillo", whatsapp:{ chat:"Ronda 5:25 PM · Rodrigo / VAC puerta Bastarrachea / Areli sueldo", verificado:true, nota:"ronda" }, txt:"Ronda 5:25 PM (home's pro): VAC: Ángeles (4:36 PM) responde «Sería el lunes por favor», o sea que la revisión de la puerta del despacho Bastarrachea quedaría el lunes 14 dic (lo lleva el equipo). Rodrigo preguntó si necesitas Herramax noviembre y las automatizaciones del grupo; le contestaste «Si pf» (5:01 PM): falta que te mande el archivo. Areli: ibas en camino a la casa para su sueldo (5:08 PM). Siguen abiertos: cotización de trofeos de Eduardo Conde, Match Veronica (papeles de la cobranza), Lizzeth RH (comisiones Herramax / consolidado de Rodrigo), confirmar con Paca del Bienestar y avisar a la doctora de la renta del consultorio. No se pudo ver: fotos y la mayoría de los 18 mensajes del grupo Viaje a San Francisco.", det:"wa-hourly-2026-12-11-1725.md (ronda 5:25 PM)", cuando:"vie 11 dic 5:25 PM", ts:"5:25 PM" },
@@ -875,14 +875,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1212b-vac-coche", txt:"Hoy 10:00 AM: don Enrique (VAC) tiene cita; decide si se usa el Spark o la Changan (Ángeles ofreció prestar la Changan, ya disponible).", urg:"rojo" },
-  { id:"s-1212b-areli", txt:"Confirma con Areli si hoy viene (avisó que está en el hospital por su nuera y «si puedo voy»).", urg:"amarillo" },
-  { id:"s-1212b-conde", txt:"Escucha los audios nuevos de Eduardo Conde (0:37) y revisa el prototipo dorado del trofeo («El abogado del diablo»).", urg:"amarillo" },
-  { id:"s-1212b-tc", txt:"TC: mañana dom 13, 9:00 AM, aviso Pagar Tesla Sabtander (vence 15). Revisa si ya pagaste Costco Banamex ••••4862 ($5,301.68, vencía 7 dic) y AmEx Platinum ••••42005 ($8,666.80, 10 dic): el Control de Gastos los marca por pagar.", urg:"amarillo" },
-  { id:"s-1212b-trote", txt:"Entrenamiento de hoy (Athletedata): trote suave por intervalos de 35 min (6 min calentamiento, 5×3 min en Z2, 6 min vuelta a la calma). Whoop de hoy: recuperación 69%.", urg:"verde" },
-  { id:"s-1212b-cancun-hotel", txt:"Cancún: toptravelmexico sigue esperando tu decisión de hotel (3 habitaciones; desde $49,576 Flamingo hasta $70,427 Wyndham).", urg:"amarillo" },
-  { id:"s-1212b-lun", txt:"Lunes 14 dic: manda el correo a Lizeth pidiendo incidencias (Claude Duet ya lo dejó en tus borradores) y a las 12:00 PM tienes la clase dinámica de Unani; después empiezan las vacaciones del programa.", urg:"verde" },
-  { id:"s-1212b-sueno", txt:"Meta: despertar 7:30 AM mañana domingo; acuéstate antes de la 1:00 AM esta noche.", urg:"verde" }
+  { id:"s-1212c-areli", txt:"Confirma con Areli si hoy viene (avisó que está en el hospital por su nuera y «si puedo voy»).", urg:"amarillo" },
+  { id:"s-1212c-conde", txt:"Escucha los audios nuevos de Eduardo Conde (0:37) y revisa el prototipo dorado del trofeo («El abogado del diablo»).", urg:"amarillo" },
+  { id:"s-1212c-tc", txt:"TC: mañana dom 13, 9:00 AM, aviso Pagar Tesla Sabtander (vence 15). Revisa si ya pagaste Costco Banamex ••••4862 ($5,301.68, vencía 7 dic) y AmEx Platinum ••••42005 ($8,666.80, 10 dic): el Control de Gastos los marca por pagar.", urg:"amarillo" },
+  { id:"s-1212c-trote", txt:"Entrenamiento de hoy (Athletedata): trote suave por intervalos de 35 min (6 min calentamiento, 5×3 min en Z2, 6 min vuelta a la calma). Whoop de hoy: recuperación 69%.", urg:"verde" },
+  { id:"s-1212c-cancun-hotel", txt:"Cancún: toptravelmexico espera tu respuesta (¿el bebé cuesta?) para elegir entre Crown y Hilton; son 8 adultos y un niño de 3.", urg:"amarillo" },
+  { id:"s-1212c-lun", txt:"Lunes 14 dic: manda el correo a Lizeth pidiendo incidencias (Claude Duet ya lo dejó en tus borradores) y a las 12:00 PM tienes la clase dinámica de Unani; después empiezan las vacaciones del programa.", urg:"verde" },
+  { id:"s-1212c-sueno", txt:"Meta: despertar 7:30 AM mañana domingo; acuéstate antes de la 1:00 AM esta noche.", urg:"verde" }
 ];
 
 const SALUD = {
