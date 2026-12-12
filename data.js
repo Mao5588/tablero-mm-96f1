@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 12 de diciembre de 2026",
-  updated: "Actualizado sáb 12 dic 2026, 3:06 PM (Glass · refresco: correos, calendario, tarjetas sin cambios, WA ronda 2:29 PM, Oura 2:57 PM, uso 19%)",
+  updated: "Actualizado sáb 12 dic 2026, 4:00 PM (Glass · refresco completo: correos 3:56 PM, calendario, tarjetas sin cambios, WA ronda 3:26 PM, Oura 3:50 PM, uso 19.5%)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -130,6 +130,7 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  { id:"c-1212-1448-aa-reembolso", urg:"amarillo", de:"Juan Zaf (boac.concorde@gmail.com) · reenvía a American Airlines Customer Relations", cuenta:"Gmail mau5588", cuando:"sáb 12 dic, 3:48 PM · sin leer", asunto:"Fwd: Your Response From American Airlines", porque:"American Airlines respondió (2:41 PM) a Juan: ya mandó a su equipo de Reembolsos la solicitud de devolver a la forma de pago original (no vouchers) por la reservación cancelada; boletos 0012363686104 (Mendicuti Ensenat) y 0012363686105 (Zamorano Felix). Rastrea en aa.com/refunds (hasta 14 días hábiles); AA Ref#1-42132255166. Sin acción inmediata.", link:G("1a26c3aa8326e0db"), gmail:GM("1a26c3aa8326e0db","1a26c3aa8326e0db") },
   { id:"c-1211-1105-freelance-facturas", urg:"amarillo", de:"Freelance (team@freelancemid.com)", cuenta:"Gmail mau5588", cuando:"vie 11 dic, 11:05 AM · sin leer", asunto:"FACTURA/REDES SOCIALES HERRAMAX Y VDS", porque:"Freelance comparte las facturas de diciembre por administración de redes sociales de Herramax y VDS (con copia a CORAH). Pendiente revisar y pagar.", link:G("1a266117554f53a8"), gmail:GM("1a266117554f53a8","1a266117554f53a8") },
   { id:"c-1211-1145-plata-edc", urg:"verde", de:"Banco Plata (Plata@bancoplata.mx)", cuenta:"Hotmail", cuando:"vie 11 dic, 11:45 AM · sin leer", asunto:"Tu estado de cuenta ya está disponible", porque:"Banco Plata avisa que ya está disponible el estado de cuenta del mes (el correo no trae montos; la TC Plata vence el 20 dic, aviso de pago jue 18).", link:"https://outlook.live.com/mail/0/inbox", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJtqMdOAAA") },
   { id:"c-1210-1619-cfe-aviso-771150306481", urg:"amarillo", de:"CFE (cfecontigo@cfe.mx)", cuenta:"Hotmail", cuando:"jue 10 dic, 4:19 PM · sin leer", asunto:"Aviso de Factura", porque:"CFE manda aviso de factura del RPU 771150306481 (el correo trae solo enlaces a PDF/XML, sin monto ni fecha límite). Revísalo en la app CFE Contigo.", link:"https://outlook.live.com/mail/0/inbox", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJtqLDGQAA") },
@@ -875,13 +876,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1212e-areli-sueldo", txt:"Transfiérele a Areli «lo de mi sueldo» (lo pidió 11:03 AM; hoy no vino porque sigue en el hospital con su nuera).", urg:"amarillo" },
-  { id:"s-1212e-cancun-hotel", txt:"Cancún: toptravelmexico ya mandó 5 cotizaciones (Crown $65,140, Hilton $79,833, Wyndham $81,724…); elige hotel y respóndele.", urg:"amarillo" },
-  { id:"s-1212e-hertz", txt:"Abre el PDF «Hertz CVA 2026» (reserva Hertz Cuernavaca reenviada 11:49 AM) para ver fechas; podría ligarse al viaje a CDMX del 20 dic.", urg:"amarillo" },
-  { id:"s-1212e-tc", txt:"TC: mañana dom 13, 9:00 AM, aviso Pagar Tesla Sabtander; lun 14: Mifel mía y Totalplay. Revisa si ya pagaste Costco Banamex ••••4862 ($5,301.68) y AmEx Platinum ••••42005 ($8,666.80): el Control de Gastos los marca por pagar.", urg:"amarillo" },
-  { id:"s-1212e-trote", txt:"Entrenamiento de hoy (Athletedata): trote suave por intervalos de 35 min (6 min calentamiento, 5×3 min en Z2, 6 min vuelta a la calma). Whoop de hoy: recuperación 69%.", urg:"verde" },
-  { id:"s-1212e-lun", txt:"Lunes 14 dic: a las 12:00 PM tienes la clase dinámica de Unani; después empiezan las vacaciones del programa.", urg:"verde" },
-  { id:"s-1212e-sueno", txt:"Meta: despertar 7:30 AM mañana domingo; acuéstate antes de la 1:00 AM esta noche.", urg:"verde" }
+  { id:"s-1212f-areli-sueldo", txt:"Transfiérele a Areli «lo de mi sueldo» (lo pidió hoy 11:03 AM; no vino porque sigue en el hospital con su nuera).", urg:"amarillo" },
+  { id:"s-1212f-cancun-hotel", txt:"Cancún: toptravelmexico ya mandó cotizaciones (Crown Paradise $16,285 por habitación, 4 habitaciones, ≈$65,140). Las tarifas cambian; confirma hotel pronto.", urg:"amarillo" },
+  { id:"s-1212f-hertz", txt:"Abre el PDF «Hertz CVA 2026» (reserva Hertz Cuernavaca reenviada hoy) para ver fechas; podría ligarse al viaje a CDMX del 20 dic.", urg:"amarillo" },
+  { id:"s-1212f-aa", txt:"American Airlines ya mandó a Reembolsos la solicitud de devolución (correo reenviado por Juan hoy 3:48 PM); no hay que hacer nada hasta que respondan (hasta 14 días hábiles).", urg:"verde" },
+  { id:"s-1212f-tc", txt:"TC: mañana dom 13, 9:00 AM, aviso Pagar Tesla Sabtander (vence día 15); lun 14: Mifel mía y Totalplay. Revisa en Control de Gastos si ya pagaste Costco Banamex ••••4862 y AmEx Platinum ••••42005.", urg:"amarillo" },
+  { id:"s-1212f-trote", txt:"Entrenamiento de hoy (Athletedata): trote suave por intervalos de 35 min (6 min calentamiento, 5×3 min en Z2, 6 min vuelta a la calma). Whoop de hoy: recuperación 69%.", urg:"verde" },
+  { id:"s-1212f-lun", txt:"Lunes 14 dic, 12:00 PM: clase dinámica de Unani; después empiezan las vacaciones del programa.", urg:"verde" },
+  { id:"s-1212f-sueno", txt:"Meta: despertar 7:30 AM mañana domingo; acuéstate antes de la 1:00 AM esta noche.", urg:"verde" }
 ];
 
 const SALUD = {
@@ -1258,7 +1260,7 @@ const SUSCRIPCIONES = [
 { id:"u-with",    servicio:"Withings+ (Apple)",            monto:199,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 dic", nota:"Cobrado mié 11 nov: PayPal recibo $199.00 MXN a Apple Services LATAM (6 PM UTC = 12:15 PM Mérida); próxima renovación ~11 dic", gmail:GM("1a1adade468b12e4","1a1adade468b12e4"), link:G("1a1adade468b12e4") },
 { id:"u-icloud2", servicio:"iCloud+ 2 TB (cuenta mendicuti@hotmail.com)", monto:179, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"20 nov", nota:"Apple avisó sáb 14 nov 1:29 PM: renueva automático 20 nov por $179.00/mes (2 TB)", gmail:GM("1a1db88e6b9b9a15","1a1db88e6b9b9a15"), link:G("1a1db88e6b9b9a15") },
 { id:"u-m365",    servicio:"Microsoft 365 Family (Apple)", monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"27 nov", nota:"Cobrado vie 6 nov ~9:09 AM Apple+PayPal $169 (parte del recibo $668 ORDER MVS3BJM7FX; el resto $499 fue Super Chat IAP) · renueva 27 nov 2026", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAAQYgAA"), gmail:GM("1a1b167eb2284c7c","1a1b167eb2284c7c"), link:G("1a1b167eb2284c7c") },
-{ id:"u-ytm",     servicio:"YouTube Music Premium (Apple)",monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"cobrado sáb 7 nov ~11:02 AM PayPal $169 MXN → Apple Services LATAM (Id. 3V2232889H986533X); recibo Apple oficial 5:01 PM Order MVS3DLJ2LH Document 772215901909 Renews 7 December 2026 $169.00; próxima 7 dic · antes cobrado 7 oct", gmail:GM("1a1b6f618417c19e","1a1b593939381532"), link:G("1a1b6f618417c19e") },
+{ id:"u-ytm",     servicio:"YouTube Music Premium (Apple)",monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"⚠ sáb 12 dic 3:23 PM: Apple emitió una NOTA DE CRÉDITO (reembolso) de -$147.19 MXN por «YouTube Music (mensual)» (Hotmail, pedido MVS3HF4W7Zr1) y PayPal registró hoy 12:48 PM un pago de $19.00 a Apple Services LATAM (Id. 8GA89106DX227124S; concepto no indicado) · el mismo día se activó YouTube Premium en casamendicutiensenat · ya no asumas el cobro del 7 dic como vigente · antes: cobrado sáb 7 nov ~11:02 AM PayPal $169 MXN → Apple Services LATAM (Id. 3V2232889H986533X); recibo Apple oficial 5:01 PM Order MVS3DLJ2LH Document 772215901909 Renews 7 December 2026 $169.00; próxima 7 dic · antes cobrado 7 oct", gmail:GM("1a1b6f618417c19e","1a1b593939381532"), link:G("1a1b6f618417c19e") },
 { id:"u-scribd",  servicio:"Scribd (PayPal)",              monto:149,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"13 dic (aprox., mensual)", nota:"último cobro vie 13 nov 1:30 PM ($149.00 MXN, recibo PayPal Id. 0JG6782453507683J); antes 13 oct y 13 sep", gmail:GM("1a1d663724476281","1a1d663724476281"), link:G("1a1d663724476281") },
 { id:"u-tesla-conect", servicio:"Tesla Conectividad Premium (Model Y)", monto:149, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"18 dic", nota:"RENOVÓ mié 18 nov 4:48 PM (correo Tesla Hotmail): periodo 18 nov–18 dic, $149/mes sin impuestos, tarjeta terminación 9516 · antes: Tesla avisó vie 13 nov 6:02 AM que renueva en 5 días (18 nov) · renovada dom 18 oct, 4:48 PM (correo Tesla): periodo 18 oct–18 nov, $149/mes sin impuestos, tarjeta terminación 9516", gmail:GM("1a13523ff4701419","1a13523ff4701419"), link:G("1a13523ff4701419") },
 { id:"u-primev-paramount", servicio:"Paramount+ (canal Prime Video · Hotmail)", monto:149, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"18 dic", nota:"Aviso de Prime Video vie 11 dic 9:02 PM (Hotmail): Paramount+ se renovará el 18 dic 2026 por un mes más, 149,00 MXN (antes aviso 11 nov)", link:"https://outlook.live.com/mail/0/inbox" },
