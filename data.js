@@ -7,8 +7,8 @@
 (function(){
 const META = {
   nombre: "Mau",
-  fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 10:58 PM (Glass · refresco horario: Oura 10:5x, correos 3 cuentas y calendario 10:5x, uso 15.8%; WA ronda 9:23 PM; Whoop 12:23 PM y Solar 5:03 PM sin lectura nueva de Chess)",
+  fecha: "Sábado 12 de diciembre de 2026",
+  updated: "Actualizado sáb 12 dic 2026, 7:55 AM (Glass · refresco horario: Oura 7:49 AM, correos 3 cuentas, calendario y uso 16.4% 7:5x AM; WA ronda vie 9:23 PM; Whoop, Apple Salud y Solar sin lectura nueva de Chess)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -869,14 +869,12 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-2258-cancun-hotel", txt:"Cancún: toptravelmexico Lozardo espera tu decisión de hotel desde las 8:16 PM (3 habitaciones; desde $49,576 Flamingo hasta $70,427 Wyndham; dijiste «No está bien», hay opciones de 3 estrellas más baratas).", urg:"amarillo" },
-  { id:"s-1211-2258-areli-sueldo", txt:"Areli: confirma que su sueldo quedó entregado (la ronda de 8:29 PM no lo vio cerrado).", urg:"amarillo" },
-  { id:"s-1211-2258-juan-renta", txt:"Avisa a la doctora que la renta del consultorio ya cayó; Juan lo espera desde las 7:51 AM.", urg:"rojo" },
-  { id:"s-1211-2258-vac-puerta", txt:"VAC: lunes 14 dic se revisa la puerta del despacho Bastarrachea; el equipo lo lleva.", urg:"verde" },
-  { id:"s-1211-2258-tc", txt:"TC: AmEx Platinum $8,666.80 y Costco Banamex $5,301.68 siguen por pagar esta semana; Mifel y Totalplay vencen el 14 (aviso), Open el 15.", urg:"amarillo" },
-  { id:"s-1211-2258-rh", txt:"Lizzeth RH: pendientes las comisiones de Herramax y el consolidado de Rodrigo (corte de noviembre).", urg:"amarillo" },
-  { id:"s-1211-2258-lun", txt:"Lunes 14 dic 12:00 PM: Unani clase dinámica con asesores. Jueves 17 dic ~7 PM llega el pedido de 2 kg.", urg:"verde" },
-  { id:"s-1211-2258-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
+  { id:"s-1212-cancun-hotel", txt:"Cancún: toptravelmexico (Lozardo) sigue esperando tu decisión de hotel (3 habitaciones; desde $49,576 Flamingo hasta $70,427 Wyndham).", urg:"amarillo" },
+  { id:"s-1212-tc", txt:"TC: Tesla Sabtander aviso mañana dom 13; el lunes 14 vencen Mifel y Totalplay y el martes 15 Open (revisa Recordatorios para montos).", urg:"amarillo" },
+  { id:"s-1212-juan-renta", txt:"Avisa a la doctora que la renta del consultorio ya cayó (Juan lo esperaba desde el vie 11).", urg:"amarillo" },
+  { id:"s-1212-duet-incidencias", txt:"Claude Duet dejó en tus borradores el correo a Lizeth pidiendo incidencias; mándalo el lunes 14 dic.", urg:"verde" },
+  { id:"s-1212-lun", txt:"Lunes 14 dic 12:00 PM: Unani clase dinámica con asesores (después empiezan las vacaciones del programa).", urg:"verde" },
+  { id:"s-1212-sueno", txt:"Meta de hoy: despertar 7:30 AM; acuéstate antes de la 1:00 AM esta noche. Oura aún no calcula hoy: abre la app para sincronizar.", urg:"verde" }
 ];
 
 const SALUD = {
