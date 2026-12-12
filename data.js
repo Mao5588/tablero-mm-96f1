@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 8:00 PM (Glass · refresco horario: Oura 7:58, correos 3 cuentas y calendario 7:59, Whoop/Withings de Chess 7:28 PM, uso 15%; WA ronda 7:28 PM, Solar sigue 5:03 PM)",
+  updated: "Actualizado vie 11 dic 2026, 9:00 PM (Glass · refresco horario: Oura 8:54, correos 3 cuentas y calendario 8:58, uso 15.3%; WA ronda 8:29 PM; Whoop 12:23 PM y Solar 5:03 PM sin lectura nueva de Chess)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -869,14 +869,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-1958-areli-sueldo", txt:"Areli: ibas en camino a la casa a las 5:08 PM con su sueldo; confirma que quedó entregado.", urg:"amarillo" },
-  { id:"s-1211-1958-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-1958-vac-puerta", txt:"VAC: Ángeles propone revisar la puerta del despacho Bastarrachea el lunes 14 dic; confirma que quede agendado (atienden L–V 9–5).", urg:"amarillo" },
-  { id:"s-1211-1958-rodrigo", txt:"Rodrigo te mandará Herramax noviembre y las automatizaciones del grupo (ya dijiste «Si pf»); revísalo para las comisiones de Lizzeth RH.", urg:"amarillo" },
-  { id:"s-1211-1958-tc", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Mifel y Totalplay vencen el 16, Open el 17.", urg:"amarillo" },
-  { id:"s-1211-1958-trofeos", txt:"Eduardo Conde ya te mandó un audio (6:49 PM, probablemente la cotización de los trofeos) y le agradeciste; revisa el audio y decide qué trofeos pedir.", urg:"amarillo" },
-  { id:"s-1211-1958-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
-  { id:"s-1211-1958-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
+  { id:"s-1211-2058-cancun-hotel", txt:"Cancún: toptravelmexico Lozardo espera tu decisión de hotel desde las 8:16 PM (3 habitaciones; desde $49,576 Flamingo hasta $70,427 Wyndham; dijiste «No está bien», hay opciones de 3 estrellas más baratas).", urg:"amarillo" },
+  { id:"s-1211-2058-areli-sueldo", txt:"Areli: confirma que su sueldo quedó entregado (la ronda de 8:29 PM no lo vio cerrado).", urg:"amarillo" },
+  { id:"s-1211-2058-juan-renta", txt:"Avisa a la doctora que la renta del consultorio ya cayó; Juan lo espera desde las 7:51 AM.", urg:"rojo" },
+  { id:"s-1211-2058-vac-puerta", txt:"VAC: lunes 14 dic se revisa la puerta del despacho Bastarrachea; el equipo lo lleva.", urg:"verde" },
+  { id:"s-1211-2058-tc", txt:"TC: AmEx Platinum $8,666.80 y Costco Banamex $5,301.68 siguen por pagar esta semana; Mifel y Totalplay vencen el 14 (aviso), Open el 15.", urg:"amarillo" },
+  { id:"s-1211-2058-rh", txt:"Lizzeth RH: pendientes las comisiones de Herramax y el consolidado de Rodrigo (corte de noviembre).", urg:"amarillo" },
+  { id:"s-1211-2058-lun", txt:"Lunes 14 dic 12:00 PM: Unani clase dinámica con asesores. Jueves 17 dic ~7 PM llega el pedido de 2 kg.", urg:"verde" },
+  { id:"s-1211-2058-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
 ];
 
 const SALUD = {
