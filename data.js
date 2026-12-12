@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 11 de diciembre de 2026",
-  updated: "Actualizado vie 11 dic 2026, 6:58 PM (Glass · refresco horario: Oura 6:54, correos 3 cuentas, calendario, Whoop 6:24 de Chess, uso 14.8%; WA ronda 6:26 saltada, Solar sigue 5:03 PM)",
+  updated: "Actualizado vie 11 dic 2026, 8:00 PM (Glass · refresco horario: Oura 7:58, correos 3 cuentas y calendario 7:59, Whoop/Withings de Chess 7:28 PM, uso 15%; WA ronda 7:28 PM, Solar sigue 5:03 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -869,14 +869,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1211-1858-areli-sueldo", txt:"Areli: ibas en camino a la casa a las 5:08 PM con su sueldo; confirma que quedó entregado.", urg:"amarillo" },
-  { id:"s-1211-1858-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
-  { id:"s-1211-1858-vac-puerta", txt:"VAC: Ángeles propone revisar la puerta del despacho Bastarrachea el lunes 14 dic; confirma que quede agendado (atienden L–V 9–5).", urg:"amarillo" },
-  { id:"s-1211-1858-rodrigo", txt:"Rodrigo te mandará Herramax noviembre y las automatizaciones del grupo (ya dijiste «Si pf»); revísalo para las comisiones de Lizzeth RH.", urg:"amarillo" },
-  { id:"s-1211-1858-tc", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Mifel y Totalplay vencen el 16, Open el 17.", urg:"amarillo" },
-  { id:"s-1211-1858-trofeos", txt:"Eduardo Conde te mandará la cotización de los trofeos de 20 cm; respóndele qué trofeos necesitas.", urg:"amarillo" },
-  { id:"s-1211-1858-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
-  { id:"s-1211-1858-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
+  { id:"s-1211-1958-areli-sueldo", txt:"Areli: ibas en camino a la casa a las 5:08 PM con su sueldo; confirma que quedó entregado.", urg:"amarillo" },
+  { id:"s-1211-1958-juan-renta", txt:"Juan espera desde las 7:51 AM que avises a la doctora que la renta del consultorio ya cayó en su cuenta.", urg:"rojo" },
+  { id:"s-1211-1958-vac-puerta", txt:"VAC: Ángeles propone revisar la puerta del despacho Bastarrachea el lunes 14 dic; confirma que quede agendado (atienden L–V 9–5).", urg:"amarillo" },
+  { id:"s-1211-1958-rodrigo", txt:"Rodrigo te mandará Herramax noviembre y las automatizaciones del grupo (ya dijiste «Si pf»); revísalo para las comisiones de Lizzeth RH.", urg:"amarillo" },
+  { id:"s-1211-1958-tc", txt:"TC Platinum vence dom 13 (AmEx Platinum $8,666.80 por pagar); Mifel y Totalplay vencen el 16, Open el 17.", urg:"amarillo" },
+  { id:"s-1211-1958-trofeos", txt:"Eduardo Conde ya te mandó un audio (6:49 PM, probablemente la cotización de los trofeos) y le agradeciste; revisa el audio y decide qué trofeos pedir.", urg:"amarillo" },
+  { id:"s-1211-1958-pedido17", txt:"Jueves 17 dic ~7 PM llega el pedido de 2 kg (jamón y queso); ya tiene dirección, ella avisa al ir en camino.", urg:"verde" },
+  { id:"s-1211-1958-sueno", txt:"Acuéstate antes de la 1:00 AM para levantarte a las 7:30 AM mañana sáb.", urg:"verde" }
 ];
 
 const SALUD = {
@@ -1262,7 +1262,7 @@ const SUSCRIPCIONES = [
 { id:"u-hayu",    servicio:"Hayu (PayPal)",                monto:52.99,moneda:"GBP", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"cobro 9 sep", gmail:GM("1a0884f3ca7d2e70","1a0884f3ca7d2e70"), link:G("1a0884f3ca7d2e70") },
 { id:"u-ytmember", servicio:"YouTube: Membresía de Diego Ruzzarin (Apple)", monto:49, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"15 dic", nota:"aviso de renovación de Apple mié 9 dic, 6:26 PM (renueva el 15 dic, $49/mes) · cancélala en Ajustes › Suscripciones si ya no la quieres", gmail:GM("1a12165d491aa26c","1a12165d491aa26c"), link:G("1a12165d491aa26c") },
 { id:"u-g100",    servicio:"Google 100 GB (cuenta Apple ige.carrillopalma)", monto:39, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"21 nov 2026", nota:"Apple avisó lun 16 nov 11:41 AM (correo Gmail): Google 100 GB por mes $39.00/mes se renueva el 21/11/2026 (cuenta Apple ige.carrillopalma) · PayPal pagó $39.00 MXN a Google sáb 14 nov 1:04 PM (Id. 3VS50842U3214721U); el recibo no dice producto, probable este plan · antes: factura 1 oct", gmail:GM("1a1db7281943319e","1a1db7281943319e"), link:G("1a1db7281943319e") },
-{ id:"u-instagram-plus", servicio:"Instagram Plus (Apple · Eduardo)", monto:39, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 nov", nota:"NUEVA · Apple avisó jue 5 nov 8:06 PM: Instagram Plus $39.00/mes se renueva desde 11/11/2026 · eduardo.mendicuti@icloud.com", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn--ZgAAA"), gmail:GM("1a1ae83afbf5df0e","1a1ae9ba665816a0"), link:G("1a1ae9ba665816a0") },
+{ id:"u-instagram-plus", servicio:"Instagram Plus (Apple · Eduardo)", monto:39, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 ene", nota:"Apple cobró vie 11 dic 5:53 PM: Instagram Plus (Mensual) $39.00 vía PayPal · se renueva el 11/01/2027 · eduardo.mendicuti@icloud.com", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn--ZgAAA"), gmail:GM("1a1ae83afbf5df0e","1a1ae9ba665816a0"), link:G("1a1ae9ba665816a0") },
 { id:"u-ipv",     servicio:"IPVanish VPN (PayPal)",        monto:4.49, moneda:"USD", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"último cobro dom 1 nov ($4.49 USD por PayPal)", gmail:GM("1a0faad4259747f9","1a0faad4259747f9"), link:G("1a0faad4259747f9") },
 { id:"u-audible", servicio:"Audible",                      monto:null, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"aviso de renovación automática 4 oct", gmail:GM("1a1078ad6b716a07","1a1078ad6b716a07"), link:G("1a1078ad6b716a07") },
 { id:"u-norton",  servicio:"Norton vía Google Play",       monto:null, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"renovó 23 sep", gmail:GM("1a0d0066d793e6f8","1a0d0066d793e6f8"), link:G("1a0d0066d793e6f8") }
