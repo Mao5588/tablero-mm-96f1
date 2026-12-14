@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 13 de diciembre de 2026",
-  updated: "Actualizado dom 13 dic 2026, 10:55 PM (Botón iPhone selectivo · correos 10:54 PM, calendario 10:54 PM, hechos ntfy 10:54 PM; WA ronda 9:31 PM sin ronda nueva; paquetes Joy ronda 9:00 PM)",
+  updated: "Actualizado lun 14 dic 2026, 11:45 AM (Solar Chess 11:38 AM · correos 11:41 AM · paquetes Joy ronda 9:00 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
