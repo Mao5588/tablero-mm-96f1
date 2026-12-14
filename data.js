@@ -7,8 +7,8 @@
 (function(){
 const META = {
   nombre: "Mau",
-  fecha: "Sábado 12 de diciembre de 2026",
-  updated: "Actualizado sáb 12 dic 2026, 5:55 PM (Glass · refresco completo: correos 5:55 PM, calendario, tarjetas sin cambios, WA ronda 5:29 PM, Oura 5:51 PM, uso 20.1%)",
+  fecha: "Domingo 13 de diciembre de 2026",
+  updated: "Actualizado dom 13 dic 2026, 10:55 PM (Botón iPhone selectivo · correos 10:54 PM, calendario 10:54 PM, hechos ntfy 10:54 PM; WA ronda 9:31 PM sin ronda nueva; paquetes Joy ronda 9:00 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -131,6 +131,9 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  { id:"c-1213-2251-amazon-efectivo", urg:"amarillo", de:"Amazon.com.mx (auto-confirm / no-reply@amazon.com.mx)", cuenta:"Hotmail", cuando:"dom 13 dic, 10:51 PM · sin leer", asunto:"Pedido «XXZU Cargador Inalámbrico…» · Tu código para pagar en efectivo", porque:"Pedido 701-1663287-1435405 (cargador inalámbrico 3 en 1) reservado y SIN PAGAR: $399.98 MXN en tienda participante (Amazon Cash), ref. 425-005-282. Pagar antes del mié 16 dic, 10:51 PM; se envía hasta recibir el pago. Si no lo quieres, no hagas nada.", link:"https://outlook.live.com/mail/0/inbox" },
+  { id:"c-1213-2237-flair-privacidad", urg:"verde", de:"Flair Airlines (reservations@flyflair.com)", cuenta:"Gmail mau5588", cuando:"dom 13 dic, 10:37 PM · sin leer", asunto:"Important Notice Regarding Your Personal Information", porque:"Flair avisa de un incidente de ciberseguridad en un sistema de reservas de un tercero con acceso no autorizado a datos personales de pasajeros. Informativo; desconfía de correos o llamadas que pidan datos (phishing).", link:G("1a272d72fd9b22a8"), gmail:GM("1a272d72fd9b22a8","1a272d72fd9b22a8") },
+  { id:"c-1213-1919-google-muse", urg:"verde", de:"Google (no-reply@accounts.google.com)", cuenta:"Gmail mau5588 + casamendicutiensenat + Hotmail", cuando:"dom 13 dic, 7:18–7:21 PM · sin leer", asunto:"Alerta de seguridad: se dio acceso a Muse a tu cuenta de Google", porque:"Google avisa (varias veces, en ambas cuentas) que se autorizó el acceso de «Muse» a tus datos de Google, a la hora en que March conectó WhatsApp. Si fuiste tú/March, no hay nada que hacer; si no lo reconoces, revoca el acceso en myaccount.google.com/permissions.", link:G("1a27224354485808") },
   { id:"c-1213-1300-scotia-rueda", urg:"verde", de:"Scotiabank (avisosScotiabank@scotiabank.com.mx)", cuenta:"Hotmail", cuando:"dom 13 dic, 1:00 PM · sin leer", asunto:"Alerta ScotiaWeb: Compra TDC", porque:"Compra de $2,650.00 en REST LA RUEDA con la TDC Scotiabank terminación 1586 (13/12). Informativo; revisa que la reconozcas.", link:"https://outlook.live.com/mail/0/inbox" },
   { id:"c-1213-1329-paypal-scribd", urg:"verde", de:"PayPal (service@paypal.com.mx)", cuenta:"Gmail mau5588", cuando:"dom 13 dic, 1:29 PM · sin leer", asunto:"Recibo de su pago a Scribd", porque:"Cargo automático de Scribd por $149.00 MXN (Id. 1HU44171YP119082S). Informativo.", link:G("1a270e208cbc3d79"), gmail:GM("1a270e208cbc3d79","1a270e208cbc3d79") },
   { id:"c-1213-1538-paypal-apple43", urg:"verde", de:"PayPal (service@paypal.com)", cuenta:"Gmail casamendicutiensenat", cuando:"dom 13 dic, 3:38 PM · sin leer", asunto:"Apple Services: $43.03 USD", porque:"Cobro mensual de Apple One Premium (cuenta casa) por $43.03 USD vía PayPal. Informativo.", link:GCASA("1a271575d92cf596"), gmail:GMCASA("1a271575d92cf596","1a271575d92cf596") },
