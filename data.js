@@ -52,6 +52,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  { id:"r-1216-jose-sabido", urg:"amarillo", dia:"mañana mié 16 dic", txt:"Tentativo: ver a Jose Sabido (sin hora ni lugar).", det:"WhatsApp chat Jose Sabido (ronda de Chief mar 15 dic, hora de Mérida)", hasta:"2026-12-16T23:59:00-06:00" },
   { id:"r-1216-gabs-platos-menus", urg:"amarillo", dia:"mañana mié 16 dic", txt:"Definir con Gabs cuántos platos a la carta y cuántos menús.", det:"WhatsApp chat Gabs, mensaje de las 5:53 PM (ronda de Chief mar 15 dic, hora de Mérida)", hasta:"2026-12-16T23:59:00-06:00" },
   { id:"r-1215-2000-cena-juan", urg:"amarillo", dia:"hoy mar 15 dic 8:00 PM", txt:"Cena con Juan (no se dijo el lugar).", det:"WhatsApp chat Mau y Juan, mensaje de las 4:06 PM (ronda de Chief mar 15 dic, hora de Mérida)", hasta:"2026-12-15T22:00:00-06:00" },
   { id:"r-1217-1330-ana-paola", urg:"verde", dia:"jue 17 dic 1:30 PM", txt:"Cita con Ana Paola para el tratamiento de pelo (sin lugar indicado). Esa noche mencionaste una fiesta de cumpleaños, sin más detalles.", det:"WhatsApp chat Ana Paola (ronda de Chief mar 15 dic, hora de Mérida)", hasta:"2026-12-17T14:30:00-06:00" },
