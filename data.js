@@ -17,11 +17,11 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek mié 16 dic 10:06 AM (instalación 53423E0096, solo lectura): hoy 7.7/6/6.1 (gen/cons/exp), importado 4.4 · batería 100% · paneles 4068 W (PV1 1964, PV2 1003, PV3 1101), casa 575 W, exportando 3413 W a la red. Diciembre acumulado oficial (vista Año, mes 12, incluye hoy): gen 700.3 / cons 578.7 / exp 542.4 / importado 440.1 / batería cargada 19.7 / descargada 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
-  leido: "Chess · Luxpowertek mié 16 dic 10:06 AM (Dic oficial vista Año 700.3/578.7/542.4/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 7.7, consumido: 6, exportada: 6.1, descargada: 0, nota: "Chess · Luxpowertek mié 16 dic 10:06 AM: hoy 7.7/6/6.1 (gen/cons/exp), importado 4.4 · batería 100% · paneles 4068 W, casa 575 W, exportando 3413 W a la red." },
-  ayer: { generado: 53.1, consumido: 22, exportada: 45.4, descargada: 0, nota: "lun 14 dic, día cerrado: gen 53.1 / cons 22 / exp 45.4 / importado 15.7 / batería cargó 0.9, descargó 0." },
-  mesActual:   { nombre: "Diciembre", dias: "1–16", gen: 700.3, cons: 578.7, exportada: 542.4, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek «Energético (2026)» vista Año, columna 12 (mes en curso), leídos por Chess · Luxpowertek mié 16 dic 10:06 AM (incluye hoy): Producción solar 700.3 / Consumo 578.7 / Exportada 542.4 / Importado 440.1 / Batería cargada 19.7 / Batería Descargada 1.1. No se suman los días." },
+  fuente: "Chess · Luxpowertek mié 16 dic 1:58 PM (instalación 53423E0096, solo lectura): hoy 27.8/8.3/23.7 (gen/cons/exp), importado 4.4, batería cargada 0.6 / descargada 0 · batería 100% (0 W) · paneles 5522 W (PV1 2577, PV2 1416, PV3 1529), casa 554 W, exportando 4859 W a la red. Diciembre acumulado oficial (vista Año, mes 12, incluye hoy): gen 720.6 / cons 581.0 / exp 560.4 · Datos → Energía: importado 440.1 / batería cargada 19.8 / descargada 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
+  leido: "Chess · Luxpowertek mié 16 dic 1:58 PM (Dic oficial vista Año 720.6/581.0/560.4/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
+  hoy:  { generado: 27.8, consumido: 8.3, exportada: 23.7, descargada: 0, nota: "Chess · Luxpowertek mié 16 dic 1:58 PM: hoy 27.8/8.3/23.7 (gen/cons/exp), importado 4.4 · batería 100% (0 W) · paneles 5522 W, casa 554 W, exportando 4859 W a la red." },
+  ayer: { generado: 8.6, consumido: 25.2, exportada: 4.3, descargada: 0, nota: "mar 15 dic, día cerrado: gen 8.6 / cons 25.2 / exp 4.3 / importado 20.9 / batería cargó 1.2, descargó 0." },
+  mesActual:   { nombre: "Diciembre", dias: "1–16", gen: 720.6, cons: 581.0, exportada: 560.4, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek «Energético (2026)» vista Año, columna 12 (mes en curso), leídos por Chess · Luxpowertek mié 16 dic 1:58 PM (incluye hoy): Producción solar 720.6 / Consumo 581.0 / Exportada 560.4 · Datos → Energía: Importado 440.1 / Batería cargada 19.8 / Batería Descargada 1.1. No se suman los días." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
@@ -38,8 +38,8 @@ const SOLAR = {
     { dia: 12, gen: 45.1, cons: 34.0, exportada: 39.0, descargada: 0 },
     { dia: 13, gen: 50.3, cons: 19.5, exportada: 41.3, descargada: 0 },
     { dia: 14, gen: 53.1, cons: 22, exportada: 45.4, descargada: 0 },
-    { dia: 15, gen: 3.1, cons: 13.5, exportada: 1.7, descargada: 0, enCurso: true },
-    { dia: 16, gen: 7.7, cons: 6, exportada: 6.1, descargada: 0, enCurso: true },
+    { dia: 15, gen: 8.6, cons: 25.2, exportada: 4.3, descargada: 0 },
+    { dia: 16, gen: 27.8, cons: 8.3, exportada: 23.7, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
