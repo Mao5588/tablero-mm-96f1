@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 13 de diciembre de 2026",
-  updated: "Actualizado sáb 19 dic 2026, 4:00 PM (refresh horario; WhatsApp ronda 3:26 PM · Oura 3:57 PM · Solar Chess 3:07 PM)",
+  updated: "Actualizado sáb 19 dic 2026, 4:58 PM (refresh horario; WhatsApp ronda 4:23 PM · Oura 4:57 PM · Solar Chess 4:06 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -454,6 +454,18 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+    {
+      "id": "w-1219-1623-sweethome-faltantes",
+      "urg": "amarillo",
+      "whatsapp": {
+        "chat": "Sweet home",
+        "verificado": true,
+        "nota": "chat"
+      },
+      "dia": "sáb 19 dic",
+      "txt": "3:55–3:56 PM: Areli mandó foto de libreta con faltantes de casa (huevo, tortillas, pan) y avisó «Cierre ya sali»; le respondiste «Gracias» (3:57 PM).",
+      "det": "wa-hourly-2026-12-19-1623.md"
+    },
     {
       "id": "w-1219-1454-miriam-comisiones",
       "urg": "amarillo",
@@ -6520,15 +6532,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1219-1558-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP, a tu nombre, es tu cuenta: hoy 10:27 AM le enviaste $1,476.09 desde Stori y ahí llegó la transferencia de Santander de $4,541.66. Si es tuya, March cierra la alerta de seguridad."},
-  {"id": "s-1219-1558-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
-  {"id": "s-1219-1558-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según Control de Gastos de diciembre."},
-  {"id": "s-1219-1558-nol-cena", "urg": "amarillo", "txt": "Hoy sáb 19 dic, 8:00 PM: cena en Restaurante Nol (10 personas) por el cumpleaños de Gaby, con menú degustación."},
-  {"id": "s-1219-1558-trofeos-plinio", "urg": "amarillo", "txt": "Coordina con Eduardo Conde Plinioo la entrega de tus 2 trofeos, listos desde las 12:19 PM (le dijiste «Te busco en 5»)."},
-  {"id": "s-1219-1558-plata-pago", "urg": "amarillo", "txt": "Banco Plata: fecha límite antes del mar 22 dic. $3,330.35 para quedar al corriente sin comisión tardía o $5,331.66 para no generar intereses."},
-  {"id": "s-1219-1558-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti). También está anotado «Navidad Enseñat y desayuno con Gaby»."},
-  {"id": "s-1219-1558-viaje-cdmx", "urg": "amarillo", "txt": "Pasado mañana lun 21 dic: vuelo Aeroméxico AM 829 Mérida → CDMX, sale 10:12 AM (confirmación DMVFSY, con Juan)."}
-
+  {"id": "s-1219-1655-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP, a tu nombre, es tu cuenta: hoy 10:27 AM le enviaste $1,476.09 desde Stori. Si es tuya, March cierra la alerta de seguridad."},
+  {"id": "s-1219-1655-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
+  {"id": "s-1219-1655-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según Control de Gastos de diciembre."},
+  {"id": "s-1219-1655-nol-cena", "urg": "amarillo", "txt": "Hoy sáb 19 dic, 8:00 PM: cena en Restaurante Nol (10 personas) por el cumpleaños de Gaby, con menú degustación."},
+  {"id": "s-1219-1655-familia-domingo", "urg": "amarillo", "txt": "Mañana dom 20 dic, ~1:00 PM: reunión familiar (chat FAMILIA). Comentaron que falta llevar postre y pan para el cafecito."},
+  {"id": "s-1219-1655-faltantes-casa", "urg": "amarillo", "txt": "Areli dejó en Sweet home (3:55 PM) la lista de faltantes de casa: huevo, tortillas y pan."},
+  {"id": "s-1219-1655-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti)."},
+  {"id": "s-1219-1655-viaje-cdmx", "urg": "amarillo", "txt": "Pasado mañana lun 21 dic: vuelo Aeroméxico AM 829 Mérida → CDMX, sale 10:12 AM."}
 ];
 
 const SALUD = {
