@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 13 de diciembre de 2026",
-  updated: "Actualizado sáb 19 dic 2026, 7:00 PM (refresh horario; WhatsApp ronda 6:45 PM · Oura 6:59 PM · Solar Chess 5:36 PM)",
+  updated: "Actualizado sáb 19 dic 2026, 7:58 PM (refresh horario; WhatsApp ronda 7:35 PM · Oura 7:57 PM · Solar Chess 5:36 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6569,14 +6569,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1219-1900-nol-cena", "urg": "amarillo", "txt": "Hoy sáb 19 dic, 9:00 PM: cena en Restaurante Nol (10 personas). Hay 10 min de tolerancia (llegar antes de 9:10 PM) y la cocina cierra a las 10:00 PM."},
-  {"id": "s-1219-1900-gabs-total", "urg": "amarillo", "txt": "Gabs te preguntó a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper que le mandaste (subtotal visible $1,558.00): pásale el total."},
-  {"id": "s-1219-1900-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."},
-  {"id": "s-1219-1900-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
-  {"id": "s-1219-1900-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre."},
-  {"id": "s-1219-1900-familia-piyamas", "urg": "amarillo", "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas («Multa al que no venga en piyamas»). Llevas brownies; Tía Gaby preguntó quién lleva botanas, ensalada verde, refrescos y hielo."},
-  {"id": "s-1219-1900-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16, Av. García Lavín x Periférico Norte."},
-  {"id": "s-1219-1900-faltantes-casa", "urg": "verde", "txt": "Areli dejó en Sweet home (3:55 PM) la lista de faltantes de casa: huevo, tortillas y pan."}
+  {"id": "s-1219-1955-nol-preordenar", "urg": "rojo", "txt": "Hoy sáb 19 dic, 9:00 PM: cena en Restaurante Nol (10 personas). A las 7:12 PM te propusieron pre-ordenar los platillos antes de llegar; esperan tu respuesta antes de las 9:00 PM. Tolerancia de 10 min (llegar antes de 9:10 PM); la cocina cierra a las 10:00 PM."},
+  {"id": "s-1219-1955-gabs-total", "urg": "amarillo", "txt": "Gabs te preguntó a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper que le mandaste (subtotal visible $1,558.00): pásale el total."},
+  {"id": "s-1219-1955-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."},
+  {"id": "s-1219-1955-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
+  {"id": "s-1219-1955-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre."},
+  {"id": "s-1219-1955-familia-piyamas", "urg": "amarillo", "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas («Multa al que no venga en piyamas»). Llevas brownies; Tía Gaby preguntó quién lleva botanas, ensalada verde, refrescos y hielo."},
+  {"id": "s-1219-1955-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16, Av. García Lavín x Periférico Norte."},
+  {"id": "s-1219-1955-vuelo-cdmx", "urg": "verde", "txt": "Lunes 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (calendario). Mañana domingo tienes Casa Wawa 9:00 AM y la reunión familiar 1:00 PM."}
 ];
 
 const SALUD = {
