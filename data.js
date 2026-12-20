@@ -7,8 +7,8 @@
 (function(){
 const META = {
   nombre: "Mau",
-  fecha: "Domingo 13 de diciembre de 2026",
-  updated: "Actualizado sáb 19 dic 2026, 10:58 PM (refresh horario; WhatsApp ronda 9:25 PM · Oura 10:57 PM · Solar Chess 9:03 PM)",
+  fecha: "Domingo 20 de diciembre de 2026",
+  updated: "Actualizado dom 20 dic 2026, 7:55 AM (refresh horario; WhatsApp ronda sáb 19 9:25 PM · Oura 7:51 AM · Solar Chess 6:38 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -71,7 +71,7 @@ const RECORDATORIOS = [
   {"id": "r-1219-trofeos-plinio", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (listos 12:19 PM)", "txt": "2 trofeos extra de Eduardo Conde Plinioo ya están listos desde las 12:19 PM (le dijiste «Te busco en 5»; falta coordinar la entrega).", "det": "WhatsApp Eduardo Conde Plinioo 12:19 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
   {"id":"r-1218-vuelo-gabs-jonathan","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic 3:23 PM","txt":"Llegada de Gabs y Jonathan a Mérida en vuelo Viva VER→MID (sale 1:58 PM, llega 3:23 PM, puerta A3, clave FHJVWA, 2 pasajeros).","det":"WhatsApp (ronda Chief vie 18 dic 10:46 AM, hora de Mérida)","hasta":"2026-12-18T18:00:00-06:00"},
   {"id": "r-1218-nol-cambio-reserva", "urg": "rojo", "fijo": true, "dia": "hoy sáb 19 dic · 9:00 PM", "txt": "Restaurante Nol (10 personas, 9:00 PM · 10 min tolerancia · cocina cierra 10:00 PM): a las 7:12 PM propusieron pre-ordenar platillos antes de llegar. A las 8:30 PM les respondiste «Ahora les comento»; falta confirmarles tu decisión antes de llegar.", "det": "WhatsApp Restaurante Nol 7:12 PM y 8:30 PM (vía Chief, ronda sáb 19 dic 8:31 PM, archivo 8:34 PM, hora de Mérida)", "hasta": "2026-12-19"},
-  {"id": "r-1221-salida-viaje", "urg": "amarillo", "fijo": true, "dia": "lun 21 dic (pasado mañana)", "txt": "Salida de viaje el lunes 21 dic en la mañana (vuelo AM 829 a CDMX 10:12 AM).", "det": "WhatsApp chat con Eddie Manuel Mendicuti 4:48 PM (ronda Chief vie 18 dic 5:23 PM, hora de Mérida)", "hasta": "2026-12-21T14:00:00-06:00"},
+  {"id": "r-1221-salida-viaje", "urg": "amarillo", "fijo": true, "dia": "lun 21 dic (mañana)", "txt": "Salida de viaje el lunes 21 dic en la mañana (vuelo AM 829 a CDMX 10:12 AM).", "det": "WhatsApp chat con Eddie Manuel Mendicuti 4:48 PM (ronda Chief vie 18 dic 5:23 PM, hora de Mérida)", "hasta": "2026-12-21T14:00:00-06:00"},
   {"id": "r-1224-0900-carteras-gabri", "urg": "verde", "dia": "jue 24 dic 9:00 AM", "txt": "Darle carteras a Gabri (calendario).", "det": "Google Calendar (principal) leído jue 17 dic ~7:45 PM (hora de Mérida)", "hasta": "2026-12-24T23:59:00-06:00"},
   {"id": "r-1220-navidad-ensenat-gaby", "urg": "amarillo", "dia": "dom 20 dic (sin hora)", "txt": "Navidad Enseñat y desayuno con Gaby; tal vez llevarla al aeropuerto. Ojo: Chief lo marca como posible choque con el viaje a CDMX del 20 dic; el vuelo AM 829 a CDMX en el calendario es el lunes 21 a las 10:12 AM.", "det": "WhatsApp chat Mau y Juan (ronda de Chief mié 16 dic 10:31 AM, hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
   {"id": "r-1219-cumple-gaby", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (comida/botanero y cena)", "txt": "Cumpleaños de tu amiga Gaby (de Veracruz): comida/botanero hoy en El Lucero del Alba, por Santa Lucía (Gabs confirmó «Oki» 12:21 PM), y cena en Restaurante Nol (9:00 PM). Su tía Gaby cumple el 23 de febrero.", "det": "WhatsApp Gabs 12:21 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
@@ -180,8 +180,8 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
-  {"id": "c-1219-1322-juan-vds-entrada", "urg": "amarillo", "de": "Juan Zamorano Félix (VDS México)", "cuenta": "Gmail mau5588", "cuando": "hoy sáb 19 dic, 1:22 PM", "asunto": "URGENTE: Solicitud de entrada de material – Factura 167/L VDS (OC A62673)", "porque": "Juan le pide a Moisés Serrano (CORAH) dar prioridad al registro de entrada en sistema del pedido VDS Factura 167/L (llegó el jue 17 dic; conteo concluido hoy, orden completa; OC A62673 en Intelisis). Adjunta factura VDS, cotización SAI, pedimento 28 3889 6000095 y OC. Tú vas en copia (mendicuti.m@corah.com.mx), con Dario Garate.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28fc17b1426403", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28fc17b1426403", "messageId": "1a28fc17b1426403"}},
-  {"id": "c-1219-0924-bodega-plastico", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "hoy sáb 19 dic, 9:24 AM · sin leer", "asunto": "solicitud de plástico", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide a Alumayab Itzaes surtir a Herramax-tienda 1 pza de PLAS560 Plástico IP Liso Cristal .80 X 1.80 Newton; pasa el chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28ee76f0e4d1cf", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28ee76f0e4d1cf", "messageId": "1a28ee76f0e4d1cf"}},
+  {"id": "c-1219-1322-juan-vds-entrada", "urg": "amarillo", "de": "Juan Zamorano Félix (VDS México)", "cuenta": "Gmail mau5588", "cuando": "ayer sáb 19 dic, 1:22 PM", "asunto": "URGENTE: Solicitud de entrada de material – Factura 167/L VDS (OC A62673)", "porque": "Juan le pide a Moisés Serrano (CORAH) dar prioridad al registro de entrada en sistema del pedido VDS Factura 167/L (llegó el jue 17 dic; conteo concluido hoy, orden completa; OC A62673 en Intelisis). Adjunta factura VDS, cotización SAI, pedimento 28 3889 6000095 y OC. Tú vas en copia (mendicuti.m@corah.com.mx), con Dario Garate.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28fc17b1426403", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28fc17b1426403", "messageId": "1a28fc17b1426403"}},
+  {"id": "c-1219-0924-bodega-plastico", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "ayer sáb 19 dic, 9:24 AM · sin leer", "asunto": "solicitud de plástico", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide a Alumayab Itzaes surtir a Herramax-tienda 1 pza de PLAS560 Plástico IP Liso Cristal .80 X 1.80 Newton; pasa el chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28ee76f0e4d1cf", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28ee76f0e4d1cf", "messageId": "1a28ee76f0e4d1cf"}},
   {"id": "c-1218-1818-stori-login-inusual", "urg": "amarillo", "de": "Stori (stori@noticias.storicard.com)", "cuenta": "Gmail mau5588 + Hotmail", "cuando": "vie 18 dic, 6:18 PM", "asunto": "Alerta de inicio de sesión inusual 🚨", "porque": "Stori detectó un inicio de sesión desde un dispositivo diferente al habitual y deshabilitó algunas funciones por unas horas. Si no lo reconoces, hay que asegurar la cuenta; si fuiste tú (coincide con la reinversión de tu inversión Stori esa noche), no hay que hacer nada.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28baa104eda37f", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28baa104eda37f", "messageId": "1a28baa104eda37f"}},
   {"id": "c-1218-1540-bodega-bisagra", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "vie 18 dic, 3:40 PM · sin leer", "asunto": "solicitud de bisagra", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide a Alumayab Centro apoyar a Herramax con 1 pza de MX68194 Bisagra Hidráulica Olimpia Templado 403B Assa Abloy, entregada al chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28b1999ce5b6e5", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28b1999ce5b6e5", "messageId": "1a28b1999ce5b6e5"}},
   {"id": "c-1218-0959-telmex-444", "urg": "amarillo", "de": "TELMEX (informacion@aviso.telmex.com)", "cuenta": "Hotmail", "cuando": "vie 18 dic, 9:59 AM · leído", "asunto": "El 26-12-2026 es tu fecha límite de pago", "porque": "Telmex avisa saldo a pagar $444.00 del número 9999484229, con fecha límite 26 dic 2026. Si ya se pagó, hacer caso omiso.", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJusBN9wAA"}},
@@ -561,7 +561,7 @@ const WHATSAPP = [
         "nota": "chat"
       },
       "dia": "vie 18 dic",
-      "txt": "Ayer 3:45 PM: sin respuesta en el chat directo sobre el acceso a la obra de Alpina para que Armando instale hoy sábado 19 (en Manufactura VAC aparece Alpina-Armando también el lunes 21 a las 10:00).",
+      "txt": "Ayer 3:45 PM: sin respuesta en el chat directo sobre el acceso a la obra de Alpina para que Armando instalara ayer sábado 19 (en Manufactura VAC aparece Alpina-Armando también el lunes 21 a las 10:00).",
       "det": "wa-hourly-2026-12-19-1332.md"
     },
     {
@@ -6571,44 +6571,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1219-2256-gabs-total",
+    "id": "s-1220-0755-casa-wawa",
     "urg": "amarillo",
-    "txt": "Gabs te preguntó hoy a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de las 9:25 PM seguía sin respuesta escrita: pásale el total."
+    "txt": "Hoy dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16."
   },
   {
-    "id": "s-1219-2256-santander-3706",
+    "id": "s-1220-0755-familia-piyamas",
+    "urg": "amarillo",
+    "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; falta definir quién lleva botanas, ensalada verde, refrescos y hielo (lo preguntó Tía Gaby)."
+  },
+  {
+    "id": "s-1220-0755-vuelo-cdmx",
+    "urg": "amarillo",
+    "txt": "Mañana lun 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (llega 12:20 PM, confirmación DMVFSY). Deja listas maleta y documentos hoy."
+  },
+  {
+    "id": "s-1220-0755-santander-3706",
     "urg": "rojo",
-    "txt": "March pregunta (hoy 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."
+    "txt": "March pregunta (sáb 19, 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (ese día a las 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."
   },
   {
-    "id": "s-1219-2256-nomina-vac-march",
+    "id": "s-1220-0755-nomina-vac-march",
     "urg": "rojo",
-    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."
+    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC del sáb 19: $54,598.59 con ellas o $53,848.59 sin ellas."
   },
   {
-    "id": "s-1219-2256-pagos-vencidos",
+    "id": "s-1220-0755-pagos-vencidos",
     "urg": "rojo",
-    "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre (revisado hoy 10:57 PM, sin cambios)."
+    "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre. Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22), Mercado Pago (mié 23), Scotia Travel World Elite ••••8664 (mié 23) y Santander LikeU ••••8728 (jue 24)."
   },
   {
-    "id": "s-1219-2256-trofeos-plinio",
+    "id": "s-1220-0755-gabs-total",
     "urg": "amarillo",
-    "txt": "Los 2 trofeos extra de Eduardo Conde Plinioo estaban listos desde hoy 12:19 PM; a las 4:54 PM le escribiste «Que onda nn?» y en la ronda de las 9:25 PM seguía sin responder. Coordina la entrega."
+    "txt": "Gabs te preguntó el sáb 19 a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de las 9:25 PM seguía sin respuesta escrita: pásale el total."
   },
   {
-    "id": "s-1219-2256-casa-wawa",
+    "id": "s-1220-0755-trofeos-plinio",
     "urg": "amarillo",
-    "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16."
-  },
-  {
-    "id": "s-1219-2256-familia-piyamas",
-    "urg": "amarillo",
-    "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; falta definir quién lleva botanas, ensalada verde, refrescos y hielo."
-  },
-  {
-    "id": "s-1219-2256-vuelo-cdmx",
-    "urg": "verde",
-    "txt": "Lunes 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (llega 12:20 PM). Mañana domingo tienes Casa Wawa 9:00 AM y la reunión familiar 1:00 PM."
+    "txt": "Los 2 trofeos extra de Eduardo Conde Plinioo estaban listos desde el sáb 19 a las 12:19 PM; a las 4:54 PM le escribiste «Que onda nn?» y en la ronda de las 9:25 PM seguía sin responder. Coordina la entrega."
   }
 ];
 
