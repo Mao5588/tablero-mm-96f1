@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 7:55 AM (refresh horario; WhatsApp ronda sáb 19 9:25 PM · Oura 7:51 AM · Solar Chess 6:38 AM)",
+  updated: "Actualizado dom 20 dic 2026, 8:55 AM (refresh horario; WhatsApp ronda dom 20 8:35 AM · Oura 8:54 AM · Solar Chess 6:38 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -456,6 +456,30 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+    {
+      "id": "w-1220-0645-reservandonos-casa-wawa",
+      "urg": "rojo",
+      "whatsapp": {
+        "chat": "Reservándonos",
+        "verificado": true,
+        "nota": "chat"
+      },
+      "dia": "hoy dom 20 dic",
+      "txt": "6:45 AM: recordatorio para confirmar asistencia («Asistiré» o «Cancelar») a la reserva de hoy domingo 20 dic a las 9:00 AM, 12 personas, a nombre de Veronica Mendicuti, en Casa Wawa Mérida.",
+      "det": "wa-hourly-2026-12-20-0835.md"
+    },
+    {
+      "id": "w-1220-0824-athletedata-checkins",
+      "urg": "verde",
+      "whatsapp": {
+        "chat": "Athletedata",
+        "verificado": true,
+        "nota": "chat"
+      },
+      "dia": "hoy dom 20 dic",
+      "txt": "8:24 AM: Athletedata avisó que tus check-ins diarios están en pausa por ahora y que puedes responder en ese chat cuando quieras retomarlos.",
+      "det": "wa-hourly-2026-12-20-0835.md"
+    },
     {
       "id": "w-1219-1807-gabs-total-super",
       "urg": "amarillo",
@@ -6572,44 +6596,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1220-0755-casa-wawa",
-    "urg": "amarillo",
-    "txt": "Hoy dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16."
+    "id": "s-1220-0855-casa-wawa",
+    "urg": "rojo",
+    "txt": "Hoy dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti). En Reservándonos falta confirmar «Asistiré» o «Cancelar»."
   },
   {
-    "id": "s-1220-0755-familia-piyamas",
+    "id": "s-1220-0855-familia-piyamas",
     "urg": "amarillo",
-    "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; falta definir quién lleva botanas, ensalada verde, refrescos y hielo (lo preguntó Tía Gaby)."
+    "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; Roddolfo lleva hielo, refrescos y botanas. Solo faltaría definir la ensalada verde."
   },
   {
-    "id": "s-1220-0755-vuelo-cdmx",
+    "id": "s-1220-0855-cumple-mafe",
+    "urg": "verde",
+    "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda."
+  },
+  {
+    "id": "s-1220-0855-vuelo-cdmx",
     "urg": "amarillo",
     "txt": "Mañana lun 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (llega 12:20 PM, confirmación DMVFSY). Deja listas maleta y documentos hoy."
   },
   {
-    "id": "s-1220-0755-santander-3706",
+    "id": "s-1220-0855-santander-3706",
     "urg": "rojo",
-    "txt": "March pregunta (sáb 19, 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (ese día a las 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."
+    "txt": "March pregunta (sáb 19, 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta. Si es tuya, March cierra la alerta de seguridad."
   },
   {
-    "id": "s-1220-0755-nomina-vac-march",
+    "id": "s-1220-0855-nomina-vac-march",
     "urg": "rojo",
-    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC del sáb 19: $54,598.59 con ellas o $53,848.59 sin ellas."
+    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
   },
   {
-    "id": "s-1220-0755-pagos-vencidos",
+    "id": "s-1220-0855-pagos-semana",
     "urg": "rojo",
-    "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre. Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22), Mercado Pago (mié 23), Scotia Travel World Elite ••••8664 (mié 23) y Santander LikeU ••••8728 (jue 24)."
+    "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91). Siguen sin marca de pago Banamex Platinum ••••3494 y Openbank Santander ••••9516, que vencían el mié 16 dic."
   },
   {
-    "id": "s-1220-0755-gabs-total",
+    "id": "s-1220-0855-gabs-total",
     "urg": "amarillo",
-    "txt": "Gabs te preguntó el sáb 19 a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de las 9:25 PM seguía sin respuesta escrita: pásale el total."
-  },
-  {
-    "id": "s-1220-0755-trofeos-plinio",
-    "urg": "amarillo",
-    "txt": "Los 2 trofeos extra de Eduardo Conde Plinioo estaban listos desde el sáb 19 a las 12:19 PM; a las 4:54 PM le escribiste «Que onda nn?» y en la ronda de las 9:25 PM seguía sin responder. Coordina la entrega."
+    "txt": "Gabs te preguntó el sáb 19 a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de hoy 8:35 AM seguía sin respuesta escrita: pásale el total."
   }
 ];
 
@@ -6986,7 +7010,7 @@ const SUSCRIPCIONES = [
 { id:"u-casa-ytpremium-1212", servicio:"YouTube Premium (Apple · casamendicutiensenat)", monto:209, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d (cobro vía Apple; sin recibo de Apple aún)", nota:"NUEVA · YouTube dio la bienvenida sáb 12 dic 9:10 AM (Gmail casamendicutiensenat): MX$209.00/mes más impuestos, facturado por Apple, pedido 590002964022990 · casamendicutiensenat@gmail.com", gmail:GMCASA("1a26acddb38a07bb","1a26acddb38a07bb"), link:GCASA("1a26acddb38a07bb") },
 { id:"u-flightradar24-1219", servicio:"Flightradar24 Plan Silver (Apple · anual)", monto:199, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"11 dic 2027", nota:"Recibo Apple sáb 19 dic 5:37 PM (pedido MVS3HS4LXW): Flightradar24 | Flight Tracker, Plan Silver anual $199.00, se renueva el 11/12/2027.", gmail:GM("1a290ab10ab40dcf","1a2903bbd9172fc5") },
 { id:"u-with",    servicio:"Withings+ (Apple)",            monto:199,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 dic", nota:"Cobrado mié 11 nov: PayPal recibo $199.00 MXN a Apple Services LATAM (6 PM UTC = 12:15 PM Mérida); próxima renovación ~11 dic", gmail:GM("1a1adade468b12e4","1a1adade468b12e4"), link:G("1a1adade468b12e4") },
-{ id:"u-icloud2", servicio:"iCloud+ 2 TB (cuenta mendicuti@hotmail.com)", monto:179, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"20 nov", nota:"Apple avisó sáb 14 nov 1:29 PM: renueva automático 20 nov por $179.00/mes (2 TB)", gmail:GM("1a1db88e6b9b9a15","1a1db88e6b9b9a15"), link:G("1a1db88e6b9b9a15") },
+{ id:"u-icloud2", servicio:"iCloud+ 2 TB (cuenta mendicuti@hotmail.com)", monto:179, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"20 ene 2027", nota:"Apple avisó sáb 14 nov 1:29 PM: renueva automático 20 nov por $179.00/mes (2 TB) · PayPal cobró $179.00 MXN a Apple Services LATAM dom 20 dic 5:29 AM (txn 8B4513205G331961C); el recibo no nombra el plan, el monto coincide con iCloud+ 2 TB", gmail:GM("1a1db88e6b9b9a15","1a1db88e6b9b9a15"), link:G("1a1db88e6b9b9a15") },
 { id:"u-m365",    servicio:"Microsoft 365 Family (Apple)", monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"27 nov", nota:"Cobrado vie 6 nov ~9:09 AM Apple+PayPal $169 (parte del recibo $668 ORDER MVS3BJM7FX; el resto $499 fue Super Chat IAP) · renueva 27 nov 2026", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAAQYgAA"), gmail:GM("1a1b167eb2284c7c","1a1b167eb2284c7c"), link:G("1a1b167eb2284c7c") },
 { id:"u-ytm",     servicio:"YouTube Music Premium (Apple)",monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"⚠ sáb 12 dic 3:23 PM: Apple emitió una NOTA DE CRÉDITO (reembolso) de -$147.19 MXN por «YouTube Music (mensual)» (Hotmail, pedido MVS3HF4W7Zr1) y PayPal registró hoy 12:48 PM un pago de $19.00 a Apple Services LATAM (Id. 8GA89106DX227124S; concepto no indicado) · el mismo día se activó YouTube Premium en casamendicutiensenat · ya no asumas el cobro del 7 dic como vigente · antes: cobrado sáb 7 nov ~11:02 AM PayPal $169 MXN → Apple Services LATAM (Id. 3V2232889H986533X); recibo Apple oficial 5:01 PM Order MVS3DLJ2LH Document 772215901909 Renews 7 December 2026 $169.00; próxima 7 dic · antes cobrado 7 oct", gmail:GM("1a1b6f618417c19e","1a1b593939381532"), link:G("1a1b6f618417c19e") },
 { id:"u-scribd",  servicio:"Scribd (PayPal)",              monto:149,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"13 dic (aprox., mensual)", nota:"último cobro vie 13 nov 1:30 PM ($149.00 MXN, recibo PayPal Id. 0JG6782453507683J); antes 13 oct y 13 sep", gmail:GM("1a1d663724476281","1a1d663724476281"), link:G("1a1d663724476281") },
