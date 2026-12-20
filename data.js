@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 10:53 AM (refresh horario; WhatsApp ronda dom 20 10:28 AM · Oura 10:51 AM · Solar Chess 10:12 AM)",
+  updated: "Actualizado dom 20 dic 2026, 11:56 AM (refresh horario; WhatsApp ronda dom 20 11:28 AM · Oura 11:54 AM · Solar Chess 11:06 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -549,9 +549,9 @@ const WHATSAPP = [
         "verificado": true,
         "nota": "chat"
       },
-      "dia": "sáb 19 dic",
-      "txt": "12:03 PM: Banco Plata recuerda que faltan 3 días para la fecha límite (antes del 22 dic): $3,330.35 para quedar al corriente sin comisión tardía, o $5,331.66 para no generar intereses.",
-      "det": "wa-hourly-2026-12-19-1332.md"
+      "dia": "hoy dom 20 dic",
+      "txt": "11:04 AM: Banco Plata recuerda que quedan 2 días para cuidar tu historial crediticio: si el pago de $3,330.35 no se aplica antes del 22 de diciembre, el atraso puede reflejarse en tu historial. Para no generar intereses: $5,331.66. (Ayer sáb 19, 12:03 PM, el mismo aviso decía que faltaban 3 días.)",
+      "det": "wa-hourly-2026-12-20-1128.md"
     },
     {
       "id": "w-1219-0803-klar-activar",
@@ -6596,37 +6596,42 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1220-1053-checkin-cdmx",
+    "id": "s-1220-1156-checkin-cdmx",
     "urg": "rojo",
     "txt": "March preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale hoy y deja listas maleta y documentos."
   },
   {
-    "id": "s-1220-1053-familia-piyamas",
+    "id": "s-1220-1156-plata-22",
+    "urg": "rojo",
+    "txt": "Banco Plata avisó hoy a las 11:04 AM por WhatsApp que quedan 2 días: si el pago de $3,330.35 no se aplica antes del martes 22 dic, puede afectar tu historial. En el Control de diciembre, Plata ••••9109 figura por $5,731.66 con vencimiento el mar 22."
+  },
+  {
+    "id": "s-1220-1156-familia-piyamas",
     "urg": "amarillo",
     "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; Roddolfo lleva hielo, refrescos y botanas."
   },
   {
-    "id": "s-1220-1053-cumple-mafe",
+    "id": "s-1220-1156-cumple-mafe",
     "urg": "verde",
     "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda: si aún no la felicitas, hazlo hoy."
   },
   {
-    "id": "s-1220-1053-klar-activar",
+    "id": "s-1220-1156-klar-activar",
     "urg": "amarillo",
     "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."
   },
   {
-    "id": "s-1220-1053-pagos-semana",
+    "id": "s-1220-1156-pagos-semana",
     "urg": "rojo",
-    "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91). Siguen sin marca de pago Banamex Platinum ••••3494 y Openbank Santander ••••9516, que vencían el mié 16 dic."
+    "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91)."
   },
   {
-    "id": "s-1220-1053-gabs-total",
+    "id": "s-1220-1156-gabs-total",
     "urg": "amarillo",
-    "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 10:28 AM seguía pendiente: pásale el total."
+    "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 11:28 AM seguía pendiente: pásale el total."
   },
   {
-    "id": "s-1220-1053-nomina-vac-march",
+    "id": "s-1220-1156-nomina-vac-march",
     "urg": "rojo",
     "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
   }
