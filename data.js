@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 13 de diciembre de 2026",
-  updated: "Actualizado sáb 19 dic 2026, 9:53 PM (refresh horario; WhatsApp ronda 9:25 PM · Oura 9:52 PM · Solar Chess 9:03 PM)",
+  updated: "Actualizado sáb 19 dic 2026, 10:58 PM (refresh horario; WhatsApp ronda 9:25 PM · Oura 10:57 PM · Solar Chess 9:03 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6569,14 +6569,46 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1219-2150-gabs-total", "urg": "amarillo", "txt": "Gabs te preguntó hoy a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de las 9:25 PM seguía sin respuesta escrita: pásale el total."},
-  {"id": "s-1219-2150-santander-3706", "urg": "rojo", "txt": "March pregunta (hoy 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."},
-  {"id": "s-1219-2150-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
-  {"id": "s-1219-2150-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre (revisado hoy 9:52 PM, sin cambios)."},
-  {"id": "s-1219-2150-trofeos-plinio", "urg": "amarillo", "txt": "Los 2 trofeos extra de Eduardo Conde Plinioo estaban listos desde hoy 12:19 PM; a las 4:54 PM le escribiste «Que onda nn?» y en la ronda de las 9:25 PM seguía sin responder. Coordina la entrega."},
-  {"id": "s-1219-2150-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16."},
-  {"id": "s-1219-2150-familia-piyamas", "urg": "amarillo", "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; falta definir quién lleva botanas, ensalada verde, refrescos y hielo."},
-  {"id": "s-1219-2150-vuelo-cdmx", "urg": "verde", "txt": "Lunes 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (llega 12:20 PM). Mañana domingo tienes Casa Wawa 9:00 AM y la reunión familiar 1:00 PM."}
+  {
+    "id": "s-1219-2256-gabs-total",
+    "urg": "amarillo",
+    "txt": "Gabs te preguntó hoy a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de las 9:25 PM seguía sin respuesta escrita: pásale el total."
+  },
+  {
+    "id": "s-1219-2256-santander-3706",
+    "urg": "rojo",
+    "txt": "March pregunta (hoy 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."
+  },
+  {
+    "id": "s-1219-2256-nomina-vac-march",
+    "urg": "rojo",
+    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."
+  },
+  {
+    "id": "s-1219-2256-pagos-vencidos",
+    "urg": "rojo",
+    "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre (revisado hoy 10:57 PM, sin cambios)."
+  },
+  {
+    "id": "s-1219-2256-trofeos-plinio",
+    "urg": "amarillo",
+    "txt": "Los 2 trofeos extra de Eduardo Conde Plinioo estaban listos desde hoy 12:19 PM; a las 4:54 PM le escribiste «Que onda nn?» y en la ronda de las 9:25 PM seguía sin responder. Coordina la entrega."
+  },
+  {
+    "id": "s-1219-2256-casa-wawa",
+    "urg": "amarillo",
+    "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16."
+  },
+  {
+    "id": "s-1219-2256-familia-piyamas",
+    "urg": "amarillo",
+    "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; falta definir quién lleva botanas, ensalada verde, refrescos y hielo."
+  },
+  {
+    "id": "s-1219-2256-vuelo-cdmx",
+    "urg": "verde",
+    "txt": "Lunes 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (llega 12:20 PM). Mañana domingo tienes Casa Wawa 9:00 AM y la reunión familiar 1:00 PM."
+  }
 ];
 
 const SALUD = {
