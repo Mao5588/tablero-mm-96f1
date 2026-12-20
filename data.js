@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 1:51 PM (refresh horario; WhatsApp ronda dom 20 1:25 PM · Whoop 1:25 PM · Oura 1:51 PM · Solar Chess 1:11 PM)",
+  updated: "Actualizado dom 20 dic 2026, 2:54 PM (refresh horario; WhatsApp ronda dom 20 2:25 PM · Whoop 2:31 PM · Oura 2:54 PM · Solar Chess 2:12 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -60,12 +60,12 @@ const RECORDATORIOS = [
   {"id": "r-1220-cumple-mafe", "urg": "verde", "fijo": true, "dia": "hoy dom 20 dic", "txt": "Cumpleaños de Mafe Pineda.", "det": "Vía Chief dom 20 dic 8:38 AM (hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
   {"id": "r-1220-reunion-familia", "urg": "amarillo", "fijo": true, "dia": "hoy dom 20 dic · 1:00 PM", "txt": "Reunión familiar en piyamas («Multa al que no venga en piyamas»): llevar brownies. Roddolfo lleva hielo, refrescos y botanas.", "det": "WhatsApp grupo FAMILIA (vía Chief dom 20 dic 8:38 AM, hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
   {"id": "r-1219-veronica-pasa-casa", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (en breve)", "txt": "Veronica Mendicuti pasa por tu casa en breve (a las 10:22 AM avisó que va a Walmart, a tu casa y a AT&T).", "det": "WhatsApp Veronica Mendicuti (10:22 AM), vía Chief sáb 19 dic 10:34 AM (hora de Mérida)", "hasta": "2026-12-19T18:00:00-06:00"},
-  {"id": "r-1224-1400-arely-ahorro", "urg": "amarillo", "dia": "jue 24 dic 2:00–2:15 PM", "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).", "det": "Google Calendar (principal) leído dom 20 dic 1:51 PM (hora de Mérida), refresh horario", "hasta": "2026-12-24T14:15:00-06:00"},
-  {"id": "r-1226-0900-tc-telcel", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Telcel (día 28) (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 1:51 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
-  {"id": "r-1226-0900-tc-rappi", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Rappi (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 1:51 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
-  {"id": "r-1226-0900-tc-scotia-juan", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Scotia Juan (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 1:51 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
-  {"id": "r-1226-0900-tc-amex", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — AMEX (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 1:51 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
-  {"id": "r-1226-0900-tc-homedepot", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Home depot (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 1:51 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
+  {"id": "r-1224-1400-arely-ahorro", "urg": "amarillo", "dia": "jue 24 dic 2:00–2:15 PM", "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).", "det": "Google Calendar (principal) leído dom 20 dic 2:54 PM (hora de Mérida), refresh horario", "hasta": "2026-12-24T14:15:00-06:00"},
+  {"id": "r-1226-0900-tc-telcel", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Telcel (día 28) (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 2:54 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
+  {"id": "r-1226-0900-tc-rappi", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Rappi (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 2:54 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
+  {"id": "r-1226-0900-tc-scotia-juan", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Scotia Juan (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 2:54 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
+  {"id": "r-1226-0900-tc-amex", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — AMEX (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 2:54 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
+  {"id": "r-1226-0900-tc-homedepot", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Home depot (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 2:54 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
   {"id": "r-1218-emplumado-cena", "urg": "amarillo", "fijo": true, "dia": "hoy vie 18 dic · 9:00 PM", "txt": "Cena en Emplumado (10 personas, Terraza), reserva a nombre de Gabriela Zamora — pendiente confirmarles las 9:00 PM por WhatsApp.", "det": "WhatsApp (ronda Chief vie 18 dic 6:38 PM, hora de Mérida)", "hasta": "2026-12-18T23:59:00-06:00"},
   {"id":"r-1218-comida-chaya-maya-etel","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic","txt":"Comida en La Chaya Maya propuesta por Etelvina (Gabs confirmó «Si nn» a las 11:50 AM).","det":"WhatsApp Etelvina 11:02 AM y Gabs 11:13 / 11:50 AM (ronda Chief vie 18 dic 12:32 PM, hora de Mérida)","hasta":"2026-12-18T21:00:00-06:00"},
   {"id": "r-1220-casa-wawa-merida", "urg": "rojo", "fijo": true, "dia": "hoy dom 20 dic · 9:00 AM", "txt": "Reserva Casa Wawa Mérida (9:00 AM, 12 personas, a nombre de Veronica Mendicuti): falta confirmar «Asistiré» o «Cancelar» en Reservándonos.", "det": "Vía Chief dom 20 dic 8:38 AM (hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
@@ -6595,13 +6595,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1220-1349-checkin-cdmx", "urg": "rojo", "txt": "March preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale hoy y deja listas maleta y documentos."},
-  {"id": "s-1220-1349-pagos-semana", "urg": "rojo", "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91). Banco Plata avisó hoy que el mínimo de $3,330.35 debe aplicarse antes del martes 22 dic."},
-  {"id": "s-1220-1349-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."},
-  {"id": "s-1220-1349-cumple-mafe", "urg": "verde", "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda: si aún no la felicitas, hazlo hoy."},
-  {"id": "s-1220-1349-klar-activar", "urg": "amarillo", "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."},
-  {"id": "s-1220-1349-gabs-total", "urg": "amarillo", "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de la 1:25 PM seguía pendiente: pásale el total."},
-  {"id": "s-1220-1349-scotia-cargos", "urg": "amarillo", "txt": "March pidió hoy confirmar si reconoces los cargos Scotiabank NOL $1,966.50, El Lucero $1,076.40, Teleislim $599 y Apple $543; hoy a la 1:24 PM hubo además una compra de $78.00 en ABTS GOMART CUPULES con la TDC ••••1586."}
+  {"id": "s-1220-1452-checkin-cdmx", "urg": "rojo", "txt": "March preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale hoy y deja listas maleta y documentos."},
+  {"id": "s-1220-1452-pagos-semana", "urg": "rojo", "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91). Banco Plata avisó hoy que el mínimo de $3,330.35 debe aplicarse antes del martes 22 dic."},
+  {"id": "s-1220-1452-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."},
+  {"id": "s-1220-1452-cumple-mafe", "urg": "verde", "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda: si aún no la felicitas, hazlo hoy."},
+  {"id": "s-1220-1452-klar-activar", "urg": "amarillo", "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."},
+  {"id": "s-1220-1452-gabs-total", "urg": "amarillo", "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de la 2:25 PM seguía entre los pendientes previos: pásale el total."},
+  {"id": "s-1220-1452-scotia-cargos", "urg": "amarillo", "txt": "March pidió hoy confirmar si reconoces los cargos Scotiabank NOL $1,966.50, El Lucero $1,076.40, Teleislim $599 y Apple $543; hoy a la 1:24 PM hubo además una compra de $78.00 en ABTS GOMART CUPULES con la TDC ••••1586."}
 ];
 
 
