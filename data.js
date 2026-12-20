@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 11:56 AM (refresh horario; WhatsApp ronda dom 20 11:28 AM · Oura 11:54 AM · Solar Chess 11:06 AM)",
+  updated: "Actualizado dom 20 dic 2026, 12:52 PM (refresh horario; WhatsApp ronda dom 20 12:31 PM · Whoop 12:37 PM · Oura 12:51 PM · Solar Chess 11:06 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6595,47 +6595,16 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {
-    "id": "s-1220-1156-checkin-cdmx",
-    "urg": "rojo",
-    "txt": "March preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale hoy y deja listas maleta y documentos."
-  },
-  {
-    "id": "s-1220-1156-plata-22",
-    "urg": "rojo",
-    "txt": "Banco Plata avisó hoy a las 11:04 AM por WhatsApp que quedan 2 días: si el pago de $3,330.35 no se aplica antes del martes 22 dic, puede afectar tu historial. En el Control de diciembre, Plata ••••9109 figura por $5,731.66 con vencimiento el mar 22."
-  },
-  {
-    "id": "s-1220-1156-familia-piyamas",
-    "urg": "amarillo",
-    "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; Roddolfo lleva hielo, refrescos y botanas."
-  },
-  {
-    "id": "s-1220-1156-cumple-mafe",
-    "urg": "verde",
-    "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda: si aún no la felicitas, hazlo hoy."
-  },
-  {
-    "id": "s-1220-1156-klar-activar",
-    "urg": "amarillo",
-    "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."
-  },
-  {
-    "id": "s-1220-1156-pagos-semana",
-    "urg": "rojo",
-    "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91)."
-  },
-  {
-    "id": "s-1220-1156-gabs-total",
-    "urg": "amarillo",
-    "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 11:28 AM seguía pendiente: pásale el total."
-  },
-  {
-    "id": "s-1220-1156-nomina-vac-march",
-    "urg": "rojo",
-    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
-  }
+  {"id": "s-1220-1252-familia-piyamas", "urg": "amarillo", "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; Roddolfo lleva hielo, refrescos y botanas. A las 11:41 AM le preguntaste a Roddolfo «A qué hora van?» y aún no contesta."},
+  {"id": "s-1220-1252-checkin-cdmx", "urg": "rojo", "txt": "March preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale hoy y deja listas maleta y documentos."},
+  {"id": "s-1220-1252-plata-22", "urg": "rojo", "txt": "Banco Plata avisó hoy a las 11:04 AM por WhatsApp que quedan 2 días: si el pago de $3,330.35 no se aplica antes del martes 22 dic, puede afectar tu historial. En el Control de diciembre, Plata ••••9109 figura por $5,731.66 con vencimiento el mar 22."},
+  {"id": "s-1220-1252-pagos-semana", "urg": "rojo", "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91)."},
+  {"id": "s-1220-1252-cumple-mafe", "urg": "verde", "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda: si aún no la felicitas, hazlo hoy."},
+  {"id": "s-1220-1252-klar-activar", "urg": "amarillo", "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."},
+  {"id": "s-1220-1252-gabs-total", "urg": "amarillo", "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 12:31 PM seguía pendiente: pásale el total."},
+  {"id": "s-1220-1252-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."}
 ];
+
 
 const SALUD = {
   avisos: [
