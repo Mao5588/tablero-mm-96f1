@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 13 de diciembre de 2026",
-  updated: "Actualizado sáb 19 dic 2026, 7:58 PM (refresh horario; WhatsApp ronda 7:35 PM · Oura 7:57 PM · Solar Chess 5:36 PM)",
+  updated: "Actualizado sáb 19 dic 2026, 8:57 PM (refresh horario; WhatsApp ronda 8:34 PM · Oura 8:57 PM · Solar Chess 5:36 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -69,7 +69,7 @@ const RECORDATORIOS = [
   {"id":"r-1220-casa-wawa-merida","urg":"amarillo","fijo":true,"dia":"dom 20 dic · 9:00 AM","txt":"Reserva confirmada en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti) — Plaza Mangus Local 16, Av. García Lavín x Periférico Norte.","det":"WhatsApp Reservándonos 12:12 PM · Calle 32, Av. García Lavín x Anillo Periférico Norte, Plaza Mangus Local 16, C.P. 97305 (ronda Chief vie 18 dic 12:32 PM, hora de Mérida)","hasta":"2026-12-20T12:00:00-06:00"},
   {"id": "r-1219-trofeos-plinio", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (listos 12:19 PM)", "txt": "2 trofeos extra de Eduardo Conde Plinioo ya están listos desde las 12:19 PM (le dijiste «Te busco en 5»; falta coordinar la entrega).", "det": "WhatsApp Eduardo Conde Plinioo 12:19 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
   {"id":"r-1218-vuelo-gabs-jonathan","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic 3:23 PM","txt":"Llegada de Gabs y Jonathan a Mérida en vuelo Viva VER→MID (sale 1:58 PM, llega 3:23 PM, puerta A3, clave FHJVWA, 2 pasajeros).","det":"WhatsApp (ronda Chief vie 18 dic 10:46 AM, hora de Mérida)","hasta":"2026-12-18T18:00:00-06:00"},
-  {"id": "r-1218-nol-cambio-reserva", "urg": "rojo", "fijo": true, "dia": "hoy sáb 19 dic · 9:00 PM", "txt": "Restaurante Nol (10 personas, 9:00 PM · 10 min tolerancia · cocina cierra 10:00 PM): a las 7:12 PM propusieron pre-ordenar platillos antes de llegar para que salgan al sentarse y apartar stock. Esperan respuesta antes de las 9:00 PM.", "det": "WhatsApp Restaurante Nol 7:12 PM (vía Chief sáb 19 dic 7:36 PM, hora de Mérida)", "hasta": "2026-12-19"},
+  {"id": "r-1218-nol-cambio-reserva", "urg": "rojo", "fijo": true, "dia": "hoy sáb 19 dic · 9:00 PM", "txt": "Restaurante Nol (10 personas, 9:00 PM · 10 min tolerancia · cocina cierra 10:00 PM): a las 7:12 PM propusieron pre-ordenar platillos antes de llegar. A las 8:30 PM les respondiste «Ahora les comento»; falta confirmarles tu decisión antes de llegar.", "det": "WhatsApp Restaurante Nol 7:12 PM y 8:30 PM (vía Chief, ronda sáb 19 dic 8:31 PM, archivo 8:34 PM, hora de Mérida)", "hasta": "2026-12-19"},
   {"id": "r-1221-salida-viaje", "urg": "amarillo", "fijo": true, "dia": "lun 21 dic (pasado mañana)", "txt": "Salida de viaje el lunes 21 dic en la mañana (vuelo AM 829 a CDMX 10:12 AM).", "det": "WhatsApp chat con Eddie Manuel Mendicuti 4:48 PM (ronda Chief vie 18 dic 5:23 PM, hora de Mérida)", "hasta": "2026-12-21T14:00:00-06:00"},
   {"id": "r-1224-0900-carteras-gabri", "urg": "verde", "dia": "jue 24 dic 9:00 AM", "txt": "Darle carteras a Gabri (calendario).", "det": "Google Calendar (principal) leído jue 17 dic ~7:45 PM (hora de Mérida)", "hasta": "2026-12-24T23:59:00-06:00"},
   {"id": "r-1220-navidad-ensenat-gaby", "urg": "amarillo", "dia": "dom 20 dic (sin hora)", "txt": "Navidad Enseñat y desayuno con Gaby; tal vez llevarla al aeropuerto. Ojo: Chief lo marca como posible choque con el viaje a CDMX del 20 dic; el vuelo AM 829 a CDMX en el calendario es el lunes 21 a las 10:12 AM.", "det": "WhatsApp chat Mau y Juan (ronda de Chief mié 16 dic 10:31 AM, hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
@@ -487,9 +487,9 @@ const WHATSAPP = [
         "nota": "chat"
       },
       "dia": "sáb 19 dic",
-      "txt": "6:19 PM: Rappi avisa que tu pedido en Chedraui, Mérida Norte (estimado 5:58 PM) está retrasado. Revisar que llegue.",
+      "txt": "6:19 PM: Rappi avisó que tu pedido en Chedraui, Mérida Norte (estimado 5:58 PM) estaba retrasado. Cerrado: Hotmail recibió «Tu pedido de Chedraui, Merida Norte - 253_Super fue entregado» a las 6:48 PM.",
       "det": "wa-hourly-2026-12-19-1840.md",
-      "hasta": "2026-12-19T23:59:00-06:00"
+      "hasta": "2026-12-19T18:49:00-06:00"
     },
     {
       "id": "w-1219-1623-sweethome-faltantes",
@@ -6569,14 +6569,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1219-1955-nol-preordenar", "urg": "rojo", "txt": "Hoy sáb 19 dic, 9:00 PM: cena en Restaurante Nol (10 personas). A las 7:12 PM te propusieron pre-ordenar los platillos antes de llegar; esperan tu respuesta antes de las 9:00 PM. Tolerancia de 10 min (llegar antes de 9:10 PM); la cocina cierra a las 10:00 PM."},
-  {"id": "s-1219-1955-gabs-total", "urg": "amarillo", "txt": "Gabs te preguntó a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper que le mandaste (subtotal visible $1,558.00): pásale el total."},
-  {"id": "s-1219-1955-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."},
-  {"id": "s-1219-1955-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
-  {"id": "s-1219-1955-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre."},
-  {"id": "s-1219-1955-familia-piyamas", "urg": "amarillo", "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas («Multa al que no venga en piyamas»). Llevas brownies; Tía Gaby preguntó quién lleva botanas, ensalada verde, refrescos y hielo."},
-  {"id": "s-1219-1955-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16, Av. García Lavín x Periférico Norte."},
-  {"id": "s-1219-1955-vuelo-cdmx", "urg": "verde", "txt": "Lunes 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (calendario). Mañana domingo tienes Casa Wawa 9:00 AM y la reunión familiar 1:00 PM."}
+  {"id": "s-1219-2055-nol-confirmar", "urg": "rojo", "txt": "Hoy sáb 19 dic, 9:00 PM: cena en Restaurante Nol (10 personas). Nol propuso a las 7:12 PM pre-ordenar los platillos; a las 8:30 PM les respondiste «Ahora les comento», y a las 8:31 PM le reenviaste la propuesta a Gabs («No se si hacerle caso»). Confírmales tu decisión antes de llegar. Tolerancia de 10 min (antes de 9:10 PM); la cocina cierra a las 10:00 PM."},
+  {"id": "s-1219-2055-gabs-total", "urg": "amarillo", "txt": "Gabs te preguntó a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00) y en la ronda de las 8:31 PM seguía sin respuesta escrita: pásale el total."},
+  {"id": "s-1219-2055-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."},
+  {"id": "s-1219-2055-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
+  {"id": "s-1219-2055-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre (revisado hoy 8:57 PM, sin cambios)."},
+  {"id": "s-1219-2055-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16."},
+  {"id": "s-1219-2055-familia-piyamas", "urg": "amarillo", "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; falta definir quién lleva botanas, ensalada verde, refrescos y hielo."},
+  {"id": "s-1219-2055-vuelo-cdmx", "urg": "verde", "txt": "Lunes 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (calendario). Mañana domingo tienes Casa Wawa 9:00 AM y la reunión familiar 1:00 PM."}
 ];
 
 const SALUD = {
