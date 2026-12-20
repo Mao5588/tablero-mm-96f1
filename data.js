@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 9:58 AM (refresh horario; WhatsApp ronda dom 20 9:28 AM · Oura 9:56 AM · Solar Chess 9:11 AM)",
+  updated: "Actualizado dom 20 dic 2026, 10:53 AM (refresh horario; WhatsApp ronda dom 20 10:28 AM · Oura 10:51 AM · Solar Chess 10:12 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6596,44 +6596,39 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1220-0958-checkin-cdmx",
+    "id": "s-1220-1053-checkin-cdmx",
     "urg": "rojo",
-    "txt": "March te preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale y deja listas maleta y documentos hoy."
+    "txt": "March preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale hoy y deja listas maleta y documentos."
   },
   {
-    "id": "s-1220-0958-familia-piyamas",
+    "id": "s-1220-1053-familia-piyamas",
     "urg": "amarillo",
-    "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; Roddolfo lleva hielo, refrescos y botanas. Solo faltaría definir la ensalada verde."
+    "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; Roddolfo lleva hielo, refrescos y botanas."
   },
   {
-    "id": "s-1220-0958-cumple-mafe",
+    "id": "s-1220-1053-cumple-mafe",
     "urg": "verde",
-    "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda."
+    "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda: si aún no la felicitas, hazlo hoy."
   },
   {
-    "id": "s-1220-0958-klar-activar",
+    "id": "s-1220-1053-klar-activar",
     "urg": "amarillo",
-    "txt": "Klar te recordó hoy a las 9:03 AM que, antes de enviar tu tarjeta física, debe concluir la activación de tu crédito en la app de Klar."
+    "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."
   },
   {
-    "id": "s-1220-0958-santander-3706",
-    "urg": "rojo",
-    "txt": "March pregunta (sáb 19, 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta. Si es tuya, March cierra la alerta de seguridad."
-  },
-  {
-    "id": "s-1220-0958-nomina-vac-march",
-    "urg": "rojo",
-    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
-  },
-  {
-    "id": "s-1220-0958-pagos-semana",
+    "id": "s-1220-1053-pagos-semana",
     "urg": "rojo",
     "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91). Siguen sin marca de pago Banamex Platinum ••••3494 y Openbank Santander ••••9516, que vencían el mié 16 dic."
   },
   {
-    "id": "s-1220-0958-gabs-total",
+    "id": "s-1220-1053-gabs-total",
     "urg": "amarillo",
-    "txt": "Gabs te preguntó el sáb 19 a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de hoy 9:28 AM seguía entre los pendientes: pásale el total."
+    "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 10:28 AM seguía pendiente: pásale el total."
+  },
+  {
+    "id": "s-1220-1053-nomina-vac-march",
+    "urg": "rojo",
+    "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
   }
 ];
 
