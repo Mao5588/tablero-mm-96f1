@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 8:55 AM (refresh horario; WhatsApp ronda dom 20 8:35 AM · Oura 8:54 AM · Solar Chess 6:38 AM)",
+  updated: "Actualizado dom 20 dic 2026, 9:58 AM (refresh horario; WhatsApp ronda dom 20 9:28 AM · Oura 9:56 AM · Solar Chess 9:11 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -181,8 +181,8 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
-  {"id": "c-1219-1322-juan-vds-entrada", "urg": "amarillo", "de": "Juan Zamorano Félix (VDS México)", "cuenta": "Gmail mau5588", "cuando": "ayer sáb 19 dic, 1:22 PM", "asunto": "URGENTE: Solicitud de entrada de material – Factura 167/L VDS (OC A62673)", "porque": "Juan le pide a Moisés Serrano (CORAH) dar prioridad al registro de entrada en sistema del pedido VDS Factura 167/L (llegó el jue 17 dic; conteo concluido hoy, orden completa; OC A62673 en Intelisis). Adjunta factura VDS, cotización SAI, pedimento 28 3889 6000095 y OC. Tú vas en copia (mendicuti.m@corah.com.mx), con Dario Garate.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28fc17b1426403", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28fc17b1426403", "messageId": "1a28fc17b1426403"}},
-  {"id": "c-1219-0924-bodega-plastico", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "ayer sáb 19 dic, 9:24 AM · sin leer", "asunto": "solicitud de plástico", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide a Alumayab Itzaes surtir a Herramax-tienda 1 pza de PLAS560 Plástico IP Liso Cristal .80 X 1.80 Newton; pasa el chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28ee76f0e4d1cf", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28ee76f0e4d1cf", "messageId": "1a28ee76f0e4d1cf"}},
+  {"id": "c-1219-1322-juan-vds-entrada", "urg": "amarillo", "de": "Juan Zamorano Félix (VDS México)", "cuenta": "Gmail mau5588", "cuando": "sáb 19 dic, 1:22 PM", "asunto": "URGENTE: Solicitud de entrada de material – Factura 167/L VDS (OC A62673)", "porque": "Juan le pide a Moisés Serrano (CORAH) dar prioridad al registro de entrada en sistema del pedido VDS Factura 167/L (llegó el jue 17 dic; conteo concluido hoy, orden completa; OC A62673 en Intelisis). Adjunta factura VDS, cotización SAI, pedimento 28 3889 6000095 y OC. Tú vas en copia (mendicuti.m@corah.com.mx), con Dario Garate.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28fc17b1426403", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28fc17b1426403", "messageId": "1a28fc17b1426403"}},
+  {"id": "c-1219-0924-bodega-plastico", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "sáb 19 dic, 9:24 AM · sin leer", "asunto": "solicitud de plástico", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide a Alumayab Itzaes surtir a Herramax-tienda 1 pza de PLAS560 Plástico IP Liso Cristal .80 X 1.80 Newton; pasa el chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28ee76f0e4d1cf", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28ee76f0e4d1cf", "messageId": "1a28ee76f0e4d1cf"}},
   {"id": "c-1218-1818-stori-login-inusual", "urg": "amarillo", "de": "Stori (stori@noticias.storicard.com)", "cuenta": "Gmail mau5588 + Hotmail", "cuando": "vie 18 dic, 6:18 PM", "asunto": "Alerta de inicio de sesión inusual 🚨", "porque": "Stori detectó un inicio de sesión desde un dispositivo diferente al habitual y deshabilitó algunas funciones por unas horas. Si no lo reconoces, hay que asegurar la cuenta; si fuiste tú (coincide con la reinversión de tu inversión Stori esa noche), no hay que hacer nada.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28baa104eda37f", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28baa104eda37f", "messageId": "1a28baa104eda37f"}},
   {"id": "c-1218-1540-bodega-bisagra", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "vie 18 dic, 3:40 PM · sin leer", "asunto": "solicitud de bisagra", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide a Alumayab Centro apoyar a Herramax con 1 pza de MX68194 Bisagra Hidráulica Olimpia Templado 403B Assa Abloy, entregada al chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a28b1999ce5b6e5", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a28b1999ce5b6e5", "messageId": "1a28b1999ce5b6e5"}},
   {"id": "c-1218-0959-telmex-444", "urg": "amarillo", "de": "TELMEX (informacion@aviso.telmex.com)", "cuenta": "Hotmail", "cuando": "vie 18 dic, 9:59 AM · leído", "asunto": "El 26-12-2026 es tu fecha límite de pago", "porque": "Telmex avisa saldo a pagar $444.00 del número 9999484229, con fecha límite 26 dic 2026. Si ya se pagó, hacer caso omiso.", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJusBN9wAA"}},
@@ -562,7 +562,7 @@ const WHATSAPP = [
         "nota": "chat"
       },
       "dia": "sáb 19 dic",
-      "txt": "8:03 AM: faltan pasos en la app de Klar para activar el crédito y el envío de la tarjeta física.",
+      "txt": "Sáb 19, 8:03 AM: faltaban pasos en la app de Klar para activar el crédito y el envío de la tarjeta física. Hoy dom 20, 9:03 AM: Klar recordó que antes de continuar con el envío de tu tarjeta física debe concluir la activación de tu crédito en la app.",
       "det": "wa-hourly-2026-12-19-1332.md"
     },
     {
@@ -586,7 +586,7 @@ const WHATSAPP = [
         "nota": "chat"
       },
       "dia": "vie 18 dic",
-      "txt": "Ayer 3:45 PM: sin respuesta en el chat directo sobre el acceso a la obra de Alpina para que Armando instalara ayer sábado 19 (en Manufactura VAC aparece Alpina-Armando también el lunes 21 a las 10:00).",
+      "txt": "Vie 18 dic, 3:45 PM: sin respuesta en el chat directo sobre el acceso a la obra de Alpina para que Armando instalara el sábado 19 (en Manufactura VAC aparece Alpina-Armando también el lunes 21 a las 10:00).",
       "det": "wa-hourly-2026-12-19-1332.md"
     },
     {
@@ -609,7 +609,7 @@ const WHATSAPP = [
         "nota": "chat"
       },
       "dia": "vie 18 dic",
-      "txt": "12:44–12:54 PM: tu inversión de Stori ($14,735, ganancia esperada $389.38) vence mañana sáb 19 dic; hoy es el último día para cambiar la reinversión automática. Juan contestó «Yo no tengo stori… Vélo»: revísalo hoy en tu app."
+      "txt": "12:44–12:54 PM: tu inversión de Stori ($14,735, ganancia esperada $389.38) vencía el sáb 19 dic; el vie 18 era el último día para cambiar la reinversión automática. Juan contestó «Yo no tengo stori… Vélo»: revísalo en tu app."
     },
     {
       "id": "w-1218-1212-casa-wawa",
@@ -664,7 +664,7 @@ const WHATSAPP = [
         "nota": "chat"
       },
       "dia": "vie 18 dic",
-      "txt": "10:39–11:15 AM: confirmar con Eduardo el texto del segundo trofeo («Al supermercado héroe» o fue el autocorrector) antes de mañana sáb 19 dic."
+      "txt": "10:39–11:15 AM: confirmar con Eduardo el texto del segundo trofeo («Al supermercado héroe» o fue el autocorrector) antes del sáb 19 dic."
     },
     {
       "id": "w-1218-0845-totalplay",
@@ -6596,44 +6596,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1220-0855-casa-wawa",
+    "id": "s-1220-0958-checkin-cdmx",
     "urg": "rojo",
-    "txt": "Hoy dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti). En Reservándonos falta confirmar «Asistiré» o «Cancelar»."
+    "txt": "March te preguntó hoy a las 9:00 AM si te hace el check-in del vuelo AM 829 de mañana lun 21 dic (10:12 AM, Mérida → CDMX, con Juan, reserva DMVFSY) o si ya lo hiciste: contéstale y deja listas maleta y documentos hoy."
   },
   {
-    "id": "s-1220-0855-familia-piyamas",
+    "id": "s-1220-0958-familia-piyamas",
     "urg": "amarillo",
     "txt": "Hoy dom 20 dic, 1:00 PM: reunión familiar en piyamas. Llevas brownies; Roddolfo lleva hielo, refrescos y botanas. Solo faltaría definir la ensalada verde."
   },
   {
-    "id": "s-1220-0855-cumple-mafe",
+    "id": "s-1220-0958-cumple-mafe",
     "urg": "verde",
     "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda."
   },
   {
-    "id": "s-1220-0855-vuelo-cdmx",
+    "id": "s-1220-0958-klar-activar",
     "urg": "amarillo",
-    "txt": "Mañana lun 21 dic, 10:12 AM: vuelo AM 829 Mérida → CDMX (llega 12:20 PM, confirmación DMVFSY). Deja listas maleta y documentos hoy."
+    "txt": "Klar te recordó hoy a las 9:03 AM que, antes de enviar tu tarjeta física, debe concluir la activación de tu crédito en la app de Klar."
   },
   {
-    "id": "s-1220-0855-santander-3706",
+    "id": "s-1220-0958-santander-3706",
     "urg": "rojo",
     "txt": "March pregunta (sáb 19, 2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta. Si es tuya, March cierra la alerta de seguridad."
   },
   {
-    "id": "s-1220-0855-nomina-vac-march",
+    "id": "s-1220-0958-nomina-vac-march",
     "urg": "rojo",
     "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
   },
   {
-    "id": "s-1220-0855-pagos-semana",
+    "id": "s-1220-0958-pagos-semana",
     "urg": "rojo",
     "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91). Siguen sin marca de pago Banamex Platinum ••••3494 y Openbank Santander ••••9516, que vencían el mié 16 dic."
   },
   {
-    "id": "s-1220-0855-gabs-total",
+    "id": "s-1220-0958-gabs-total",
     "urg": "amarillo",
-    "txt": "Gabs te preguntó el sáb 19 a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de hoy 8:35 AM seguía sin respuesta escrita: pásale el total."
+    "txt": "Gabs te preguntó el sáb 19 a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper (subtotal visible $1,558.00); en la ronda de hoy 9:28 AM seguía entre los pendientes: pásale el total."
   }
 ];
 
