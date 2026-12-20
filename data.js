@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 3:58 PM (refresh horario; WhatsApp ronda dom 20 3:24 PM · Whoop 3:22 PM · Oura 3:56 PM · Solar Chess 3:12 PM)",
+  updated: "Actualizado dom 20 dic 2026, 4:58 PM (refresh horario; WhatsApp ronda dom 20 4:27 PM · Whoop 4:29 PM · Oura 4:55 PM · Solar Chess 4:08 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6597,44 +6597,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1220-1555-pagos-march",
+  "id": "s-1220-1655-pagos-march",
   "urg": "rojo",
   "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale hoy."
  },
  {
-  "id": "s-1220-1555-checkin-cdmx",
+  "id": "s-1220-1655-checkin-cdmx",
   "urg": "rojo",
-  "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY); March preguntó a las 9:00 AM si te hace el check-in. Confírmale hoy y deja listas maleta y documentos."
+  "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in ya está abierto. Confírmale hoy a March si lo haces y deja listas maleta y documentos."
  },
  {
-  "id": "s-1220-1555-amazon-manana",
+  "id": "s-1220-1655-trofeos-plinio",
+  "urg": "amarillo",
+  "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes de tu viaje de mañana: recógelos hoy."
+ },
+ {
+  "id": "s-1220-1655-amazon-manana",
   "urg": "amarillo",
   "txt": "Amazon México avisó hoy a las 2:41 PM que el pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori) llega mañana lun 21, día del vuelo: deja dicho quién lo recibe en casa."
  },
  {
-  "id": "s-1220-1555-pagos-semana",
+  "id": "s-1220-1655-pagos-semana",
   "urg": "rojo",
-  "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91), según Control de Gastos de diciembre."
+  "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total."
  },
  {
-  "id": "s-1220-1555-nomina-vac-march",
+  "id": "s-1220-1655-nomina-vac-march",
   "urg": "rojo",
   "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
  },
  {
-  "id": "s-1220-1555-cumple-mafe",
-  "urg": "verde",
-  "txt": "Hoy dom 20 dic es el cumpleaños de Mafe Pineda: si aún no la felicitas, hazlo hoy."
- },
- {
-  "id": "s-1220-1555-klar-activar",
+  "id": "s-1220-1655-klar-activar",
   "urg": "amarillo",
   "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."
  },
  {
-  "id": "s-1220-1555-gabs-total",
+  "id": "s-1220-1655-gabs-total",
   "urg": "amarillo",
-  "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 3:24 PM seguía pendiente: pásale el total."
+  "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 4:27 PM seguía pendiente: pásale el total."
  }
 ];
 
