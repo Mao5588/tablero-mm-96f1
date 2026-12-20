@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 13 de diciembre de 2026",
-  updated: "Actualizado sáb 19 dic 2026, 5:58 PM (refresh horario; WhatsApp ronda 5:32 PM · Oura 5:56 PM · Solar Chess 5:36 PM)",
+  updated: "Actualizado sáb 19 dic 2026, 7:00 PM (refresh horario; WhatsApp ronda 6:45 PM · Oura 6:59 PM · Solar Chess 5:36 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -56,8 +56,8 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
-  {"id": "r-1220-reunion-familia", "urg": "amarillo", "fijo": true, "dia": "dom 20 dic · 1:00 PM", "txt": "Reunión familiar en piyamas («Multa al que no venga en piyamas»): llevar brownies. Tía Gaby preguntó quién lleva botanas, ensalada verde, refrescos y hielo.", "det": "WhatsApp grupo FAMILIA 6:43 PM (vía Chief sáb 19 dic 6:46 PM, hora de Mérida)", "hasta": "2026-12-20"},
-  {"id": "r-1219-veronica-pasa-casa", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (en breve)", "txt": "Veronica Mendicuti pasa por tu casa en breve (a las 10:22 AM avisó que va a Walmart, a tu casa y a AT&T).", "det": "WhatsApp Veronica Mendicuti (10:22 AM), vía Chief sáb 19 dic 10:34 AM (hora de Mérida)", "hasta": "2026-12-19"},
+  {"id": "r-1220-reunion-familia", "urg": "amarillo", "fijo": true, "dia": "dom 20 dic · 1:00 PM", "txt": "Reunión familiar en piyamas («Multa al que no venga en piyamas»): llevar brownies. Tía Gaby preguntó quién lleva botanas, ensalada verde, refrescos y hielo.", "det": "WhatsApp grupo FAMILIA 6:43 PM (vía Chief sáb 19 dic 6:46 PM, hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
+  {"id": "r-1219-veronica-pasa-casa", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (en breve)", "txt": "Veronica Mendicuti pasa por tu casa en breve (a las 10:22 AM avisó que va a Walmart, a tu casa y a AT&T).", "det": "WhatsApp Veronica Mendicuti (10:22 AM), vía Chief sáb 19 dic 10:34 AM (hora de Mérida)", "hasta": "2026-12-19T18:00:00-06:00"},
   {"id": "r-1224-1400-arely-ahorro", "urg": "amarillo", "dia": "jue 24 dic 2:00–2:15 PM", "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).", "det": "Google Calendar (principal) leído sáb 19 dic ~10:10 AM (hora de Mérida), botón iPhone", "hasta": "2026-12-24T14:15:00-06:00"},
   {"id": "r-1226-0900-tc-telcel", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Telcel (día 28) (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído sáb 19 dic ~10:10 AM (hora de Mérida), botón iPhone", "hasta": "2026-12-26T10:00:00-06:00"},
   {"id": "r-1226-0900-tc-rappi", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Rappi (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído sáb 19 dic ~10:10 AM (hora de Mérida), botón iPhone", "hasta": "2026-12-26T10:00:00-06:00"},
@@ -67,13 +67,13 @@ const RECORDATORIOS = [
   {"id": "r-1218-emplumado-cena", "urg": "amarillo", "fijo": true, "dia": "hoy vie 18 dic · 9:00 PM", "txt": "Cena en Emplumado (10 personas, Terraza), reserva a nombre de Gabriela Zamora — pendiente confirmarles las 9:00 PM por WhatsApp.", "det": "WhatsApp (ronda Chief vie 18 dic 6:38 PM, hora de Mérida)", "hasta": "2026-12-18T23:59:00-06:00"},
   {"id":"r-1218-comida-chaya-maya-etel","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic","txt":"Comida en La Chaya Maya propuesta por Etelvina (Gabs confirmó «Si nn» a las 11:50 AM).","det":"WhatsApp Etelvina 11:02 AM y Gabs 11:13 / 11:50 AM (ronda Chief vie 18 dic 12:32 PM, hora de Mérida)","hasta":"2026-12-18T21:00:00-06:00"},
   {"id":"r-1220-casa-wawa-merida","urg":"amarillo","fijo":true,"dia":"dom 20 dic · 9:00 AM","txt":"Reserva confirmada en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti) — Plaza Mangus Local 16, Av. García Lavín x Periférico Norte.","det":"WhatsApp Reservándonos 12:12 PM · Calle 32, Av. García Lavín x Anillo Periférico Norte, Plaza Mangus Local 16, C.P. 97305 (ronda Chief vie 18 dic 12:32 PM, hora de Mérida)","hasta":"2026-12-20T12:00:00-06:00"},
-  {"id": "r-1219-trofeos-plinio", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (listos 12:19 PM)", "txt": "2 trofeos extra de Eduardo Conde Plinioo ya están listos desde las 12:19 PM (le dijiste «Te busco en 5»; falta coordinar la entrega).", "det": "WhatsApp Eduardo Conde Plinioo 12:19 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19"},
+  {"id": "r-1219-trofeos-plinio", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (listos 12:19 PM)", "txt": "2 trofeos extra de Eduardo Conde Plinioo ya están listos desde las 12:19 PM (le dijiste «Te busco en 5»; falta coordinar la entrega).", "det": "WhatsApp Eduardo Conde Plinioo 12:19 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
   {"id":"r-1218-vuelo-gabs-jonathan","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic 3:23 PM","txt":"Llegada de Gabs y Jonathan a Mérida en vuelo Viva VER→MID (sale 1:58 PM, llega 3:23 PM, puerta A3, clave FHJVWA, 2 pasajeros).","det":"WhatsApp (ronda Chief vie 18 dic 10:46 AM, hora de Mérida)","hasta":"2026-12-18T18:00:00-06:00"},
-  {"id": "r-1218-nol-cambio-reserva", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic · 9:00 PM", "txt": "Cena en Restaurante Nol (10 personas) confirmada a las 9:00 PM (movida de 8:00 PM): 10 min de tolerancia, cocina cierra 10:00 PM, último plato 10:15 PM, restaurante cierra 11:00 PM. Menú degustación completo con cambio a camote y coliflor para 2 personas.", "det": "WhatsApp ronda Chief sáb 19 dic 5:32 PM (hora de Mérida)", "hasta": "2026-12-19"},
+  {"id": "r-1218-nol-cambio-reserva", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic · 9:00 PM", "txt": "Cena en Restaurante Nol (10 personas) confirmada a las 9:00 PM (movida de 8:00 PM): 10 min de tolerancia, cocina cierra 10:00 PM, último plato 10:15 PM, restaurante cierra 11:00 PM. Menú degustación completo con cambio a camote y coliflor para 2 personas.", "det": "WhatsApp ronda Chief sáb 19 dic 5:32 PM (hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
   {"id": "r-1221-salida-viaje", "urg": "amarillo", "fijo": true, "dia": "lun 21 dic (pasado mañana)", "txt": "Salida de viaje el lunes 21 dic en la mañana (vuelo AM 829 a CDMX 10:12 AM).", "det": "WhatsApp chat con Eddie Manuel Mendicuti 4:48 PM (ronda Chief vie 18 dic 5:23 PM, hora de Mérida)", "hasta": "2026-12-21T14:00:00-06:00"},
   {"id": "r-1224-0900-carteras-gabri", "urg": "verde", "dia": "jue 24 dic 9:00 AM", "txt": "Darle carteras a Gabri (calendario).", "det": "Google Calendar (principal) leído jue 17 dic ~7:45 PM (hora de Mérida)", "hasta": "2026-12-24T23:59:00-06:00"},
   {"id": "r-1220-navidad-ensenat-gaby", "urg": "amarillo", "dia": "dom 20 dic (sin hora)", "txt": "Navidad Enseñat y desayuno con Gaby; tal vez llevarla al aeropuerto. Ojo: Chief lo marca como posible choque con el viaje a CDMX del 20 dic; el vuelo AM 829 a CDMX en el calendario es el lunes 21 a las 10:12 AM.", "det": "WhatsApp chat Mau y Juan (ronda de Chief mié 16 dic 10:31 AM, hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
-  {"id": "r-1219-cumple-gaby", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (comida/botanero y cena)", "txt": "Cumpleaños de tu amiga Gaby (de Veracruz): comida/botanero hoy en El Lucero del Alba, por Santa Lucía (Gabs confirmó «Oki» 12:21 PM), y cena en Restaurante Nol (9:00 PM). Su tía Gaby cumple el 23 de febrero.", "det": "WhatsApp Gabs 12:21 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19"},
+  {"id": "r-1219-cumple-gaby", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (comida/botanero y cena)", "txt": "Cumpleaños de tu amiga Gaby (de Veracruz): comida/botanero hoy en El Lucero del Alba, por Santa Lucía (Gabs confirmó «Oki» 12:21 PM), y cena en Restaurante Nol (9:00 PM). Su tía Gaby cumple el 23 de febrero.", "det": "WhatsApp Gabs 12:21 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
   {"id": "r-1216-plinio", "urg": "amarillo", "dia": "hoy mié 16 dic (sin hora)", "txt": "Plinio: Juan te preguntó si hoy lo tienes y dijiste que sí. No se dio hora ni lugar.", "det": "WhatsApp chat Mau y Juan, 12:49 PM (ronda de Chief mié 16 dic, hora de Mérida)", "hasta": "2026-12-16T23:59:00-06:00"},
   {"id": "r-1216-1400-aida-barrera", "urg": "amarillo", "dia": "hoy mié 16 dic 2:00 PM", "txt": "VAC: cita con la señora Aida Barrera, pasada a las 2 PM.", "det": "WhatsApp VAC (ronda de Chief mié 16 dic, hora de Mérida)", "hasta": "2026-12-16T15:00:00-06:00"},
   {"id": "r-1218-terraza-gabs", "urg": "amarillo", "dia": "vie 18 dic 9:00 PM (tentativa)", "txt": "Terraza que recomendó Plinio, a nombre de Gabs, 9 PM: pasaría al viernes 18 si Nol acepta el cambio al sábado 19. No se ve el nombre del lugar.", "det": "WhatsApp (ronda de Chief mié 16 dic, hora de Mérida)", "hasta": "2026-12-18T23:30:00-06:00"},
@@ -454,6 +454,43 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+    {
+      "id": "w-1219-1807-gabs-total-super",
+      "urg": "amarillo",
+      "whatsapp": {
+        "chat": "Gabs",
+        "verificado": true,
+        "nota": "chat"
+      },
+      "dia": "sáb 19 dic",
+      "txt": "6:07 PM: tras la captura del pedido de súper que le mandaste a las 5:55 PM (subtotal visible $1,558.00), Gabs pregunta «Ok cuanto fue nn / Porfa». Pendiente: pasarle el total.",
+      "det": "wa-hourly-2026-12-19-1840.md"
+    },
+    {
+      "id": "w-1219-1733-mauyjuan-elliot",
+      "urg": "verde",
+      "whatsapp": {
+        "chat": "Mau y Juan",
+        "verificado": true,
+        "nota": "chat"
+      },
+      "dia": "sáb 19 dic",
+      "txt": "5:33 PM: Juan preguntó «Como que Elliot tiene Parkinson... No?» y está pendiente que le contestes (a las 6:38 PM solo salió el reporte solar automático).",
+      "det": "wa-hourly-2026-12-19-1840.md"
+    },
+    {
+      "id": "w-1219-1819-rappi-retrasado",
+      "urg": "verde",
+      "whatsapp": {
+        "chat": "Rappi",
+        "verificado": true,
+        "nota": "chat"
+      },
+      "dia": "sáb 19 dic",
+      "txt": "6:19 PM: Rappi avisa que tu pedido en Chedraui, Mérida Norte (estimado 5:58 PM) está retrasado. Revisar que llegue.",
+      "det": "wa-hourly-2026-12-19-1840.md",
+      "hasta": "2026-12-19T23:59:00-06:00"
+    },
     {
       "id": "w-1219-1623-sweethome-faltantes",
       "urg": "amarillo",
@@ -6532,14 +6569,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1219-1758-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP, a tu nombre, es tu cuenta: hoy 10:27 AM le enviaste $1,476.09 desde Stori. Si es tuya, March cierra la alerta de seguridad."},
-  {"id": "s-1219-1758-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
-  {"id": "s-1219-1758-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según Control de Gastos de diciembre."},
-  {"id": "s-1219-1758-nol-cena", "urg": "amarillo", "txt": "Hoy sáb 19 dic, 9:00 PM: cena en Restaurante Nol (10 personas) por el cumpleaños de Gaby. La reservación se movió de 8:00 PM a 9:00 PM, con 10 min de tolerancia (llegar a más tardar 9:10 PM); la cocina cierra a las 10:00 PM."},
-  {"id": "s-1219-1758-faltantes-casa", "urg": "amarillo", "txt": "Areli dejó en Sweet home (3:55 PM) la lista de faltantes de casa: huevo, tortillas y pan."},
-  {"id": "s-1219-1758-trofeos-plinio", "urg": "amarillo", "txt": "Los 2 trofeos extra de Eduardo Conde Plinioo están listos desde las 12:19 PM; a las 4:54 PM le diste seguimiento («Que onda nn?») y sigue sin responder. Falta coordinar la entrega."},
-  {"id": "s-1219-1758-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16."},
-  {"id": "s-1219-1758-brownies-familia", "urg": "amarillo", "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar (chat FAMILIA). Confirmaste «Yo llevo brownies»: cómpralos antes de la 1:00 PM."}
+  {"id": "s-1219-1900-nol-cena", "urg": "amarillo", "txt": "Hoy sáb 19 dic, 9:00 PM: cena en Restaurante Nol (10 personas). Hay 10 min de tolerancia (llegar antes de 9:10 PM) y la cocina cierra a las 10:00 PM."},
+  {"id": "s-1219-1900-gabs-total", "urg": "amarillo", "txt": "Gabs te preguntó a las 6:07 PM «Ok cuanto fue nn / Porfa» por el pedido de súper que le mandaste (subtotal visible $1,558.00): pásale el total."},
+  {"id": "s-1219-1900-santander-3706", "urg": "rojo", "txt": "March pregunta (2:44 PM) si la CLABE terminación 3706 en STP es tu cuenta (hoy 10:27 AM enviaste $1,476.09 desde Stori). Si es tuya, March cierra la alerta de seguridad."},
+  {"id": "s-1219-1900-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC de hoy: $54,598.59 con ellas o $53,848.59 sin ellas."},
+  {"id": "s-1219-1900-pagos-vencidos", "urg": "rojo", "txt": "Siguen sin marca de pago Banamex Platinum ••••3494 ($9,278.79) y Openbank Santander ••••9516 ($2,638.24), que vencían el mié 16 dic según el Control de Gastos de diciembre."},
+  {"id": "s-1219-1900-familia-piyamas", "urg": "amarillo", "txt": "Mañana dom 20 dic, 1:00 PM: reunión familiar en piyamas («Multa al que no venga en piyamas»). Llevas brownies; Tía Gaby preguntó quién lleva botanas, ensalada verde, refrescos y hielo."},
+  {"id": "s-1219-1900-casa-wawa", "urg": "amarillo", "txt": "Mañana dom 20 dic, 9:00 AM: reserva en Casa Wawa Mérida (12 personas, a nombre de Veronica Mendicuti), Plaza Mangus Local 16, Av. García Lavín x Periférico Norte."},
+  {"id": "s-1219-1900-faltantes-casa", "urg": "verde", "txt": "Areli dejó en Sweet home (3:55 PM) la lista de faltantes de casa: huevo, tortillas y pan."}
 ];
 
 const SALUD = {
