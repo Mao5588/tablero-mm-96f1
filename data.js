@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 10:00 PM (refresh horario; WhatsApp ronda dom 20 9:29 PM · Whoop 9:23 PM · Oura 9:59 PM · uso 8:57 PM · Solar Chess 9:00 PM)",
+  updated: "Actualizado dom 20 dic 2026, 10:52 PM (refresh horario; WhatsApp ronda dom 20 9:29 PM · Whoop 10:30 PM · Oura 10:50 PM · uso 10:03 PM · Solar Chess 9:00 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6597,14 +6597,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id": "s-1220-2158-checkin-cdmx", "urg": "rojo", "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in está abierto, según March (9:00 AM): haz el check-in esta noche y deja listas maleta y documentos."},
- {"id": "s-1220-2158-pagos-march", "urg": "rojo", "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale esta noche."},
- {"id": "s-1220-2158-pagos-semana", "urg": "rojo", "txt": "Esta semana vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."},
- {"id": "s-1220-2158-montessori-recibe", "urg": "amarillo", "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."},
- {"id": "s-1220-2158-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."},
- {"id": "s-1220-2158-trofeos-plinio", "urg": "amarillo", "txt": "Eduardo Conde Plinioo avisó hoy a las 9:15 PM que terminaba de cenar para pasar hoy por tus 2 trofeos; le respondiste «Si / Gracias nn» (9:22 PM): tenlos a la mano por si llega esta noche."},
- {"id": "s-1220-2158-klar-tarjeta", "urg": "amarillo", "txt": "Klar te recordó hoy a las 9:03 AM que debes concluir la activación de tu crédito en la app antes de que envíen tu tarjeta física: termínalo antes de salir mañana a CDMX."},
- {"id": "s-1220-2158-ultrahuman-max", "urg": "verde", "txt": "Hoy a las 9:42 PM Apple confirmó tu suscripción a Ultrahuman Max: 1 mes gratis desde hoy y después $199 al mes desde el 20 ene 2027; si no la quieres, cancélala al menos un día antes de esa fecha."}
+ {"id": "s-1220-2252-checkin-cdmx", "urg": "rojo", "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in está abierto, según March (9:00 AM): termina el check-in esta noche y deja listas maleta y documentos."},
+ {"id": "s-1220-2252-pagos-march", "urg": "rojo", "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale antes de salir."},
+ {"id": "s-1220-2252-pagos-semana", "urg": "rojo", "txt": "Esta semana (lun 21–dom 27) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."},
+ {"id": "s-1220-2252-montessori-recibe", "urg": "amarillo", "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649, pedido 701-0943738-1684250), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."},
+ {"id": "s-1220-2252-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."},
+ {"id": "s-1220-2252-valsartan-juan", "urg": "amarillo", "txt": "Juan te pidió hoy a las 8:41 PM (Mau y Juan) Valsartán de 80 mg de Farmacias Similares y le contestaste «Perf»: cómpralo antes de salir mañana a CDMX."},
+ {"id": "s-1220-2252-klar-tarjeta", "urg": "amarillo", "txt": "Klar te recordó hoy a las 9:03 AM que debes concluir la activación de tu crédito en la app antes de que envíen tu tarjeta física: termínalo antes de salir mañana a CDMX."},
+ {"id": "s-1220-2252-ultrahuman-max", "urg": "verde", "txt": "Hoy a las 9:42 PM Apple confirmó tu suscripción a Ultrahuman Max: 1 mes gratis desde hoy y después $199 al mes desde el 20 ene 2027; si no la quieres, cancélala al menos un día antes de esa fecha."}
 ];
 
 
