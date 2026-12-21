@@ -7780,6 +7780,7 @@ const URGENTES_MANUAL = [
 ];
 
 const HECHOS = [
+  "r-etelvina-merida",
   "c-1212-2118-scotia-oxxo",
   "c-1209-1223-plata-login",
   "c-1209-1141-freddy-caja-ahorro",
