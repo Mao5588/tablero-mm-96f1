@@ -7,8 +7,8 @@
 (function(){
 const META = {
   nombre: "Mau",
-  fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 10:52 PM (refresh horario; WhatsApp ronda dom 20 9:29 PM · Whoop 10:30 PM · Oura 10:50 PM · uso 10:57 PM · Solar Chess 9:00 PM)",
+  fecha: "Lunes 21 de diciembre de 2026",
+  updated: "Actualizado lun 21 dic 2026, 8:00 AM (refresh horario; correos/calendario 7:58 AM · WhatsApp ronda dom 20 9:29 PM · Whoop 7:35 AM · Oura 7:57 AM · Solar Chess 6:46 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -73,7 +73,7 @@ const RECORDATORIOS = [
   {"id": "r-1219-trofeos-plinio", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (listos 12:19 PM)", "txt": "2 trofeos extra de Eduardo Conde Plinioo ya están listos desde las 12:19 PM (le dijiste «Te busco en 5»; falta coordinar la entrega).", "det": "WhatsApp Eduardo Conde Plinioo 12:19 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
   {"id":"r-1218-vuelo-gabs-jonathan","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic 3:23 PM","txt":"Llegada de Gabs y Jonathan a Mérida en vuelo Viva VER→MID (sale 1:58 PM, llega 3:23 PM, puerta A3, clave FHJVWA, 2 pasajeros).","det":"WhatsApp (ronda Chief vie 18 dic 10:46 AM, hora de Mérida)","hasta":"2026-12-18T18:00:00-06:00"},
   {"id": "r-1218-nol-cambio-reserva", "urg": "rojo", "fijo": true, "dia": "hoy sáb 19 dic · 9:00 PM", "txt": "Restaurante Nol (10 personas, 9:00 PM · 10 min tolerancia · cocina cierra 10:00 PM): a las 7:12 PM propusieron pre-ordenar platillos antes de llegar. A las 8:30 PM les respondiste «Ahora les comento»; falta confirmarles tu decisión antes de llegar.", "det": "WhatsApp Restaurante Nol 7:12 PM y 8:30 PM (vía Chief, ronda sáb 19 dic 8:31 PM, archivo 8:34 PM, hora de Mérida)", "hasta": "2026-12-19"},
-  {"id": "r-1221-salida-viaje", "urg": "rojo", "fijo": true, "dia": "mañana lun 21 dic · 10:12 AM", "txt": "Vuelo a CDMX · Aeroméxico AM 829 (10:12 AM, Mérida → CDMX, con Juan, clave DMVFSY): check-in pendiente.", "det": "Chat March dom 20 dic 9:00 AM (vía Chief 9:30 AM, hora de Mérida)", "hasta": "2026-12-21T23:59:00-06:00"},
+  {"id": "r-1221-salida-viaje", "urg": "rojo", "fijo": true, "dia": "hoy lun 21 dic · 10:12 AM", "txt": "Vuelo a CDMX · Aeroméxico AM 829 (10:12 AM, Mérida → CDMX, con Juan, clave DMVFSY): check-in pendiente.", "det": "Chat March dom 20 dic 9:00 AM (vía Chief 9:30 AM, hora de Mérida)", "hasta": "2026-12-21T23:59:00-06:00"},
   {"id": "r-1224-0900-carteras-gabri", "urg": "verde", "dia": "jue 24 dic 9:00 AM", "txt": "Darle carteras a Gabri (calendario).", "det": "Google Calendar (principal) leído jue 17 dic ~7:45 PM (hora de Mérida)", "hasta": "2026-12-24T23:59:00-06:00"},
   {"id": "r-1220-navidad-ensenat-gaby", "urg": "amarillo", "dia": "dom 20 dic (sin hora)", "txt": "Navidad Enseñat y desayuno con Gaby; tal vez llevarla al aeropuerto. Ojo: Chief lo marca como posible choque con el viaje a CDMX del 20 dic; el vuelo AM 829 a CDMX en el calendario es el lunes 21 a las 10:12 AM.", "det": "WhatsApp chat Mau y Juan (ronda de Chief mié 16 dic 10:31 AM, hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
   {"id": "r-1219-cumple-gaby", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (comida/botanero y cena)", "txt": "Cumpleaños de tu amiga Gaby (de Veracruz): comida/botanero hoy en El Lucero del Alba, por Santa Lucía (Gabs confirmó «Oki» 12:21 PM), y cena en Restaurante Nol (9:00 PM). Su tía Gaby cumple el 23 de febrero.", "det": "WhatsApp Gabs 12:21 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
@@ -6598,14 +6598,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id": "s-1220-2252-checkin-cdmx", "urg": "rojo", "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in está abierto, según March (9:00 AM): termina el check-in esta noche y deja listas maleta y documentos."},
- {"id": "s-1220-2252-pagos-march", "urg": "rojo", "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale antes de salir."},
- {"id": "s-1220-2252-pagos-semana", "urg": "rojo", "txt": "Esta semana (lun 21–dom 27) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."},
- {"id": "s-1220-2252-montessori-recibe", "urg": "amarillo", "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649, pedido 701-0943738-1684250), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."},
- {"id": "s-1220-2252-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."},
- {"id": "s-1220-2252-valsartan-juan", "urg": "amarillo", "txt": "Juan te pidió hoy a las 8:41 PM (Mau y Juan) Valsartán de 80 mg de Farmacias Similares y le contestaste «Perf»: cómpralo antes de salir mañana a CDMX."},
- {"id": "s-1220-2252-klar-tarjeta", "urg": "amarillo", "txt": "Klar te recordó hoy a las 9:03 AM que debes concluir la activación de tu crédito en la app antes de que envíen tu tarjeta física: termínalo antes de salir mañana a CDMX."},
- {"id": "s-1220-2252-ultrahuman-max", "urg": "verde", "txt": "Hoy a las 9:42 PM Apple confirmó tu suscripción a Ultrahuman Max: 1 mes gratis desde hoy y después $199 al mes desde el 20 ene 2027; si no la quieres, cancélala al menos un día antes de esa fecha."}
+ {"id": "s-1221-0800-checkin-cdmx", "urg": "rojo", "txt": "Hoy lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY); el check-in estaba abierto desde ayer 9:00 AM, según March: termínalo antes de salir y lleva documentos y maleta."},
+ {"id": "s-1221-0800-pagos-march", "urg": "rojo", "txt": "March te preguntó ayer a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence hoy lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale antes de salir."},
+ {"id": "s-1221-0800-pagos-semana", "urg": "rojo", "txt": "Esta semana (lun 21–dom 27) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."},
+ {"id": "s-1221-0800-montessori-recibe", "urg": "amarillo", "txt": "Amazon ya envió el Montessori 10 en 1 ($649, pedido 701-0943738-1684250) y llega hoy lun 21 mientras estás en CDMX, según March (ayer 6:27 PM): deja dicho quién lo recibe en casa."},
+ {"id": "s-1221-0800-valsartan-juan", "urg": "amarillo", "txt": "Juan te pidió anoche a las 8:41 PM (Mau y Juan) Valsartán de 80 mg de Farmacias Similares y le contestaste «Perf»: cómpralo antes de salir hoy a CDMX."},
+ {"id": "s-1221-0800-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."},
+ {"id": "s-1221-0800-klar-tarjeta", "urg": "amarillo", "txt": "Klar te recordó ayer a las 9:03 AM que debes concluir la activación de tu crédito en la app antes de que envíen tu tarjeta física."},
+ {"id": "s-1221-0800-foundayz", "urg": "verde", "txt": "Anoche a las 9:05 PM preguntaste al +52 999 455 6394 si tienen Foundayz de 14.5 en Mérida y aún no responden (ronda WhatsApp 9:26 PM de ayer)."}
 ];
 
 
