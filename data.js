@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 21 de diciembre de 2026",
-  updated: "Actualizado lun 21 dic 2026, 12:03 PM (refresh horario; WhatsApp ronda lun 21 11:35 AM · correos Gmail mau5588 + Hotmail ~12:00 PM · calendario ~12:00 PM · tarjetas sin cambios · Oura 12:00 PM · Whoop/Ultrahuman 11:30 AM · Solar Chess 11:06 AM)",
+  updated: "Actualizado lun 21 dic 2026, 1:00 PM (refresh horario; WhatsApp ronda lun 21 12:30 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~12:56 PM · calendario ~12:57 PM · tarjetas sin cambios · Oura 12:58 PM · Whoop/Ultrahuman 12:26 PM · Solar Chess 11:06 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -463,6 +463,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+    {"id": "w-1221-1222-primo-testamento", "urg": "amarillo", "whatsapp": {"chat": "Lic. José Luis Muñoz Primo", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 12:22–12:23 PM", "txt": "12:22–12:23 PM: el Lic. José Luis Muñoz Primo respondió tu consulta sobre el testamento: preguntó si es sencillo o muy complejo y cotizó $3,500 MXN si es sencillo y entre $5,000 y $6,500 MXN si es complejo. Falta responderle.", "det": "wa-hourly-2026-12-21-1230.md"},
+    {"id": "w-1221-1224-veronica-puchis", "urg": "verde", "whatsapp": {"chat": "Match Veronica Mendicuti", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 12:24 PM", "txt": "12:24 PM: Verónica te escribió «Puchis 12 del día se Quito de Gabriel y Tía Faty». Sin respuesta tuya aún.", "det": "wa-hourly-2026-12-21-1230.md"},
     {"id": "w-1221-1103-va-circuito-mosquitero", "urg": "rojo", "whatsapp": {"chat": "VA CIRCUITO", "verificado": true, "nota": "grupo"}, "dia": "hoy lun 21 dic · 10:59–11:13 AM", "txt": "11:03 AM: la Ing. Judith preguntó con urgencia «¿para cuándo instalan el mosquitero? Sí me urge porque sí se me están metiendo muchas moscas»; aún sin respuesta en el grupo. 10:59–11:00 AM: la Sra. Suemi Ávalos pidió otra ventana igual (aluminio bronce con transparente, mosquitero fijo, base 89.5 × alto 119). 11:04–11:13 AM: Ángeles preguntó si ya se pagó el zoclo hérculite de Crío; VAC respondió que se pasó a pago el sábado, pero aún no le mandan el comprobante.", "det": "wa-hourly-2026-12-21-1135.md"},
     {"id": "w-1221-0958-amazon-pedido-martes", "urg": "amarillo", "whatsapp": {"chat": "Amazon México", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 9:58 AM", "txt": "9:58 AM: Amazon México confirmó tu pedido 701-9126119-9505844 (1 artículo), con entrega estimada mañana mar 22 dic, mientras estás en CDMX: prever quién lo recibe junto con los demás envíos.", "det": "wa-hourly-2026-12-21-1042.md"},
     {"id": "w-1221-1002-urgencias-conectores-esquineros", "urg": "verde", "whatsapp": {"chat": "Urgencias herramax", "verificado": true, "nota": "grupo"}, "dia": "hoy lun 21 dic · 10:02 AM", "txt": "10:02–10:04 AM: Nabile pidió a Moisés Serrano solicitar stock de 20 piezas del Conector Esquinero Rectangular 3 Ac Inox Satín Escuadra (agotado; reponer exhibición y tener inventario). Moisés preguntó la cantidad y Nabile confirmó 20. Seguimiento operativo entre ellos.", "det": "wa-hourly-2026-12-21-1042.md"},
@@ -6613,13 +6615,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id": "s-1221-1157-pagos-hoy-manana", "urg": "rojo", "txt": "Pagos de tarjeta: March recordó hoy a las 8:14 AM que Scotiabank vence hoy lun 21. Mañana mar 22 vencen Plata ••••9109 ($5,731.66, mínimo $950; March indica mínimo $3,330.35) y Santander J."},
- {"id": "s-1221-1157-va-mosquitero", "urg": "rojo", "txt": "VA CIRCUITO: la Ing. Judith preguntó hoy a las 11:03 AM con urgencia para cuándo instalan el mosquitero y sigue sin respuesta. En el mismo grupo, la Sra. Suemi Ávalos pidió otra ventana igual (89.5 × 119) y falta el comprobante de pago del zoclo hérculite de Crío."},
- {"id": "s-1221-1157-semana-control", "urg": "amarillo", "txt": "Según el Control de Gastos de diciembre (sin cambios), esta semana (lun 21–dom 27) hay 4 pagos por $17,006.32: Plata ••••9109 mar 22 ($5,731.66), Mercado Pago mié 23 ($2,266.02), Scotia Travel World Elite ••••8664 mié 23 ($3,254.73) y Santander LikeU ••••8728 jue 24 ($5,753.91)."},
- {"id": "s-1221-1157-paquetes-recibe", "urg": "amarillo", "txt": "Mientras estás en CDMX: el Montessori 10 en 1 de Amazon ($649) está en proceso de entrega hoy lun 21. Mañana mar 22 llegan el pedido Amazon 701-9126119-9505844 y Bluey: deja dicho quién los recibe en casa."},
- {"id": "s-1221-1157-herramax-faltantes", "urg": "amarillo", "txt": "Herramax: hoy a las 11:32 AM Samuel Can Can mandó la lista de faltantes en piso de ventas y pidió seguimiento o ajustes. Sigue abierto lo de las 4 tapas de 1 1/2 negras (1380009NE), que ningún proveedor maneja en esa medida: falta definir alternativa o devolución."},
- {"id": "s-1221-1157-regla-compras", "urg": "amarillo", "txt": "Claude Duet dejó hoy en su resumen de las 7:50 AM un pendiente: aprobar la regla de compras de la tienda (mínimos por artículo y quién autoriza excepciones); sugiere ir con las dos primeras propuestas."},
- {"id": "s-1221-1157-sueno", "urg": "verde", "txt": "Para dormir esta noche en CDMX: el horario sugerido es acostarte a las 10:45 PM para levantarte a las 7:30 AM (anoche dormiste 5:56 según Whoop y te acostaste a las 12:40 AM según Oura)."}
+ {"id": "s-1221-1255-primo-testamento", "urg": "amarillo", "txt": "Lic. José Luis Muñoz Primo te respondió hoy a las 12:22 PM sobre el testamento: pregunta si es sencillo o complejo; cuesta $3,500 si es sencillo y entre $5,000 y $6,500 si es complejo. Falta contestarle."},
+ {"id": "s-1221-1255-pagos-manana", "urg": "rojo", "txt": "Pagos de tarjeta: March recordó hoy a las 8:14 AM que Scotiabank vence hoy lun 21. Mañana mar 22 vencen Plata ••••9109 ($5,731.66, mínimo $950; March indica mínimo $3,330.35) y Santander J."},
+ {"id": "s-1221-1255-va-mosquitero", "urg": "rojo", "txt": "VA CIRCUITO: la Ing. Judith sigue esperando fecha para instalar el mosquitero (lo pidió con urgencia hoy a las 11:03 AM). También siguen pendientes la ventana 89.5 × 119 de la Sra. Suemi Ávalos y el comprobante del zoclo hérculite de Crío."},
+ {"id": "s-1221-1255-paquetes-recibe", "urg": "amarillo", "txt": "Mientras estás en CDMX: el Montessori 10 en 1 de Amazon ($649) está en proceso de entrega hoy lun 21. Mañana mar 22 llegan el pedido Amazon 701-9126119-9505844 y Bluey: deja dicho quién los recibe en casa."},
+ {"id": "s-1221-1255-herramax-faltantes", "urg": "amarillo", "txt": "Herramax: hoy a las 11:32 AM Samuel Can Can mandó la lista de faltantes en piso de ventas y pidió seguimiento o ajustes. Sigue abierto lo de las 4 tapas de 1 1/2 negras (1380009NE), que ningún proveedor maneja en esa medida."},
+ {"id": "s-1221-1255-semana-control", "urg": "amarillo", "txt": "Según el Control de Gastos de diciembre (sin cambios), esta semana (lun 21–dom 27) quedan 4 pagos por $17,006.32: Plata ••••9109 mar 22 ($5,731.66), Mercado Pago mié 23 ($2,266.02), Scotia Travel World Elite ••••8664 mié 23 ($3,254.73) y Santander LikeU ••••8728 jue 24 ($5,753.91)."},
+ {"id": "s-1221-1255-regla-compras", "urg": "amarillo", "txt": "Claude Duet dejó hoy en su resumen de las 7:50 AM un pendiente: aprobar la regla de compras de la tienda (mínimos por artículo y quién autoriza excepciones); sugiere ir con las dos primeras propuestas."},
+ {"id": "s-1221-1255-sueno", "urg": "verde", "txt": "Para dormir esta noche en CDMX: el horario sugerido es acostarte a las 10:45 PM para levantarte a las 7:30 AM (anoche dormiste 5:56 según Whoop; Oura marca que te acostaste a las 12:40 AM)."}
 ];
 
 
