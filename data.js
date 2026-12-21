@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 7:00 PM (refresh horario; WhatsApp ronda dom 20 6:41 PM · Whoop 6:27 PM · Oura 6:56 PM · Solar Chess 5:43 PM)",
+  updated: "Actualizado dom 20 dic 2026, 7:56 PM (refresh horario; WhatsApp ronda dom 20 7:29 PM · Whoop 7:26 PM · Oura 7:56 PM · Solar Chess 5:43 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -58,7 +58,7 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
   {"id": "r-1220-cumple-mafe", "urg": "verde", "fijo": true, "dia": "hoy dom 20 dic", "txt": "Cumpleaños de Mafe Pineda.", "det": "Vía Chief dom 20 dic 8:38 AM (hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
-  {"id": "r-1220-reunion-familia", "urg": "amarillo", "fijo": true, "dia": "hoy dom 20 dic · 1:00 PM", "txt": "Reunión familiar en piyamas («Multa al que no venga en piyamas»): llevar brownies. Roddolfo lleva hielo, refrescos y botanas.", "det": "WhatsApp grupo FAMILIA (vía Chief dom 20 dic 8:38 AM, hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
+  {"id": "r-1220-reunion-familia", "urg": "amarillo", "fijo": true, "dia": "hoy dom 20 dic · 1:00 PM", "txt": "Reunión familiar en piyamas («Multa al que no venga en piyamas»): llevar brownies. Roddolfo lleva hielo, refrescos y botanas.", "det": "WhatsApp grupo FAMILIA (vía Chief dom 20 dic 8:38 AM, hora de Mérida)", "hasta": "2026-12-20T16:00:00-06:00"},
   {"id": "r-1219-veronica-pasa-casa", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (en breve)", "txt": "Veronica Mendicuti pasa por tu casa en breve (a las 10:22 AM avisó que va a Walmart, a tu casa y a AT&T).", "det": "WhatsApp Veronica Mendicuti (10:22 AM), vía Chief sáb 19 dic 10:34 AM (hora de Mérida)", "hasta": "2026-12-19T18:00:00-06:00"},
   {"id": "r-1224-1400-arely-ahorro", "urg": "amarillo", "dia": "jue 24 dic 2:00–2:15 PM", "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).", "det": "Google Calendar (principal) leído dom 20 dic 3:57 PM (hora de Mérida), refresh horario", "hasta": "2026-12-24T14:15:00-06:00"},
   {"id": "r-1226-0900-tc-telcel", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Telcel (día 28) (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 3:57 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
@@ -68,7 +68,7 @@ const RECORDATORIOS = [
   {"id": "r-1226-0900-tc-homedepot", "urg": "amarillo", "dia": "sáb 26 dic 9:00 AM", "txt": "Calendario: aviso Pagar TC — Home depot (aviso 2 días antes; vence día 28).", "det": "Google Calendar (principal) leído dom 20 dic 3:57 PM (hora de Mérida), refresh horario", "hasta": "2026-12-26T10:00:00-06:00"},
   {"id": "r-1218-emplumado-cena", "urg": "amarillo", "fijo": true, "dia": "hoy vie 18 dic · 9:00 PM", "txt": "Cena en Emplumado (10 personas, Terraza), reserva a nombre de Gabriela Zamora — pendiente confirmarles las 9:00 PM por WhatsApp.", "det": "WhatsApp (ronda Chief vie 18 dic 6:38 PM, hora de Mérida)", "hasta": "2026-12-18T23:59:00-06:00"},
   {"id":"r-1218-comida-chaya-maya-etel","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic","txt":"Comida en La Chaya Maya propuesta por Etelvina (Gabs confirmó «Si nn» a las 11:50 AM).","det":"WhatsApp Etelvina 11:02 AM y Gabs 11:13 / 11:50 AM (ronda Chief vie 18 dic 12:32 PM, hora de Mérida)","hasta":"2026-12-18T21:00:00-06:00"},
-  {"id": "r-1220-casa-wawa-merida", "urg": "rojo", "fijo": true, "dia": "hoy dom 20 dic · 9:00 AM", "txt": "Reserva Casa Wawa Mérida (9:00 AM, 12 personas, a nombre de Veronica Mendicuti): falta confirmar «Asistiré» o «Cancelar» en Reservándonos.", "det": "Vía Chief dom 20 dic 8:38 AM (hora de Mérida)", "hasta": "2026-12-20T23:59:00-06:00"},
+  {"id": "r-1220-casa-wawa-merida", "urg": "rojo", "fijo": true, "dia": "hoy dom 20 dic · 9:00 AM", "txt": "Reserva Casa Wawa Mérida (9:00 AM, 12 personas, a nombre de Veronica Mendicuti): falta confirmar «Asistiré» o «Cancelar» en Reservándonos.", "det": "Vía Chief dom 20 dic 8:38 AM (hora de Mérida)", "hasta": "2026-12-20T12:00:00-06:00"},
   {"id": "r-1219-trofeos-plinio", "urg": "amarillo", "fijo": true, "dia": "hoy sáb 19 dic (listos 12:19 PM)", "txt": "2 trofeos extra de Eduardo Conde Plinioo ya están listos desde las 12:19 PM (le dijiste «Te busco en 5»; falta coordinar la entrega).", "det": "WhatsApp Eduardo Conde Plinioo 12:19 PM (ronda Chief sáb 19 dic 12:24 PM, hora de Mérida)", "hasta": "2026-12-19T23:59:00-06:00"},
   {"id":"r-1218-vuelo-gabs-jonathan","urg":"amarillo","fijo":true,"dia":"hoy vie 18 dic 3:23 PM","txt":"Llegada de Gabs y Jonathan a Mérida en vuelo Viva VER→MID (sale 1:58 PM, llega 3:23 PM, puerta A3, clave FHJVWA, 2 pasajeros).","det":"WhatsApp (ronda Chief vie 18 dic 10:46 AM, hora de Mérida)","hasta":"2026-12-18T18:00:00-06:00"},
   {"id": "r-1218-nol-cambio-reserva", "urg": "rojo", "fijo": true, "dia": "hoy sáb 19 dic · 9:00 PM", "txt": "Restaurante Nol (10 personas, 9:00 PM · 10 min tolerancia · cocina cierra 10:00 PM): a las 7:12 PM propusieron pre-ordenar platillos antes de llegar. A las 8:30 PM les respondiste «Ahora les comento»; falta confirmarles tu decisión antes de llegar.", "det": "WhatsApp Restaurante Nol 7:12 PM y 8:30 PM (vía Chief, ronda sáb 19 dic 8:31 PM, archivo 8:34 PM, hora de Mérida)", "hasta": "2026-12-19"},
@@ -456,7 +456,6 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-    {"id": "w-1220-1838-movistar-esim", "urg": "amarillo", "whatsapp": {"chat": "Movistar México", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 6:03 PM", "txt": "6:03 PM: Movistar confirmó tu N° de Orden 9811782511 y el número nuevo 9321041808 para la eSIM; a las 6:09 PM le enviaste a Roddolfo Carrillo Rorritz la captura del correo con el QR de activación (el QR ya llegó). Pendiente: activar la eSIM, completar el Registro de Líneas Telefónicas con INE o pasaporte vigente y marcar *611.", "det": "wa-hourly-2026-12-20-1838.md"},
     {"id": "w-1220-1838-march-montessori-recibe", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 6:27 PM", "txt": "6:27 PM: March avisó que Amazon por fin envió el Montessori 10 en 1 ($649) y llega mañana lun 21 mientras estás en CDMX: prever quién lo recibe en casa.", "det": "wa-hourly-2026-12-20-1838.md"},
     {"id": "w-1220-1524-amazon-pedido-manana", "urg": "amarillo", "whatsapp": {"chat": "Amazon México", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 2:41 PM", "txt": "2:41 PM: Amazon México confirmó el pago y envío de tu pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori, 1 artículo), con llegada estimada mañana lun 21 dic, el mismo día de tu vuelo a CDMX (10:12 AM): coordinar quién lo recibe. En el snapshot de Paquetes (ronda 13:00) seguía como «pago rechazado, pedido en espera».", "det": "wa-hourly-2026-12-20-1524.md"},
     {
@@ -469,8 +468,7 @@ const WHATSAPP = [
       },
       "dia": "hoy dom 20 dic",
       "txt": "6:45 AM: recordatorio para confirmar asistencia («Asistiré» o «Cancelar») a la reserva de hoy domingo 20 dic a las 9:00 AM, 12 personas, a nombre de Veronica Mendicuti, en Casa Wawa Mérida.",
-      "det": "wa-hourly-2026-12-20-0835.md"
-    },
+      "det": "wa-hourly-2026-12-20-0835.md", "hasta": "2026-12-20T12:00:00-06:00"},
     {
       "id": "w-1220-0824-athletedata-checkins",
       "urg": "verde",
@@ -6599,44 +6597,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
 {
- "id": "s-1220-1855-checkin-cdmx",
+ "id": "s-1221-1955-checkin-cdmx",
  "urg": "rojo",
- "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in ya está abierto: hazlo esta noche y deja listas maleta y documentos."
+ "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in ya está abierto, según March (9:00 AM): hazlo esta noche y deja listas maleta y documentos."
 },
 {
- "id": "s-1220-1855-pagos-march",
+ "id": "s-1220-1955-pagos-march",
  "urg": "rojo",
  "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale esta noche."
 },
 {
- "id": "s-1221-1855-montessori-recibe",
- "urg": "amarillo",
- "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."
-},
-{
- "id": "s-1220-1855-movistar-esim",
- "urg": "amarillo",
- "txt": "Movistar te mandó hoy a las 6:03 PM la orden 9811782511 y el número nuevo 9321041808, y el QR de activación ya llegó: falta activar la eSIM, registrar la línea con INE o pasaporte vigente y marcar *611."
-},
-{
- "id": "s-1220-1855-trofeos-plinio",
- "urg": "amarillo",
- "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes del viaje de mañana: recógelos hoy si aún no los tienes."
-},
-{
- "id": "s-1221-1855-pagos-semana",
+ "id": "s-1221-1955-pagos-semana",
  "urg": "rojo",
  "txt": "Esta semana vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."
 },
 {
- "id": "s-1220-1855-nomina-vac-march",
+ "id": "s-1221-1955-montessori-recibe",
+ "urg": "amarillo",
+ "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."
+},
+{
+ "id": "s-1220-1955-nomina-vac-march",
  "urg": "rojo",
  "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
 },
 {
- "id": "s-1220-1855-gabs-total",
+ "id": "s-1220-1955-trofeos-plinio",
  "urg": "amarillo",
- "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 6:38 PM seguía en la lista de pendientes: pásale el total."
+ "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes del viaje de mañana: revisa si ya los recibiste."
+},
+{
+ "id": "s-1221-1955-klar-tarjeta",
+ "urg": "amarillo",
+ "txt": "Klar te recordó hoy a las 9:03 AM que debes concluir la activación de tu crédito en la app antes de que envíen tu tarjeta física: termínalo antes de salir mañana a CDMX."
+},
+{
+ "id": "s-1220-1955-gabs-total",
+ "urg": "amarillo",
+ "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 7:25 PM seguía entre los pendientes: pásale el total."
 }
 ];
 
@@ -7765,7 +7763,7 @@ const URGENTES = [
   { id:"u-1204-1930-rosali", txt:"Ronda 7:30: Rosali (grupo Paca del Bienestar, 6:52 PM) pregunta «¿Tons si hoy o mañana?» por la reunión de las 8:30 PM — nadie le ha contestado; confírmale. Geraldine te mandó una nota de voz de 2 s (6:47)", sec:"whatsapp", urg:"rojo" },
   { id:"u-1204-1613-reunion", txt:"HOY 8:30 PM reunión en tu casa (Geraldine, Saul ~8, Rosali un ratito pero pregunta si es hoy o mañana; Ruben Aldana no va). Jose Sabido (5:43): «no sé si sea buena idea… tengo que contarte algo» — quedó de llamarte. Lo de Geraldine ya quedó: Liverpool $7,820 → $6,256; Vero te pagó y tú le pasaste $62.56 + $6,193.44", sec:"whatsapp", urg:"amarillo" },
   { id:"u-1204-1431-actinver", txt:"Actinver: transferencia hecha — $515,042.48 de tu cuenta 25412628 a DIANA TERESA A C / 7381254 (5:17 PM, «Devolución de dinero», folio 1674490831); Eddie confirmó que es devolución («Oki» 5:32). Confirma que llegó", sec:"whatsapp", urg:"amarillo" },
-  { id:"u-1204-1524-nol", txt:"Restaurante Nol (3:24 PM): sí hay mesa vie 18 dic para 10; piden anticipo $200/persona (~$2,000) + 3 tiempos por persona o menú degustación — confirma", sec:"whatsapp", urg:"rojo" },
+  { id:"u-1204-1524-nol", txt:"Restaurante Nol (3:24 PM): sí hay mesa vie 18 dic para 10; piden anticipo $200/persona (~$2,000) + 3 tiempos por persona o menú degustación — confirma", sec:"whatsapp", urg:"rojo", hasta:"2026-12-19T23:59:00-06:00" },
   { id:"u-1204-1312-calderon", txt:"VA CIRCUITO 3:12 PM: el Arq. Calderón urge los números de su cotización (puerta louvre de bodega) para el cliente — mándaselos hoy", sec:"whatsapp", urg:"rojo" },
   { id:"u-1109-0931-scotia-consultorio", txt:"Consultorio: pasar tarjeta Scotiabank ••••5074 de Juan (Mau y Juan 9:13) para el depósito", sec:"whatsapp", urg:"rojo" },
   { id:"u-1109-0931-gio-stock", txt:"Giovanni pide otra vez el stock (9:14; sáb «sip» — sigue pendiente)", sec:"whatsapp", urg:"rojo" },
