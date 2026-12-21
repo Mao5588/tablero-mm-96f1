@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 6:00 PM (refresh horario; WhatsApp ronda dom 20 5:32 PM · Whoop 5:22 PM · Oura 5:59 PM · Solar Chess 5:43 PM)",
+  updated: "Actualizado dom 20 dic 2026, 7:00 PM (refresh horario; WhatsApp ronda dom 20 6:41 PM · Whoop 6:27 PM · Oura 6:56 PM · Solar Chess 5:43 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -456,6 +456,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+    {"id": "w-1220-1838-movistar-esim", "urg": "amarillo", "whatsapp": {"chat": "Movistar México", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 6:03 PM", "txt": "6:03 PM: Movistar confirmó tu N° de Orden 9811782511 y el número nuevo 9321041808 para la eSIM; a las 6:09 PM le enviaste a Roddolfo Carrillo Rorritz la captura del correo con el QR de activación (el QR ya llegó). Pendiente: activar la eSIM, completar el Registro de Líneas Telefónicas con INE o pasaporte vigente y marcar *611.", "det": "wa-hourly-2026-12-20-1838.md"},
+    {"id": "w-1220-1838-march-montessori-recibe", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 6:27 PM", "txt": "6:27 PM: March avisó que Amazon por fin envió el Montessori 10 en 1 ($649) y llega mañana lun 21 mientras estás en CDMX: prever quién lo recibe en casa.", "det": "wa-hourly-2026-12-20-1838.md"},
     {"id": "w-1220-1524-amazon-pedido-manana", "urg": "amarillo", "whatsapp": {"chat": "Amazon México", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 2:41 PM", "txt": "2:41 PM: Amazon México confirmó el pago y envío de tu pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori, 1 artículo), con llegada estimada mañana lun 21 dic, el mismo día de tu vuelo a CDMX (10:12 AM): coordinar quién lo recibe. En el snapshot de Paquetes (ronda 13:00) seguía como «pago rechazado, pedido en espera».", "det": "wa-hourly-2026-12-20-1524.md"},
     {
       "id": "w-1220-0645-reservandonos-casa-wawa",
@@ -6597,44 +6599,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
 {
- "id": "s-1220-1758-pagos-march",
- "urg": "rojo",
- "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale esta noche."
-},
-{
- "id": "s-1220-1758-checkin-cdmx",
+ "id": "s-1220-1855-checkin-cdmx",
  "urg": "rojo",
  "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in ya está abierto: hazlo esta noche y deja listas maleta y documentos."
 },
 {
- "id": "s-1220-1758-trofeos-plinio",
- "urg": "amarillo",
- "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes de tu viaje de mañana: recógelos hoy si aún no los tienes."
-},
-{
- "id": "s-1220-1758-amazon-manana",
- "urg": "amarillo",
- "txt": "Amazon México avisó hoy a las 2:41 PM que el pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori) llega mañana lun 21, día del vuelo: deja dicho quién lo recibe en casa."
-},
-{
- "id": "s-1220-1758-pagos-semana",
+ "id": "s-1220-1855-pagos-march",
  "urg": "rojo",
- "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total."
+ "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale esta noche."
 },
 {
- "id": "s-1220-1758-nomina-vac-march",
+ "id": "s-1221-1855-montessori-recibe",
+ "urg": "amarillo",
+ "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."
+},
+{
+ "id": "s-1220-1855-movistar-esim",
+ "urg": "amarillo",
+ "txt": "Movistar te mandó hoy a las 6:03 PM la orden 9811782511 y el número nuevo 9321041808, y el QR de activación ya llegó: falta activar la eSIM, registrar la línea con INE o pasaporte vigente y marcar *611."
+},
+{
+ "id": "s-1220-1855-trofeos-plinio",
+ "urg": "amarillo",
+ "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes del viaje de mañana: recógelos hoy si aún no los tienes."
+},
+{
+ "id": "s-1221-1855-pagos-semana",
+ "urg": "rojo",
+ "txt": "Esta semana vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."
+},
+{
+ "id": "s-1220-1855-nomina-vac-march",
  "urg": "rojo",
  "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
 },
 {
- "id": "s-1220-1758-movistar-esim",
+ "id": "s-1220-1855-gabs-total",
  "urg": "amarillo",
- "txt": "Movistar confirmó hoy a las 5:09 PM que tu eSIM nueva está en proceso: espera el correo con el QR (hasta 24 h) y luego registra la línea con INE o pasaporte vigente."
-},
-{
- "id": "s-1220-1758-gabs-total",
- "urg": "amarillo",
- "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 5:30 PM seguía pendiente: pásale el total."
+ "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 6:38 PM seguía en la lista de pendientes: pásale el total."
 }
 ];
 
@@ -7012,7 +7014,7 @@ const SUSCRIPCIONES = [
 { id:"u-casa-ytpremium-1212", servicio:"YouTube Premium (Apple · casamendicutiensenat)", monto:209, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d (cobro vía Apple; sin recibo de Apple aún)", nota:"NUEVA · YouTube dio la bienvenida sáb 12 dic 9:10 AM (Gmail casamendicutiensenat): MX$209.00/mes más impuestos, facturado por Apple, pedido 590002964022990 · casamendicutiensenat@gmail.com", gmail:GMCASA("1a26acddb38a07bb","1a26acddb38a07bb"), link:GCASA("1a26acddb38a07bb") },
 { id:"u-flightradar24-1219", servicio:"Flightradar24 Plan Silver (Apple · anual)", monto:199, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"11 dic 2027", nota:"Recibo Apple sáb 19 dic 5:37 PM (pedido MVS3HS4LXW): Flightradar24 | Flight Tracker, Plan Silver anual $199.00, se renueva el 11/12/2027.", gmail:GM("1a290ab10ab40dcf","1a2903bbd9172fc5") },
 { id:"u-with",    servicio:"Withings+ (Apple)",            monto:199,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 dic", nota:"Cobrado mié 11 nov: PayPal recibo $199.00 MXN a Apple Services LATAM (6 PM UTC = 12:15 PM Mérida); próxima renovación ~11 dic", gmail:GM("1a1adade468b12e4","1a1adade468b12e4"), link:G("1a1adade468b12e4") },
-{ id:"u-icloud2", servicio:"iCloud+ 2 TB (cuenta mendicuti@hotmail.com)", monto:179, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"20 ene 2027", nota:"Apple avisó sáb 14 nov 1:29 PM: renueva automático 20 nov por $179.00/mes (2 TB) · PayPal cobró $179.00 MXN a Apple Services LATAM dom 20 dic 5:29 AM (txn 8B4513205G331961C); el recibo no nombra el plan, el monto coincide con iCloud+ 2 TB", gmail:GM("1a1db88e6b9b9a15","1a1db88e6b9b9a15"), link:G("1a1db88e6b9b9a15") },
+{ id:"u-icloud2", servicio:"iCloud+ 2 TB (cuenta mendicuti@hotmail.com)", monto:179, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"20 ene 2027", nota:"Apple avisó sáb 14 nov 1:29 PM: renueva automático 20 nov por $179.00/mes (2 TB) · PayPal cobró $179.00 MXN a Apple Services LATAM dom 20 dic 5:29 AM (txn 8B4513205G331961C); el recibo no nombra el plan, el monto coincide con iCloud+ 2 TB · recibo de Apple dom 20 dic 6:44 PM: iCloud+ con 2 TB (mensual) $179.00, se renovará el 20 ene 2027", gmail:GM("1a1db88e6b9b9a15","1a1db88e6b9b9a15"), link:G("1a1db88e6b9b9a15") },
 { id:"u-m365",    servicio:"Microsoft 365 Family (Apple)", monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"27 nov", nota:"Cobrado vie 6 nov ~9:09 AM Apple+PayPal $169 (parte del recibo $668 ORDER MVS3BJM7FX; el resto $499 fue Super Chat IAP) · renueva 27 nov 2026", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAAQYgAA"), gmail:GM("1a1b167eb2284c7c","1a1b167eb2284c7c"), link:G("1a1b167eb2284c7c") },
 { id:"u-ytm",     servicio:"YouTube Music Premium (Apple)",monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"⚠ sáb 12 dic 3:23 PM: Apple emitió una NOTA DE CRÉDITO (reembolso) de -$147.19 MXN por «YouTube Music (mensual)» (Hotmail, pedido MVS3HF4W7Zr1) y PayPal registró hoy 12:48 PM un pago de $19.00 a Apple Services LATAM (Id. 8GA89106DX227124S; concepto no indicado) · el mismo día se activó YouTube Premium en casamendicutiensenat · ya no asumas el cobro del 7 dic como vigente · antes: cobrado sáb 7 nov ~11:02 AM PayPal $169 MXN → Apple Services LATAM (Id. 3V2232889H986533X); recibo Apple oficial 5:01 PM Order MVS3DLJ2LH Document 772215901909 Renews 7 December 2026 $169.00; próxima 7 dic · antes cobrado 7 oct", gmail:GM("1a1b6f618417c19e","1a1b593939381532"), link:G("1a1b6f618417c19e") },
 { id:"u-scribd",  servicio:"Scribd (PayPal)",              monto:149,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"13 dic (aprox., mensual)", nota:"último cobro vie 13 nov 1:30 PM ($149.00 MXN, recibo PayPal Id. 0JG6782453507683J); antes 13 oct y 13 sep", gmail:GM("1a1d663724476281","1a1d663724476281"), link:G("1a1d663724476281") },
