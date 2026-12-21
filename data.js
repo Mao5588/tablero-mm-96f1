@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 4:58 PM (refresh horario; WhatsApp ronda dom 20 4:27 PM · Whoop 4:29 PM · Oura 4:55 PM · Solar Chess 4:08 PM)",
+  updated: "Actualizado dom 20 dic 2026, 6:00 PM (refresh horario; WhatsApp ronda dom 20 5:32 PM · Whoop 5:22 PM · Oura 5:59 PM · Solar Chess 5:43 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6596,46 +6596,46 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {
-  "id": "s-1220-1655-pagos-march",
-  "urg": "rojo",
-  "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale hoy."
- },
- {
-  "id": "s-1220-1655-checkin-cdmx",
-  "urg": "rojo",
-  "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in ya está abierto. Confírmale hoy a March si lo haces y deja listas maleta y documentos."
- },
- {
-  "id": "s-1220-1655-trofeos-plinio",
-  "urg": "amarillo",
-  "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes de tu viaje de mañana: recógelos hoy."
- },
- {
-  "id": "s-1220-1655-amazon-manana",
-  "urg": "amarillo",
-  "txt": "Amazon México avisó hoy a las 2:41 PM que el pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori) llega mañana lun 21, día del vuelo: deja dicho quién lo recibe en casa."
- },
- {
-  "id": "s-1220-1655-pagos-semana",
-  "urg": "rojo",
-  "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total."
- },
- {
-  "id": "s-1220-1655-nomina-vac-march",
-  "urg": "rojo",
-  "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
- },
- {
-  "id": "s-1220-1655-klar-activar",
-  "urg": "amarillo",
-  "txt": "Klar recordó hoy a las 9:03 AM concluir la activación de tu crédito en la app antes de que envíen la tarjeta física."
- },
- {
-  "id": "s-1220-1655-gabs-total",
-  "urg": "amarillo",
-  "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 4:27 PM seguía pendiente: pásale el total."
- }
+{
+ "id": "s-1220-1758-pagos-march",
+ "urg": "rojo",
+ "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale esta noche."
+},
+{
+ "id": "s-1220-1758-checkin-cdmx",
+ "urg": "rojo",
+ "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in ya está abierto: hazlo esta noche y deja listas maleta y documentos."
+},
+{
+ "id": "s-1220-1758-trofeos-plinio",
+ "urg": "amarillo",
+ "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes de tu viaje de mañana: recógelos hoy si aún no los tienes."
+},
+{
+ "id": "s-1220-1758-amazon-manana",
+ "urg": "amarillo",
+ "txt": "Amazon México avisó hoy a las 2:41 PM que el pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori) llega mañana lun 21, día del vuelo: deja dicho quién lo recibe en casa."
+},
+{
+ "id": "s-1220-1758-pagos-semana",
+ "urg": "rojo",
+ "txt": "Esta semana (21–27 dic) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total."
+},
+{
+ "id": "s-1220-1758-nomina-vac-march",
+ "urg": "rojo",
+ "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
+},
+{
+ "id": "s-1220-1758-movistar-esim",
+ "urg": "amarillo",
+ "txt": "Movistar confirmó hoy a las 5:09 PM que tu eSIM nueva está en proceso: espera el correo con el QR (hasta 24 h) y luego registra la línea con INE o pasaporte vigente."
+},
+{
+ "id": "s-1220-1758-gabs-total",
+ "urg": "amarillo",
+ "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 5:30 PM seguía pendiente: pásale el total."
+}
 ];
 
 
