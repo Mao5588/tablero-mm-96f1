@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 21 de diciembre de 2026",
-  updated: "Actualizado lun 21 dic 2026, 8:58 AM (refresh horario; correos/calendario 8:56 AM · WhatsApp ronda lun 21 8:38 AM · Whoop 8:29 AM · Oura 8:55 AM · Solar Chess 8:29 AM)",
+  updated: "Actualizado lun 21 dic 2026, 9:55 AM (refresh horario; correos/calendario/tarjetas ~9:53 AM · WhatsApp ronda lun 21 9:31 AM · Oura 9:53 AM · Whoop 9:25 AM · Solar Chess 8:29 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -468,8 +468,8 @@ const WHATSAPP = [
     {"id": "w-1221-0814-march-pagos-verificar", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 8:14 AM", "txt": "8:14 AM: March recordó los pagos (Scotiabank vence hoy lun 21; Plata, mínimo corregido $3,330.35, y Santander J vencen mañana mar 22; Mercado el 23) y pidió verificar cargos y accesos: Scotiabank $78 y $359, PayPal Uber $93.75 y Disney $18.22 USD, acceso Whoop y suscripción Ultrahuman Max.", "det": "wa-hourly-2026-12-21-0835.md"},
     {"id": "w-1221-0759-tia-gaby-iphone", "urg": "amarillo", "whatsapp": {"chat": "Tia Gaby Nuevo", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 7:59 AM", "txt": "7:59 AM: le escribiste a tu tía Gaby «Se me olvidó decirte ayer de los 9 mil del iPhone»; todavía no responde.", "det": "wa-hourly-2026-12-21-0835.md"},
     {"id": "w-1220-2126-plinio-trofeos", "hasta": "2026-12-20T22:30:00-06:00", "urg": "amarillo", "whatsapp": {"chat": "Eduardo Conde Plinioo", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 9:15 PM", "txt": "9:15 PM: Eduardo Conde Plinioo avisó que estaba terminando de cenar para pasar hoy por tus 2 trofeos y preguntó si estarías en tu casa; le respondiste «Si / Gracias nn» (9:22 PM). Queda esperar a que pase esta noche, antes del viaje de mañana.", "det": "wa-hourly-2026-12-20-2126.md"},
-    {"id": "w-1220-1838-march-montessori-recibe", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 6:27 PM", "txt": "6:27 PM: March avisó que Amazon por fin envió el Montessori 10 en 1 ($649) y llega mañana lun 21 mientras estás en CDMX: prever quién lo recibe en casa.", "det": "wa-hourly-2026-12-20-1838.md"},
-    {"id": "w-1220-1524-amazon-pedido-manana", "urg": "amarillo", "whatsapp": {"chat": "Amazon México", "verificado": true, "nota": "chat"}, "dia": "hoy dom 20 dic · 2:41 PM", "txt": "2:41 PM: Amazon México confirmó el pago y envío de tu pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori, 1 artículo), con llegada estimada mañana lun 21 dic, el mismo día de tu vuelo a CDMX (10:12 AM): coordinar quién lo recibe. En el snapshot de Paquetes (ronda 13:00) seguía como «pago rechazado, pedido en espera».", "det": "wa-hourly-2026-12-20-1524.md"},
+    {"id": "w-1220-1838-march-montessori-recibe", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia":"ayer dom 20 dic · 6:27 PM", "txt": "6:27 PM: March avisó que Amazon por fin envió el Montessori 10 en 1 ($649) y llega hoy lun 21 mientras estás en CDMX: prever quién lo recibe en casa.", "det": "wa-hourly-2026-12-20-1838.md"},
+    {"id": "w-1220-1524-amazon-pedido-manana", "urg": "amarillo", "whatsapp": {"chat": "Amazon México", "verificado": true, "nota": "chat"}, "dia":"ayer dom 20 dic · 2:41 PM", "txt": "2:41 PM: Amazon México confirmó el pago y envío de tu pedido 701-0943738-1684250 (10 en 1 Juguetes Montessori, 1 artículo), con llegada estimada hoy lun 21 dic, el mismo día de tu vuelo a CDMX (10:12 AM): coordinar quién lo recibe. En el snapshot de Paquetes (ronda 13:00) seguía como «pago rechazado, pedido en espera».", "det": "wa-hourly-2026-12-20-1524.md"},
     {
       "id": "w-1220-0645-reservandonos-casa-wawa",
       "urg": "rojo",
@@ -489,7 +489,7 @@ const WHATSAPP = [
         "verificado": true,
         "nota": "chat"
       },
-      "dia": "hoy dom 20 dic",
+      "dia":"ayer dom 20 dic",
       "txt": "8:24 AM: Athletedata avisó que tus check-ins diarios están en pausa por ahora y que puedes responder en ese chat cuando quieras retomarlos.",
       "det": "wa-hourly-2026-12-20-0835.md"
     },
@@ -562,7 +562,7 @@ const WHATSAPP = [
         "verificado": true,
         "nota": "chat"
       },
-      "dia": "hoy dom 20 dic",
+      "dia":"ayer dom 20 dic",
       "txt": "11:04 AM: Banco Plata recuerda que quedan 2 días para cuidar tu historial crediticio: si el pago de $3,330.35 no se aplica antes del 22 de diciembre, el atraso puede reflejarse en tu historial. Para no generar intereses: $5,331.66. (Ayer sáb 19, 12:03 PM, el mismo aviso decía que faltaban 3 días.)",
       "det": "wa-hourly-2026-12-20-1128.md"
     },
@@ -6608,14 +6608,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id": "s-1221-0855-vuelo-pase", "urg": "rojo", "txt": "Hoy lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY). El check-in ya está hecho: Juan te mandó el pase de abordar a las 8:05 AM (puerta C6, zona 1, asiento 4E); lleva documentos."},
- {"id": "s-1221-0855-pagos-march", "urg": "rojo", "txt": "March recordó hoy a las 8:14 AM los pagos antes del vuelo: Scotiabank vence hoy lun 21; Plata (mínimo corregido $3,330.35) y Santander J vencen mañana mar 22; Mercado el mié 23. Confírmale si ya quedaron pagados o programados."},
- {"id": "s-1221-0855-pagos-semana", "urg": "rojo", "txt": "Esta semana (lun 21–dom 27) vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."},
- {"id": "s-1221-0855-montessori-recibe", "urg": "amarillo", "txt": "El Montessori 10 en 1 de Amazon ($649) llega hoy lun 21 mientras estás en CDMX, según March (8:14 AM): deja dicho quién lo recibe en casa. Bluey llega mañana mar 22."},
- {"id": "s-1221-0855-tapas-herramax", "urg": "rojo", "txt": "Moisés Serrano avisó hoy a las 8:36 AM en Urgencias herramax que las 4 tapas de 1 1/2 negras (1380009NE) no las maneja Vitec ni ningún proveedor en esa medida: define una alternativa o solución."},
- {"id": "s-1221-0855-verificar-cargos", "urg": "amarillo", "txt": "March pidió hoy verificar estos cargos y accesos: Scotiabank $78 y $359, PayPal Uber $93.75 y Disney $18.22 USD, el acceso a Whoop y la suscripción Ultrahuman Max."},
- {"id": "s-1221-0855-tia-gaby-iphone", "urg": "verde", "txt": "A las 7:59 AM le escribiste a tu tía Gaby sobre los 9 mil del iPhone y aún no responde."},
- {"id": "s-1221-0855-nomina-vac-march", "urg": "amarillo", "txt": "Sigue pendiente confirmarle a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."}
+ {"id": "s-1221-0951-vuelo", "urg": "rojo", "txt": "Hoy lun 21 dic sale tu vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY). El pase de abordar que mandó Juan a las 8:05 AM indica puerta C6, zona 1, asiento 4E; lleva documentos."},
+ {"id": "s-1221-0951-pagos-hoy-manana", "urg": "rojo", "txt": "Pagos de tarjeta: Scotiabank vence hoy lun 21 (March lo recordó a las 8:14 AM). Mañana mar 22 vencen Plata (mínimo $3,330.35) y Santander J; Mercado Pago vence el mié 23."},
+ {"id": "s-1221-0951-semana-control", "urg": "amarillo", "txt": "Según el Control de Gastos de diciembre, esta semana (lun 21–dom 27) hay 4 pagos por $17,006.32: Plata ••••9109 mar 22 ($5,731.66), Mercado Pago mié 23 ($2,266.02), Scotia Travel World Elite ••••8664 mié 23 ($3,254.73) y Santander LikeU ••••8728 jue 24 ($5,753.91)."},
+ {"id": "s-1221-0951-montessori", "urg": "amarillo", "txt": "El Montessori 10 en 1 de Amazon ($649) llega hoy lun 21, mientras estás en CDMX: deja dicho quién lo recibe en casa. Mañana mar 22 llega Bluey."},
+ {"id": "s-1221-0951-regla-compras", "urg": "amarillo", "txt": "Claude Duet dejó hoy en su resumen de las 7:50 AM un pendiente: aprobar la regla de compras de la tienda (mínimos por artículo y quién autoriza excepciones); sugiere ir con las dos primeras propuestas."},
+ {"id": "s-1221-0951-tapas-herramax", "urg": "rojo", "txt": "Urgencias herramax: Moisés avisó hoy que las 4 tapas de 1 1/2 negras (1380009NE) no las maneja ningún proveedor en esa medida; falta definir alternativa o devolución. Los demás pendientes del grupo se esperan hoy o en la semana."},
+ {"id": "s-1221-0951-va-pendientes", "urg": "amarillo", "txt": "VA CIRCUITO: Ángeles respondió hoy a las 9:17 AM y cerró varios pendientes; el #1 (Lic. Mendizábal) quedó para el mié 23. Siguen sin actualización el #3, #4, #8 (cotización de doña Lillian Carrillo), #10 (costo adicional de Fernando Pug) y #12 (andamios)."},
+ {"id": "s-1221-0951-verificar-cargos", "urg": "verde", "txt": "March pidió hoy verificar cargos y accesos: Scotiabank $78 y $359, PayPal Uber $93.75 y Disney $18.22 USD, el acceso a Whoop y la suscripción Ultrahuman Max."}
 ];
 
 
@@ -7734,11 +7734,20 @@ const SEGURIDAD = [
 
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
+{
+    "id": "cd-Resumen matutino",
+    "txt": "🤖 Aprobar la regla de compras de la tienda (mínimos por artículo y quién autoriza excepciones); la sugerencia es ir con las dos primeras propuestas. — Claude Duet · Resumen de la mañana · Entregado (21 dic 2026, 7:50 AM Mérida; act. 7:51 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-21 · actualizado 21 dic 2026, 7:51 AM",
+    "fecha": "2026-12-21",
+    "sec": "urgente",
+    "urg": "rojo",
+    "src": "Trabajin · Claude Duet",
+    "link": null
+  },
   { id:"cd-uf3bdfced9d1ce0c22e25eae0a21521f9", txt:"🤖 10 podcasts de Unani entregados (uno por clase grabada en Podcasts/unani); revisar y marcar como hecha si estás conforme. Nada pendiente del lado de Claude. — Claude Duet · Audios de Unani · Pendiente de revisión (10 dic 2026, 11:38 PM; act. 11:43 PM Mérida).", det:"Trabajin · Claude Duet – Novedades y tareas (Sheet1) · actualizado 10 dic 2026, 11:43 PM", fecha:"2026-12-10", sec:"urgente", urg:"rojo", src:"Trabajin · Claude Duet", link:"https://drive.google.com/drive/folders/1QvZYl8xv6W5kcox2dWo5oWUv5SAJ3Qju" },
   {"id": "cd-u89f53e2ba9701e58bd4acea52e62f1a9", "txt": "🤖 Revisar y mandar el lunes 14 el correo a Lizeth pidiendo las incidencias (ya está en tus borradores de Gmail). — Claude Duet · Reporte de incidencias de tienda, semana 7-13 dic · Espera tu revisión (10 dic 2026, 4:12 PM Mérida; act. 10 dic 2026, 11:37 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM", "fecha": "2026-12-10", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
   {"id": "cd-u85caf64bf359e47ae39c9cedab3d24df", "txt": "🤖 Revisar el plan de viernes a domingo para la reunión con Gaby del 18 dic (listo en el hilo; no se reservó nada) y marcarla como hecha. — Claude Duet · Preparar la reunión con Gaby del 18 dic · Lista para marcar como hecha (10 dic 2026, 4:24 PM Mérida; act. 10 dic 2026, 11:37 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM", "fecha": "2026-12-10", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
   {"id": "cd-Avisos del día", "txt": "🤖 Decidir si se programa cada domingo a las 6 PM una tarea que deje listo el borrador del correo a Lizeth pidiendo las incidencias semanales de la tienda (todavía no está programada). — Claude Duet · Avisos del día · Entregado (13 dic 2026, 1:21 PM Mérida; act. 1:22 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-13 · actualizado 13 dic 2026, 1:22 PM", "fecha": "2026-12-13", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
-  {"id":"cd-Resumen matutino","txt":"🤖 Decidir tareas sugeridas para tu último día en la tienda antes de CDMX (dejar dicho quién decide en tu ausencia, definir mínimos de compras intercompañía y quién autoriza excepciones, cerrar comisiones con Lizeth de RH), revisar pago rechazado en Amazon, corregir la cena de NOL en el calendario (pasó al sáb 19 dic 8:00 PM) y confirmar por teléfono los datos bancarios de VDS antes de pagar. — Claude Duet · Resumen de la mañana · Entregado (18 dic 2026, 7:50 AM Mérida; act. 7:52 AM).","det":"Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-18 · actualizado 18 dic 2026, 7:52 AM","fecha":"2026-12-18","sec":"urgente","urg":"rojo","src":"Trabajin · Claude Duet","link":null},
   { id:"u-1204-1641-bbva-dictamen", txt:"BBVA: tu aclaración de $40,000 (caso 0000018024095) PROCEDE, pero no pudieron depositártela porque excediste el tope mensual de depósitos. Llama a Línea BBVA (55 5226 2663, lun–dom 8:00–22:00), genera un nuevo folio y recoge un cheque de caja en una sucursal con identificación oficial.", sec:"correos", urg:"rojo" },
   { id:"u-1204-1826-gabs-repelente", txt:"Ronda 6:26: escucha la nota de voz de 36 s de Gabs (6:32) y baja a la casa el repelente que Juan dejó en tu coche con las llaves de VDS (6:05)", sec:"whatsapp", urg:"amarillo" },
   { id:"u-1204-1930-rosali", txt:"Ronda 7:30: Rosali (grupo Paca del Bienestar, 6:52 PM) pregunta «¿Tons si hoy o mañana?» por la reunión de las 8:30 PM — nadie le ha contestado; confírmale. Geraldine te mandó una nota de voz de 2 s (6:47)", sec:"whatsapp", urg:"rojo" },
