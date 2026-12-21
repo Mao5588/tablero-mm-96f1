@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 20 de diciembre de 2026",
-  updated: "Actualizado dom 20 dic 2026, 8:13 PM (refresh horario; WhatsApp ronda dom 20 7:29 PM · Whoop 7:26 PM · Oura 7:56 PM · uso 8:12 PM · Solar Chess 5:43 PM)",
+  updated: "Actualizado dom 20 dic 2026, 8:53 PM (refresh horario; WhatsApp ronda dom 20 8:28 PM · Whoop 8:29 PM · Oura 8:52 PM · uso 8:12 PM · Solar Chess 5:43 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6596,46 +6596,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-{
- "id": "s-1221-1955-checkin-cdmx",
- "urg": "rojo",
- "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in ya está abierto, según March (9:00 AM): hazlo esta noche y deja listas maleta y documentos."
-},
-{
- "id": "s-1220-1955-pagos-march",
- "urg": "rojo",
- "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale esta noche."
-},
-{
- "id": "s-1221-1955-pagos-semana",
- "urg": "rojo",
- "txt": "Esta semana vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."
-},
-{
- "id": "s-1221-1955-montessori-recibe",
- "urg": "amarillo",
- "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."
-},
-{
- "id": "s-1220-1955-nomina-vac-march",
- "urg": "rojo",
- "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."
-},
-{
- "id": "s-1220-1955-trofeos-plinio",
- "urg": "amarillo",
- "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes del viaje de mañana: revisa si ya los recibiste."
-},
-{
- "id": "s-1221-1955-klar-tarjeta",
- "urg": "amarillo",
- "txt": "Klar te recordó hoy a las 9:03 AM que debes concluir la activación de tu crédito en la app antes de que envíen tu tarjeta física: termínalo antes de salir mañana a CDMX."
-},
-{
- "id": "s-1220-1955-gabs-total",
- "urg": "amarillo",
- "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 7:25 PM seguía entre los pendientes: pásale el total."
-}
+ {"id": "s-1221-2050-checkin-cdmx", "urg": "rojo", "txt": "Mañana lun 21 dic sale el vuelo AM 829 a CDMX a las 10:12 AM (con Juan, reserva DMVFSY) y el check-in está abierto, según March (9:00 AM): haz el check-in esta noche y deja listas maleta y documentos."},
+ {"id": "s-1220-2050-pagos-march", "urg": "rojo", "txt": "March te preguntó hoy a las 2:39 PM si ya quedaron pagadas o programadas las tarjetas antes del vuelo: Scotiabank (vence mañana lun 21), Plata y Santander J (mar 22) y Mercado (mié 23). Contéstale esta noche."},
+ {"id": "s-1221-2050-pagos-semana", "urg": "rojo", "txt": "Esta semana vencen Plata ••••9109 (mar 22, $5,731.66), Mercado Pago (mié 23, $2,266.02), Scotia Travel World Elite ••••8664 (mié 23, $3,254.73) y Santander LikeU ••••8728 (jue 24, $5,753.91): $17,006.32 en total, según el Control de Gastos de diciembre."},
+ {"id": "s-1221-2050-montessori-recibe", "urg": "amarillo", "txt": "March avisó hoy a las 6:27 PM que Amazon ya envió el Montessori 10 en 1 ($649), que llega mañana lun 21 mientras estás en CDMX: deja dicho quién lo recibe en casa."},
+ {"id": "s-1220-2050-nomina-vac-march", "urg": "rojo", "txt": "Confírmale a March si las comidas de Armando ($750) van en la nómina VAC: $54,598.59 con ellas o $53,848.59 sin ellas."},
+ {"id": "s-1221-2050-klar-tarjeta", "urg": "amarillo", "txt": "Klar te recordó hoy a las 9:03 AM que debes concluir la activación de tu crédito en la app antes de que envíen tu tarjeta física: termínalo antes de salir mañana a CDMX."},
+ {"id": "s-1220-2050-trofeos-plinio", "urg": "amarillo", "txt": "Eduardo Conde Plinioo confirmó hoy a las 3:35 PM la entrega de tus 2 trofeos para hoy, antes del viaje de mañana: revisa si ya los recibiste."},
+ {"id": "s-1220-2050-gabs-total", "urg": "amarillo", "txt": "Gabs preguntó el sáb 19 a las 6:07 PM cuánto fue el pedido de súper (subtotal visible $1,558.00); en la ronda de las 8:25 PM seguía entre los pendientes: pásale el total."}
 ];
 
 
