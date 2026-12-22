@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 21 de diciembre de 2026",
-  updated: "Actualizado lun 21 dic 2026, 9:02 PM (refresh horario; WhatsApp ronda lun 21 8:35 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~8:57 PM · calendario ~8:58 PM · tarjetas sin cambios · Oura 8:57 PM · Whoop 12:26 PM · Ultrahuman 8:28 PM · Solar Chess 5:37 PM · uso Grok Bot 8:57 PM)",
+  updated: "Actualizado lun 21 dic 2026, 9:57 PM (refresh horario; WhatsApp ronda lun 21 9:28 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~9:53 PM · calendario ~9:53 PM · tarjetas sin cambios · Oura 9:54 PM · Whoop 12:26 PM · Ultrahuman 9:25 PM · Solar Chess 9:00 PM · paquetes Joy 9:18 PM · uso Grok Bot 9:53 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -467,7 +467,6 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-    {"id": "w-1221-2033-veronica-juguetes", "urg": "rojo", "whatsapp": {"chat": "Match Veronica Mendicuti", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 8:28–8:33 PM", "txt": "8:33 PM: te preguntó «Cuál crees que le guste más a una niña de 7 años ?» y mandó 3 fotos de juguetes (8:30 PM): So Cool! 4D Choppiz, So Beads (Make 5 charm bracelets & necklaces) y ArtMazing Motion Sensing Pottery Wheel 7+. Espera tu respuesta.", "det": "wa-hourly-2026-12-21-2035.md"},
     {"id": "w-1221-2029-moniman-llegaron", "urg": "amarillo", "whatsapp": {"chat": "Moniman", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 8:29 PM", "txt": "8:29 PM: Moniman te preguntó «Holii» / «Llegaron bien? 👀». Pendiente contestarle.", "det": "wa-hourly-2026-12-21-2035.md"},
     {"id": "w-1221-1809-ricardo-allen", "urg": "rojo", "whatsapp": {"chat": "Ricardo Allen Rosali", "verificado": true, "nota": "chat"}, "dia": "hoy lun 21 dic · 6:09 PM", "txt": "6:09 PM: Ricardo Allen Rosali escribió «Gordita! Cómo vas? Oye hay alguien en su casa ahorita? [Cómo en unos 30min?» (y un emoji 😳): preguntaba si habría alguien en tu casa hacia las ~6:39 PM. Pendiente contestarle.", "det": "wa-hourly-2026-12-21-1827.md"},
     {"id": "w-1221-1752-inbursa-tarjeta-sucursal", "urg": "amarillo", "whatsapp": {"chat": "Inbursa", "verificado": true, "nota": "cuenta de empresa"}, "dia": "hoy lun 21 dic · 5:52 PM", "txt": "5:52 PM: Inbursa avisó que tu nueva Tarjeta Súper Crédito Inbursa te está esperando en la sucursal Yucatán Mérida (repite el aviso del 14 dic). Pendiente: recogerla en sucursal si quieres activarla.", "det": "wa-hourly-2026-12-21-1827.md"},
@@ -6622,14 +6621,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1221-2057-pagos-manana", "urg": "rojo", "txt": "Pagos de tarjeta: mañana mar 22 vence Plata Card ••••9109 ($5,731.66 sin intereses; el mínimo que indica March es $3,330.35). El mié 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73), y el jue 24 Santander LikeU ••••8728 ($5,753.91). March anotó además que Santander J vence mañana: confírmalo con ella."},
-  {"id": "s-1221-2057-vencidos-sin-marca", "urg": "rojo", "txt": "Banamex Platinum ••••3494 ($9,278.79) y Openbank ••••9516 ($2,638.24) vencieron el 16 dic y siguen sin marca de pago en el tablero. Si ya los pagaste, márcalos como Hecho; si no, atiéndelos primero."},
-  {"id": "s-1221-2057-veronica", "urg": "rojo", "txt": "Verónica te preguntó a las 8:33 PM cuál de los 3 juguetes le gustaría más a una niña de 7 años (4D Choppiz, So Beads o el torno de cerámica ArtMazing). Contéstale hoy; puede estar decidiendo la compra."},
-  {"id": "s-1221-2057-va-pendientes", "urg": "rojo", "txt": "VA CIRCUITO: al arrancar mañana, pregunta por la cotización prioritaria que pidió Ángeles (3:57 PM), las ventanas de Proyectos Agrícolas (falta el tubular 2×1 bronce oscuro de 2.03 m) y la fecha del mosquitero que urge a la Ing. Judith."},
-  {"id": "s-1221-2057-respuestas", "urg": "amarillo", "txt": "Respuestas cortas pendientes de hoy: Moniman («Llegaron bien?», 8:29 PM) y Ricardo Allen Rosali (preguntó a las 6:09 PM si había alguien en tu casa; sin respuesta escrita en el chat)."},
-  {"id": "s-1221-2057-primo-testamento", "urg": "amarillo", "txt": "El Lic. José Luis Muñoz Primo espera saber si el testamento es sencillo ($3,500) o complejo ($5,000 a $6,500); respóndele mañana."},
-  {"id": "s-1221-2057-paquetes-manana", "urg": "amarillo", "txt": "Mañana mar 22 se esperan las paletas de natación (Amazon 701-9126119-9505844) y las camisetas Bluey. Deja dicho quién las recibe en Mérida mientras estás en CDMX. También es el cumpleaños de Rigel Cortes."},
-  {"id": "s-1221-2057-sueno", "urg": "verde", "txt": "Para dormir esta noche: el horario sugerido es acostarte a las 10:45 PM para levantarte a las 7:30 AM. Anoche dormiste 5 h 13 min según Oura y 5:56 según Whoop."}
+  {"id": "s-1221-2154-pagos-manana", "urg": "rojo", "txt": "Pagos de tarjeta: mañana mar 22 vence Plata Card ••••9109 ($5,731.66 sin intereses; el mínimo que indica March es $3,330.35). El mié 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73), y el jue 24 Santander LikeU ••••8728 ($5,753.91). March anotó además que Santander J vence mañana: confírmalo con ella."},
+  {"id": "s-1221-2154-vencidos-sin-marca", "urg": "rojo", "txt": "Banamex Platinum ••••3494 ($9,278.79) y Openbank ••••9516 ($2,638.24) vencieron el 16 dic y siguen sin marca de pago en el tablero. Si ya los pagaste, márcalos como Hecho; si no, atiéndelos primero."},
+  {"id": "s-1221-2154-va-pendientes", "urg": "rojo", "txt": "VA CIRCUITO: al arrancar mañana, pregunta por la cotización prioritaria que pidió Ángeles (3:57 PM), las ventanas de Proyectos Agrícolas (falta el tubular 2×1 bronce oscuro de 2.03 m) y la fecha del mosquitero que urge a la Ing. Judith."},
+  {"id": "s-1221-2154-respuestas", "urg": "amarillo", "txt": "Respuestas cortas pendientes de hoy: Moniman («Llegaron bien?», 8:29 PM) y Ricardo Allen Rosali (preguntó a las 6:09 PM si había alguien en tu casa; sin respuesta escrita en el chat)."},
+  {"id": "s-1221-2154-primo-testamento", "urg": "amarillo", "txt": "El Lic. José Luis Muñoz Primo espera saber si el testamento es sencillo ($3,500) o complejo ($5,000 a $6,500); respóndele mañana."},
+  {"id": "s-1221-2154-paquetes-manana", "urg": "amarillo", "txt": "Mañana mar 22 se esperan las paletas de natación (Amazon 701-9126119-9505844) y las camisetas Bluey. Deja dicho quién las recibe en Mérida mientras estás en CDMX. También es el cumpleaños de Rigel Cortes."},
+  {"id": "s-1221-2154-sueno", "urg": "verde", "txt": "Para dormir esta noche: el horario sugerido es acostarte a las 10:45 PM para levantarte a las 7:30 AM; ve cerrando pendientes. Anoche dormiste 5 h 13 min según Oura y 5:56 según Whoop."}
 ];
 
 
