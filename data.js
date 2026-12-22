@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 22 de diciembre de 2026",
-  updated: "Actualizado mar 22 dic 2026, 12:55 PM (refresh horario; WhatsApp ronda mar 22 12:33 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~12:53 PM · calendario ~12:53 PM · tarjetas sin cambios · Oura 12:52 PM · Whoop/Ultrahuman Chess 12:29 PM · Solar Chess 1:04 PM · paquetes Joy mar 22 9:22 AM · uso Grok Bot 12:56 PM · De March leído 8:35 AM)",
+  updated: "Actualizado mar 22 dic 2026, 1:56 PM (refresh horario; WhatsApp ronda mar 22 1:29 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~1:54 PM · calendario ~1:54 PM · tarjetas sin cambios · Oura 1:54 PM · Whoop/Ultrahuman Chess 1:31 PM · Solar Chess 1:04 PM · paquetes Joy mar 22 1:22 PM · uso Grok Bot 1:54 PM · De March leído 8:35 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -476,6 +476,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1222-1308-va-fernando-puc-material", "urg": "rojo", "whatsapp": {"chat": "VA CIRCUITO", "verificado": true, "nota": "grupo"}, "dia": "hoy mar 22 dic · 1:08 PM", "txt": "1:08 PM: VAC subió la imagen del presupuesto de Fernando Puc (cel. 9999005665, cancelería de aluminio bronce oscuro: ventanas de proyección Eurovent Classic S-35, mosquiteros, puertas abatibles línea estándar y puerta mosquitero corredizo oculta a paredes laterales) y escribió «Autorizaron este trabajo que midió jesús por favor para que soliciten su material». Pendiente: solicitar el material del trabajo autorizado.", "det": "wa-hourly-2026-12-22-1325.md"},
+  {"id": "w-1222-1251-va-visita-progreso", "urg": "rojo", "whatsapp": {"chat": "VA CIRCUITO", "verificado": true, "nota": "grupo"}, "dia": "hoy mar 22 dic · 12:51–1:17 PM", "txt": "12:51–1:17 PM: VAC pidió a Ángeles pasar a ver una visita en Progreso («Angeles podrías passar a verr está visita ? Es en progreso») y compartió la ubicación, atrás del malecón, con el Señor Rodrigo: hay gente a partir de las 8:00 AM y hay que avisarle una hora antes para que esté presente. Sin respuesta aún en el grupo. Sigue abierta la cotización prioritaria del cliente de Facebook.", "det": "wa-hourly-2026-12-22-1325.md"},
   {"id": "w-1222-1230-manufactura-nomina", "urg": "rojo", "whatsapp": {"chat": "Manufactura VAC", "verificado": true, "nota": "grupo"}, "dia": "hoy mar 22 dic · 12:30 PM", "txt": "12:30 PM: Fredy Castillo escribió «Por favor que me envíen lo que tienen de nómina, mañana por la mañana la envío». Pendiente: coordinar hoy el envío de la información de nómina para que salga mañana miércoles 23 por la mañana.", "det": "wa-hourly-2026-12-22-1228.md"},
   {"id": "w-1222-1137-sweethome-abre", "urg": "amarillo", "whatsapp": {"chat": "Sweet home", "verificado": true, "nota": "grupo"}, "dia": "hoy mar 22 dic · 11:37 AM", "txt": "11:37 AM: Arely escribió «Buen dia m abre». Sin respuesta visible en el grupo hasta las 12:30 PM; confirmar que ya le abrieron.", "det": "wa-hourly-2026-12-22-1228.md"},
   {"id": "w-1222-1136-mauyjuan-audio", "urg": "amarillo", "whatsapp": {"chat": "Mau y Juan", "verificado": true, "nota": "chat"}, "dia": "hoy mar 22 dic · 11:36 AM", "txt": "11:36 AM: Juan mandó un mensaje de voz de 0:57 sin escuchar (no se reproduce en la ronda de solo lectura). Siguen sin respuesta tuya sus mensajes de las 11:15 AM («Todo bien chicuela? / Cómo está tu pancita?»), de la influenza (9:35–9:36 AM) y del aviso «Malware Blocked: ChatGPT» (8:06 AM).", "det": "wa-hourly-2026-12-22-1228.md"},
@@ -6640,14 +6642,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1222-1250-pagos-hoy", "urg": "rojo", "txt": "Hoy martes 22 vence Plata Card ••••9109 ($5,731.66 sin intereses según el Control de Gastos; mínimo $3,330.35 según March) y March anotó que también vence Santander J. Mañana miércoles 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73)."},
-  {"id": "s-1222-1250-nomina-fredy", "urg": "rojo", "txt": "Fredy Castillo pidió a las 12:30 PM en Manufactura VAC que le envíen hoy lo que tienen de nómina, porque la manda mañana miércoles 23 por la mañana."},
-  {"id": "s-1222-1250-telcel-amazon", "urg": "amarillo", "txt": "El pedido Telcel de Amazon vencía hoy martes 22 hacia el mediodía si no se pagaba (March, ayer 8:40 PM). Revisa en Amazon si sigue activo o si ya se canceló."},
-  {"id": "s-1222-1250-va-cotizacion", "urg": "rojo", "txt": "La cotización prioritaria del cliente de Facebook en VA CIRCUITO sigue detenida: a las 11:41 AM Ángeles avisó que anda fuera del taller, y siguen faltando herrajes de la de tres hojas, color, línea o templados, resaques del sistema Chetumal y si va oculta a pared."},
-  {"id": "s-1222-1250-juan-arely", "urg": "amarillo", "txt": "Pendientes de respuesta: Juan mandó a las 11:36 AM un audio de 0:57 en Mau y Juan, además de sus mensajes de las 11:15 AM; Arely escribió a las 11:37 AM en Sweet home «Buen dia m abre» y conviene confirmar que ya le abrieron."},
-  {"id": "s-1222-1250-vencidos", "urg": "rojo", "txt": "Banamex Platinum ••••3494 ($9,278.79) y Openbank ••••9516 ($2,638.24) vencieron el 16 dic y siguen sin marca de pago en el Control de Gastos. Si ya los pagaste, márcalos como Hecho."},
-  {"id": "s-1222-1250-seguridad", "urg": "rojo", "txt": "Confirma si fuiste tú: Netflix avisó de un dispositivo nuevo hoy a las 2:33, 3:06 y 3:23 AM, y Whoop de un inicio a las 2:51 AM. iHerb sigue pidiendo actualizar el pago con Apple Pay del pedido #4001386229 para que no se cancele."},
-  {"id": "s-1222-1250-sueno", "urg": "verde", "txt": "Para levantarte mañana miércoles 23 a las 7:30 AM, la hora sugerida para acostarte es 10:45 PM (antes de la 1 AM). Oura de anoche: readiness 52 y sueño 57 (5.9 h); Whoop hoy: recuperación 41%; Ultrahuman: recovery 66."}
+  {"id": "s-1222-1352-pagos-hoy", "urg": "rojo", "txt": "Hoy martes 22 vence Plata Card ••••9109 ($5,731.66 sin intereses según el Control de Gastos; mínimo $3,330.35 según March) y March anotó que también vence Santander J. Mañana miércoles 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73)."},
+  {"id": "s-1222-1352-va-material", "urg": "rojo", "txt": "En VA CIRCUITO, a la 1:08 PM subieron el presupuesto autorizado de Fernando Puc (cancelería de aluminio bronce oscuro, medido por Jesús) y pidieron solicitar su material."},
+  {"id": "s-1222-1352-va-progreso", "urg": "rojo", "txt": "VAC pidió a Ángeles entre las 12:51 y la 1:17 PM pasar a una visita en Progreso con el Señor Rodrigo, atrás del malecón: hay gente desde las 8:00 AM y hay que avisarle una hora antes. Aún no hay respuesta en el grupo."},
+  {"id": "s-1222-1352-nomina-fredy", "urg": "rojo", "txt": "Fredy Castillo pidió a las 12:30 PM en Manufactura VAC que le envíen hoy lo que tienen de nómina, porque la manda mañana miércoles 23 por la mañana."},
+  {"id": "s-1222-1352-va-cotizacion", "urg": "rojo", "txt": "La cotización prioritaria del cliente de Facebook en VA CIRCUITO sigue detenida: a las 11:41 AM Ángeles avisó que anda fuera del taller, y siguen faltando las especificaciones."},
+  {"id": "s-1222-1352-vencidos", "urg": "rojo", "txt": "Banamex Platinum ••••3494 ($9,278.79) y Openbank ••••9516 ($2,638.24) vencieron el 16 dic y siguen sin marca de pago en el Control de Gastos. Si ya los pagaste, márcalos como Hecho."},
+  {"id": "s-1222-1352-seguridad", "urg": "amarillo", "txt": "Confirma si fuiste tú: Netflix avisó de un dispositivo nuevo hoy a las 2:33, 3:06 y 3:23 AM, y Whoop de un inicio a las 2:51 AM. El pedido Telcel de Amazon vencía hoy hacia el mediodía si no se pagaba; revisa si sigue activo."},
+  {"id": "s-1222-1352-sueno", "urg": "verde", "txt": "Para levantarte mañana miércoles 23 a las 7:30 AM, la hora sugerida para acostarte es 10:45 PM (antes de la 1 AM). Oura de anoche: readiness 61 y sueño 69 (5.9 h); Whoop hoy: recuperación 41%; Ultrahuman: recovery 66."}
 ];
 
 
