@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 21 de diciembre de 2026",
-  updated: "Actualizado lun 21 dic 2026, 6:58 PM (refresh horario; WhatsApp ronda lun 21 6:27 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~6:55 PM · calendario ~6:55 PM · tarjetas sin cambios · Oura 6:53 PM · Whoop 12:26 PM · Ultrahuman 6:30 PM · Solar Chess 5:37 PM)",
+  updated: "Actualizado lun 21 dic 2026, 7:58 PM (refresh horario; WhatsApp ronda lun 21 7:31 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~7:54 PM · calendario ~7:55 PM · tarjetas sin cambios · Oura 7:55 PM · Whoop 12:26 PM · Ultrahuman 7:31 PM · Solar Chess 5:37 PM · uso Grok Bot 6:59 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6620,14 +6620,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1221-1855-ricardo-allen", "urg": "rojo", "txt": "Ricardo Allen Rosali te preguntó hoy a las 6:09 PM si había alguien en tu casa en unos 30 minutos (~6:39 PM). Si aún no le contestas, respóndele."},
-  {"id": "s-1221-1855-pagos-manana", "urg": "rojo", "txt": "Pagos de tarjeta: mañana mar 22 vence Plata Card ••••9109 ($5,731.66 sin intereses; el mínimo que indica March es $3,330.35). El mié 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73), y el jue 24 Santander LikeU ••••8728 ($5,753.91)."},
-  {"id": "s-1221-1855-va-cotizacion", "urg": "rojo", "txt": "VA CIRCUITO: la cotización prioritaria que pidió Ángeles hoy a las 3:57 PM para el cliente que vio la publicación en Facebook (fachada, corrediza Chetumal y puerta italiana) seguía pendiente en la ronda de WhatsApp de las 6:27 PM."},
-  {"id": "s-1221-1855-va-pendientes", "urg": "rojo", "txt": "VA CIRCUITO: siguen abiertos las ventanas de Proyectos Agrícolas (no terminadas a la 1:32 PM, faltaba el tubular 2×1 bronce oscuro de 2.03 m), la fecha del mosquitero que urge la Ing. Judith y el mosquitero faltante del Sr. Fernando Puc."},
-  {"id": "s-1221-1855-inbursa-tarjeta", "urg": "amarillo", "txt": "Inbursa te recordó hoy a las 5:52 PM que tu nueva Tarjeta Súper Crédito Inbursa te espera en la sucursal Yucatán Mérida; pasa a recogerla cuando puedas si quieres activarla."},
-  {"id": "s-1221-1855-primo-testamento", "urg": "amarillo", "txt": "Lic. José Luis Muñoz Primo espera tu respuesta sobre el testamento (hoy 12:22 PM): $3,500 si es sencillo y entre $5,000 y $6,500 si es complejo."},
-  {"id": "s-1221-1855-paquetes-manana", "urg": "amarillo", "txt": "Mañana mar 22 llegan las paletas de natación, el pedido Amazon 701-9126119-9505844 y Bluey, y es el cumpleaños de Rigel Cortes; el Pampers llega el jueves 24. Deja dicho quién recibe los paquetes en casa."},
-  {"id": "s-1221-1855-sueno", "urg": "verde", "txt": "Para dormir esta noche: el horario sugerido es acostarte a las 10:45 PM para levantarte a las 7:30 AM (anoche dormiste 5:56 según Whoop; Ultrahuman registró 3 h 25 min de sueño)."}
+  {"id": "s-1221-1955-pagos-manana", "urg": "rojo", "txt": "Pagos de tarjeta: mañana mar 22 vence Plata Card ••••9109 ($5,731.66 sin intereses; el mínimo que indica March es $3,330.35). El mié 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73), y el jue 24 Santander LikeU ••••8728 ($5,753.91). Déjalos pagados antes de que venzan."},
+  {"id": "s-1221-1955-va-cotizacion", "urg": "rojo", "txt": "VA CIRCUITO: la cotización prioritaria que pidió Ángeles hoy a las 3:57 PM para el cliente que vio la publicación en Facebook (fachada, corrediza Chetumal y puerta italiana) seguía pendiente en la ronda de WhatsApp de las 7:31 PM, sin mensajes nuevos desde las 6:27 PM."},
+  {"id": "s-1221-1955-va-pendientes", "urg": "rojo", "txt": "VA CIRCUITO: siguen abiertos las ventanas de Proyectos Agrícolas (no estaban terminadas a la 1:32 PM y faltaba el tubular 2×1 bronce oscuro de 2.03 m), la fecha del mosquitero que urge la Ing. Judith y el mosquitero faltante del Sr. Fernando Puc."},
+  {"id": "s-1221-1955-ricardo-allen", "urg": "amarillo", "txt": "Ricardo Allen Rosali te preguntó hoy a las 6:09 PM si había alguien en tu casa hacia las 6:39 PM; ya lo leíste, pero en el chat no hay respuesta escrita. Si no se resolvió por otra vía, contéstale."},
+  {"id": "s-1221-1955-primo-testamento", "urg": "amarillo", "txt": "Lic. José Luis Muñoz Primo espera tu respuesta sobre el testamento (hoy 12:22 PM): $3,500 si es sencillo y entre $5,000 y $6,500 si es complejo."},
+  {"id": "s-1221-1955-inbursa-tarjeta", "urg": "amarillo", "txt": "Inbursa te recordó hoy a las 5:52 PM que tu nueva Tarjeta Súper Crédito Inbursa te espera en la sucursal Yucatán Mérida; como estás en CDMX, planea recogerla cuando regreses."},
+  {"id": "s-1221-1955-paquetes-manana", "urg": "amarillo", "txt": "Mañana mar 22 llegan las paletas de natación, el pedido Amazon 701-9126119-9505844 y Bluey, y es el cumpleaños de Rigel Cortes; el Pampers y los pedidos de Apple llegan el jueves 24. Deja dicho quién recibe los paquetes en casa mientras estás fuera."},
+  {"id": "s-1221-1955-sueno", "urg": "verde", "txt": "Para dormir esta noche: el horario sugerido es acostarte a las 10:45 PM para levantarte a las 7:30 AM (anoche dormiste 5:56 según Whoop, 5 h 13 min según Oura y 3 h 25 min según Ultrahuman)."}
 ];
 
 
