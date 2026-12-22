@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 22 de diciembre de 2026",
-  updated: "Actualizado mar 22 dic 2026, 5:00 PM (refresh horario; WhatsApp ronda mar 22 4:45 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~4:58 PM · calendario ~4:58 PM · tarjetas sin cambios · Oura 4:57 PM · Whoop/Ultrahuman Chess 4:32 PM · Solar Chess 4:04 PM · paquetes Joy mar 22 1:22 PM · uso Grok Bot 3:59 PM · De March leído 3:25 PM)",
+  updated: "Actualizado mar 22 dic 2026, 5:00 PM (refresh horario; WhatsApp ronda mar 22 4:45 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~4:58 PM · calendario ~4:58 PM · tarjetas sin cambios · Oura 4:57 PM · Whoop/Ultrahuman Chess 4:32 PM · Solar Chess 5:40 PM · paquetes Joy mar 22 1:22 PM · uso Grok Bot 3:59 PM · De March leído 3:25 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -17,11 +17,11 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek mar 22 dic 4:04 PM (inversor 53423E0096, UV 0.45): hoy 47.9/8.2/42.4 (gen/cons/exp), descarga 0 · batería 100% (0 W) · paneles 2570 W (PV1 1369, PV2 534, PV3 667), casa 457 W, exportando 2063 W a la red. Ayer cerrado (lun 21 dic): gen 49.7 / cons 15.4 / exp 43.1 / descarga 0. Diciembre acumulado oficial (vista Año): Energético barra 12 producción 974.5 / exportación 774.7 / consumo 720.2 / descarga 1.1; Datos → Energía mes 12 generación 974.5 / exportación 774.7 / importación 544.4 / carga 27.1 / descarga 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
-  leido: "Chess · Luxpowertek mar 22 dic 4:04 PM (Dic oficial vista Año Energético 974.5/720.2/774.7/1.1; Datos → Energía gen 974.5 / exp 774.7 / imp 544.4 / carga 27.1; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 47.9, consumido: 8.2, exportada: 42.4, descargada: 0, nota: "Chess · Luxpowertek mar 22 dic 4:04 PM: hoy 47.9/8.2/42.4 (gen/cons/exp), descarga 0 · batería 100% (0 W) · paneles 2570 W, casa 457 W, exportando 2063 W a la red. Tarjetas del tablero." },
+  fuente: "Chess · Luxpowertek mar 22 dic 5:40 PM (inversor 53423E0096, UV 0.05): hoy 49/9.3/43 (gen/cons/exp), descarga 0 · batería 100% (0 W) · paneles 22 W (PV1 10, PV2 4, PV3 8), casa 580 W, exportando 559 W a la red. Ayer cerrado (lun 21 dic): gen 49.7 / cons 15.4 / exp 43.1 / descarga 0. Diciembre acumulado oficial (vista Año): Energético barra 12 producción 975.7 / exportación 775.3 / consumo 721.2 / descarga 1.1; Datos → Energía mes 12 generación 975.7 / exportación 775.3 / importación 544.9 / carga 27.2 / descarga 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
+  leido: "Chess · Luxpowertek mar 22 dic 5:40 PM (Dic oficial vista Año Energético 975.7/721.2/775.3/1.1; Datos → Energía gen 975.7 / exp 775.3 / imp 544.9 / carga 27.2; Nov 1477.7/1163.2/1170.1/3.3)",
+  hoy:  { generado: 49, consumido: 9.3, exportada: 43, descargada: 0, nota: "Chess · Luxpowertek mar 22 dic 5:40 PM: hoy 49/9.3/43 (gen/cons/exp), descarga 0 · batería 100% (0 W) · paneles 22 W, casa 580 W, exportando 559 W a la red. Tarjetas del resumen; el tooltip del mes marcaba consumo 9.2." },
   ayer: { generado: 49.7, consumido: 15.4, exportada: 43.1, descargada: 0, nota: "lun 21 dic, día cerrado: gen 49.7 / cons 15.4 / exp 43.1 / importado 10.2 / batería cargó 1.4, descargó 0.0." },
-  mesActual:   { nombre: "Diciembre", dias: "1–22", gen: 974.5, cons: 720.2, exportada: 774.7, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año, leídos por Chess · Luxpowertek mar 22 dic 4:04 PM: Energético barra 12 producción 974.5 / consumo 720.2 / exportada 774.7 / descarga 1.1; Datos → Energía mes 12 generación 974.5 / exportada 774.7 / importado 544.4 / batería cargada 27.1 / descargada 1.1. No se suman los días." },
+  mesActual:   { nombre: "Diciembre", dias: "1–22", gen: 975.7, cons: 721.2, exportada: 775.3, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año, leídos por Chess · Luxpowertek mar 22 dic 5:40 PM: Energético barra 12 producción 975.7 / consumo 721.2 / exportada 775.3 / descarga 1.1; Datos → Energía mes 12 generación 975.7 / exportada 775.3 / importado 544.9 / batería cargada 27.2 / descargada 1.1. No se suman los días." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
@@ -45,7 +45,7 @@ const SOLAR = {
     { dia: 19, gen: 54.5, cons: 22.7, exportada: 45.4, descargada: 0 },
     { dia: 20, gen: 57.1, cons: 32.2, exportada: 50.6, descargada: 0 },
     { dia: 21, gen: 49.7, cons: 15.4, exportada: 43.1, descargada: 0 },
-    { dia: 22, gen: 47.9, cons: 8.2, exportada: 42.4, descargada: 0, enCurso: true },
+    { dia: 22, gen: 49, cons: 9.3, exportada: 43, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
