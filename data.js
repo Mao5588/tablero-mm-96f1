@@ -17,11 +17,11 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek mar 22 dic 6:42 AM (inversor 53423E0096, amanecer): hoy 0.1/3.2/0 (gen/cons/exp), importado 3.4, batería cargada 0.3 / descargada 0.0 · batería 100% (53.6 V, 0 W) · paneles 23 W, casa 754 W, importando 732 W de la red (225.1 V, 59.98 Hz). Ayer cerrado (lun 21 dic): gen 49.7 / cons 15.4 / exp 43.1 / imp 10.2 / batería cargó 1.4, descargó 0.0. Diciembre acumulado oficial (vista Año «Energético» + Datos → Energía, mes 12, incluye hoy al amanecer): gen 926.8 / cons 736.2 / exp 732.3 / imp 544.2 / batería cargada 26.7 / descargada 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
-  leido: "Chess · Luxpowertek mar 22 dic 6:42 AM (Dic oficial vista Año 926.8/736.2/732.3/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 0.1, consumido: 3.2, exportada: 0, descargada: 0, nota: "Chess · Luxpowertek mar 22 dic 6:42 AM (amanecer): hoy 0.1/3.2/0 (gen/cons/exp), importado 3.4 · batería 100% (53.6 V, 0 W) · paneles 23 W, casa 754 W, importando 732 W de la red." },
+  fuente: "Chess · Luxpowertek mar 22 dic 8:57 AM (inversor 53423E0096): hoy 3.3/4.5/2.4 (gen/cons/exp), descarga 0 · batería 100% (0 W) · paneles 2812 W (PV1 1380, PV2 672, PV3 760), casa 500 W, exportando 2256 W a la red. El tooltip de Energético del día 22 va un poco atrás: producción 3.1 / exportación 2.2 / consumo 4.5 / descarga 0. Importación y carga de hoy no aparecen en las tarjetas. Ayer cerrado (lun 21 dic): gen 49.7 / cons 15.4 / exp 43.1 / descarga 0. Diciembre acumulado oficial (vista Año): Energético barra 12 producción 929.8 / exportación 734.5 / consumo 716.5 / descarga 1.1; Datos → Energía mes 12 generación 928.6 / exportación 734.6 / importación 544.6 / carga 28.9 / descarga 1.1. El consumo mensual publicado al amanecer era 736.2; esta lectura del tooltip muestra 716.5, más bajo, y se deja como aparece ahora en la vista Año. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
+  leido: "Chess · Luxpowertek mar 22 dic 8:57 AM (Dic oficial vista Año Energético 929.8/716.5/734.5/1.1; Datos → Energía gen 928.6 / exp 734.6 / imp 544.6 / carga 28.9; Nov 1477.7/1163.2/1170.1/3.3)",
+  hoy:  { generado: 3.3, consumido: 4.5, exportada: 2.4, descargada: 0, nota: "Chess · Luxpowertek mar 22 dic 8:57 AM: hoy 3.3/4.5/2.4 (gen/cons/exp), descarga 0 · batería 100% (0 W) · paneles 2812 W, casa 500 W, exportando 2256 W a la red. Tooltip del día un poco atrás: producción 3.1 / exportación 2.2." },
   ayer: { generado: 49.7, consumido: 15.4, exportada: 43.1, descargada: 0, nota: "lun 21 dic, día cerrado: gen 49.7 / cons 15.4 / exp 43.1 / importado 10.2 / batería cargó 1.4, descargó 0.0." },
-  mesActual:   { nombre: "Diciembre", dias: "1–22", gen: 926.8, cons: 736.2, exportada: 732.3, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek «Energético (2026)» vista Año + Datos → Energía, mes 12, leídos por Chess · Luxpowertek mar 22 dic 6:42 AM (incluye hoy al amanecer): Producción solar 926.8 / Consumo oficial vista Año 736.2 / Exportada 732.3 / Importado 544.2 / Batería cargada 26.7 / Batería Descargada 1.1 / AC acoplado/Generador 0. No se suman los días." },
+  mesActual:   { nombre: "Diciembre", dias: "1–22", gen: 929.8, cons: 716.5, exportada: 734.5, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año, leídos por Chess · Luxpowertek mar 22 dic 8:57 AM: Energético barra 12 producción 929.8 / consumo 716.5 / exportada 734.5 / descarga 1.1; Datos → Energía mes 12 generación 928.6 / exportada 734.6 / importado 544.6 / batería cargada 28.9 / descargada 1.1. El consumo mensual al amanecer era 736.2; ahora el tooltip de la vista Año muestra 716.5 y se deja como aparece. No se suman los días." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
@@ -45,7 +45,7 @@ const SOLAR = {
     { dia: 19, gen: 54.5, cons: 22.7, exportada: 45.4, descargada: 0 },
     { dia: 20, gen: 57.1, cons: 32.2, exportada: 50.6, descargada: 0 },
     { dia: 21, gen: 49.7, cons: 15.4, exportada: 43.1, descargada: 0 },
-    { dia: 22, gen: 0.1, cons: 3.2, exportada: 0, descargada: 0, enCurso: true },
+    { dia: 22, gen: 3.3, cons: 4.5, exportada: 2.4, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
