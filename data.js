@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 22 de diciembre de 2026",
-  updated: "Actualizado mar 22 dic 2026, 9:52 PM (refresh horario; WhatsApp ronda mar 22 9:34 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~9:50 PM · calendario ~9:50 PM · tarjetas sin cambios · Oura 9:50 PM · Whoop/Ultrahuman Chess 9:26 PM · Solar Chess 6:43 PM · paquetes Joy mar 22 9:15 PM · De March último mensaje 9:13 PM)",
+  updated: "Actualizado mar 22 dic 2026, 11:00 PM (refresh horario; WhatsApp ronda mar 22 9:34 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~10:58 PM · calendario ~10:58 PM · tarjetas sin cambios · Oura 10:58 PM · Whoop/Ultrahuman Chess 10:23 PM · Solar Chess 6:43 PM · paquetes Joy mar 22 9:15 PM · De March último mensaje 9:13 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6648,13 +6648,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1222-2152-pagos", "urg": "rojo", "txt": "Hoy martes 22 vencía Plata Card ••••9109: $5,731.66 sin intereses según el Control de Gastos, que todavía la marca por pagar. A las 7:03 PM enviaste en Mau y Juan el PDF recibo_22.12.2026.pdf de Plata; si ya quedó pagada, márcala como pagada en el tablero. Mañana miércoles 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73), y el jueves 24 Santander LikeU ••••8728 de Juan ($5,753.91)."},
-  {"id": "s-1222-2152-pakmail-morton", "urg": "amarillo", "txt": "Sigue abierta la cotización de PakMail que March te pasó a las 6:27 PM para los grabados de Morton CDMX→Mérida: $1,235 express+empaque o $994 económico+empaque. La recolección sería hasta el 4 de enero porque Morton cierra desde mañana miércoles 23; decide cuál opción tomar."},
-  {"id": "s-1222-2152-nomina-march", "urg": "rojo", "txt": "March sigue esperando tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): si le pide a Lizeth corregir los tres puntos (María José, Catalina y Yazmín) o si así va."},
-  {"id": "s-1222-2152-nomina-fredy", "urg": "rojo", "txt": "Fredy Castillo pidió a las 12:30 PM en Manufactura VAC que le envíen lo que tienen de nómina, porque la manda mañana miércoles 23 por la mañana; la ronda de WhatsApp de las 9:29 PM lo sigue marcando abierto."},
-  {"id": "s-1222-2152-armando", "urg": "amarillo", "txt": "A Armando Borges ya le contestaste entre 6:38 y 7:03 PM sobre la cotización nueva Berel/Alpina de $2,839.00; sigue sin responder. Su tercer tema personal sigue pendiente."},
-  {"id": "s-1222-2152-tia-gaby", "urg": "verde", "txt": "Tu tía Gaby todavía no recibe su cargador (le diste seguimiento a las 7:03 PM). Sigue pendiente el cobro de los $9,000 del iPhone, hoy martes 22 o mañana miércoles 23 al entregarlo a Vero."},
-  {"id": "s-1222-2152-manana-va", "urg": "verde", "txt": "Mañana miércoles 23, pendientes de VA CIRCUITO (agenda de Yatziri): Lic. Mendizábal – Jesús, Alpina – Armando, Crío centrito a las 10:00 AM – Santiago y Taller – Josué. Jueves 24: darle carteras a Gabri a las 9:00 AM y pedirle a Arely cuánto ahorra (2:00 PM)."}
+  {"id": "s-1222-2300-pagos", "urg": "rojo", "txt": "Plata Card ••••9109 vencía hoy martes 22: $5,731.66 sin intereses según el Control de Gastos, que todavía la marca por pagar. A las 7:03 PM enviaste en Mau y Juan el PDF recibo_22.12.2026.pdf de Plata; si ya quedó pagada, márcala como pagada en el tablero. Mañana miércoles 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73), y el jueves 24 Santander LikeU ••••8728 de Juan ($5,753.91)."},
+  {"id": "s-1222-2300-nomina-fredy", "urg": "rojo", "txt": "Fredy Castillo pidió a las 12:30 PM en Manufactura VAC que le envíen lo que tienen de nómina, porque la manda mañana miércoles 23 por la mañana; la última ronda de WhatsApp (9:29 PM) lo sigue marcando abierto."},
+  {"id": "s-1222-2300-nomina-march", "urg": "rojo", "txt": "March sigue esperando tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): si le pide a Lizeth corregir los tres puntos (María José, Catalina y Yazmín) o si así va."},
+  {"id": "s-1222-2300-pakmail-morton", "urg": "amarillo", "txt": "Sigue abierta la cotización de PakMail que March te pasó a las 6:27 PM para los grabados de Morton CDMX→Mérida: $1,235 express+empaque o $994 económico+empaque. La recolección sería hasta el 4 de enero porque Morton cierra desde mañana miércoles 23; decide cuál opción tomar."},
+  {"id": "s-1222-2300-armando", "urg": "amarillo", "txt": "A Armando Borges ya le contestaste entre 6:38 y 7:03 PM sobre la cotización nueva Berel/Alpina de $2,839.00; sigue sin responder. Su tercer tema personal sigue pendiente."},
+  {"id": "s-1222-2300-tia-gaby", "urg": "verde", "txt": "Tu tía Gaby todavía no recibe su cargador (le diste seguimiento a las 7:03 PM). Sigue pendiente el cobro de los $9,000 del iPhone, hoy martes 22 o mañana miércoles 23 al entregarlo a Vero."},
+  {"id": "s-1222-2300-manana-va", "urg": "verde", "txt": "Mañana miércoles 23, pendientes de VA CIRCUITO (agenda de Yatziri): Lic. Mendizábal – Jesús, Alpina – Armando, Crío centrito a las 10:00 AM – Santiago y Taller – Josué. Jueves 24: darle carteras a Gabri a las 9:00 AM y pedirle a Arely cuánto ahorra (2:00 PM)."}
 ];
 
 
