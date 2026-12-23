@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 22 de diciembre de 2026",
-  updated: "Actualizado mar 22 dic 2026, 5:53 PM (refresh horario; WhatsApp ronda mar 22 5:30 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~5:53 PM · calendario ~5:53 PM · tarjetas sin cambios · Oura 5:53 PM · Solar Chess 6:43 PM · paquetes Joy mar 22 5:18 PM · De March leído 3:25 PM)",
+  updated: "Actualizado mar 22 dic 2026, 6:56 PM (refresh horario; WhatsApp ronda mar 22 6:33 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~6:56 PM · calendario ~6:56 PM · tarjetas sin cambios · Oura 6:55 PM · Whoop/Ultrahuman Chess 6:32 PM · Solar Chess 6:43 PM · paquetes Joy mar 22 5:18 PM · De March leído 6:30 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6651,13 +6651,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1222-1750-pagos-hoy", "urg": "rojo", "txt": "Hoy martes 22 vence Plata Card ••••9109: $5,731.66 sin intereses según el Control de Gastos (mínimo $3,330.35 según March); March anotó que también vence Santander J. Mañana miércoles 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73); el jueves 24, Santander LikeU ••••8728 ($5,753.91)."},
-  {"id": "s-1222-1750-armando-cotizacion", "urg": "amarillo", "txt": "Armando Borges mandó a las 4:56 PM la foto de una cotización nueva Berel/Alpina por $2,839.00 y avisó a las 5:02 PM que se perdió la anterior. Revísala y dale indicación."},
-  {"id": "s-1222-1750-gabriel-pagare", "urg": "amarillo", "txt": "Gabriel Canto mandó a las 4:52 PM la foto de un pagaré de $8,442.00 a nombre de Jorge Enrique Cauich Cauich, con la anotación «Mauricio / $ 8,042 / 18/12/26» y efectivo. Revisa si hay que aclarar esa diferencia."},
-  {"id": "s-1222-1750-nomina-march", "urg": "rojo", "txt": "March sigue esperando tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): preguntó a las 2:41 PM si le pide a Lizeth corregir los tres puntos (María José, Catalina y Yazmín) o si así va."},
-  {"id": "s-1222-1750-nomina-fredy", "urg": "rojo", "txt": "Fredy Castillo pidió a las 12:30 PM en Manufactura VAC que le envíen hoy lo que tienen de nómina, porque la manda mañana miércoles 23 por la mañana."},
-  {"id": "s-1222-1750-pakmail", "urg": "amarillo", "txt": "PakMail Cuauhtémoc respondió a las 4:29 PM la cotización para recoger el lote en Morton y enviarlo a Mérida: $1,235 express o $994 económico, con empaque. La recolección sería hasta el 4 ene. Decide con Juan si la aceptan."},
-  {"id": "s-1222-1750-manana-va", "urg": "verde", "txt": "Mañana miércoles 23, pendientes de VA CIRCUITO (agenda de Yatziri, 3:53 PM): Lic. Mendizábal – Jesús, Alpina – Armando, Crío centrito a las 10:00 AM – Santiago y Taller – Josué. Jueves 24: darle carteras a Gabri a las 9:00 AM y pedirle a Arely cuánto ahorra y cuánto se le paga, a las 2:00 PM."}
+  {"id": "s-1222-1855-pagos-hoy", "urg": "rojo", "txt": "Hoy martes 22 vence Plata Card ••••9109: $5,731.66 sin intereses según el Control de Gastos (mínimo $3,330.35 según March); March anotó que también vence Santander J. Mañana miércoles 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73), y el jueves 24 Santander LikeU ••••8728 de Juan ($5,753.91)."},
+  {"id": "s-1222-1855-pakmail-morton", "urg": "amarillo", "txt": "March te pasó a las 6:27 PM la cotización de PakMail para los grabados de Morton CDMX→Mérida: $1,235 express+empaque o $994 económico+empaque. La recolección sería hasta el 4 de enero porque Morton cierra desde mañana miércoles 23; decide con Juan cuál opción tomar."},
+  {"id": "s-1222-1855-armando-cotizacion", "urg": "amarillo", "txt": "Armando Borges mandó a las 5:02 PM la foto de una cotización nueva Berel/Alpina por $2,839.00 y avisó que se perdió la anterior. Sigue sin leer: revísala y dale indicación."},
+  {"id": "s-1222-1855-gabriel-pagare", "urg": "amarillo", "txt": "Gabriel Canto mandó a las 4:52 PM la foto de un pagaré de $8,442.00 a nombre de Jorge Enrique Cauich Cauich, con la anotación «Mauricio / $ 8,042 / 18/12/26» y efectivo. Revisa si hay que aclarar esa diferencia."},
+  {"id": "s-1222-1855-nomina-march", "urg": "rojo", "txt": "March sigue esperando tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): preguntó a las 2:41 PM si le pide a Lizeth corregir los tres puntos (María José, Catalina y Yazmín) o si así va."},
+  {"id": "s-1222-1855-nomina-fredy", "urg": "rojo", "txt": "Fredy Castillo pidió a las 12:30 PM en Manufactura VAC que le envíen lo que tienen de nómina, porque la manda mañana miércoles 23 por la mañana."},
+  {"id": "s-1222-1855-manana-va", "urg": "verde", "txt": "Mañana miércoles 23, pendientes de VA CIRCUITO (agenda de Yatziri, 3:53 PM): Lic. Mendizábal – Jesús, Alpina – Armando, Crío centrito a las 10:00 AM – Santiago y Taller – Josué. Jueves 24: darle carteras a Gabri a las 9:00 AM y pedirle a Arely cuánto ahorra."},
 ];
 
 
