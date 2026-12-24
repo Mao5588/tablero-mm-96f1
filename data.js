@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 24 de diciembre de 2026",
-  updated: "Actualizado jue 24 dic 2026, refresh horario 5:00 PM (WhatsApp ronda 4:30 PM · correos: Gmail mau5588 + Gmail casa + Hotmail ~5:00 PM · calendario ~5:00 PM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 5:01 PM · Whoop/Ultrahuman Chess 4:24 PM · Solar Chess 5:46 PM · paquetes Joy 1:18 PM · Apple Salud 8:10 AM)",
+  updated: "Actualizado jue 24 dic 2026, refresh horario 5:48 PM (WhatsApp ronda 5:29 PM · correos: Gmail mau5588 + Gmail casa + Hotmail ~5:51 PM · calendario ~5:51 PM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 5:51 PM · Whoop Chess 4:24 PM · Ultrahuman Chess 5:32 PM · Solar Chess 5:46 PM · paquetes Joy 5:16 PM · Apple Salud 8:10 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6688,14 +6688,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1224-1700-likeu-hoy", "urg": "rojo", "txt": "Hoy jueves 24 vence Santander LikeU Visa Oro ••••8728: $5,753.91 para no generar intereses (Control de Gastos diciembre). Si aún no la pagas, hazlo hoy."},
-  {"id": "s-1224-1700-vencidas", "urg": "rojo", "txt": "Siguen sin marca de pago tres tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago ••••9992 $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron ayer miércoles 23 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
-  {"id": "s-1224-1700-cena-nochebuena", "urg": "amarillo", "txt": "Hoy jueves 24 a las 9:00 PM es la cena familiar de Nochebuena, acordada en el grupo «Viaje a San Francisco». Eddie confirmó que ya hay de todo, así que no hace falta llevar nada."},
-  {"id": "s-1224-1700-veronica-movistar", "urg": "amarillo", "txt": "Verónica te pidió hoy a las 4:06 PM revisar su línea Movistar, que lleva como 3 días sin internet. Movistar México contestó a las 4:22 PM que pruebe modo avión y reinicie el equipo. Dale seguimiento hoy."},
-  {"id": "s-1224-1700-veronica-regalo", "urg": "amarillo", "txt": "A las 4:28 PM Verónica te preguntó qué le regalarías a kixoi, si un perfume. Contéstale hoy si puedes."},
-  {"id": "s-1224-1700-march-erika", "urg": "amarillo", "txt": "March te preguntó hoy a las 2:39 PM si agrega al calendario la visita de Erika del lunes 4 al sábado 9 de enero, con recordatorio el 3. Esa visita ya quedó confirmada del domingo 10 al viernes 15 de enero; verifica la fecha antes de contestarle."},
-  {"id": "s-1224-1700-santander-transfer", "urg": "rojo", "txt": "March te preguntó hoy a las 8:15 AM si fuiste tú quien hizo la transferencia Santander de $135,739.66 (cuenta ••••4598 a ••••3706 en STP, 8:06 AM). Confírmale sí o no."},
-  {"id": "s-1224-1700-manana-navidad", "urg": "verde", "txt": "Mañana viernes 25 dic es Navidad: en Manufactura VAC no se labora. El sábado 26 dic vence Telmex (saldo $444.00) y en Manufactura VAC están los pendientes de Manuel Castro 10:00 AM, Ing. Judith y el taller."}
+  {"id": "s-1224-1750-likeu-hoy", "urg": "rojo", "txt": "Hoy jueves 24 vence Santander LikeU Visa Oro ••••8728: $5,753.91 para no generar intereses (Control de Gastos diciembre). Si aún no la pagas, hazlo hoy."},
+  {"id": "s-1224-1750-vencidas", "urg": "rojo", "txt": "Siguen sin marca de pago tres tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago ••••9992 $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron ayer miércoles 23 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
+  {"id": "s-1224-1750-cena-nochebuena", "urg": "amarillo", "txt": "Hoy jueves 24 a las 9:00 PM es la cena familiar de Nochebuena, acordada en el grupo «Viaje a San Francisco». Eddie confirmó que ya hay de todo, así que no hace falta llevar nada."},
+  {"id": "s-1224-1750-veronica-movistar", "urg": "amarillo", "txt": "Sigue pendiente el seguimiento con Verónica por su línea Movistar, sin internet desde hace unos 3 días. La ronda de WhatsApp de las 5:27 PM dice que la conversación de ropa y calzado ya quedó cerrada, pero el seguimiento de Movistar no."},
+  {"id": "s-1224-1750-march-erika", "urg": "amarillo", "txt": "March te preguntó hoy a las 2:39 PM si agrega al calendario la visita de Erika del lunes 4 al sábado 9 de enero, con recordatorio el 3. Esa visita ya quedó confirmada del domingo 10 al viernes 15 de enero; verifica la fecha antes de contestarle."},
+  {"id": "s-1224-1750-santander-transfer", "urg": "rojo", "txt": "March te preguntó hoy a las 8:15 AM si fuiste tú quien hizo la transferencia Santander de $135,739.66 (cuenta ••••4598 a ••••3706 en STP, 8:06 AM). Confírmale sí o no."},
+  {"id": "s-1224-1750-manana-navidad", "urg": "verde", "txt": "Mañana viernes 25 dic es Navidad: en Manufactura VAC no se labora. El sábado 26 dic hay avisos de calendario a las 9:00 AM para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot, y en Manufactura VAC están los pendientes de Manuel Castro 10:00 AM, Ing. Judith y el taller."},
+  {"id": "s-1224-1750-scotia-9387", "urg": "amarillo", "txt": "El segundo pago de Scotia Travel Oro ••••9387, $1,615, vence el jueves 31 dic y sigue pendiente. No hereda la marca de pagado del pago anterior de esa misma tarjeta."}
 ];
 
 const SALUD = {
