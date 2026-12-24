@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 23 de diciembre de 2026",
-  updated: "Actualizado mié 23 dic 2026, 7:56 PM (refresh horario; WhatsApp ronda hoy 7:32 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~7:56 PM · calendario ~7:56 PM · tarjetas Control de Gastos sin cambios desde hoy 5:25 PM · Oura 7:54 PM · Whoop/Ultrahuman Chess 7:23 PM · Solar Chess 5:40 PM · paquetes Joy hoy 5:16 PM · De March último mensaje hoy 6:27 PM)",
+  updated: "Actualizado mié 23 dic 2026, 8:59 PM (refresh horario; WhatsApp ronda hoy 8:36 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~8:59 PM · calendario ~8:59 PM · tarjetas Control de Gastos sin cambios desde hoy 5:25 PM · Oura 8:59 PM · Whoop Chess 8:23 PM · Solar Chess 5:40 PM, falta la lectura de las 6:40 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6664,14 +6664,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1223-1956-pagos", "urg": "rojo", "txt": "Hoy miércoles 23 vencen Mercado Pago ($2,266.02) y Scotia Travel World Elite ••••8664 ($3,254.73); Plata Card ••••9109 vencía ayer martes 22 ($5,731.66 sin intereses). Las tres siguen por pagar en el Control de Gastos de diciembre (sin cambios desde hoy 5:25 PM). Ojo: Scotiabank avisó hoy a las 4:28 PM una transferencia tuya de $3,300.00 de la cuenta ••••2827 a la ••••8664, y en Mau y Juan apareció a las 4:22 PM un comprobante de pago de tarjeta por $5,800.00 a la ••••8728 (Santander LikeU, vence mañana jueves 24, $5,753.91). Si ya quedaron pagadas, márcalas como pagadas."},
-  {"id": "s-1223-1956-eddie", "urg": "rojo", "txt": "Eddie te preguntó hoy a las 4:29 PM «Estaba tu nombre?» y «Cuánto es?» sobre el dinero de Santander que ya cayó; la ronda de WhatsApp de las 7:28 PM sigue sin ver tu respuesta. Contéstale para que te indique a dónde transferirlo."},
-  {"id": "s-1223-1956-nomina-alumineros", "urg": "rojo", "txt": "March te pidió hoy a las 2:40 PM validar la nómina de alumineros de la semana 21–27 dic que mandó Freddy: total $43,922.75. Revisa si Brayan (7 días en $0) y Ana María ($0 por incapacidad) van así o si March le pregunta a Freddy."},
-  {"id": "s-1223-1956-plata-codigos", "urg": "amarillo", "txt": "Banco Plata te mandó hoy entre 4:13 y 4:27 PM cuatro códigos de acceso de un solo uso por WhatsApp. Si no los pediste tú, revisa la seguridad de tu cuenta."},
-  {"id": "s-1223-1956-nominas-pendientes", "urg": "amarillo", "txt": "Sigue pendiente tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): si le pides a Lizeth corregir los tres puntos (María José, Catalina y Yazmín) o si así va. También sigue abierto el pedido navideño de Schirp en Club privee (hoy 10:27 AM)."},
-  {"id": "s-1223-1956-vac-pakmail", "urg": "amarillo", "txt": "Google pide confirmar el horario de VAC para Año Nuevo (March, hoy 8:14 AM). Sigue abierta la cotización de PakMail para los grabados de Morton CDMX→Mérida: $1,235 express+empaque o $994 económico+empaque; la recolección sería hasta el 4 de enero."},
-  {"id": "s-1223-1956-plinio", "urg": "verde", "txt": "Quedó tentativo verte con Plinio Lavin el lunes 28 de diciembre, todavía sin hora ni lugar (chat Plinio Lavin, hoy 5:36–5:38 PM). Ya está en Recordatorios."},
-  {"id": "s-1223-1956-manana", "urg": "verde", "txt": "Mañana jueves 24: darle carteras a Gabri a las 9:00 AM y pedirle a Arely cuánto ahorra (2:00 PM). Mañana vence Santander LikeU ••••8728 ($5,753.91), salvo que ya sea el pago de $5,800.00 del comprobante de hoy. Alumayab abre mañana de 8:00 AM a 2:00 PM; el viernes 25 es inhábil."}
+  {"id": "s-1223-2100-eddie", "urg": "rojo", "txt": "Eddie te preguntó hoy a las 4:29 PM «Estaba tu nombre?» y «Cuánto es?» sobre el dinero de Santander que ya cayó; la ronda de WhatsApp de las 8:31 PM sigue sin ver tu respuesta. Contéstale para que te indique a dónde transferirlo."},
+  {"id": "s-1223-2100-nomina-alumineros", "urg": "rojo", "txt": "March te pidió hoy a las 2:40 PM validar la nómina de alumineros de la semana 21–27 dic que mandó Freddy: total $43,922.75. Revisa si Brayan (7 días en $0) y Ana María ($0 por incapacidad) van así o si March le pregunta a Freddy."},
+  {"id": "s-1223-2100-mercado-hoy", "urg": "rojo", "txt": "Hoy miércoles 23 vencía la tarjeta Mercado, según el recordatorio de March de las 8:14 AM, y la ronda de las 8:31 PM sigue sin confirmación de pago. Revisa si ya quedó pagada."},
+  {"id": "s-1223-2100-plata-codigos", "urg": "amarillo", "txt": "Banco Plata te mandó hoy entre 4:13 y 4:27 PM cuatro códigos de acceso de un solo uso por WhatsApp. Si no los pediste tú, revisa la seguridad de tu cuenta."},
+  {"id": "s-1223-2100-nominas-pendientes", "urg": "amarillo", "txt": "Sigue pendiente tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): si le pides a Lizeth corregir los tres puntos (María José, Catalina y Yazmín) o si así va. Tu tía Gaby seguía pendiente del cargador y del cobro de $9,000 del iPhone; hoy miércoles 23 era la fecha límite esperada."},
+  {"id": "s-1223-2100-vac-pakmail", "urg": "amarillo", "txt": "Google pide confirmar el horario de VAC para Año Nuevo (March, hoy 8:14 AM). Sigue abierta la cotización de PakMail para los grabados de Morton CDMX→Mérida: $1,235 express+empaque o $994 económico+empaque; la recolección sería hasta el 4 de enero."},
+  {"id": "s-1223-2100-manana", "urg": "verde", "txt": "Mañana jueves 24: darle carteras a Gabri a las 9:00 AM y pedirle a Arely cuánto ahorra (2:00 PM). Mañana vence Santander LikeU ••••8728 ($5,753.91). En VAC, la nómina de los instaladores se hace antes de las 2:00 PM a partir de mañana. El plan con Plinio Lavin quedó tentativo para el lunes 28, sin hora ni lugar."}
 ];
 
 const SALUD = {
