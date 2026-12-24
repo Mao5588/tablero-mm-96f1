@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 24 de diciembre de 2026",
-  updated: "Actualizado jue 24 dic 2026, refresh horario 1:48 PM (WhatsApp ronda 1:34 PM · correos: Gmail mau5588 + Gmail casa + Hotmail ~1:50 PM · calendario ~1:50 PM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 1:50 PM · Whoop/Ultrahuman Chess 1:23 PM · Solar Chess 2:05 PM · paquetes Joy 1:18 PM)",
+  updated: "Actualizado jue 24 dic 2026, refresh horario 2:56 PM (WhatsApp ronda 2:29 PM · correos: Gmail mau5588 + Gmail casa + Hotmail ~3:00 PM · calendario ~3:00 PM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 2:59 PM · Whoop/Ultrahuman Chess 2:22 PM · Solar Chess 2:05 PM · paquetes Joy 1:18 PM · Apple Salud 8:10 AM, pendiente)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -493,6 +493,9 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1224-1305-geraldine-confirmar", "urg": "verde", "whatsapp": {"chat": "Geraldine Gracia", "verificado": true, "nota": "chat"}, "dia": "hoy jue 24 dic · 12:53–1:05 PM", "txt": "Le preguntaste a Geraldine si en enero querrá ir con Erika (del 10 al 15). Contestó que al parecer pedirá vacaciones y estará en Campeche, y a la 1:05 PM dijo «Dame chance y te confirmo en un ratito» (reaccionaste con 👍). Espera la confirmación de Geraldine.", "det": "wa-hourly-2026-12-24-1334.md; sigue en wa-hourly-2026-12-24-1429.md"},
+  {"id": "w-1224-1423-sweethome-coche", "urg": "verde", "whatsapp": {"chat": "Sweet home", "verificado": true, "nota": "grupo"}, "dia": "hoy jue 24 dic · 2:23 PM", "txt": "2:23 PM: le pediste a Areli «Puedes desconectar y conectar el coche?». Tu mensaje salió con una palomita y todavía no hay respuesta de Areli.", "det": "wa-hourly-2026-12-24-1429.md"},
+  {"id": "w-1224-1445-manufactura-sabado26", "urg": "amarillo", "whatsapp": {"chat": "Manufactura VAC", "verificado": true, "nota": "grupo"}, "dia": "hoy jue 24 dic · 1:44–1:45 PM", "txt": "Yatziri Citlaly compartió fotos de la agenda: mañana viernes 25 no se labora. Pendientes del sábado 26: Manuel Castro 10:00 AM – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús. Josué no aparece asignado el sábado, y de hoy jueves 24 sigue sin definirse en el grupo la asignación de Josué y Santiago.", "det": "wa-hourly-2026-12-24-1429.md"},
   {"id": "w-1224-1132-fredy-papa-pague", "urg": "rojo", "whatsapp": {"chat": "Fredy Castillo", "verificado": true, "nota": "chat"}, "dia": "hoy jue 24 dic · 11:32 AM", "txt": "11:32 AM: Fredy Castillo te escribió «Habla con tu papá, para que ya pague» (seguimiento del caso con don Rafael Morcillo / obra principal y extras). A las 12:02 PM le contestaste «Sip» y dejaste el chat marcado como no leído, como recordatorio de hablar con tu papá.", "det": "wa-hourly-2026-12-24-1138.md"},
   {"id": "w-1224-1121-nacho-dzitya", "urg": "amarillo", "whatsapp": {"chat": "Nacho", "verificado": true, "nota": "chat"}, "dia": "hoy jue 24 dic · 11:14–11:21 AM", "txt": "Nacho espera respuesta tuya para coordinar en Dzityá después de tu regreso el domingo 27 dic. Dijo «Es por dzitya» y «Por eso me gustaría llevarla. Para que ella me diga si ella ve...», y mandó 2 notas de voz (0:30 y 0:05) que la ronda no pudo escuchar. Fecha y hora exactas pendientes.", "det": "wa-hourly-2026-12-24-1138.md"},
   {"id": "w-1224-1106-klar-activar-credito", "urg": "amarillo", "whatsapp": {"chat": "Klar", "verificado": true, "nota": "chat"}, "dia": "hoy jue 24 dic · 11:06 AM", "txt": "11:06 AM: Klar avisa que, para continuar con el envío de tu tarjeta física, debes completar la activación de tu crédito y revisar los requisitos pendientes en la app de Klar.", "det": "wa-hourly-2026-12-24-1138.md"},
@@ -6683,14 +6686,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1224-1348-likeu-hoy", "urg": "rojo", "txt": "Hoy jueves 24 vence Santander LikeU Visa Oro ••••8728: $5,753.91 para no generar intereses (Control de Gastos diciembre). Déjala pagada hoy."},
-  {"id": "s-1224-1348-vencidas", "urg": "rojo", "txt": "Siguen sin marca de pago tres tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago ••••9992 $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron ayer miércoles 23 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
-  {"id": "s-1224-1348-cena-nochebuena", "urg": "amarillo", "txt": "Hoy jueves 24 a las 9:00 PM es la cena familiar de Nochebuena, acordada en el grupo «Viaje a San Francisco». Eddie confirmó que ya hay de todo, así que no hace falta llevar nada."},
-  {"id": "s-1224-1348-fredy-papa", "urg": "rojo", "txt": "Fredy Castillo te pidió hoy a las 11:32 AM hablar con tu papá para que ya pague (caso de don Rafael Morcillo). Le contestaste «Sip» a las 12:02 PM y dejaste el chat sin leer como recordatorio."},
-  {"id": "s-1224-1348-santander-transfer", "urg": "rojo", "txt": "March te preguntó hoy a las 8:15 AM si fuiste tú quien hizo la transferencia Santander de $135,739.66 (cuenta ••••4598 a ••••3706 en STP, 8:06 AM). Confírmale sí o no."},
-  {"id": "s-1224-1348-nacho-dzitya", "urg": "amarillo", "txt": "Nacho te mandó dos notas de voz hoy entre 11:14 y 11:21 AM y espera que le contestes para definir día y hora en Dzityá después de que llegues el domingo 27 dic."},
-  {"id": "s-1224-1348-klar", "urg": "amarillo", "txt": "Klar avisó hoy a las 11:06 AM que, para enviar tu tarjeta física, falta completar la activación del crédito y revisar los requisitos pendientes en la app."},
-  {"id": "s-1224-1348-manana", "urg": "verde", "txt": "Mañana viernes 25 dic es Navidad y Alumayab es inhábil (se reincorpora el sábado 26). El sábado 26 dic vence Telmex (saldo $444.00). El domingo 27 a las 10:15 PM sale el vuelo AM 842 de CDMX a Mérida."}
+  {"id": "s-1224-1456-likeu-hoy", "urg": "rojo", "txt": "Hoy jueves 24 vence Santander LikeU Visa Oro ••••8728: $5,753.91 para no generar intereses (Control de Gastos diciembre). Si aún no la pagas, hazlo hoy."},
+  {"id": "s-1224-1456-vencidas", "urg": "rojo", "txt": "Siguen sin marca de pago tres tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago ••••9992 $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron ayer miércoles 23 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
+  {"id": "s-1224-1456-cena-nochebuena", "urg": "amarillo", "txt": "Hoy jueves 24 a las 9:00 PM es la cena familiar de Nochebuena, acordada en el grupo «Viaje a San Francisco». Eddie confirmó que ya hay de todo, así que no hace falta llevar nada."},
+  {"id": "s-1224-1456-fredy-papa", "urg": "rojo", "txt": "Fredy Castillo te pidió hoy a las 11:32 AM hablar con tu papá para que ya pague (caso de don Rafael Morcillo). Le contestaste «Sip» a las 12:02 PM; sigue pendiente hacerlo."},
+  {"id": "s-1224-1456-santander-transfer", "urg": "rojo", "txt": "March te preguntó hoy a las 8:15 AM si fuiste tú quien hizo la transferencia Santander de $135,739.66 (cuenta ••••4598 a ••••3706 en STP, 8:06 AM). Confírmale sí o no."},
+  {"id": "s-1224-1456-nacho-dzitya", "urg": "amarillo", "txt": "Nacho te mandó dos notas de voz hoy a las 11:14 AM y espera que le contestes para definir día y hora en Dzityá después de que llegues el domingo 27 dic."},
+  {"id": "s-1224-1456-manana-vac", "urg": "verde", "txt": "Mañana viernes 25 dic es Navidad: en Manufactura VAC no se labora y Alumayab es inhábil (se reincorpora el sábado 26). El sábado 26 dic vence Telmex (saldo $444.00) y en Manufactura VAC están los pendientes de Manuel Castro 10:00 AM, Ing. Judith y el taller."},
+  {"id": "s-1224-1456-scotia-9387", "urg": "verde", "txt": "El jueves 31 dic vence el segundo pago de Scotia Travel Oro ••••9387: $1,615.00 (Control de Gastos diciembre). Es un pago distinto al del 1 dic, que ya está pagado."}
 ];
 
 const SALUD = {
