@@ -7800,9 +7800,9 @@ const SEGURIDAD = [
 const URGENTES = [
 {
     "id": "cd-Resumen matutino",
-    "txt": "🤖 Dar el sí a la regla corta de compras de la tienda y decir quién autoriza excepciones (la sugerencia es ir con las dos primeras propuestas); confirmar en la app del banco el pago que vencía el martes 22; revisar iHerb, que dice que el pago del pedido del martes sigue pendiente. — Claude Duet · Resumen de la mañana · Entregado (23 dic 2026, 7:50 AM Mérida; act. 7:51 AM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-23 · actualizado 23 dic 2026, 7:51 AM",
-    "fecha": "2026-12-23",
+    "txt": "🤖 Decidir si se manda la regla de compras de la tienda antes del corte de las 11 (Alumayab cierra a las 2), y si se inicia la tarea de pedir fechas de entrega para los pedidos ya pagados de la tienda. — Claude Duet · Resumen de la mañana · Entregado (24 dic 2026, 7:51 AM Mérida; act. 7:52 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-24 · actualizado 24 dic 2026, 7:52 AM",
+    "fecha": "2026-12-24",
     "sec": "urgente",
     "urg": "rojo",
     "src": "Trabajin · Claude Duet",
