@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Miércoles 23 de diciembre de 2026",
-  updated: "Actualizado mié 23 dic 2026, 9:53 PM (refresh horario; WhatsApp ronda hoy 9:25 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~9:51 PM · calendario ~9:51 PM · tarjetas Control de Gastos sin cambios desde hoy 5:25 PM · Oura 9:52 PM · Whoop/Ultrahuman Chess 9:29 PM · Solar Chess 9:02 PM)",
+  updated: "Actualizado mié 23 dic 2026, 10:55 PM (refresh horario; WhatsApp ronda hoy 9:25 PM · correos Gmail mau5588 + Gmail casa + Hotmail ~10:53 PM · calendario ~10:53 PM · tarjetas Control de Gastos sin cambios desde hoy 5:25 PM · Oura 10:54 PM · Whoop/Ultrahuman Chess 10:24 PM · Solar Chess 9:02 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6666,13 +6666,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1223-2150-peacock", "urg": "rojo", "txt": "March te avisó hoy a las 8:40 PM que Peacock registró accesos nuevos a las 5:32 PM desde un iPhone en Washington y a las 6:07 PM desde un Android en Wilmington, EE. UU. Confirma si fuiste tú con VPN; si no los reconoces, cambia la contraseña y cierra sesiones."},
-  {"id": "s-1223-2150-eddie", "urg": "rojo", "txt": "Eddie te preguntó hoy a las 4:29 PM «Estaba tu nombre?» y «Cuánto es?» sobre el dinero de Santander. La ronda de WhatsApp de las 9:25 PM sigue sin ver tu respuesta. Contéstale para que te indique a dónde transferirlo."},
-  {"id": "s-1223-2150-nomina-alumineros", "urg": "rojo", "txt": "March te pidió hoy a las 2:40 PM validar la nómina de alumineros de la semana 21–27 dic: total $43,922.75. Revisa si Brayan (7 días en $0) y Ana María ($0 por incapacidad) van así o si March le pregunta a Freddy."},
-  {"id": "s-1223-2150-mercado-hoy", "urg": "rojo", "txt": "Hoy miércoles 23 vencía la tarjeta Mercado, según el recordatorio de March de las 8:14 AM, y la ronda de las 9:25 PM sigue sin confirmación de pago. Revisa si ya quedó pagada."},
-  {"id": "s-1223-2150-ipostal", "urg": "amarillo", "txt": "iPostal1 te escribió hoy a las 9:08 PM: el artículo M84756 de tu buzón en Wilshire Shipping Center supera en 3 días los 30 días de almacenaje gratis y luego cobrarán un mes más. Descártalo, reenvíalo o recógelo antes."},
-  {"id": "s-1223-2150-nominas-gaby", "urg": "amarillo", "txt": "Sigue pendiente tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): pedir a Lizeth que corrija los tres puntos o dejarla así. Tu tía Gaby seguía pendiente del cargador y del cobro de $9,000 del iPhone, con hoy miércoles 23 como fecha límite esperada."},
-  {"id": "s-1223-2150-manana", "urg": "verde", "txt": "Mañana jueves 24: darle las carteras a Gabri a las 9:00 AM y pedirle a Arely cuánto ahorra y cuánto se le paga, a las 2:00 PM."}
+  {"id": "s-1223-2255-peacock", "urg": "rojo", "txt": "March te avisó hoy a las 8:40 PM que Peacock registró accesos nuevos a las 5:32 PM desde un iPhone en Washington y a las 6:07 PM desde un Android en Wilmington, EE. UU. Confirma si fuiste tú con VPN; si no los reconoces, cambia la contraseña y cierra sesiones."},
+  {"id": "s-1223-2255-likeu-manana", "urg": "rojo", "txt": "Mañana jueves 24 vence Santander LikeU Visa Oro ••••8728: $5,753.91 para no generar intereses (Control de Gastos diciembre). Déjalo pagado mañana."},
+  {"id": "s-1223-2255-eddie", "urg": "rojo", "txt": "Eddie te preguntó hoy a las 4:29 PM «Estaba tu nombre?» y «Cuánto es?» sobre el dinero de Santander. La última ronda de WhatsApp (9:25 PM) sigue sin ver tu respuesta. Contéstale para que te indique a dónde transferirlo."},
+  {"id": "s-1223-2255-nomina-alumineros", "urg": "rojo", "txt": "March te pidió hoy a las 2:40 PM validar la nómina de alumineros de la semana 21–27 dic: total $43,922.75. Revisa si Brayan (7 días en $0) y Ana María ($0 por incapacidad) van así o si March le pregunta a Freddy."},
+  {"id": "s-1223-2255-mercado-hoy", "urg": "rojo", "txt": "Hoy miércoles 23 vencía la tarjeta Mercado Pago ••••9992 ($2,266.02 según el Control de Gastos), y sigue sin marca de pago. Revisa si ya quedó pagada."},
+  {"id": "s-1223-2255-ipostal", "urg": "amarillo", "txt": "iPostal1 te escribió hoy a las 9:08 PM: el artículo M84756 de tu buzón en Wilshire Shipping Center supera en 3 días los 30 días de almacenaje gratis y luego cobrarán un mes más. Descártalo, reenvíalo o recógelo antes."},
+  {"id": "s-1223-2255-nomina-herramax", "urg": "amarillo", "txt": "Sigue pendiente tu decisión sobre la nómina Herramax tienda 14–20 dic (neto $115,672.33): pedir a Lizeth que corrija los tres puntos o dejarla así."},
+  {"id": "s-1223-2255-manana", "urg": "verde", "txt": "Mañana jueves 24: darle las carteras a Gabri a las 9:00 AM; en VAC, la nómina de instaladores se hace antes de las 2:00 PM; y a las 2:00 PM, pedirle a Arely cuánto ahorra y cuánto se le paga."}
 ];
 
 const SALUD = {
