@@ -7822,15 +7822,25 @@ const SEGURIDAD = [
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
 {
-    "id": "cd-Resumen matutino",
-    "txt": "🤖 Decidir si se manda la regla de compras de la tienda antes del corte de las 11 (Alumayab cierra a las 2), y si se inicia la tarea de pedir fechas de entrega para los pedidos ya pagados de la tienda. — Claude Duet · Resumen de la mañana · Entregado (24 dic 2026, 7:51 AM Mérida; act. 7:52 AM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-24 · actualizado 24 dic 2026, 7:52 AM",
-    "fecha": "2026-12-24",
-    "sec": "urgente",
-    "urg": "rojo",
-    "src": "Trabajin · Claude Duet",
-    "link": null
-  },
+  "id": "cd-Resumen matutino",
+  "txt": "🤖 Revisar el pago de Telmex (pide pago antes del sábado 26, sin confirmación vista) y el aviso de incidente de seguridad a nombre de Spin by OXXO en sus apps; decidir si inicia las tareas sugeridas (confirmar pedidos pagados de la tienda y preparar el regreso del lunes 28; la regla de compras se sugiere mandar el lunes 28). — Claude Duet · Resumen de la mañana · Entregado (25 dic 2026, 7:52 AM Mérida; act. 7:53 AM).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-25 · actualizado 25 dic 2026, 7:53 AM",
+  "fecha": "2026-12-25",
+  "sec": "urgente",
+  "urg": "rojo",
+  "src": "Trabajin · Claude Duet",
+  "link": null
+},
+  {
+  "id": "cd-u67bec8bcfd279188f687906b3d6d7334",
+  "txt": "🤖 Mapa de los cinco asistentes y reporte de en qué ayuda Claude (Mauricio decidió no apagar rutinas repetidas: todos los agentes siguen igual; sin acción pendiente). — Claude Duet · Ordenar qué hace cada agente de IA · Documento entregado (24 dic 2026, 9:31 PM Mérida; act. 9:32 PM).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-24 · actualizado 24 dic 2026, 9:32 PM",
+  "fecha": "2026-12-24",
+  "sec": "urgente",
+  "urg": "amarillo",
+  "src": "Trabajin · Claude Duet",
+  "link": "https://claude.ai/artifact/UX5HpFLe4iHuW3Qt6J51Pf"
+},
   { id:"cd-uf3bdfced9d1ce0c22e25eae0a21521f9", txt:"🤖 10 podcasts de Unani entregados (uno por clase grabada en Podcasts/unani); revisar y marcar como hecha si estás conforme. Nada pendiente del lado de Claude. — Claude Duet · Audios de Unani · Pendiente de revisión (10 dic 2026, 11:38 PM; act. 11:43 PM Mérida).", det:"Trabajin · Claude Duet – Novedades y tareas (Sheet1) · actualizado 10 dic 2026, 11:43 PM", fecha:"2026-12-10", sec:"urgente", urg:"rojo", src:"Trabajin · Claude Duet", link:"https://drive.google.com/drive/folders/1QvZYl8xv6W5kcox2dWo5oWUv5SAJ3Qju" },
   {"id": "cd-u89f53e2ba9701e58bd4acea52e62f1a9", "txt": "🤖 Revisar y mandar el lunes 14 el correo a Lizeth pidiendo las incidencias (ya está en tus borradores de Gmail). — Claude Duet · Reporte de incidencias de tienda, semana 7-13 dic · Espera tu revisión (10 dic 2026, 4:12 PM Mérida; act. 10 dic 2026, 11:37 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM", "fecha": "2026-12-10", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
   {"id": "cd-u85caf64bf359e47ae39c9cedab3d24df", "txt": "🤖 Revisar el plan de viernes a domingo para la reunión con Gaby del 18 dic (listo en el hilo; no se reservó nada) y marcarla como hecha. — Claude Duet · Preparar la reunión con Gaby del 18 dic · Lista para marcar como hecha (10 dic 2026, 4:24 PM Mérida; act. 10 dic 2026, 11:37 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM", "fecha": "2026-12-10", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
