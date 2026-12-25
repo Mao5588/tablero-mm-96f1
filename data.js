@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 25 de diciembre de 2026",
-  updated: "Actualizado vie 25 dic 2026, 4:58 PM (Oura API 4:58 PM, readiness 72 · WhatsApp ronda 4:29 PM · Whoop/Ultrahuman 4:34 PM · Apple Salud 2:34 PM · correos ~4:58 PM · calendario ~4:58 PM · tarjetas Control_Gastos revisado ~4:58 PM · Solar Chess 5:34 PM · paquetes Joy 1:23 PM)",
+  updated: "Actualizado vie 25 dic 2026, 4:58 PM (Oura API 4:58 PM, readiness 72 · WhatsApp ronda 4:29 PM · Whoop/Ultrahuman 4:34 PM · Apple Salud 5:42 PM · correos ~4:58 PM · calendario ~4:58 PM · tarjetas Control_Gastos revisado ~4:58 PM · Solar Chess 5:34 PM · paquetes Joy 1:23 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
