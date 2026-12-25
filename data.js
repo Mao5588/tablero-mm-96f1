@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Jueves 24 de diciembre de 2026",
-  updated: "Actualizado jue 24 dic 2026, refresh horario 9:51 PM (WhatsApp ronda 9:29 PM · correos: Gmail mau5588 + Gmail casa + Hotmail ~9:51 PM · calendario ~9:51 PM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 9:50 PM · Whoop Chess 9:31 PM · Ultrahuman Chess 9:31 PM · Solar Chess 8:00 PM · paquetes Joy 9:20 PM · Apple Salud 8:10 AM)",
+  updated: "Actualizado jue 24 dic 2026, refresh horario 10:55 PM (WhatsApp ronda 9:29 PM · correos: Gmail mau5588 + Gmail casa + Hotmail ~10:55 PM · calendario ~10:55 PM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 10:54 PM · Whoop Chess 10:25 PM · Ultrahuman Chess 10:25 PM · Solar Chess 8:00 PM · paquetes Joy 9:20 PM · Apple Salud 8:10 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6690,13 +6690,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1224-2151-likeu-hoy", "urg": "rojo", "txt": "Hoy jueves 24 vence Santander LikeU Visa Oro ••••8728: $5,753.91 para no generar intereses (Control de Gastos diciembre). Si aún no la pagas, hazlo hoy."},
-  {"id": "s-1224-2151-vencidas", "urg": "rojo", "txt": "Siguen sin marca de pago tres tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron ayer miércoles 23 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
-  {"id": "s-1224-2151-movistar", "urg": "amarillo", "txt": "La línea Movistar 93 2104 1808 sigue sin internet. Falta levantar el reporte con Atención a Clientes (*611, 5215616404000 o 800 888 8366) cuando tengan sistema."},
-  {"id": "s-1224-2151-sweethome", "urg": "amarillo", "txt": "En Sweet home, el módem de Totalplay seguía con la luz roja en la foto de Areli de las 2:47 PM. La ronda de WhatsApp de las 9:29 PM lo mantiene pendiente."},
-  {"id": "s-1224-2151-march-erika", "urg": "amarillo", "txt": "March preguntó hoy a las 2:39 PM si agrega al calendario la visita de Erika del lunes 4 al sábado 9 de enero, con recordatorio el 3. Hay otra fecha, domingo 10 al viernes 15 de enero; verifica cuál es antes de contestarle."},
-  {"id": "s-1224-2151-navidad", "urg": "verde", "txt": "Mañana viernes 25 dic es Navidad: en Manufactura VAC no se labora. El sábado 26 dic hay avisos de calendario a las 9:00 AM para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot."},
-  {"id": "s-1224-2151-scotia-9387", "urg": "amarillo", "txt": "El segundo pago de Scotia Travel Oro ••••9387, $1,615, vence el jueves 31 dic y sigue pendiente. No hereda la marca de pagado del pago anterior de esa misma tarjeta."}
+  {"id": "s-1224-2255-likeu-hoy", "urg": "rojo", "txt": "Hoy jueves 24 vence Santander LikeU Visa Oro ••••8728: $5,753.91 para no generar intereses (Control de Gastos diciembre). Si aún no la pagas, hazlo hoy."},
+  {"id": "s-1224-2255-vencidas", "urg": "rojo", "txt": "Siguen sin marca de pago tres tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron ayer miércoles 23 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
+  {"id": "s-1224-2255-movistar", "urg": "amarillo", "txt": "La línea Movistar 93 2104 1808 sigue sin internet. Falta levantar el reporte con Atención a Clientes (*611, 5215616404000 o 800 888 8366) cuando tengan sistema."},
+  {"id": "s-1224-2255-sweethome", "urg": "amarillo", "txt": "En Sweet home, el módem de Totalplay seguía con la luz roja en la foto de Areli de las 2:47 PM. La ronda de WhatsApp de las 9:29 PM lo mantiene pendiente."},
+  {"id": "s-1224-2255-march-erika", "urg": "amarillo", "txt": "March preguntó hoy a las 2:39 PM si agrega al calendario la visita de Erika del lunes 4 al sábado 9 de enero, con recordatorio el 3. Hay otra fecha, domingo 10 al viernes 15 de enero; verifica cuál es antes de contestarle."},
+  {"id": "s-1224-2255-navidad", "urg": "verde", "txt": "Mañana viernes 25 dic es Navidad: en Manufactura VAC no se labora. El sábado 26 dic hay avisos de calendario a las 9:00 AM para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot."},
+  {"id": "s-1224-2255-scotia-9387", "urg": "amarillo", "txt": "El segundo pago de Scotia Travel Oro ••••9387, $1,615, vence el jueves 31 dic y sigue pendiente. No hereda la marca de pagado del pago anterior de esa misma tarjeta."}
 ]
 const SALUD = {
   avisos: [
