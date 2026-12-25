@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 25 de diciembre de 2026",
-  updated: "Actualizado vie 25 dic 2026, 3:58 PM (Oura API 3:58 PM, readiness 72 · WhatsApp ronda 3:34 PM · Apple Salud 2:34 PM · Whoop/Ultrahuman 3:26 PM · correos ~3:58 PM · calendario ~3:58 PM · tarjetas Control_Gastos revisado ~3:58 PM · Solar Chess 3:13 PM · paquetes Joy 1:23 PM)",
+  updated: "Actualizado vie 25 dic 2026, 4:58 PM (Oura API 4:58 PM, readiness 72 · WhatsApp ronda 4:29 PM · Whoop/Ultrahuman 4:34 PM · Apple Salud 2:34 PM · correos ~4:58 PM · calendario ~4:58 PM · tarjetas Control_Gastos revisado ~4:58 PM · Solar Chess 3:13 PM · paquetes Joy 1:23 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6699,14 +6699,46 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1225-1600-tio-rafa", "urg": "rojo", "txt": "Nuevo en WhatsApp (Mendicuti Enseñat Arjona, hoy 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben."},
-  {"id": "s-1225-1600-vencidas", "urg": "rojo", "txt": "Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic). Revisa si ya se pagaron y márcalas con Hecho."},
-  {"id": "s-1225-1600-march-lunes28", "urg": "rojo", "txt": "Responder a March (mensaje de hoy 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot —mismo día en que llegas de CDMX a las 00:20 AM— y pregunta si te junta los montos hoy o los pagas mañana sábado 26 con los recordatorios de las 9:00 AM."},
-  {"id": "s-1225-1600-telmex-444", "urg": "rojo", "txt": "Antes de mañana sábado 26 dic: el recibo Telmex del servicio 9999484229 pide $444.00 con fecha límite 26 dic. Hoy a las 2:31 PM llegó la confirmación de un pago Telmex de $349.00, pero es del número 9999446630, así que no confirma el recibo de $444."},
-  {"id": "s-1225-1600-sabado-tc", "urg": "amarillo", "txt": "Mañana sábado 26 dic a las 9:00 AM salen los 5 avisos de calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Mañana sábado la agenda de Manufactura VAC retoma a las 10:00 AM (Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús)."},
-  {"id": "s-1225-1600-salud-sueno", "urg": "amarillo", "txt": "Salud de hoy viernes 25: Oura (lectura 3:58 PM) disposición 72 y sueño 75, 7.4 h dormidas (3:50 AM → 12:51 PM); Whoop (3:26 PM) recuperación 73%; Ultrahuman (3:26 PM) recuperación 70. Procura acostarte antes de la 1:00 AM esta noche."},
-  {"id": "s-1225-1600-spin-hsbc", "urg": "amarillo", "txt": "Pendientes de March de hoy 8:14 AM: aviso de seguridad de Spin by OXXO (no compartas códigos si te contactan), revisar límite/saldo de HSBC ••••5670 y verificar los cargos del jueves 24 dic (Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88, Nintendo $49.99 USD)."},
-  {"id": "s-1225-1600-servicios-casa", "urg": "amarillo", "txt": "Servicios pendientes: levantar reporte en Movistar (*611 o 800 888 8366) por falta de internet en la línea 93 2104 1808, y revisar el módem Totalplay en Mérida (luz roja desde ayer jue 24, 2:47 PM). Klar reiteró hoy 11:06 AM completar la activación del crédito para enviar la tarjeta física."}
+  {
+    "id": "s-1225-1700-tio-rafa",
+    "urg": "rojo",
+    "txt": "WhatsApp (Mendicuti Enseñat Arjona, hoy 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben."
+  },
+  {
+    "id": "s-1225-1700-vencidas",
+    "urg": "rojo",
+    "txt": "Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic). El Control de Gastos de diciembre no cambió desde el mié 23 dic 5:25 PM."
+  },
+  {
+    "id": "s-1225-1700-march-lunes28",
+    "urg": "rojo",
+    "txt": "Responder a March (hoy 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, el mismo día en que llegas de CDMX a las 00:20 AM. Pregunta si te junta los montos hoy o los pagas mañana sábado 26 con los recordatorios de las 9:00 AM."
+  },
+  {
+    "id": "s-1225-1700-telmex-444",
+    "urg": "rojo",
+    "txt": "Antes de mañana sábado 26 dic: el recibo Telmex del servicio 9999484229 pide $444.00 con fecha límite 26 dic. La confirmación de hoy 2:31 PM es un pago Telmex de $349.00 del número 9999446630, así que no confirma el recibo de $444."
+  },
+  {
+    "id": "s-1225-1700-sabado-tc",
+    "urg": "amarillo",
+    "txt": "Mañana sábado 26 dic a las 9:00 AM están los 5 avisos de calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Ese sábado la agenda de Manufactura VAC retoma a las 10:00 AM (Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús)."
+  },
+  {
+    "id": "s-1225-1700-salud-sueno",
+    "urg": "amarillo",
+    "txt": "Salud de hoy viernes 25: Oura (lectura 4:58 PM) disposición 72 y sueño 75, 7.4 h dormidas (3:50 AM → 12:51 PM); Whoop (4:34 PM) recuperación 73% y strain 9.0; Ultrahuman recuperación 70. Procura acostarte antes de la 1:00 AM esta noche."
+  },
+  {
+    "id": "s-1225-1700-spin-hsbc",
+    "urg": "amarillo",
+    "txt": "Pendientes de March de hoy 8:14 AM: aviso de seguridad de Spin by OXXO (no compartas códigos si te contactan), revisar límite y saldo de HSBC ••••5670, y verificar los cargos del jueves 24 dic (Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88, Nintendo $49.99 USD)."
+  },
+  {
+    "id": "s-1225-1700-servicios-casa",
+    "urg": "amarillo",
+    "txt": "Servicios pendientes: levantar reporte en Movistar (*611 o 800 888 8366) por falta de internet en la línea 93 2104 1808, y revisar el módem Totalplay en Mérida (luz roja desde ayer jue 24, 2:47 PM). Klar reiteró hoy 11:06 AM completar la activación del crédito para enviar la tarjeta física."
+  }
 ];
 
 const SALUD = {
