@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 25 de diciembre de 2026",
-  updated: "Actualizado vie 25 dic 2026, refresh horario ~8:55 AM (WhatsApp ronda vie 25 dic 8:30 AM · correos: Gmail mau5588 + Gmail casa + Hotmail ~8:55 AM · calendario ~8:55 AM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 8:53 AM · Whoop/Ultrahuman Chess vie 25 8:24 AM, dato del jue 24 · Solar Chess 9:06 AM · paquetes Joy jue 24 9:20 PM · Apple Salud jue 24 8:10 AM)",
+  updated: "Actualizado vie 25 dic 2026, refresh horario ~10:00 AM (WhatsApp ronda vie 25 dic 9:34 AM · correos: Gmail mau5588 + Gmail casa + Hotmail ~10:00 AM · calendario ~10:00 AM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 9:58 AM, dato del jue 24 · Whoop/Ultrahuman Chess vie 25 9:31 AM, dato del jue 24 · Solar Chess 9:06 AM · paquetes Joy vie 25 9:22 AM · Apple Salud jue 24 8:10 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -495,6 +495,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1225-0902-march-tarjetas-lunes28", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy vie 25 dic · 9:02 AM", "txt": "9:02 AM: March avisó que el lunes 28 dic, al regresar de CDMX, vencen 5 tarjetas (Telcel, Rappi, Scotia Juan, AMEX y Home Depot) y que llegas a Mérida ese día a las 00:20. Los recordatorios salen mañana sábado 26 a las 9:00 AM. Pregunta si te junta los montos hoy o los pagas mañana con los recordatorios.", "det": "wa-hourly-2026-12-25-0930.md"},
   {"id": "w-1225-0814-march-spin-oxxo", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy vie 25 dic · 8:14 AM", "txt": "8:14 AM: March avisó un incidente de seguridad de Spin by OXXO con exposición de algunos datos personales; Spin dice que está bajo control. No compartir códigos si te contactan.", "det": "wa-hourly-2026-12-25-0830.md"},
   {"id": "w-1225-0814-march-hsbc-5670", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy vie 25 dic · 8:14 AM", "txt": "8:14 AM: March avisó que la tarjeta HSBC terminación 5670 se acerca a su límite de crédito (sin fecha ni monto en el correo). Conviene revisar saldo y límite en la app de HSBC.", "det": "wa-hourly-2026-12-25-0830.md"},
   {"id": "w-1225-0814-march-cargos-24dic", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy vie 25 dic · 8:14 AM", "txt": "8:14 AM: March pidió verificar los cargos de ayer jueves 24 dic: Scotiabank H&M $398 y 7-Eleven $342; VivaAerobus $238.88; Nintendo $49.99 USD.", "det": "wa-hourly-2026-12-25-0830.md"},
@@ -6695,14 +6696,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1225-0855-vencidas","urg":"rojo","txt":"Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron el miércoles 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jueves 24 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
-  {"id":"s-1225-0855-spin","urg":"rojo","txt":"Hoy viernes 25 a las 8:14 AM, March avisó un incidente de seguridad de Spin by OXXO con exposición de algunos datos personales. Spin dice que está bajo control; no compartas códigos si te contactan."},
-  {"id":"s-1225-0855-hsbc-cargos","urg":"amarillo","txt":"March también avisó hoy a las 8:14 AM que la tarjeta HSBC terminación 5670 se acerca a su límite, y pidió verificar los cargos de ayer jueves 24: Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88 y Nintendo $49.99 USD."},
-  {"id":"s-1225-0855-sabado-tc","urg":"amarillo","txt":"Mañana sábado 26 dic hay avisos de calendario a las 9:00 AM para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Hoy viernes 25 es Navidad y en Manufactura VAC no se labora."},
-  {"id":"s-1225-0855-scotia-9387","urg":"amarillo","txt":"El segundo pago de Scotia Travel Oro ••••9387, $1,615, vence el jueves 31 dic y sigue pendiente. No hereda la marca de pagado del pago anterior de esa misma tarjeta."},
-  {"id":"s-1225-0855-movistar-modem","urg":"amarillo","txt":"La línea Movistar 93 2104 1808 seguía sin internet y falta levantar el reporte con Atención a Clientes cuando tengan sistema. En Sweet home, el módem de Totalplay seguía con la luz roja desde la foto del jueves 24 a las 2:47 PM."},
-  {"id":"s-1225-0855-agenda-sabado","urg":"amarillo","txt":"Mañana sábado 26 dic, la agenda de Manufactura VAC tiene a Manuel Castro a las 10:00 AM con Santiago, a la Ing. Judith con Emmanuel y en el taller a Armando y Jesús."},
-  {"id":"s-1225-0855-vuelo","urg":"verde","txt":"El domingo 27 dic a las 10:15 PM sale el vuelo de regreso Aeroméxico AM 842 de CDMX a Mérida (confirmación DMVFSY). Nacho espera respuesta para definir la visita en Dzityá después de ese regreso."}
+  {"id":"s-1225-1000-vencidas","urg":"rojo","txt":"Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció el martes 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron el miércoles 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jueves 24 dic). Revisa si ya quedaron pagadas y márcalas con Hecho si sí."},
+  {"id":"s-1225-1000-march-lunes28","urg":"rojo","txt":"Hoy viernes 25 a las 9:02 AM, March avisó que el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, el mismo día en que llegas a Mérida a las 00:20. Pregunta si te junta los montos hoy o si los pagas mañana sábado 26 con los recordatorios de las 9:00 AM."},
+  {"id":"s-1225-1000-spin","urg":"rojo","txt":"Hoy viernes 25 a las 8:14 AM, March avisó un incidente de seguridad de Spin by OXXO con exposición de algunos datos personales. Spin dice que está bajo control; no compartas códigos si te contactan."},
+  {"id":"s-1225-1000-hsbc-cargos","urg":"amarillo","txt":"March también avisó hoy a las 8:14 AM que la tarjeta HSBC terminación 5670 se acerca a su límite, y pidió verificar los cargos de ayer jueves 24: Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88 y Nintendo $49.99 USD."},
+  {"id":"s-1225-1000-sabado-tc","urg":"amarillo","txt":"Mañana sábado 26 dic hay avisos de calendario a las 9:00 AM para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Hoy viernes 25 es Navidad y en Manufactura VAC no se labora."},
+  {"id":"s-1225-1000-scotia-9387","urg":"amarillo","txt":"El segundo pago de Scotia Travel Oro ••••9387, $1,615, vence el jueves 31 dic y sigue pendiente. No hereda la marca de pagado del pago anterior de esa misma tarjeta."},
+  {"id":"s-1225-1000-movistar-modem","urg":"amarillo","txt":"La línea Movistar 93 2104 1808 seguía sin internet y falta levantar el reporte con Atención a Clientes. En Sweet home, el módem de Totalplay seguía con la luz roja desde la foto del jueves 24 a las 2:47 PM."},
+  {"id":"s-1225-1000-vuelo","urg":"verde","txt":"El domingo 27 dic a las 10:15 PM sale el vuelo de regreso Aeroméxico AM 842 de CDMX a Mérida (confirmación DMVFSY). La llegada a Mérida es el lunes 28 a las 00:20. Nacho espera respuesta para definir la visita en Dzityá después de ese regreso."}
 ];
 
 const SALUD = {
