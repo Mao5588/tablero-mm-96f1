@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 25 de diciembre de 2026",
-  updated: "Actualizado vie 25 dic 2026, refresh horario ~11:58 AM (WhatsApp ronda vie 25 dic 11:28 AM · correos: Gmail mau5588 + Gmail casa + Hotmail ~11:58 AM · calendario ~11:58 AM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 11:56 AM, readiness 66 · Whoop/Ultrahuman Chess vie 25 11:25 AM, dato del jue 24 · Solar Chess 11:13 AM · paquetes Joy vie 25 9:22 AM · Apple Salud jue 24 8:10 AM)",
+  updated: "Actualizado vie 25 dic 2026, refresh horario ~12:56 PM (WhatsApp ronda vie 25 dic 12:25 PM · correos: Gmail mau5588 + Gmail casa + Hotmail ~12:55 PM · calendario ~12:55 PM · tarjetas Control de Gastos sin cambios desde mié 23 dic 5:25 PM · Oura 12:55 PM, readiness 72 · Whoop/Ultrahuman Chess vie 25 12:27 PM, dato del jue 24 · Solar Chess 11:13 AM · paquetes Joy vie 25 9:22 AM · Apple Salud jue 24 8:10 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6696,14 +6696,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1225-1158-vencidas","urg":"rojo","txt":"Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic). Revisa si ya se pagaron y márcalas con Hecho."},
-  {"id":"s-1225-1158-march-lunes28","urg":"rojo","txt":"Responder a March (mensaje de hoy 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot —mismo día en que llegas de CDMX a las 00:20 AM— y pregunta si te junta los montos hoy o los pagas mañana sábado 26 con los recordatorios de las 9:00 AM."},
-  {"id":"s-1225-1158-telmex-spin","urg":"rojo","txt":"Antes de mañana sábado 26 dic: revisar el pago de Telmex ($444, pide pago antes del 26 dic) y tener presente el aviso de seguridad de Spin by OXXO (exposición de datos personales; no compartir códigos si te contactan)."},
-  {"id":"s-1225-1158-oura-sueno","urg":"amarillo","txt":"Oura de hoy viernes 25 (11:56 AM): disposición 66 y sueño 66 con 5.5 h dormidas (3:50 AM → 10:34 AM, HRV 25 ms). Procura acostarte antes de la 1:00 AM esta noche para recuperar energía antes del regreso del domingo."},
-  {"id":"s-1225-1158-sabado-tc","urg":"amarillo","txt":"Mañana sábado 26 dic a las 9:00 AM salen los 5 avisos de calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Hoy viernes 25 es feriado navideño (Manufactura VAC no labora; mañana retoman agenda a las 10:00 AM)."},
-  {"id":"s-1225-1158-hsbc-cargos","urg":"amarillo","txt":"Pendientes bancarios reportados por March hoy 8:14 AM: revisar límite/saldo de HSBC ••••5670 en la app y verificar los cargos del jueves 24 dic (Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88, Nintendo $49.99 USD)."},
-  {"id":"s-1225-1158-servicios-casa","urg":"amarillo","txt":"Servicios pendientes: levantar reporte en Movistar (*611 o 800 888 8366) por falta de internet en la línea 93 2104 1808, y revisar el módem Totalplay en Mérida (luz roja desde ayer 2:47 PM; la alarma Kanan sigue cubierta con SIM y batería)."},
-  {"id":"s-1225-1158-klar-ipostal","urg":"verde","txt":"Hoy a las 11:06 AM Klar reiteró completar la activación del crédito en la app para enviar tu tarjeta física. También recuerda descartar o reenviar el artículo M84756 en iPostal1 antes de que venza el almacenaje gratis (~2 días)."}
+  {"id":"s-1225-1256-vencidas","urg":"rojo","txt":"Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic). Revisa si ya se pagaron y márcalas con Hecho."},
+  {"id":"s-1225-1256-march-lunes28","urg":"rojo","txt":"Responder a March (mensaje de hoy 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot —mismo día en que llegas de CDMX a las 00:20 AM— y pregunta si te junta los montos hoy o los pagas mañana sábado 26 con los recordatorios de las 9:00 AM."},
+  {"id":"s-1225-1256-telmex-spin","urg":"rojo","txt":"Antes de mañana sábado 26 dic: revisar el pago de Telmex ($444, pide pago antes del 26 dic) y tener presente el aviso de seguridad de Spin by OXXO (exposición de datos personales; no compartir códigos si te contactan)."},
+  {"id":"s-1225-1256-oura-sueno","urg":"amarillo","txt":"Oura de hoy viernes 25 (12:55 PM): disposición 72 y sueño 75 con 7.4 h dormidas (3:50 AM → 12:51 PM, HRV 26 ms). Procura acostarte antes de la 1:00 AM esta noche."},
+  {"id":"s-1225-1256-sabado-tc","urg":"amarillo","txt":"Mañana sábado 26 dic a las 9:00 AM salen los 5 avisos de calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Hoy viernes 25 es feriado navideño (Manufactura VAC no labora; mañana retoman agenda a las 10:00 AM)."},
+  {"id":"s-1225-1256-hsbc-cargos","urg":"amarillo","txt":"Pendientes bancarios reportados por March hoy 8:14 AM: revisar límite/saldo de HSBC ••••5670 en la app y verificar los cargos del jueves 24 dic (Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88, Nintendo $49.99 USD)."},
+  {"id":"s-1225-1256-servicios-casa","urg":"amarillo","txt":"Servicios pendientes: levantar reporte en Movistar (*611 o 800 888 8366) por falta de internet en la línea 93 2104 1808, y revisar el módem Totalplay en Mérida (luz roja desde ayer 2:47 PM; la alarma Kanan sigue cubierta con SIM y batería)."},
+  {"id":"s-1225-1256-klar-ipostal","urg":"verde","txt":"Hoy a las 11:06 AM Klar reiteró completar la activación del crédito en la app para enviar tu tarjeta física. También recuerda descartar o reenviar el artículo M84756 en iPostal1 antes de que venza el almacenaje gratis (~2 días)."}
 ];
 
 const SALUD = {
