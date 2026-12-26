@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 25 de diciembre de 2026",
-  updated: "Actualizado vie 25 dic 2026, 8:31 PM (Oura API 8:05 PM, readiness 72 · WhatsApp ronda 7:31 PM · Whoop 5:26 PM · Apple Salud 5:42 PM · correos ~8:08 PM · calendario ~8:06 PM · tarjetas Control_Gastos revisado ~8:04 PM · Solar Chess Luxpowertek 8:27 PM · paquetes Joy 5:17 PM · uso Grok Bot 8:20 PM)",
+  updated: "Actualizado vie 25 dic 2026, 8:55 PM (Oura API 8:54 PM, readiness 72 · WhatsApp ronda 8:32 PM · Whoop 5:26 PM · Apple Salud 5:42 PM · correos ~8:55 PM · calendario ~8:55 PM · tarjetas Control_Gastos revisado ~8:55 PM · Solar Chess Luxpowertek 8:27 PM · paquetes Joy 5:17 PM · uso Grok Bot 8:55 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6699,14 +6699,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1225-2010-vencidas", urg:"rojo", txt:"Siguen sin marca de pago cuatro tarjetas ya vencidas (Control de Gastos de diciembre, revisado hoy vie 25 dic ~8:04 PM sin cambios): Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic)." },
-  { id:"s-1225-2010-march-lunes28", urg:"rojo", txt:"Responder a March (hoy vie 25 dic 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, y llegas de CDMX a Mérida ese día a las 00:20. Pregunta si te junta los montos o si los pagas mañana sábado 26 con los recordatorios de las 9:00 AM." },
-  { id:"s-1225-2010-telmex-444", urg:"rojo", txt:"Antes de mañana sábado 26 dic: el recibo Telmex del servicio 9999484229 pide $444.00 con fecha límite 26 dic. El pago Telmex de hoy 2:31 PM fue de $349.00 (número 9999446630), así que no confirma el recibo de $444." },
-  { id:"s-1225-2010-tio-rafa", urg:"rojo", txt:"WhatsApp (Mendicuti Enseñat Arjona, hoy vie 25 dic 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS, y pidió avisar a tu tío Willie y a tu tía Gabi." },
-  { id:"s-1225-2010-sabado", urg:"amarillo", txt:"Mañana sábado 26 dic a las 9:00 AM tienes los 5 avisos del calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Ese sábado Manufactura VAC tiene agenda desde las 10:00 AM (Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús)." },
-  { id:"s-1225-2010-sueno", urg:"amarillo", txt:"Salud de hoy viernes 25: Oura (lectura 8:05 PM) disposición 72 y sueño 75, 7.4 h dormidas; Whoop (5:26 PM) recuperación 73%; Ultrahuman (7:28 PM) recuperación 75. La hora sugerida para dormir es 9:55 PM; procura acostarte antes de la 1:00 AM." },
-  { id:"s-1225-2010-m365", urg:"verde", txt:"Suscripciones: hoy vie 25 dic a las 7:20 PM se renovó Microsoft 365 Basic (OneDrive) por Google Play, $38.99 al mes con PayPal. Además, Microsoft 365 Family (Apple) se renueva el domingo 27 dic por $169.00; si no quieres alguna de las dos, revísala antes." },
-  { id:"s-1225-2010-servicios", urg:"amarillo", txt:"Servicios pendientes: reportar a Movistar (*611 o 800 888 8366) la falla de internet en la línea 93 2104 1808, revisar el módem Totalplay de Mérida (luz roja desde ayer jue 24, 2:47 PM) y completar en Klar la activación del crédito para el envío de la tarjeta física." }
+  { id:"s-1225-2055-vencidas", urg:"rojo", txt:"Siguen sin marca de pago cuatro tarjetas ya vencidas (Control de Gastos de diciembre, revisado hoy vie 25 dic ~8:55 PM sin cambios): Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic)." },
+  { id:"s-1225-2055-march-lunes28", urg:"rojo", txt:"Responder a March (hoy vie 25 dic 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, y llegas de CDMX a Mérida ese día a las 00:20. Pregunta si te junta los montos o si los pagas mañana sábado 26 con los recordatorios de las 9:00 AM." },
+  { id:"s-1225-2055-telmex-444", urg:"rojo", txt:"Antes de mañana sábado 26 dic: el recibo Telmex del servicio 9999484229 pide $444.00 con fecha límite 26 dic. El pago Telmex de hoy 2:31 PM fue de $349.00 (número 9999446630), así que no confirma el recibo de $444." },
+  { id:"s-1225-2055-tio-rafa", urg:"rojo", txt:"WhatsApp (Mendicuti Enseñat Arjona, hoy vie 25 dic 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS, y pidió avisar a tu tío Willie y a tu tía Gabi." },
+  { id:"s-1225-2055-sabado", urg:"amarillo", txt:"Mañana sábado 26 dic a las 9:00 AM tienes los 5 avisos del calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Ese sábado Manufactura VAC tiene agenda desde las 10:00 AM (Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús)." },
+  { id:"s-1225-2055-sueno", urg:"amarillo", txt:"Salud de hoy viernes 25: Oura (lectura 8:54 PM) disposición 72 y sueño 75, 7.4 h dormidas; Whoop (5:26 PM) recuperación 73%; Ultrahuman (8:26 PM) recuperación 75. La hora sugerida para dormir es 9:55 PM; procura acostarte antes de la 1:00 AM." },
+  { id:"s-1225-2055-m365", urg:"verde", txt:"Suscripciones: hoy vie 25 dic a las 7:20 PM se renovó Microsoft 365 Basic (OneDrive) por Google Play, $38.99 al mes con PayPal. Además, Microsoft 365 Family (Apple) se renueva el domingo 27 dic por $169.00; si no quieres alguna de las dos, revísala antes." },
+  { id:"s-1225-2055-servicios", urg:"amarillo", txt:"Servicios pendientes: reportar a Movistar (*611 o 800 888 8366) la falla de internet en la línea 93 2104 1808, revisar el módem Totalplay de Mérida (luz roja desde ayer jue 24, 2:47 PM) y completar en Klar la activación del crédito para el envío de la tarjeta física." }
 ];
 
 const SALUD = {
