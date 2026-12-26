@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Actualizado sáb 26 dic 2026 · 11:56 AM (hora de Mérida)",
+  updated: "Actualizado sáb 26 dic 2026 · 12:55 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -63,6 +63,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+    {"id": "r-0114-ana-paola-alaciado", "urg": "amarillo", "dia": "mié 14 ene 2027 · hora por definir", "txt": "Alaciado (Brazilian) con Ana Paola: miércoles 14 de enero de 2027, hora por definir. Acordaron ese día (mínimo 30 días después del tratamiento previo) y queda pendiente escribirse para agendar la hora.", "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)", "hasta": "2027-01-14T23:59:00-06:00"},
     {"id": "r-1228-costco-mary", "urg": "amarillo", "dia": "lun 28 dic · hora por definir", "txt": "Ir a Costco con Mary Llamadas (lunes 28 de diciembre de 2026, hora por definir). Mauricio la invitó hoy 10:38 AM y ella confirmó («Chiiii», 10:42 AM).", "det": "WhatsApp chat «Mary Llamadas», ronda wa-hourly-2026-12-26-1133.md (sáb 26 dic 11:33 AM, hora de Mérida)", "hasta": "2026-12-28T23:59:00-06:00"},
     {"id": "r-1231-1400-arely-ahorro", "urg": "amarillo", "dia": "jue 31 dic 2:00 PM", "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).", "det": "Google Calendar (principal) leído vie 25 dic ~2:57 PM (hora de Mérida), refresh horario", "hasta": "2026-12-31T14:15:00-06:00"},
     {"id": "r-1224-2100-cena-nochebuena", "urg": "amarillo", "dia": "anteayer jue 24 dic 9:00 PM", "txt": "Cena / reunión familiar de Nochebuena del jueves 24 de diciembre a las 9:00 PM, acordada en el grupo «Viaje a San Francisco». Eddie Manuel Mendicuti propuso las 9:00 PM y confirmó que ya hay de todo y no hace falta llevar nada; Diana Arjona y Match Veronica Mendicuti confirmaron.", "det": "WhatsApp grupo «Viaje a San Francisco», ronda wa-hourly-2026-12-24-1334.md (jue 24 dic, hora de Mérida)", "hasta": "2026-12-24T23:59:00-06:00"},
@@ -498,6 +499,8 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1226-1152-ana-paola-alaciado", "urg": "amarillo", "whatsapp": {"chat": "Ana Paola", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 11:46–11:52 AM", "txt": "11:46–11:52 AM: Ana Paola comentó que con el tratamiento previo el alaciado Brazilian funcionará mejor y que deben pasar mínimo 30 días. Propusiste el 14 de enero y ella confirmó («Sip»). Queda pendiente escribirse para definir la hora.", "det": "wa-hourly-2026-12-26-1235.md"},
+  {"id": "w-1226-1233-va-pendientes-abiertos", "urg": "amarillo", "whatsapp": {"chat": "VA CIRCUITO", "verificado": true, "nota": "grupo"}, "dia": "hoy sáb 26 dic · 11:55 AM–12:33 PM", "txt": "11:55 AM: Ángeles cerró los pendientes 1, 2, 7, 8, 10, 12 y 14 del recordatorio de hoy. 12:33 PM: VAC marcó el 4 como listo. Siguen abiertos 3, 5, 6, 9, 11, 13 y 15 (entre ellos la cotización prioritaria de Facebook, la ventana de la Sra. Suemi Ávalos, los cristales del sistema Chetumal y el reilete prestado).", "det": "wa-hourly-2026-12-26-1235.md"},
   {"id": "w-1226-1056-mary-costco", "urg": "amarillo", "whatsapp": {"chat": "Mary Llamadas", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 10:38–10:56 AM", "txt": "10:38–10:56 AM: Mary Llamadas confirmó («Chiiii») ir a Costco el lunes 28 dic (falta definir hora); comentó que ayer estuvo en casa todo el día aburrida y hoy se escapan a Izamal.", "det": "wa-hourly-2026-12-26-1133.md"},
   {"id": "w-1226-1005-sweethome-areli-perros", "urg": "rojo", "whatsapp": {"chat": "Sweet home", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 10:05–10:07 AM", "txt": "10:05 AM: Areli avisó que se quedó dormida en Huhí y tomaría el día de hoy de sus vacaciones porque ya es tarde para ir. Le contestaste (10:05–10:07 AM) que necesitas que vaya para que coman los perros, porque ayer no comieron y regresan hasta la madrugada del lunes. A las 11:33 AM tus mensajes siguen con una sola palomita (✓), sin respuesta: falta confirmar si va hoy o coordinar a alguien más para darles de comer.", "det": "wa-hourly-2026-12-26-1133.md"},
   {"id": "w-1226-0920-jesus-camioneta", "urg": "rojo", "whatsapp": {"chat": "Jesús Aluminiero", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 9:19–9:22 AM", "txt": "9:19–9:22 AM: la esposa de Jesús avisó que él está hospitalizado por apéndice y hoy entra a quirófano, así que no podrá trabajar (avisará cuando tenga incapacidad). Preguntó qué hacer con la camioneta de la empresa, que está en casa de su mamá: si alguien pasa por ella o se queda resguardada ahí. Le deseaste pronta recuperación, pero falta responder lo de la camioneta. Ángeles («Enterada», 9:23 AM) y Fredy Castillo («Si ya ví», 9:25 AM) ya están enterados.", "det": "wa-hourly-2026-12-26-0935.md"},
@@ -6705,14 +6708,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1226-1200-areli-perros","txt":"Sweet home (hoy 10:05 AM): Areli sigue sin responder a las 11:33 AM (1 palomita ✓) tras avisar que se quedó dormida en Huhí. Confirma si sí va hoy o coordina a alguien más para dar de comer a los perros (no comieron ayer y regresan la madrugada del lunes)."},
-  {"id":"s-1226-1200-ipostal","txt":"Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
-  {"id":"s-1226-1200-jesus-camioneta","txt":"Responder en el chat «Jesús Aluminiero» si alguien pasa por la camioneta de la empresa (está en casa de su mamá) o se queda resguardada ahí mientras Jesús entra hoy a quirófano por apéndice."},
-  {"id":"s-1226-1200-claude-duet","txt":"Confirmar que fuiste tú quien agregó «Claude Duet on iPhone» (CDMX, hoy 11:10 AM) a tu cuenta de Claude; si no lo reconoces, revisa tus dispositivos en claude.ai/settings/account."},
-  {"id":"s-1226-1200-telmex","txt":"Revisar hoy en la app el recibo de Telmex que vence hoy sábado 26 dic ($444.00, servicio 9999484229), ya que el pago de ayer fue para otra línea."},
-  {"id":"s-1226-1200-vencidos-tc","txt":"Cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id":"s-1226-1200-domingo-vuelo","txt":"Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29), y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida (llega lun 28 a las 00:20)."},
-  {"id":"s-1226-1200-salud-entreno","txt":"Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.0 h, VFC 17 ms) y Ultrahuman Recovery 69 (sueño 78); Athletedata sugiere hoy caminata de intervalos (5×4 min en zona 4)."}
+  {"id":"s-1226-1300-areli-perros","txt":"Sweet home: a las 12:35 PM Areli seguía sin responder después de avisar que se quedó dormida en Huhí. Confirma si sí va hoy o coordina a alguien más para dar de comer a los perros (no comieron ayer y regresan la madrugada del lunes)."},
+  {"id":"s-1226-1300-ipostal","txt":"Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
+  {"id":"s-1226-1300-jesus-camioneta","txt":"Responder en el chat «Jesús Aluminiero» si alguien pasa por la camioneta de la empresa (está en casa de su mamá) o se queda resguardada ahí mientras Jesús está hospitalizado por apéndice."},
+  {"id":"s-1226-1300-claude-duet-samsung","txt":"Confirmar que fuiste tú quien agregó «Claude Duet on samsung SM-F971U1» (Cuernavaca, hoy 12:37 PM) a tu cuenta de Claude; si no lo reconoces, revisa tus dispositivos en claude.ai/settings/account."},
+  {"id":"s-1226-1300-ana-paola","txt":"Ana Paola confirmó el alaciado Brazilian para el miércoles 14 de enero de 2027; falta escribirse para definir la hora."},
+  {"id":"s-1226-1300-vencidos-tc","txt":"Cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id":"s-1226-1300-domingo-vuelo","txt":"Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29), y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida (llega lun 28 a las 00:20)."},
+  {"id":"s-1226-1300-salud-entreno","txt":"Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.0 h, VFC 17 ms) y Ultrahuman Recovery 74 (sueño 78); Athletedata sugiere hoy caminata de intervalos (5×4 min en zona 4)."}
 ];
 
 const SALUD = {
@@ -7833,6 +7836,14 @@ const SEGURIDAD = [
 
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
+{
+  "id": "cd-1226-1237-samsung-device",
+  "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on samsung SM-F971U1» (Cuernavaca, Morelos) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 12:37 PM Mérida).",
+  "det": "Gmail mau5588 · Anthropic · 26 dic 2026 12:37 PM Mérida · id 1a2b3a4ef169cd80",
+  "fecha": "2026-12-26",
+  "sec": "urgente",
+  "urg": "rojo"
+},
 {
   "id": "cd-1226-1110-iphone-device",
   "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on iPhone» (CDMX) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 11:10 AM Mérida).",
