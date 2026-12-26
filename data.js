@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 10:15 AM (hora de Mérida)",
+  updated: "Sábado 26 dic 2026 · 11:00 AM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -497,6 +497,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1226-1005-sweethome-areli-perros", "urg": "rojo", "whatsapp": {"chat": "Sweet home", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 10:05–10:07 AM", "txt": "10:05 AM: Areli avisó que se quedó dormida en Huhí y tomaría el día de hoy de sus vacaciones porque ya es tarde para ir. Le contestaste (10:05–10:07 AM) que necesitas que vaya para que coman los perros, porque ayer no comieron y regresan hasta la madrugada del lunes. Tus mensajes siguen con una sola palomita, sin respuesta de Areli: falta confirmar si va hoy o coordinar a alguien más para darles de comer.", "det": "wa-hourly-2026-12-26-1037.md"},
   {"id": "w-1226-0920-jesus-camioneta", "urg": "rojo", "whatsapp": {"chat": "Jesús Aluminiero", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 9:19–9:22 AM", "txt": "9:19–9:22 AM: la esposa de Jesús avisó que él está hospitalizado por apéndice y hoy entra a quirófano, así que no podrá trabajar (avisará cuando tenga incapacidad). Preguntó qué hacer con la camioneta de la empresa, que está en casa de su mamá: si alguien pasa por ella o se queda resguardada ahí. Le deseaste pronta recuperación, pero falta responder lo de la camioneta. Ángeles («Enterada», 9:23 AM) y Fredy Castillo («Si ya ví», 9:25 AM) ya están enterados.", "det": "wa-hourly-2026-12-26-0935.md"},
   {"id": "w-1226-0909-march-ipostal-m84756", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 9:09 AM", "txt": "9:09 AM: March avisa que mañana domingo 27 dic vence el almacenamiento gratis del correo M84756 del buzón iPostal1 en Wilshire y cobrarían otro mes; descartarlo en línea hoy es gratis. Pregunta si lo revisan para descartarlo o lo dejas y pagas otro mes.", "det": "wa-hourly-2026-12-26-0935.md"},
   {"id": "w-1226-0920-herramax-mollinetes", "urg": "amarillo", "whatsapp": {"chat": "Urgencias herramax", "verificado": true, "nota": "grupo"}, "dia": "hoy sáb 26 dic · 9:20 AM", "txt": "9:20 AM: ~María José (+52 984 470 8375), citando su solicitud de 18 piezas ya pagadas, preguntó «Buenos días, disculpen llegaron los mollinetes?». Sin respuesta aún en el grupo.", "det": "wa-hourly-2026-12-26-0935.md"},
@@ -6704,14 +6705,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1226-0956-ipostal", "txt": "Hoy sábado 26 dic decide lo del correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence su almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis. March lo preguntó hoy a las 9:09 AM."},
-  {"id": "s-1226-0956-jesus-camioneta", "txt": "Responder en el chat «Jesús Aluminiero» qué hacer con la camioneta de la empresa (está en casa de su mamá): si alguien pasa por ella o se queda ahí. Su esposa avisó hoy 9:19 AM que Jesús está hospitalizado por apéndice y hoy entra a quirófano."},
-  {"id": "s-1226-0956-mollinetes", "txt": "Urgencias herramax (hoy 9:20 AM): María José preguntó si ya llegaron los mollinetes de su solicitud de 18 piezas ya pagadas; sigue sin respuesta en el grupo."},
-  {"id": "s-1226-0956-vencidos", "txt": "Pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre: Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic). Total $17,006.32."},
-  {"id": "s-1226-0956-lunes28", "txt": "El lunes 28 dic vence Scotiabank Infinite ••••1586: $59,785.38 para no generar intereses (mínimo $11,798.75), según Control_Gastos diciembre. March avisó que ese día también vencen Telcel, Rappi, AMEX y Home Depot."},
-  {"id": "s-1226-0956-manana-domingo", "txt": "Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29). A las 10:15 PM sale el vuelo Aeroméxico AM 842 CDMX → Mérida, con llegada el lunes 28 a las 00:20."},
-  {"id": "s-1226-0956-march-telmex", "txt": "Responder a March (hoy 8:14 AM): pregunta si fuiste tú ayer viernes 25 el pago Telmex de $349 a las 2:31 PM con Scotia ••••1586 y el código de inicio de sesión de Withings a las 2:36 PM."},
-  {"id": "s-1226-0956-salud", "txt": "Salud de hoy: Oura disposición 64 y sueño 89 (10.0 h); Ultrahuman recuperación 69 y sueño 11 h 43 m. Whoop no tiene lectura de hoy (sesión cerrada; la última es del viernes 25, 5:26 PM: recuperación 73%). Procura acostarte antes de la 1 AM."}
+  {"id": "s-1226-1100-areli-perros", "txt": "Sweet home (hoy 10:05 AM): Areli dijo que se quedó dormida en Huhí y tomaría hoy de vacaciones. Le pediste que vaya porque los perros no comieron ayer y regresan en la madrugada del lunes; tus mensajes siguen sin respuesta. Confirma si va hoy o coordina a alguien más."},
+  {"id": "s-1226-1100-ipostal", "txt": "Hoy sábado 26 dic decide lo del correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence su almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis. March lo preguntó hoy a las 9:09 AM."},
+  {"id": "s-1226-1100-jesus-camioneta", "txt": "Responder en el chat «Jesús Aluminiero» qué hacer con la camioneta de la empresa (está en casa de su mamá): si alguien pasa por ella o se queda ahí. Su esposa avisó hoy 9:19 AM que Jesús está hospitalizado por apéndice y hoy entra a quirófano."},
+  {"id": "s-1226-1100-hsbc", "txt": "HSBC avisó hoy entre 10:24 y 10:26 AM que la Banca por Internet se bloqueó por intentos fallidos, que se cambió la contraseña y que se verificó un navegador. Si no fuiste tú, llama al 55 5721 1753."},
+  {"id": "s-1226-1100-vencidos", "txt": "Pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre: Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic). Total $17,006.32."},
+  {"id": "s-1226-1100-lunes28", "txt": "El lunes 28 dic vence Scotiabank Infinite ••••1586: $59,785.38 para no generar intereses (mínimo $11,798.75), según Control_Gastos diciembre. March avisó que ese día también vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot."},
+  {"id": "s-1226-1100-manana-domingo", "txt": "Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29). A las 10:15 PM sale el vuelo Aeroméxico AM 842 CDMX → Mérida, con llegada el lunes 28 a las 00:20."},
+  {"id": "s-1226-1100-telmex", "txt": "Claude Duet pide revisar hoy en la app el recibo de Telmex que vence hoy: el pago de ayer fue para otra línea. El aviso de Telmex de hoy indica $444.00 del servicio 9999484229, con límite 26-12-2026."}
 ];
 
 const SALUD = {
@@ -7779,6 +7780,7 @@ const DOCUMENTOS = [
 
 /* 🔐 SEGURIDAD Y CUENTAS (se ignoró phishing: casinos, préstamos, MyChart falso, MyCloudStorage, Mercadona) */
 const SEGURIDAD = [
+  {"id": "x-1226-1024-hsbc-banca", "urg": "amarillo", "txt": "HSBC: hoy sáb 26 dic, entre 10:24 y 10:26 AM, la Banca por Internet se bloqueó por varios intentos fallidos, luego se cambió la contraseña, hubo un inicio de sesión en un navegador no verificado y ese navegador quedó verificado como de confianza.", "det": "sáb 26 dic, 10:24–10:26 AM Mérida (Gmail mau5588, sin leer) · si no fuiste tú, llama a HSBC al 55 5721 1753", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b32b2d21d965a", "messageId": "1a2b32b2d21d965a"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b32b2d21d965a", "src": "Gmail mau5588"},
   { id:"x-1208-2114-findmy-amex", urg:"rojo", txt:"Anoche mar 8 dic 9:14 PM: Find My se desactivó en «Iphone Mendi 2» y «Apple Watch de Mauricio», y en el mismo minuto AMEX terminación 6007 fue eliminada de Apple Pay. Sin Find My, el iPhone pierde la cobertura de robo y pérdida de AppleCare.", det:"mar 8 dic, 9:14 PM Mérida (Gmail mau5588, sin leer) · antes, 3:33 PM, tu cuenta de Apple inició sesión en iCloud en un iPhone 18 Pro Max · si no fuiste tú, revisa tus dispositivos y reactiva Find My; AMEX 800-504-0400", gmail:GM("1a258cb7e4d8b661","1a258cb9f29bb099"), link:G("1a258cb7e4d8b661"), src:"Gmail mau5588" },
   { id:"x-1208-1707-telcel-sim", urg:"amarillo", txt:"Telcel: el cambio de SIM del celular 9994495540 se realizó exitosamente (orden 100022304824628).", det:"mar 8 dic, 5:07 PM Mérida (Gmail mau5588, leído) · si no pediste ese cambio de SIM, llama a Telcel *111", gmail:GM("1a257ea562eec823","1a257ea562eec823"), link:G("1a257ea562eec823"), src:"Gmail mau5588" },
   { id:"x-1108-0618-buro-scotia", urg:"amarillo", txt:"Buró de Crédito: reportaron un nuevo crédito Scotiabank ••••1586 (apertura 23 oct 2026, saldo $0.00)", det:"dom 8 nov, 6:18 AM (Hotmail + copia Gmail) · si pediste esa tarjeta, FYI; si no, revisa Alertas Buró y llama a Scotiabank", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoi5JKQAA"), gmail:GM("1a1bb18bda6a90ff","1a1bb18bda6a90ff"), link:G("1a1bb18bda6a90ff"), src:"Hotmail+Gmail" },
