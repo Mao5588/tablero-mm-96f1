@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 1:06 PM (hora de Mérida)",
+  updated: "Sábado 26 dic 2026 · 1:58 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6708,15 +6708,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1226-1300-areli-perros","txt":"Sweet home: a las 12:35 PM Areli seguía sin responder después de avisar que se quedó dormida en Huhí. Confirma si sí va hoy o coordina a alguien más para dar de comer a los perros (no comieron ayer y regresan la madrugada del lunes)."},
-  {"id":"s-1226-1300-ipostal","txt":"Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
-  {"id":"s-1226-1300-jesus-camioneta","txt":"Responder en el chat «Jesús Aluminiero» si alguien pasa por la camioneta de la empresa (está en casa de su mamá) o se queda resguardada ahí mientras Jesús está hospitalizado por apéndice."},
-  {"id":"s-1226-1300-claude-duet-samsung","txt":"Confirmar que fuiste tú quien agregó «Claude Duet on samsung SM-F971U1» (Cuernavaca, hoy 12:37 PM) a tu cuenta de Claude; si no lo reconoces, revisa tus dispositivos en claude.ai/settings/account."},
-  {"id":"s-1226-1300-ana-paola","txt":"Ana Paola confirmó el alaciado Brazilian para el miércoles 14 de enero de 2027; falta escribirse para definir la hora."},
-  {"id":"s-1226-1300-vencidos-tc","txt":"Cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id":"s-1226-1300-domingo-vuelo","txt":"Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29), y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida (llega lun 28 a las 00:20)."},
-  {"id":"s-1226-1300-salud-entreno","txt":"Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.0 h, VFC 17 ms) y Ultrahuman Recovery 74 (sueño 78); Athletedata sugiere hoy caminata de intervalos (5×4 min en zona 4)."}
-];
+  {"id":"s-1226-1400-areli-perros","txt":"Sweet home: a la 1:35 PM Areli seguía sin responder después de avisar que se quedó dormida en Huhí. Confirma si sí va hoy o coordina a alguien más para dar de comer a los perros (no comieron ayer y regresan la madrugada del lunes)."},
+  {"id":"s-1226-1400-ipostal","txt":"Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
+  {"id":"s-1226-1400-jesus-camioneta","txt":"Responder en el chat «Jesús Aluminiero» si alguien pasa por la camioneta de la empresa (está en casa de su mamá) o se queda resguardada ahí mientras Jesús está hospitalizado por apéndice."},
+  {"id":"s-1226-1400-claude-duet-samsung","txt":"Confirmar que fuiste tú quien agregó «Claude Duet on samsung SM-F971U1» (Cuernavaca, hoy 12:37 PM) a tu cuenta de Claude; si no lo reconoces, revisa tus dispositivos."},
+  {"id":"s-1226-1400-ana-paola","txt":"Ana Paola confirmó el alaciado Brazilian para el miércoles 14 de enero de 2027; falta escribirse para definir la hora."},
+  {"id":"s-1226-1400-vencidos-tc","txt":"Cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id":"s-1226-1400-domingo-vuelo","txt":"Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29), y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida."},
+  {"id":"s-1226-1400-salud-entreno","txt":"Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.0 h, VFC 17 ms) y Ultrahuman Recovery 74 (sueño 78); Athletedata sugiere hoy caminata de intervalos (5×4 min en zona 4). Whoop no tiene lectura de hoy: la última es del viernes 25 dic."}
+]
 
 const SALUD = {
   avisos: [
