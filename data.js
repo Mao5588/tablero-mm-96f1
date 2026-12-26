@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 25 de diciembre de 2026",
-  updated: "Actualizado sáb 26 dic 2026, 6:47 AM (Oura API 11:00 PM, readiness 72 · Ultrahuman/Withings 10:31 PM · WhatsApp ronda 9:26 PM · Whoop 5:26 PM · Apple Salud 5:42 PM · correos ~11:00 PM · calendario ~11:00 PM · tarjetas Control_Gastos revisado ~11:00 PM · Solar Chess Luxpowertek 6:43 AM · paquetes Joy 9:22 PM · uso Grok Bot 9:59 PM)",
+  updated: "Actualizado sáb 26 dic 2026, 7:56 AM (Oura API 7:55 AM, sin lectura del 26 aún · Ultrahuman/Withings Chess 7:25 AM · WhatsApp ronda vie 25 9:26 PM · Whoop vie 25 5:26 PM · Apple Salud vie 25 5:42 PM · correos 7:56 AM · calendario 7:56 AM · tarjetas Control_Gastos revisado 7:56 AM · Solar Chess Luxpowertek 6:43 AM · paquetes Joy vie 25 9:22 PM · uso Grok Bot 7:56 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6700,14 +6700,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id:"s-1225-2300-vencidas", urg:"rojo", txt:"Siguen sin marca de pago cuatro tarjetas ya vencidas (Control de Gastos de diciembre, revisado hoy vie 25 dic ~11:00 PM sin cambios desde el 23 dic): Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic)." },
-  { id:"s-1225-2300-march-lunes28", urg:"rojo", txt:"Responder a March (WhatsApp hoy vie 25 dic 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, y llegas de CDMX a Mérida ese día a las 00:20. Pregunta si te junta los montos o si los pagas mañana sábado 26 con los recordatorios de las 9:00 AM." },
-  { id:"s-1225-2300-telmex-444", urg:"rojo", txt:"Mañana sábado 26 dic vence el recibo Telmex del servicio 9999484229 por $444.00. El pago Telmex de hoy 2:31 PM fue de $349.00 al servicio 9999446630, así que el de $444 sigue pendiente." },
-  { id:"s-1225-2300-tio-rafa", urg:"rojo", txt:"Familia (WhatsApp Mendicuti Enseñat Arjona, hoy vie 25 dic 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS, y pidió avisar a tu tío Willie y a tu tía Gabi." },
-  { id:"s-1226-2300-sabado-agenda", urg:"amarillo", txt:"Mañana sábado 26 dic a las 9:00 AM tienes los avisos del calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. En operación, Manufactura VAC tiene agenda desde las 10:00 AM (Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús)." },
-  { id:"s-1225-2300-sueno", urg:"amarillo", txt:"Salud de hoy viernes 25: Oura (11:00 PM) disposición 72 y sueño 75 (7.4 h); Whoop (5:26 PM) recuperación 73% y strain 9.2; Ultrahuman (10:31 PM) recuperación 73 y sueño 73 (8h 59m). Procura acostarte antes de la 1:00 AM para descansar bien antes del sábado." },
-  { id:"s-1225-2300-servicios", urg:"amarillo", txt:"Pendientes de servicios: reportar a Movistar (*611 o 800 888 8366) la falla de internet en la línea 93 2104 1808, revisar el módem Totalplay de Mérida (luz roja desde ayer jue 24) y completar la activación del crédito en Klar. Paramount+ Premium (Google Play, casamendicutiensenat) se renovó hoy a las 10:50 PM por $13.99 USD." }
-];
+  { id:"s-1226-0756-march-lunes28", urg:"rojo", txt:"Responder a March (WhatsApp vie 25 dic 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, y llegas de CDMX a Mérida ese día a las 00:20. Pregunta si te junta los montos o si los pagas hoy sábado 26 con los recordatorios de las 9:00 AM." },
+  { id:"s-1226-0756-pagos-hoy", urg:"rojo", txt:"Hoy sábado 26 dic a las 9:00 AM el calendario avisa pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot (vencen el lunes 28). En Control_Gastos siguen por pagar, vencidos esta semana: Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)." },
+  { id:"s-1226-0756-telmex-444", urg:"rojo", txt:"Hoy sábado 26 dic vence el recibo Telmex del servicio 9999484229 por $444.00. El pago Telmex del vie 25 dic 2:31 PM fue de $349.00 al servicio 9999446630, así que el de $444 sigue pendiente." },
+  { id:"s-1226-0756-tio-rafa", urg:"rojo", txt:"Familia (WhatsApp Mendicuti Enseñat Arjona, vie 25 dic 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS, y pidió avisar a tu tío Willie y a tu tía Gabi." },
+  { id:"s-1226-0756-manana-domingo", urg:"amarillo", txt:"Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr. A las 10:15 PM sale el vuelo Aeroméxico AM 842 CDMX → Mérida, con llegada el lunes 28 a las 00:20." },
+  { id:"s-1226-0756-vac-sabado", urg:"amarillo", txt:"Hoy sábado 26 dic Manufactura VAC tiene agenda desde las 10:00 AM: Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús." },
+  { id:"s-1226-0756-sueno", urg:"amarillo", txt:"Salud: Oura todavía no calcula el sábado 26 (última noche vie 25: disposición 72, sueño 75, 7.4 h). Whoop del vie 25 5:26 PM: recuperación 73%. Ultrahuman del vie 25: sin datos del día 26 a las 7:25 AM. Procura acostarte antes de la 1:00 AM." },
+  { id:"s-1226-0756-servicios", urg:"amarillo", txt:"Pendientes de servicios: reportar a Movistar (*611 o 800 888 8366) la falla de internet en la línea 93 2104 1808, revisar el módem Totalplay de Mérida (luz roja desde el jue 24) y completar la activación del crédito en Klar." }
+]
 
 const SALUD = {
   avisos: [
