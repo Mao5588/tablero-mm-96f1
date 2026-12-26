@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 3:01 PM (hora de Mérida)",
+  updated: "Sábado 26 dic 2026 · 3:04 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -501,6 +501,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1226-1426-fredy-marcas", "urg": "rojo", "whatsapp": {"chat": "Fredy Castillo", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 2:26–2:27 PM", "txt": "2:26 PM: Fredy Castillo pidió «Apenas puedas me marcas por favor». Respondiste a las 2:27 PM «te llamo en 2». No hay confirmación en el chat de que la llamada ya ocurrió.", "det": "wa-hourly-2026-12-26-1430.md"},
   {"id": "w-1226-1152-ana-paola-alaciado", "urg": "amarillo", "whatsapp": {"chat": "Ana Paola", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 11:46–11:52 AM", "txt": "11:46–11:52 AM: Ana Paola comentó que con el tratamiento previo el alaciado Brazilian funcionará mejor y que deben pasar mínimo 30 días. Propusiste el 14 de enero y ella confirmó («Sip»). Queda pendiente escribirse para definir la hora.", "det": "wa-hourly-2026-12-26-1235.md"},
   {"id": "w-1226-1233-va-pendientes-abiertos", "urg": "amarillo", "whatsapp": {"chat": "VA CIRCUITO", "verificado": true, "nota": "grupo"}, "dia": "hoy sáb 26 dic · 11:55 AM–12:33 PM", "txt": "11:55 AM: Ángeles cerró los pendientes 1, 2, 7, 8, 10, 12 y 14 del recordatorio de hoy. 12:33 PM: VAC marcó el 4 como listo. Siguen abiertos 3, 5, 6, 9, 11, 13 y 15 (entre ellos la cotización prioritaria de Facebook, la ventana de la Sra. Suemi Ávalos, los cristales del sistema Chetumal y el reilete prestado).", "det": "wa-hourly-2026-12-26-1235.md"},
   {"id": "w-1226-1056-mary-costco", "urg": "amarillo", "whatsapp": {"chat": "Mary Llamadas", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 10:38–10:56 AM", "txt": "10:38–10:56 AM: Mary Llamadas confirmó («Chiiii») ir a Costco el lunes 28 dic (falta definir hora); comentó que ayer estuvo en casa todo el día aburrida y hoy se escapan a Izamal.", "det": "wa-hourly-2026-12-26-1133.md"},
@@ -6710,16 +6711,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1226-1400-areli-perros","txt":"Sweet home: a la 1:35 PM Areli seguía sin responder después de avisar que se quedó dormida en Huhí. Confirma si sí va hoy o coordina a alguien más para dar de comer a los perros (no comieron ayer y regresan la madrugada del lunes)."},
-  {"id":"s-1226-1400-ipostal","txt":"Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
-  {"id":"s-1226-1400-jesus-camioneta","txt":"Responder en el chat «Jesús Aluminiero» si alguien pasa por la camioneta de la empresa (está en casa de su mamá) o se queda resguardada ahí mientras Jesús está hospitalizado por apéndice."},
-  {"id":"s-1226-1400-claude-duet-samsung","txt":"Confirmar que fuiste tú quien agregó «Claude Duet on samsung SM-F971U1» (Cuernavaca, hoy 12:37 PM) a tu cuenta de Claude; si no lo reconoces, revisa tus dispositivos."},
-  {"id":"s-1226-1400-ana-paola","txt":"Ana Paola confirmó el alaciado Brazilian para el miércoles 14 de enero de 2027; falta escribirse para definir la hora."},
-  {"id":"s-1226-1400-vencidos-tc","txt":"Cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id":"s-1226-1400-domingo-vuelo","txt":"Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29), y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida."},
-  {"id":"s-1226-1400-salud-entreno","txt":"Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.0 h, VFC 17 ms) y Ultrahuman Recovery 74 (sueño 78); Athletedata sugiere hoy caminata de intervalos (5×4 min en zona 4). Whoop no tiene lectura de hoy: la última es del viernes 25 dic."}
+  {"id":"s-1226-1500-ipostal","txt":"Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
+  {"id":"s-1226-1500-fredy-marcas","txt":"Fredy Castillo pidió hoy a las 2:26 PM que le marques («Apenas puedas me marcas por favor»). Le respondiste a las 2:27 PM «te llamo en 2»; en el chat no se confirma que la llamada ya ocurrió."},
+  {"id":"s-1226-1500-jesus-camioneta","txt":"Responder en el chat «Jesús Aluminiero» si alguien pasa por la camioneta de la empresa (está en casa de su mamá) o se queda resguardada ahí mientras Jesús está hospitalizado por apéndice."},
+  {"id":"s-1226-1500-vencidos-tc","txt":"Cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id":"s-1226-1500-domingo-vuelo","txt":"Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29), y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida."},
+  {"id":"s-1226-1500-instalacion","txt":"El lunes 28 dic entran a instalar; debe quedar todo el jueves 31 y solo faltarían las mamparas de los baños (chat Match Veronica Mendicuti, hoy 2:45 PM)."},
+  {"id":"s-1226-1500-claude-duet-samsung","txt":"Confirmar que fuiste tú quien agregó «Claude Duet on samsung SM-F971U1» (Cuernavaca, hoy 12:37 PM) a tu cuenta de Claude; si no lo reconoces, revisa tus dispositivos."},
+  {"id":"s-1226-1500-salud","txt":"Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.0 h, VFC 17 ms) y Ultrahuman Recovery 74 (sueño 78). Whoop no tiene lectura de hoy: la última es del viernes 25 dic, porque la sesión sigue cerrada."}
 ]
-
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
@@ -7922,6 +7922,7 @@ const URGENTES_MANUAL = [
 ];
 
 const HECHOS = [
+  "w-1226-1005-sweethome-areli-perros",
   "r-etelvina-merida",
   "c-1212-2118-scotia-oxxo",
   "c-1209-1223-plata-login",
