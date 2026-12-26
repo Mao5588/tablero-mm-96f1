@@ -7830,9 +7830,9 @@ const SEGURIDAD = [
 const URGENTES = [
 {
   "id": "cd-Resumen matutino",
-  "txt": "🤖 Revisar el pago de Telmex (pide pago antes del sábado 26, sin confirmación vista) y el aviso de incidente de seguridad a nombre de Spin by OXXO en sus apps; decidir si inicia las tareas sugeridas (confirmar pedidos pagados de la tienda y preparar el regreso del lunes 28; la regla de compras se sugiere mandar el lunes 28). — Claude Duet · Resumen de la mañana · Entregado (25 dic 2026, 7:52 AM Mérida; act. 7:53 AM).",
-  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-25 · actualizado 25 dic 2026, 7:53 AM",
-  "fecha": "2026-12-25",
+  "txt": "🤖 Revisar el recibo de Telmex en su app hoy (vence hoy; el pago de ayer fue para otra línea) y decidir si inicias las tareas sugeridas (confirmar pedidos pagados de la tienda —falta saber si llegó el material de un cliente— y revisar la verificación del Chevrolet Spark). Sábado en CDMX. — Claude Duet · Resumen de la mañana · Entregado (26 dic 2026, 7:52 AM Mérida; act. 7:53 AM).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-26 · lectura 26 dic 2026, 9:17 AM Mérida",
+  "fecha": "2026-12-26",
   "sec": "urgente",
   "urg": "rojo",
   "src": "Trabajin · Claude Duet",
