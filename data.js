@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 1:58 PM (hora de Mérida)",
+  updated: "Sábado 26 dic 2026 · 2:05 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -63,6 +63,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+    {"id": "r-0114-1300-ana-paola-alaciado", "urg": "verde", "dia": "jue 14 ene 2027 1:00 PM", "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada hoy sáb 26 dic en WhatsApp y agendada en Google Calendar.", "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)", "hasta": "2027-01-14T14:30:00-06:00"},
     {"id": "r-0114-ana-paola-alaciado", "urg": "amarillo", "dia": "mié 14 ene 2027 · hora por definir", "txt": "Alaciado (Brazilian) con Ana Paola: miércoles 14 de enero de 2027, hora por definir. Acordaron ese día (mínimo 30 días después del tratamiento previo) y queda pendiente escribirse para agendar la hora.", "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)", "hasta": "2027-01-14T23:59:00-06:00"},
     {"id": "r-1228-costco-mary", "urg": "amarillo", "dia": "lun 28 dic · hora por definir", "txt": "Ir a Costco con Mary Llamadas (lunes 28 de diciembre de 2026, hora por definir). Mauricio la invitó hoy 10:38 AM y ella confirmó («Chiiii», 10:42 AM).", "det": "WhatsApp chat «Mary Llamadas», ronda wa-hourly-2026-12-26-1133.md (sáb 26 dic 11:33 AM, hora de Mérida)", "hasta": "2026-12-28T23:59:00-06:00"},
     {"id": "r-1231-1400-arely-ahorro", "urg": "amarillo", "dia": "jue 31 dic 2:00 PM", "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).", "det": "Google Calendar (principal) leído vie 25 dic ~2:57 PM (hora de Mérida), refresh horario", "hasta": "2026-12-31T14:15:00-06:00"},
