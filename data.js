@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Actualizado sáb 26 dic 2026, 9:11 AM (Oura API 8:54 AM, sin lectura del 26 aún · Ultrahuman/Withings Chess 8:23 AM · WhatsApp ronda sáb 26 8:36 AM · Whoop vie 25 5:26 PM · Apple Salud vie 25 5:42 PM · correos 8:55 AM · calendario 8:55 AM · tarjetas Control_Gastos revisado 8:55 AM · Solar Chess Luxpowertek 9:08 AM · paquetes Joy vie 25 9:22 PM · uso Grok Bot 8:55 AM)",
+  updated: "Actualizado sáb 26 dic 2026, 9:56 AM (Oura API 9:56 AM · Ultrahuman/Withings Chess 9:32 AM · WhatsApp ronda sáb 26 9:34 AM · Whoop vie 25 5:26 PM · Apple Salud vie 25 5:42 PM · correos 9:56 AM · calendario 9:56 AM · tarjetas Control_Gastos revisado 9:56 AM · Solar Chess Luxpowertek 9:08 AM · paquetes Joy sáb 26 9:16 AM · uso Grok Bot 9:12 AM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -497,6 +497,9 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1226-0920-jesus-camioneta", "urg": "rojo", "whatsapp": {"chat": "Jesús Aluminiero", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 9:19–9:22 AM", "txt": "9:19–9:22 AM: la esposa de Jesús avisó que él está hospitalizado por apéndice y hoy entra a quirófano, así que no podrá trabajar (avisará cuando tenga incapacidad). Preguntó qué hacer con la camioneta de la empresa, que está en casa de su mamá: si alguien pasa por ella o se queda resguardada ahí. Le deseaste pronta recuperación, pero falta responder lo de la camioneta. Ángeles («Enterada», 9:23 AM) y Fredy Castillo («Si ya ví», 9:25 AM) ya están enterados.", "det": "wa-hourly-2026-12-26-0935.md"},
+  {"id": "w-1226-0909-march-ipostal-m84756", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 9:09 AM", "txt": "9:09 AM: March avisa que mañana domingo 27 dic vence el almacenamiento gratis del correo M84756 del buzón iPostal1 en Wilshire y cobrarían otro mes; descartarlo en línea hoy es gratis. Pregunta si lo revisan para descartarlo o lo dejas y pagas otro mes.", "det": "wa-hourly-2026-12-26-0935.md"},
+  {"id": "w-1226-0920-herramax-mollinetes", "urg": "amarillo", "whatsapp": {"chat": "Urgencias herramax", "verificado": true, "nota": "grupo"}, "dia": "hoy sáb 26 dic · 9:20 AM", "txt": "9:20 AM: ~María José (+52 984 470 8375), citando su solicitud de 18 piezas ya pagadas, preguntó «Buenos días, disculpen llegaron los mollinetes?». Sin respuesta aún en el grupo.", "det": "wa-hourly-2026-12-26-0935.md"},
   {"id": "w-1226-0814-march-telmex-withings", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 8:14 AM", "txt": "8:14 AM: March pide confirmar si fuiste tú ayer viernes 25 dic: el pago Telmex de $349 a las 2:31 PM con tu Scotia ••••1586, y el código de inicio de sesión de Withings a las 2:36 PM.", "det": "wa-hourly-2026-12-26-0835.md"},
   {"id": "w-1225-1441-tio-rafa-clinica", "urg": "rojo", "whatsapp": {"chat": "Mendicuti Enseñat Arjona", "verificado": true, "nota": "grupo"}, "dia": "ayer vie 25 dic · 2:41 PM", "txt": "2:41 PM: Eddie Manuel Mendicuti avisó que a tu tío Rafa lo operaron en el IMSS por una hernia, se complicó con una fuerte infección y lo ingresaron el mié 23 dic en la Clínica Pensiones, Cuarto 115. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben.", "det": "wa-hourly-2026-12-25-1529.md"},
   {"id": "w-1225-1510-club-privee-libre", "urg": "verde", "whatsapp": {"chat": "Club privee", "verificado": true, "nota": "grupo"}, "dia": "ayer vie 25 dic · 3:10 PM", "txt": "3:10 PM: Mary Llamadas escribió «Avisen si alguien está libre. Mi mamá está en salsa [casa] de tío José Luis y yo en la csa». Invitación informal por si alguien está disponible.", "det": "wa-hourly-2026-12-25-1529.md"},
@@ -6701,14 +6704,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1226-0855-march-telmex", "txt": "Responder a March (WhatsApp hoy sábado 26 dic 8:14 AM): pregunta si fuiste tú ayer viernes 25 el pago Telmex de $349 a las 2:31 PM con Scotia ••••1586 y el código de inicio de sesión de Withings a las 2:36 PM."},
-  {"id": "s-1226-0855-march-lunes28", "txt": "March (viernes 25 dic 9:02 AM) avisó que el lunes 28 vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Hoy sábado 26 a las 9:00 AM salen esos recordatorios del calendario."},
-  {"id": "s-1226-0855-pagos-hoy", "txt": "Hoy sábado 26 dic a las 9:00 AM el calendario avisa pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot (vencen el lunes 28). Revisa en Recordatorios cuáles siguen por pagar en Control_Gastos."},
-  {"id": "s-1226-0855-telmex-444", "txt": "Hoy sábado 26 dic vence el recibo Telmex del servicio 9999484229 por $444.00. El pago Telmex del viernes 25 dic 2:31 PM fue de $349.00 al servicio 9999446630, así que el de $444 sigue por confirmar."},
-  {"id": "s-1226-0855-manana-domingo", "txt": "Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr. A las 10:15 PM sale el vuelo Aeroméxico AM 842 CDMX → Mérida, con llegada el lunes 28 a las 00:20."},
-  {"id": "s-1226-0855-vac-sabado", "txt": "Hoy sábado 26 dic Manufactura VAC tiene agenda desde las 10:00 AM: Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús."},
-  {"id": "s-1226-0855-sueno", "txt": "Salud: Oura todavía no calcula el sábado 26 (última noche viernes 25: disposición 72, sueño 75, 7.4 h). Whoop sigue con la lectura del viernes 25 a las 5:26 PM (recuperación 73%). Ultrahuman del 26 aún sin datos a las 8:23 AM. Procura acostarte antes de la 1:00 AM."},
-  {"id": "s-1226-0855-tio-rafa", "txt": "Familia (WhatsApp Mendicuti Enseñat Arjona, viernes 25 dic 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado en la Clínica Pensiones, Cuarto 115, y pidió avisar a tu tío Willie y a tu tía Gabi."}
+  {"id": "s-1226-0956-ipostal", "txt": "Hoy sábado 26 dic decide lo del correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence su almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis. March lo preguntó hoy a las 9:09 AM."},
+  {"id": "s-1226-0956-jesus-camioneta", "txt": "Responder en el chat «Jesús Aluminiero» qué hacer con la camioneta de la empresa (está en casa de su mamá): si alguien pasa por ella o se queda ahí. Su esposa avisó hoy 9:19 AM que Jesús está hospitalizado por apéndice y hoy entra a quirófano."},
+  {"id": "s-1226-0956-mollinetes", "txt": "Urgencias herramax (hoy 9:20 AM): María José preguntó si ya llegaron los mollinetes de su solicitud de 18 piezas ya pagadas; sigue sin respuesta en el grupo."},
+  {"id": "s-1226-0956-vencidos", "txt": "Pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre: Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic). Total $17,006.32."},
+  {"id": "s-1226-0956-lunes28", "txt": "El lunes 28 dic vence Scotiabank Infinite ••••1586: $59,785.38 para no generar intereses (mínimo $11,798.75), según Control_Gastos diciembre. March avisó que ese día también vencen Telcel, Rappi, AMEX y Home Depot."},
+  {"id": "s-1226-0956-manana-domingo", "txt": "Mañana domingo 27 dic a las 9:00 AM el calendario avisa pagar WALMART y Coche Kix Nr (vencen el 29). A las 10:15 PM sale el vuelo Aeroméxico AM 842 CDMX → Mérida, con llegada el lunes 28 a las 00:20."},
+  {"id": "s-1226-0956-march-telmex", "txt": "Responder a March (hoy 8:14 AM): pregunta si fuiste tú ayer viernes 25 el pago Telmex de $349 a las 2:31 PM con Scotia ••••1586 y el código de inicio de sesión de Withings a las 2:36 PM."},
+  {"id": "s-1226-0956-salud", "txt": "Salud de hoy: Oura disposición 64 y sueño 89 (10.0 h); Ultrahuman recuperación 69 y sueño 11 h 43 m. Whoop no tiene lectura de hoy (sesión cerrada; la última es del viernes 25, 5:26 PM: recuperación 73%). Procura acostarte antes de la 1 AM."}
 ];
 
 const SALUD = {
