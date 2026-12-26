@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Viernes 25 de diciembre de 2026",
-  updated: "Actualizado vie 25 dic 2026, 5:59 PM (Oura API 5:59 PM, readiness 72 · WhatsApp ronda 5:30 PM · Whoop 4:34 PM · Apple Salud 5:42 PM · correos ~5:58 PM · calendario ~5:58 PM · tarjetas Control_Gastos revisado ~5:58 PM · Solar Chess 5:34 PM · paquetes Joy 5:17 PM)",
+  updated: "Actualizado vie 25 dic 2026, 6:55 PM (Oura API 6:53 PM, readiness 72 · WhatsApp ronda 6:36 PM · Whoop 5:26 PM · Apple Salud 5:42 PM · correos ~6:55 PM · calendario ~6:55 PM · tarjetas Control_Gastos revisado ~6:54 PM · Solar Luxpowertek 6:20 PM · paquetes Joy 5:17 PM)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -17,9 +17,9 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek vie 25 dic 5:34 PM (inversor 53423E0096, atardecer): hoy 23.6/8.3/20.3 (gen/cons/exp), descarga 0 · Normal · batería 0 W, SOC 100%, 54.1 V · paneles 25 W (PV1 10 W, PV2 4 W, PV3 11 W), casa 583 W, red importando 559 W · pronóstico hoy 30.5 / mañana 21.1 kWh. Ayer cerrado (jue 24 dic): gen 19.7 / cons 13.7 / exp 15.7 / descarga 0. Diciembre acumulado oficial (vista Año): Energético barra 12 producción 1071.7 / exportación 856.8 / consumo 761.6 / descarga 1.1; Datos → Energía mes 12 generación 1071.7 / exportación 856.8 / importación 571.8 / carga 30.8 / descarga 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
-  leido: "Chess · Luxpowertek vie 25 dic 5:34 PM (Dic oficial vista Año Energético 1071.7/761.6/856.8/1.1; Datos → Energía gen 1071.7 / exp 856.8 / imp 571.8 / carga 30.8; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 23.6, consumido: 8.3, exportada: 20.3, descargada: 0, nota: "Chess · Luxpowertek vie 25 dic 5:34 PM (atardecer, Normal): hoy 23.6/8.3/20.3 (gen/cons/exp), descarga 0 · batería 0 W, SOC 100%, 54.1 V · paneles 25 W, casa 583 W, red importando 559 W · pronóstico hoy 30.5 / mañana 21.1 kWh. Vista Mes día 25: consumo 8.2 (gen 23.6 / exp 20.3 / descarga 0)." },
+  fuente: "Luxpowertek vie 25 dic 6:20 PM (captura en disco /workspace/lux/chief25pm, Información del sistema 18:20:42, inversor 53423E0096): hoy 23.6/8.9/20.3 (gen/cons/exp), descarga 0 · Normal · batería 0 W, SOC 100%, 53.4 V · paneles 0 W, consumo potencia 385 W · pronóstico hoy 30.5 / mañana 21.1 kWh (pronóstico de la lectura Chess 5:34 PM; la captura de 6:20 PM no lo repite). Ayer cerrado (jue 24 dic): gen 19.7 / cons 13.7 / exp 15.7 / descarga 0. Diciembre acumulado oficial (vista Año): Energético barra 12 producción 1071.7 / exportación 856.8 / consumo 761.6 / descarga 1.1; Datos → Energía mes 12 generación 1071.7 / exportación 856.8 / importación 571.8 / carga 30.8 / descarga 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
+  leido: "Luxpowertek vie 25 dic 6:20 PM (/workspace/lux/chief25pm, Información del sistema 18:20:42). Dic oficial vista Año se mantiene de la lectura Chess 5:34 PM: Energético 1071.7/761.6/856.8/1.1; Datos → Energía gen 1071.7 / exp 856.8 / imp 571.8 / carga 30.8; Nov 1477.7/1163.2/1170.1/3.3. La captura de 6:20 PM no incluye la vista Año.",
+  hoy:  { generado: 23.6, consumido: 8.9, exportada: 20.3, descargada: 0, nota: "Luxpowertek vie 25 dic 6:20 PM (Información del sistema 18:20:42, Normal): hoy 23.6/8.9/20.3 (gen/cons/exp), descarga 0 · batería 0 W, SOC 100%, 53.4 V · paneles 0 W · consumo potencia 385 W. La vista Mes del día 25 en la misma carpeta todavía marca consumo 8.3; se usa el consumo del día del tablero (8.9 kWh), que coincide con el aviso de atardecer de las 6:32 PM (hoy 265% de lo consumido: 23.6/8.9)." },
   ayer: { generado: 19.7, consumido: 13.7, exportada: 15.7, descargada: 0, nota: "jue 24 dic, día cerrado: gen 19.7 / cons 13.7 / exp 15.7 / descarga 0." },
   mesActual:   { nombre: "Diciembre", dias: "1–25", gen: 1071.7, cons: 761.6, exportada: 856.8, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año, leídos por Chess · Luxpowertek vie 25 dic 5:34 PM: Energético barra 12 producción 1071.7 / consumo 761.6 / exportada 856.8 / descarga 1.1; Datos → Energía mes 12 generación 1071.7 / exportada 856.8 / importado 571.8 / batería cargada 30.8 / descargada 1.1. No se suman los días." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
@@ -48,7 +48,7 @@ const SOLAR = {
     { dia: 22, gen: 49, cons: 13.2, exportada: 43, descargada: 0 },
     { dia: 23, gen: 52.7, cons: 14.4, exportada: 45.5, descargada: 0 },
     { dia: 24, gen: 19.7, cons: 13.7, exportada: 15.7, descargada: 0 },
-    { dia: 25, gen: 23.6, cons: 8.3, exportada: 20.3, descargada: 0, enCurso: true },
+    { dia: 25, gen: 23.6, cons: 8.9, exportada: 20.3, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
@@ -6699,46 +6699,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {
-    "id": "s-1225-1800-tio-rafa",
-    "urg": "rojo",
-    "txt": "WhatsApp (Mendicuti Enseñat Arjona, hoy 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben."
-  },
-  {
-    "id": "s-1225-1800-vencidas",
-    "urg": "rojo",
-    "txt": "Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic). El Control de Gastos de diciembre no cambió desde el mié 23 dic 5:25 PM."
-  },
-  {
-    "id": "s-1225-1800-march-lunes28",
-    "urg": "rojo",
-    "txt": "Responder a March (hoy 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, el mismo día en que llegas de CDMX a las 00:20 AM. Pregunta si te junta los montos hoy o los pagas mañana sábado 26 con los recordatorios de las 9:00 AM."
-  },
-  {
-    "id": "s-1225-1800-telmex-444",
-    "urg": "rojo",
-    "txt": "Antes de mañana sábado 26 dic: el recibo Telmex del servicio 9999484229 pide $444.00 con fecha límite 26 dic. La confirmación de hoy 2:31 PM es un pago Telmex de $349.00 del número 9999446630, así que no confirma el recibo de $444."
-  },
-  {
-    "id": "s-1225-1800-sabado-tc",
-    "urg": "amarillo",
-    "txt": "Mañana sábado 26 dic a las 9:00 AM están los 5 avisos de calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Ese sábado la agenda de Manufactura VAC retoma a las 10:00 AM (Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús)."
-  },
-  {
-    "id": "s-1225-1800-salud-sueno",
-    "urg": "amarillo",
-    "txt": "Salud de hoy viernes 25: Oura (lectura 5:59 PM) disposición 72 y sueño 75, 7.4 h dormidas (3:50 AM → 12:51 PM); Whoop (4:34 PM) recuperación 73% y strain 9.0; Ultrahuman recuperación 70. Procura acostarte antes de la 1:00 AM esta noche."
-  },
-  {
-    "id": "s-1225-1800-spin-hsbc",
-    "urg": "amarillo",
-    "txt": "Pendientes de March de hoy 8:14 AM: aviso de seguridad de Spin by OXXO (no compartas códigos si te contactan), revisar límite y saldo de HSBC ••••5670, y verificar los cargos del jueves 24 dic (Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88, Nintendo $49.99 USD)."
-  },
-  {
-    "id": "s-1225-1800-servicios-casa",
-    "urg": "amarillo",
-    "txt": "Servicios pendientes: levantar reporte en Movistar (*611 o 800 888 8366) por falta de internet en la línea 93 2104 1808, y revisar el módem Totalplay en Mérida (luz roja desde ayer jue 24, 2:47 PM). Klar reiteró hoy 11:06 AM completar la activación del crédito para enviar la tarjeta física."
-  }
+  { id:"s-1225-1855-tio-rafa", urg:"rojo", txt:"WhatsApp (Mendicuti Enseñat Arjona, hoy vie 25 dic 2:41 PM): Eddie Manuel Mendicuti avisó que tu tío Rafa está ingresado desde el mié 23 dic en la Clínica Pensiones, Cuarto 115, tras complicarse una cirugía de hernia en el IMSS. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben." },
+  { id:"s-1225-1855-vencidas", urg:"rojo", txt:"Siguen sin marca de pago cuatro tarjetas ya vencidas: Plata Card ••••9109 $5,731.66 (venció mar 22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (vencieron mié 23 dic), y Santander LikeU Visa Oro ••••8728 $5,753.91 (venció ayer jue 24 dic). El Control de Gastos de diciembre no cambió desde el mié 23 dic 5:25 PM." },
+  { id:"s-1225-1855-march-lunes28", urg:"rojo", txt:"Responder a March (hoy vie 25 dic 9:02 AM): el lunes 28 dic vencen Telcel, Rappi, Scotia Juan, AMEX y Home Depot, el mismo día en que llegas de CDMX a las 00:20 AM. Pregunta si te junta los montos hoy o los pagas mañana sábado 26 con los recordatorios de las 9:00 AM." },
+  { id:"s-1225-1855-telmex-444", urg:"rojo", txt:"Antes de mañana sábado 26 dic: el recibo Telmex del servicio 9999484229 pide $444.00 con fecha límite 26 dic. La confirmación de hoy 2:31 PM es un pago Telmex de $349.00 del número 9999446630, así que no confirma el recibo de $444." },
+  { id:"s-1225-1855-sabado-tc", urg:"amarillo", txt:"Mañana sábado 26 dic a las 9:00 AM están los 5 avisos de calendario para pagar Telcel, Rappi, Scotia Juan, AMEX y Home Depot. Ese sábado la agenda de Manufactura VAC retoma a las 10:00 AM (Manuel Cobo – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús)." },
+  { id:"s-1225-1855-salud-sueno", urg:"amarillo", txt:"Salud de hoy viernes 25: Oura (lectura 6:53 PM) disposición 72 y sueño 75, 7.4 h dormidas (3:50 AM → 12:51 PM); Whoop (5:26 PM) recuperación 73% y strain 9.2; Ultrahuman (6:26 PM) recuperación 75. Procura acostarte antes de la 1:00 AM esta noche." },
+  { id:"s-1225-1855-spin-hsbc", urg:"amarillo", txt:"Pendientes de March de hoy 8:14 AM: aviso de seguridad de Spin by OXXO (no compartas códigos si te contactan), revisar límite y saldo de HSBC ••••5670, y verificar los cargos del jueves 24 dic (Scotiabank H&M $398 y 7-Eleven $342, VivaAerobus $238.88, Nintendo $49.99 USD)." },
+  { id:"s-1225-1855-servicios-casa", urg:"amarillo", txt:"Servicios pendientes: levantar reporte en Movistar (*611 o 800 888 8366) por falta de internet en la línea 93 2104 1808, y revisar el módem Totalplay en Mérida (luz roja desde ayer jue 24, 2:47 PM). Klar reiteró hoy 11:06 AM completar la activación del crédito para enviar la tarjeta física." }
 ];
 
 const SALUD = {
