@@ -7849,76 +7849,201 @@ const SEGURIDAD = [
 
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
-{
-  "id": "cd-1226-2038-mac-device",
-  "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on Mac» (Secaucus, New Jersey) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 8:38 PM Mérida).",
-  "det": "Gmail mau5588 · Anthropic · 26 dic 2026 8:38 PM Mérida · id 1a2b55cd91bcd4c4",
-  "fecha": "2026-12-26",
-  "sec": "urgente",
-  "urg": "rojo"
-},
-{
-  "id": "cd-1226-1237-samsung-device",
-  "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on samsung SM-F971U1» (Cuernavaca, Morelos) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 12:37 PM Mérida).",
-  "det": "Gmail mau5588 · Anthropic · 26 dic 2026 12:37 PM Mérida · id 1a2b3a4ef169cd80",
-  "fecha": "2026-12-26",
-  "sec": "urgente",
-  "urg": "rojo"
-},
-{
-  "id": "cd-1226-1110-iphone-device",
-  "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on iPhone» (CDMX) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 11:10 AM Mérida).",
-  "det": "Gmail mau5588 · Anthropic · 26 dic 2026 11:10 AM Mérida · id 1a2b35591ff20f89",
-  "fecha": "2026-12-26",
-  "sec": "urgente",
-  "urg": "rojo"
-},
-{
-  "id": "cd-Resumen matutino",
-  "txt": "🤖 Revisar el recibo de Telmex en su app hoy (vence hoy; el pago de ayer fue para otra línea) y decidir si inicias las tareas sugeridas (confirmar pedidos pagados de la tienda —falta saber si llegó el material de un cliente— y revisar la verificación del Chevrolet Spark). Sábado en CDMX. — Claude Duet · Resumen de la mañana · Entregado (26 dic 2026, 7:52 AM Mérida; act. 7:53 AM).",
-  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-26 · lectura 26 dic 2026, 9:17 AM Mérida",
-  "fecha": "2026-12-26",
-  "sec": "urgente",
-  "urg": "rojo",
-  "src": "Trabajin · Claude Duet",
-  "link": null
-},
   {
-  "id": "cd-u67bec8bcfd279188f687906b3d6d7334",
-  "txt": "🤖 Mapa de los cinco asistentes y reporte de en qué ayuda Claude (Mauricio decidió no apagar rutinas repetidas: todos los agentes siguen igual; sin acción pendiente). — Claude Duet · Ordenar qué hace cada agente de IA · Documento entregado (24 dic 2026, 9:31 PM Mérida; act. 9:32 PM).",
-  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-24 · actualizado 24 dic 2026, 9:32 PM",
-  "fecha": "2026-12-24",
-  "sec": "urgente",
-  "urg": "amarillo",
-  "src": "Trabajin · Claude Duet",
-  "link": "https://claude.ai/artifact/UX5HpFLe4iHuW3Qt6J51Pf"
-},
-  { id:"cd-uf3bdfced9d1ce0c22e25eae0a21521f9", txt:"🤖 10 podcasts de Unani entregados (uno por clase grabada en Podcasts/unani); revisar y marcar como hecha si estás conforme. Nada pendiente del lado de Claude. — Claude Duet · Audios de Unani · Pendiente de revisión (10 dic 2026, 11:38 PM; act. 11:43 PM Mérida).", det:"Trabajin · Claude Duet – Novedades y tareas (Sheet1) · actualizado 10 dic 2026, 11:43 PM", fecha:"2026-12-10", sec:"urgente", urg:"rojo", src:"Trabajin · Claude Duet", link:"https://drive.google.com/drive/folders/1QvZYl8xv6W5kcox2dWo5oWUv5SAJ3Qju" },
-  {"id": "cd-u89f53e2ba9701e58bd4acea52e62f1a9", "txt": "🤖 Revisar y mandar el lunes 14 el correo a Lizeth pidiendo las incidencias (ya está en tus borradores de Gmail). — Claude Duet · Reporte de incidencias de tienda, semana 7-13 dic · Espera tu revisión (10 dic 2026, 4:12 PM Mérida; act. 10 dic 2026, 11:37 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM", "fecha": "2026-12-10", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
-  {"id": "cd-u85caf64bf359e47ae39c9cedab3d24df", "txt": "🤖 Revisar el plan de viernes a domingo para la reunión con Gaby del 18 dic (listo en el hilo; no se reservó nada) y marcarla como hecha. — Claude Duet · Preparar la reunión con Gaby del 18 dic · Lista para marcar como hecha (10 dic 2026, 4:24 PM Mérida; act. 10 dic 2026, 11:37 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM", "fecha": "2026-12-10", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
-  {"id": "cd-Avisos del día", "txt": "🤖 Decidir si se programa cada domingo a las 6 PM una tarea que deje listo el borrador del correo a Lizeth pidiendo las incidencias semanales de la tienda (todavía no está programada). — Claude Duet · Avisos del día · Entregado (13 dic 2026, 1:21 PM Mérida; act. 1:22 PM).", "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-13 · actualizado 13 dic 2026, 1:22 PM", "fecha": "2026-12-13", "sec": "urgente", "urg": "rojo", "src": "Trabajin · Claude Duet", "link": null},
-  { id:"u-1204-1641-bbva-dictamen", txt:"BBVA: tu aclaración de $40,000 (caso 0000018024095) PROCEDE, pero no pudieron depositártela porque excediste el tope mensual de depósitos. Llama a Línea BBVA (55 5226 2663, lun–dom 8:00–22:00), genera un nuevo folio y recoge un cheque de caja en una sucursal con identificación oficial.", sec:"correos", urg:"rojo" },
-  { id:"u-1204-1826-gabs-repelente", txt:"Ronda 6:26: escucha la nota de voz de 36 s de Gabs (6:32) y baja a la casa el repelente que Juan dejó en tu coche con las llaves de VDS (6:05)", sec:"whatsapp", urg:"amarillo" },
-  { id:"u-1204-1930-rosali", txt:"Ronda 7:30: Rosali (grupo Paca del Bienestar, 6:52 PM) pregunta «¿Tons si hoy o mañana?» por la reunión de las 8:30 PM — nadie le ha contestado; confírmale. Geraldine te mandó una nota de voz de 2 s (6:47)", sec:"whatsapp", urg:"rojo" },
-  { id:"u-1204-1613-reunion", txt:"HOY 8:30 PM reunión en tu casa (Geraldine, Saul ~8, Rosali un ratito pero pregunta si es hoy o mañana; Ruben Aldana no va). Jose Sabido (5:43): «no sé si sea buena idea… tengo que contarte algo» — quedó de llamarte. Lo de Geraldine ya quedó: Liverpool $7,820 → $6,256; Vero te pagó y tú le pasaste $62.56 + $6,193.44", sec:"whatsapp", urg:"amarillo" },
-  { id:"u-1204-1431-actinver", txt:"Actinver: transferencia hecha — $515,042.48 de tu cuenta 25412628 a DIANA TERESA A C / 7381254 (5:17 PM, «Devolución de dinero», folio 1674490831); Eddie confirmó que es devolución («Oki» 5:32). Confirma que llegó", sec:"whatsapp", urg:"amarillo" },
-  { id:"u-1204-1524-nol", txt:"Restaurante Nol (3:24 PM): sí hay mesa vie 18 dic para 10; piden anticipo $200/persona (~$2,000) + 3 tiempos por persona o menú degustación — confirma", sec:"whatsapp", urg:"rojo", hasta:"2026-12-19T23:59:00-06:00" },
-  { id:"u-1204-1312-calderon", txt:"VA CIRCUITO 3:12 PM: el Arq. Calderón urge los números de su cotización (puerta louvre de bodega) para el cliente — mándaselos hoy", sec:"whatsapp", urg:"rojo" },
-  { id:"u-1109-0931-scotia-consultorio", txt:"Consultorio: pasar tarjeta Scotiabank ••••5074 de Juan (Mau y Juan 9:13) para el depósito", sec:"whatsapp", urg:"rojo" },
-  { id:"u-1109-0931-gio-stock", txt:"Giovanni pide otra vez el stock (9:14; sáb «sip» — sigue pendiente)", sec:"whatsapp", urg:"rojo" },
-  { id:"u-1109-0828-jorge-audio", txt:"Escuchar nota de voz 19 s de jorge lavador (7:33 AM)", sec:"whatsapp", urg:"amarillo" },
-  { id:"u-1109-1000-calidad-herramax", txt:"Calidad urgente: ir a Herramax y pararte 1 hora (HOY 10:00 AM)", sec:"recordatorios", urg:"rojo" },
-
-  { id:"u-1107-0415-wa-ayusa", txt:"Se intentó enviar el WhatsApp a Mauricio Ayusa con el mensaje \"sí lo pude escribir\" y no se pudo", link:null, sec:"whatsapp", urg:"rojo" },
-  { id:"u-1107-0415-rectificar", txt:"Rectificar: no funcionó lo que acabamos de hacer", link:null, sec:"seguridad", urg:"rojo" },
-  { id:"u-1106-2255-amex", txt:"PLATINUM AMEX $32,700 vencía el sáb 7 (hoja TC 10:58 AM Corte/Saldo $0 Due 7 dic; se mantiene hasta Hecho; ≠ AMEX ••••6007)", sec:"finanzas" },
-  { id:"u-1107-1025-gio-stock", txt:"Giovanni pide stock de la semana (10:02; Mau «sip» 10:23 — falta mandarlo)", sec:"whatsapp" },
-  { id:"u-1106-2255-material-pago", txt:"VA: Ángeles vie ~16:03 pide pagar lista de material (sin «ya pagué»; tapa 2\" ya en taller)", sec:"whatsapp" },
-  { id:"u-1107-0855-manuf-material", txt:"Manufactura: Ángeles ~8:18 AM solicita el material para pagarlo", sec:"whatsapp" },
-  { id:"u-1106-2255-danny", txt:"Danny Poot iba a pasar el sáb 7 por cobro/ajuste telas", sec:"whatsapp" },
-  { id:"u-1107-1025-mejora-hora", txt:"Mejora continua: confirmar hora de la junta del jueves 12 nov (equipo ya confirmó fecha)", sec:"whatsapp" },
-  { id:"u-1107-1126-gina-plan", txt:"O. Gina pide el plan para Antonio Cinta (10:57; casa lista próxima semana)", sec:"whatsapp" },
-  { id:"u-1106-2255-poot", txt:"Daniel Poot: autorizar rebajas clientes A Herramax/CORAH (Hernán/Alupremier/García Cetina/Evans/Estrella)", sec:"correos" }
+    "id": "cd-Resumen matutino",
+    "txt": "🤖 Revisar la presentación de cierre (empezar por la lámina 15) y el pago de Telmex que vencía ayer en su app, y decidir si inicias las tareas sugeridas (preparar el lunes de regreso en la tienda; falta saber si llegó el material de un cliente que lo pide antes de fin de mes). Domingo, último día de viaje; vuelo a las 10:15 PM. — Claude Duet · Resumen de la mañana · Entregado (dom 27 dic 2026, 8:02 AM Mérida; act. 8:04 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-27 · lectura 27 dic 2026, 9:19 AM Mérida",
+    "fecha": "2026-12-27",
+    "sec": "urgente",
+    "urg": "rojo",
+    "src": "Trabajin · Claude Duet",
+    "link": null
+  },
+  {
+    "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
+    "txt": "🤖 Revisar la presentación de cierre de año (19 láminas, junta del martes 29 a las 6 PM; la lámina 15 trae ocho acuerdos por confirmar) y sacar el lunes 28 los cuatro reportes del sistema que faltan: ventas de diciembre, existencias, cancelaciones y traspasos. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (sáb 26 dic 2026, 9:21 PM Mérida; act. 9:24 PM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-26 · actualizado 26 dic 2026, 9:24 PM · lectura 27 dic 2026, 9:19 AM Mérida",
+    "fecha": "2026-12-26",
+    "sec": "urgente",
+    "urg": "rojo",
+    "src": "Trabajin · Claude Duet",
+    "link": "https://drive.google.com/file/d/1-rnWjGjBAZBAsJ-qIqBuV7BNZTtp9NeQ/view"
+  },
+  {
+    "id": "cd-1226-2038-mac-device",
+    "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on Mac» (Secaucus, New Jersey) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 8:38 PM Mérida).",
+    "det": "Gmail mau5588 · Anthropic · 26 dic 2026 8:38 PM Mérida · id 1a2b55cd91bcd4c4",
+    "fecha": "2026-12-26",
+    "sec": "urgente",
+    "urg": "rojo"
+  },
+  {
+    "id": "cd-1226-1237-samsung-device",
+    "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on samsung SM-F971U1» (Cuernavaca, Morelos) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 12:37 PM Mérida).",
+    "det": "Gmail mau5588 · Anthropic · 26 dic 2026 12:37 PM Mérida · id 1a2b3a4ef169cd80",
+    "fecha": "2026-12-26",
+    "sec": "urgente",
+    "urg": "rojo"
+  },
+  {
+    "id": "cd-1226-1110-iphone-device",
+    "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on iPhone» (CDMX) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 26 dic 2026, 11:10 AM Mérida).",
+    "det": "Gmail mau5588 · Anthropic · 26 dic 2026 11:10 AM Mérida · id 1a2b35591ff20f89",
+    "fecha": "2026-12-26",
+    "sec": "urgente",
+    "urg": "rojo"
+  },
+  {
+    "id": "cd-u89f53e2ba9701e58bd4acea52e62f1a9",
+    "txt": "🤖 Revisar y mandar el lunes 14 el correo a Lizeth pidiendo las incidencias (ya está en tus borradores de Gmail). — Claude Duet · Reporte de incidencias de tienda, semana 7-13 dic · Espera tu revisión (10 dic 2026, 4:12 PM Mérida; act. 10 dic 2026, 11:37 PM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM",
+    "fecha": "2026-12-10",
+    "sec": "urgente",
+    "urg": "rojo",
+    "src": "Trabajin · Claude Duet",
+    "link": null
+  },
+  {
+    "id": "cd-u85caf64bf359e47ae39c9cedab3d24df",
+    "txt": "🤖 Revisar el plan de viernes a domingo para la reunión con Gaby del 18 dic (listo en el hilo; no se reservó nada) y marcarla como hecha. — Claude Duet · Preparar la reunión con Gaby del 18 dic · Lista para marcar como hecha (10 dic 2026, 4:24 PM Mérida; act. 10 dic 2026, 11:37 PM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-10 · actualizado 10 dic 2026, 11:37 PM",
+    "fecha": "2026-12-10",
+    "sec": "urgente",
+    "urg": "rojo",
+    "src": "Trabajin · Claude Duet",
+    "link": null
+  },
+  {
+    "id": "cd-Avisos del día",
+    "txt": "🤖 Decidir si se programa cada domingo a las 6 PM una tarea que deje listo el borrador del correo a Lizeth pidiendo las incidencias semanales de la tienda (todavía no está programada). — Claude Duet · Avisos del día · Entregado (13 dic 2026, 1:21 PM Mérida; act. 1:22 PM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-13 · actualizado 13 dic 2026, 1:22 PM",
+    "fecha": "2026-12-13",
+    "sec": "urgente",
+    "urg": "rojo",
+    "src": "Trabajin · Claude Duet",
+    "link": null
+  },
+  {
+    "id": "u-1204-1641-bbva-dictamen",
+    "txt": "BBVA: tu aclaración de $40,000 (caso 0000018024095) PROCEDE, pero no pudieron depositártela porque excediste el tope mensual de depósitos. Llama a Línea BBVA (55 5226 2663, lun–dom 8:00–22:00), genera un nuevo folio y recoge un cheque de caja en una sucursal con identificación oficial.",
+    "sec": "correos",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1204-1826-gabs-repelente",
+    "txt": "Ronda 6:26: escucha la nota de voz de 36 s de Gabs (6:32) y baja a la casa el repelente que Juan dejó en tu coche con las llaves de VDS (6:05)",
+    "sec": "whatsapp",
+    "urg": "amarillo"
+  },
+  {
+    "id": "u-1204-1930-rosali",
+    "txt": "Ronda 7:30: Rosali (grupo Paca del Bienestar, 6:52 PM) pregunta «¿Tons si hoy o mañana?» por la reunión de las 8:30 PM — nadie le ha contestado; confírmale. Geraldine te mandó una nota de voz de 2 s (6:47)",
+    "sec": "whatsapp",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1204-1613-reunion",
+    "txt": "HOY 8:30 PM reunión en tu casa (Geraldine, Saul ~8, Rosali un ratito pero pregunta si es hoy o mañana; Ruben Aldana no va). Jose Sabido (5:43): «no sé si sea buena idea… tengo que contarte algo» — quedó de llamarte. Lo de Geraldine ya quedó: Liverpool $7,820 → $6,256; Vero te pagó y tú le pasaste $62.56 + $6,193.44",
+    "sec": "whatsapp",
+    "urg": "amarillo"
+  },
+  {
+    "id": "u-1204-1431-actinver",
+    "txt": "Actinver: transferencia hecha — $515,042.48 de tu cuenta 25412628 a DIANA TERESA A C / 7381254 (5:17 PM, «Devolución de dinero», folio 1674490831); Eddie confirmó que es devolución («Oki» 5:32). Confirma que llegó",
+    "sec": "whatsapp",
+    "urg": "amarillo"
+  },
+  {
+    "id": "u-1204-1524-nol",
+    "txt": "Restaurante Nol (3:24 PM): sí hay mesa vie 18 dic para 10; piden anticipo $200/persona (~$2,000) + 3 tiempos por persona o menú degustación — confirma",
+    "sec": "whatsapp",
+    "urg": "rojo",
+    "hasta": "2026-12-19T23:59:00-06:00"
+  },
+  {
+    "id": "u-1204-1312-calderon",
+    "txt": "VA CIRCUITO 3:12 PM: el Arq. Calderón urge los números de su cotización (puerta louvre de bodega) para el cliente — mándaselos hoy",
+    "sec": "whatsapp",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1109-0931-scotia-consultorio",
+    "txt": "Consultorio: pasar tarjeta Scotiabank ••••5074 de Juan (Mau y Juan 9:13) para el depósito",
+    "sec": "whatsapp",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1109-0931-gio-stock",
+    "txt": "Giovanni pide otra vez el stock (9:14; sáb «sip» — sigue pendiente)",
+    "sec": "whatsapp",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1109-0828-jorge-audio",
+    "txt": "Escuchar nota de voz 19 s de jorge lavador (7:33 AM)",
+    "sec": "whatsapp",
+    "urg": "amarillo"
+  },
+  {
+    "id": "u-1109-1000-calidad-herramax",
+    "txt": "Calidad urgente: ir a Herramax y pararte 1 hora (HOY 10:00 AM)",
+    "sec": "recordatorios",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1107-0415-wa-ayusa",
+    "txt": "Se intentó enviar el WhatsApp a Mauricio Ayusa con el mensaje \"sí lo pude escribir\" y no se pudo",
+    "link": null,
+    "sec": "whatsapp",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1107-0415-rectificar",
+    "txt": "Rectificar: no funcionó lo que acabamos de hacer",
+    "link": null,
+    "sec": "seguridad",
+    "urg": "rojo"
+  },
+  {
+    "id": "u-1106-2255-amex",
+    "txt": "PLATINUM AMEX $32,700 vencía el sáb 7 (hoja TC 10:58 AM Corte/Saldo $0 Due 7 dic; se mantiene hasta Hecho; ≠ AMEX ••••6007)",
+    "sec": "finanzas"
+  },
+  {
+    "id": "u-1107-1025-gio-stock",
+    "txt": "Giovanni pide stock de la semana (10:02; Mau «sip» 10:23 — falta mandarlo)",
+    "sec": "whatsapp"
+  },
+  {
+    "id": "u-1106-2255-material-pago",
+    "txt": "VA: Ángeles vie ~16:03 pide pagar lista de material (sin «ya pagué»; tapa 2\" ya en taller)",
+    "sec": "whatsapp"
+  },
+  {
+    "id": "u-1107-0855-manuf-material",
+    "txt": "Manufactura: Ángeles ~8:18 AM solicita el material para pagarlo",
+    "sec": "whatsapp"
+  },
+  {
+    "id": "u-1106-2255-danny",
+    "txt": "Danny Poot iba a pasar el sáb 7 por cobro/ajuste telas",
+    "sec": "whatsapp"
+  },
+  {
+    "id": "u-1107-1025-mejora-hora",
+    "txt": "Mejora continua: confirmar hora de la junta del jueves 12 nov (equipo ya confirmó fecha)",
+    "sec": "whatsapp"
+  },
+  {
+    "id": "u-1107-1126-gina-plan",
+    "txt": "O. Gina pide el plan para Antonio Cinta (10:57; casa lista próxima semana)",
+    "sec": "whatsapp"
+  },
+  {
+    "id": "u-1106-2255-poot",
+    "txt": "Daniel Poot: autorizar rebajas clientes A Herramax/CORAH (Hernán/Alupremier/García Cetina/Evans/Estrella)",
+    "sec": "correos"
+  }
 ];
 
 /* 📌 HIGH_STANDARD — fijo al tope de URGENTE. Las rutinas horarias NO lo reescriben ni meten sus ids en HECHOS.
