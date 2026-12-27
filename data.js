@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 6:00 PM (hora de Mérida)",
+  updated: "Sábado 26 dic 2026 · 6:52 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6715,13 +6715,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1226-1800-ipostal","txt":"Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
-  {"id":"s-1226-1800-jesus-camioneta","txt":"Ya contestaste a las 4:49 PM el aviso de que Jesús fue operado; solo falta definir qué hacer con la camioneta de la empresa que quedó en casa de su mamá (si alguien pasa por ella o se resguarda ahí)."},
-  {"id":"s-1226-1800-fredy-llamada","txt":"Confirmar si ya ocurrió la llamada con Fredy Castillo: hoy a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2» (sin confirmación posterior en el chat)."},
-  {"id":"s-1226-1800-tc-vencidas","txt":"Revisar los cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id":"s-1226-1800-pase-seguridad","txt":"Confirmar si reconoces la actividad de PASE de hoy por la tarde: código de un solo uso (3:42 PM), activación de dispositivo móvil (3:45 PM), tag nuevo IMDM31266939 (3:46 PM) y cargo de $5.00 en Scotia ••••1586 (3:50 PM)."},
-  {"id":"s-1226-1800-domingo-vuelo","txt":"Mañana domingo 27 dic a las 9:00 AM toca aviso de pagar WALMART y Coche Kix Nr (vencen el 29) y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida (conf. DMVFSY)."},
-  {"id":"s-1226-1800-salud-hoy","txt":"Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.04 h, 5,558 pasos) y Ultrahuman Recovery 74 (sueño 78). Whoop sigue sin lectura de hoy porque la sesión web está cerrada desde ayer 5:26 PM."}
+  {"id": "s-1226-1852-ipostal", "txt": "Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
+  {"id": "s-1226-1852-jesus-camioneta", "txt": "Ya contestaste a las 4:49 PM el aviso de que Jesús fue operado; solo falta definir qué hacer con la camioneta de la empresa que quedó en casa de su mamá (si alguien pasa por ella o se resguarda ahí)."},
+  {"id": "s-1226-1852-fredy-llamada", "txt": "Confirmar si ya ocurrió la llamada con Fredy Castillo: hoy a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2» (sin confirmación posterior en el chat)."},
+  {"id": "s-1226-1852-tc-vencidas", "txt": "Revisar los cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id": "s-1226-1852-pase-seguridad", "txt": "Confirmar si reconoces la actividad de PASE de hoy por la tarde: código de un solo uso (3:42 PM), activación de dispositivo móvil (3:45 PM), tag nuevo IMDM31266939 (3:46 PM) y cargo de $5.00 en Scotia ••••1586 (3:50 PM). A las 6:06 PM Scotia avisó otra compra de $102.00 en PASE ALPUYECA con la misma tarjeta ••••1586."},
+  {"id": "s-1226-1852-domingo-vuelo", "txt": "Mañana domingo 27 dic a las 9:00 AM toca aviso de pagar WALMART y Coche Kix Nr (vencen el 29) y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida (conf. DMVFSY)."},
+  {"id": "s-1226-1852-salud-hoy", "txt": "Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.04 h, 5,759 pasos) y Ultrahuman Recovery 74 (sueño 78). Whoop sigue sin lectura de hoy porque la sesión web está cerrada desde ayer 5:26 PM."}
 ]
 const SALUD = {
   avisos: [
