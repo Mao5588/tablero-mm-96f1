@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 10:58 PM (hora de Mérida)",
+  updated: "Domingo 27 dic 2026 · 10:02 AM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -216,6 +216,7 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  {"id": "c-1227-0910-telmex-444", "urg": "rojo", "de": "TELMEX (informacion@aviso.telmex.com)", "cuenta": "Hotmail", "cuando": "hoy dom 27 dic, 9:10 AM · leído", "asunto": "Aviso. Conserva tu conexión pagando hoy", "porque": "Telmex avisa que el servicio 9999484229 presenta un saldo vencido de $444.00, con fecha de pago inmediato, y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre y los gastos de reconexión. El aviso anterior (vie 18 dic) daba como límite el 26 dic 2026.", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgPwrwAA"}},
   {"id": "c-1226-1546-pase-tag", "urg": "amarillo", "de": "PASE (no-reply@mail.pase.com.mx)", "cuenta": "Gmail mau5588", "cuando": "ayer sáb 26 dic, 3:46 PM · sin leer", "asunto": "Tag agregado a tu cuenta", "porque": "PASE avisa que se agregó el tag nuevo IMDM31266939 a tu cuenta. Si no reconoces la operación, piden comunicarte al 55-5950-1440. A las 3:45 PM PASE también avisó que se activó un dispositivo móvil, y a las 3:50 PM Scotiabank registró una domiciliación PASE de $5.00 en la TDC ••••1586.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b451db25b49a2", "messageId": "1a2b451db25b49a2"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b451db25b49a2"},
   {"id": "c-1224-1036-erika-viva-anterior", "urg": "verde", "de": "Erika Lopez Gener (erikalgener@gmail.com)", "cuenta": "Gmail mau5588", "cuando": "jue 24 dic, 10:36 AM · leído", "asunto": "Fwd: Confirmación de reservación | Viva", "porque": "Erika reenvió la confirmación Viva de la reserva MJ4L3X del itinerario anterior: lunes 4 ene 2027 GDL 9:35 AM → MID 11:53 AM, y sábado 9 ene MID 9:10 AM → GDL 11:45 AM. La visita ya se movió al 10–15 de enero. Los horarios nuevos se confirmaron después por WhatsApp, entre 10:46 y 10:48 AM: llegada el domingo 10 a las 10:54 PM y regreso el viernes 15 a las 5:35 PM.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2a8e99c85dd5ea", "messageId": "1a2a8e99c85dd5ea"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2a8e99c85dd5ea"},
   {"id": "c-1224-1050-hsbc-5670", "urg": "verde", "de": "HSBC (HSBC_ClientesMX@hsbc.com.mx)", "cuenta": "Gmail mau5588", "cuando": "jue 24 dic, 10:50 AM · sin leer", "asunto": "No olvides realizar tu pago.", "porque": "Recordatorio de HSBC: se aproxima la fecha límite de pago de tu Tarjeta de Crédito ••••5670, $3,345.62 con fecha límite 3 ene 2027. Todavía no está en el Control de Gastos de diciembre; solo aviso.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2a8f63131af958", "messageId": "1a2a8f63131af958"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2a8f63131af958"},
@@ -6722,15 +6723,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1227-0850-ipostal","txt":"Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; si no lo descartas, cobrarían otro mes (aviso de March del sáb 26, 9:09 AM, sigue sin respuesta)."},
-  {"id":"s-1227-0850-posada","txt":"Hoy domingo 27 dic, como a las 6:00 PM, Gabriel Canto llega a Mérida y en Carteras credimotors definen la fecha de la posada. A las 6:47 AM escribió que venía llegando a Cancún."},
-  {"id":"s-1227-0850-vuelo","txt":"Hoy domingo 27 dic: a las 9:00 AM está el aviso de pagar WALMART y Coche Kix Nr (vencen el día 29), y a las 10:15 PM sale el vuelo Aeroméxico AM 842 CDMX → Mérida, con llegada a las 12:20 AM del lunes 28."},
-  {"id":"s-1227-0850-tc-vencidas","txt":"Siguen 4 pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 en total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id":"s-1227-0850-tc-semana","txt":"La semana que viene (lun 28 dic–dom 3 ene) vencen Scotiabank Infinite ••••1586 $59,785.38 (lun 28), RappiCard ••••7806 $9,332.67 (mié 30), y el jue 31 AmEx Platinum ••••6007 $28,304.04, Volaris INVEX ••••3189 $54,269.16, Volaris INVEX 2.0 ••••4110 $3,612.50 y el 2º pago de Scotia Travel Oro ••••9387 $1,615.00; de Control_Gastos enero, HSBC Viva Plus ••••9904 $3,090.57 (sáb 2 ene), y HSBC Viva Plus ••••5670 $1,475.93 y Aeroméxico Horizon ••••6603 $22,607.46 (dom 3 ene). Home Depot ••••8700 está en $0."},
-  {"id":"s-1227-0850-lunes28","txt":"Mañana lunes 28 dic: empieza la instalación (lun 28 al jue 31; solo faltarían las mamparas de los baños), Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 $59,785.38. March también avisó que mañana vencen Rappi, Scotia Juan, Home Depot y Telcel."},
-  {"id":"s-1227-0850-fredy","txt":"Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sáb 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."},
-  {"id":"s-1227-0850-salud","txt":"Salud: Oura todavía no calcula el domingo 27 (última noche: sáb 26, Preparación 64, sueño 89). Ultrahuman Day View del 27 no tiene datos (sáb 26: Recovery 71, sueño 78). Whoop sigue sin lectura desde el vie 25 dic 5:26 PM porque la sesión está cerrada."}
-];
+  {"id":"s-1227-1002-telmex","txt":"Hoy domingo 27 dic, a las 9:10 AM, Telmex avisó en Hotmail que el servicio 9999484229 tiene un saldo vencido de $444.00 y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre. El límite anterior era el 26 dic."},
+  {"id":"s-1227-1002-ipostal","txt":"Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; si no lo descartas, cobrarían otro mes (aviso de March del sáb 26, 9:09 AM)."},
+  {"id":"s-1227-1002-posada","txt":"Hoy domingo 27 dic, como a las 6:00 PM, Gabriel Canto llega a Mérida y en Carteras credimotors definen la fecha de la posada."},
+  {"id":"s-1227-1002-vuelo","txt":"Hoy domingo 27 dic a las 10:15 PM sale el vuelo Aeroméxico AM 842 CDMX → Mérida, con llegada a las 12:20 AM del lunes 28."},
+  {"id":"s-1227-1002-tc-vencidas","txt":"Siguen 4 pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 en total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id":"s-1227-1002-tc-semana","txt":"La semana que viene (lun 28 dic–dom 3 ene) vencen Scotiabank Infinite ••••1586 $59,785.38 (lun 28), RappiCard ••••7806 $9,332.67 (mié 30), y el jue 31 AmEx Platinum ••••6007 $28,304.04, Volaris INVEX ••••3189 $54,269.16, Volaris INVEX 2.0 ••••4110 $3,612.50 y el 2º pago de Scotia Travel Oro ••••9387 $1,615.00; de Control_Gastos enero, HSBC Viva Plus ••••9904 $3,090.57 (sáb 2 ene), y HSBC Viva Plus ••••5670 $1,475.93 y Aeroméxico Horizon ••••6603 $22,607.46 (dom 3 ene). Home Depot ••••8700 está en $0."},
+  {"id":"s-1227-1002-lunes28","txt":"Mañana lunes 28 dic: Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 $59,785.38. March también avisó que mañana vencen Rappi, Scotia Juan, Home Depot y Telcel."},
+  {"id":"s-1227-1002-fredy","txt":"Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sáb 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."}
+]
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
