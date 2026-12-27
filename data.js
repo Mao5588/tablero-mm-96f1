@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Actualizado 2:51 PM",
+  updated: "Actualizado 3:55 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6728,35 +6728,35 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-1448-checkin",
+    "id": "s-1227-1548-checkin",
     "txt": "Hoy domingo 27 dic, March sigue esperando respuesta sobre el check-in del vuelo AM 842 (reserva DMVFSY). El vuelo sale a las 10:15 PM de la Terminal 2 y llega a las 12:20 AM del lunes 28."
   },
   {
-    "id": "s-1227-1448-posada",
+    "id": "s-1227-1548-posada",
     "txt": "Hoy domingo 27 dic, como a las 6:00 PM, Gabriel Canto llega a Mérida y en Carteras credimotors definen la fecha de la posada."
   },
   {
-    "id": "s-1227-1448-ipostal",
+    "id": "s-1227-1548-ipostal",
     "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; March preguntó si lo descartan o si dejas que cobren otro mes."
   },
   {
-    "id": "s-1227-1448-telmex",
+    "id": "s-1227-1548-telmex",
     "txt": "Hoy domingo 27 dic, Telmex recordó en Hotmail a las 12:22 PM el saldo vencido de $444.00 del servicio 9999484229. El aviso de las 9:10 AM pide pagar para evitar la suspensión el jueves 31 de diciembre."
   },
   {
-    "id": "s-1227-1448-marigabys",
-    "txt": "Para el after del jueves 31 dic en Marigabys, Jose Sabido dijo hoy a la 1:36 PM que sí y que no tiene planes; le contestaste «Escríbeles». Falta que conteste Geraldine Gracia. Ruben va solo si termina temprano."
+    "id": "s-1227-1548-marigabys",
+    "txt": "Para el after del jueves 31 dic en Marigabys falta que conteste Geraldine Gracia. Jose Sabido ya dijo que sí. Ruben va solo si termina temprano."
   },
   {
-    "id": "s-1227-1448-lunes28",
-    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, instalación (del lunes 28 al jueves 31; solo faltarían las mamparas de los baños), Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 por $59,785.38."
+    "id": "s-1227-1548-lunes28",
+    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, instalación (del lunes 28 al jueves 31; solo faltarían las mamparas de los baños), Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 por $59,785.38. Saul Cervera Merca quedó en decirte mañana su plan."
   },
   {
-    "id": "s-1227-1448-tc-vencidas",
+    "id": "s-1227-1548-tc-vencidas",
     "txt": "Siguen 4 pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 en total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."
   },
   {
-    "id": "s-1227-1448-fredy",
+    "id": "s-1227-1548-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
   }
 ]
