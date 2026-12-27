@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 9:19 PM (hora de Mérida)",
+  updated: "Sábado 26 dic 2026 · 9:58 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -504,6 +504,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1226-1749-credimotors-posada", "urg": "amarillo", "whatsapp": {"chat": "Carteras credimotors", "verificado": true, "nota": "grupo"}, "dia": "hoy sáb 26 dic · 5:49 PM", "txt": "5:49 PM: preguntaste en Carteras credimotors «Que onda? / Que día es la posada? / A quien le decimos?». Nadie contestó. En Alex Santiago Amigo de Gabriel mandaste captura y Alex respondió «A ver que deciden» (8:07 PM); le reaccionaste 🙏. Sigue sin definirse la fecha de la posada ni a quién decirle.", "det": "wa-hourly-2026-12-26-2129.md"},
   {"id": "w-1226-1720-club-privee-videos", "urg": "verde", "whatsapp": {"chat": "Club privee", "verificado": true, "nota": "grupo"}, "dia": "hoy sáb 26 dic · 5:20 PM", "txt": "5:20 PM: Match Veronica Mendicuti envió dos videos familiares (20 s sin texto y 29 s con «Nos equivocamos de año / Era esperar 1 mas 🥹❤️»). No piden acción concreta; si quieres, verlos y contestar en el grupo.", "det": "wa-hourly-2026-12-26-1724.md"},
   {"id": "w-1226-1542-pase-codigo", "urg": "amarillo", "whatsapp": {"chat": "PASE Notifica", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 3:42 PM", "txt": "3:42 PM: PASE Notifica avisó que recibiste un código de acceso de un solo uso, visible solo en el dispositivo principal. El código no se ve en la Mac. Si no pediste ese código, conviene revisarlo en el teléfono.", "det": "wa-hourly-2026-12-26-1524.md"},
   {"id": "w-1226-1456-mau-juan-personal", "urg": "verde", "whatsapp": {"chat": "Mau y Juan", "verificado": true, "nota": "chat"}, "dia": "hoy sáb 26 dic · 2:56–3:14 PM", "txt": "2:56–3:14 PM: mensajes personales («Te amo», «Necesitas ayuda con algo?», «Te amo mucho, perdóname 💞», «Jijii» y un sticker a las 3:14 PM). No hay respuesta tuya posterior a las 2:34 PM y no hay un pedido concreto de trabajo.", "det": "wa-hourly-2026-12-26-1524.md"},
@@ -6717,13 +6718,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1226-2049-claude-mac", "txt": "Hoy sábado 26 dic a las 8:38 PM Anthropic avisó que se agregó el dispositivo «Claude Duet on Mac» (Secaucus, New Jersey) a tu cuenta de Claude. Si fuiste tú, no hay que hacer nada; si no lo reconoces, revisa tus dispositivos en claude.ai/settings/account."},
-  {"id": "s-1226-2049-ipostal", "txt": "Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
-  {"id": "s-1226-2049-jesus-camioneta", "txt": "Ya contestaste a las 4:49 PM el aviso de que Jesús fue operado; solo falta definir qué hacer con la camioneta de la empresa que quedó en casa de su mamá (si alguien pasa por ella o se resguarda ahí)."},
-  {"id": "s-1226-2049-fredy-llamada", "txt": "Confirmar si ya ocurrió la llamada con Fredy Castillo: hoy a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2» (sin confirmación posterior en el chat)."},
-  {"id": "s-1226-2049-tc-vencidas", "txt": "Revisar los cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id": "s-1226-2049-domingo-vuelo", "txt": "Mañana domingo 27 dic a las 9:00 AM toca aviso de pagar WALMART y Coche Kix Nr y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida."},
-  {"id": "s-1226-2049-salud-hoy", "txt": "Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.04 h) y Ultrahuman Recovery 74 (sueño 78). Whoop sigue sin lectura de hoy; la última es del viernes 25 dic a las 5:26 PM."}
+  {"id": "s-1226-2155-ipostal", "txt": "Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
+  {"id": "s-1226-2155-posada", "txt": "En Carteras credimotors sigue sin respuesta tu pregunta de las 5:49 PM: qué día es la posada y a quién le dicen. Nadie contestó en ese grupo."},
+  {"id": "s-1226-2155-fredy-llamada", "txt": "Confirmar si ya ocurrió la llamada con Fredy Castillo: hoy a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2» (sin confirmación posterior en el chat)."},
+  {"id": "s-1226-2155-tc-vencidas", "txt": "Revisar los cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id": "s-1226-2155-domingo-vuelo", "txt": "Mañana domingo 27 dic a las 9:00 AM toca aviso de pagar WALMART y Coche Kix Nr y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida."},
+  {"id": "s-1226-2155-claude-mac", "txt": "Hoy sábado 26 dic a las 8:38 PM Anthropic avisó que se agregó el dispositivo «Claude Duet on Mac» (Secaucus, New Jersey) a tu cuenta de Claude. Si fuiste tú, no hay que hacer nada; si no lo reconoces, revisa tus dispositivos en claude.ai/settings/account."},
+  {"id": "s-1226-2155-salud-hoy", "txt": "Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.04 h) y Ultrahuman Recovery 74 (sueño 78). Whoop sigue sin lectura de hoy; la última es del viernes 25 dic a las 5:26 PM."}
 ]
 const SALUD = {
   avisos: [
