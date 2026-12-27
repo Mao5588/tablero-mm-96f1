@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Sábado 26 de diciembre de 2026",
-  updated: "Sábado 26 dic 2026 · 6:52 PM (hora de Mérida)",
+  updated: "Sábado 26 dic 2026 · 7:52 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -17,11 +17,11 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek sáb 26 dic 5:35 PM (inversor 53423E0096, atardecer, UV 0): hoy 47.1/8.4/42.1 (gen/cons/exp), descarga 0 · Normal · batería 0 W, SOC 100%, 53.6 V · paneles 27 W (PV1 9 W, PV2 8 W, PV3 10 W), casa 777 W, red importando 751 W. Ayer cerrado (vie 25 dic): gen 23.6 / cons 11.7 / exp 20.3 / descarga 0. Diciembre acumulado oficial (vista Año): Energético barra 12 producción 1118.8 / exportación 898.9 / consumo 773.4 / descarga 1.1; Datos → Energía mes 12 generación 1118.8 / exportación 898.9 / importación 579.7 / carga 32.0 / descarga 1.1. Regla de Mauricio: incluir siempre la vista anual en cada actualización solar.",
-  leido: "Chess · Luxpowertek sáb 26 dic 5:35 PM (Dic oficial vista Año Energético 1118.8/773.4/898.9/1.1; Datos → Energía gen 1118.8 / exp 898.9 / imp 579.7 / carga 32.0; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 47.1, consumido: 8.4, exportada: 42.1, descargada: 0, nota: "Chess · Luxpowertek sáb 26 dic 5:35 PM (Normal, atardecer, UV 0): hoy 47.1/8.4/42.1 (gen/cons/exp), descarga 0 · batería 0 W, SOC 100%, 53.6 V · paneles 27 W (PV1 9 W, PV2 8 W, PV3 10 W), casa 777 W, red importando 751 W." },
+  fuente: "Chess · Luxpowertek sáb 26 dic 6:20 PM (inversor 53423E0096, deviceTime 2026-12-26 18:20:14): hoy 47.1/8.8/42.1 (gen/cons/exp), descarga 0 · Normal · batería 0 W, SOC 100%, 54.3 V · paneles 0 W (PV1 0 W, PV2 0 W, PV3 0 W), casa 443 W, red exportando 443 W. Ayer cerrado (vie 25 dic): gen 23.6 / cons 11.7 / exp 20.3 / descarga 0. Diciembre acumulado oficial (vista Año, última lectura de Chess con vista anual sáb 26 dic 5:35 PM): Energético barra 12 producción 1118.8 / exportación 898.9 / consumo 773.4 / descarga 1.1; Datos → Energía mes 12 generación 1118.8 / exportación 898.9 / importación 579.7 / carga 32.0 / descarga 1.1. Las capturas de las 6:20 PM son la vista MES, no la vista Año; se conserva el acumulado oficial de las 5:35 PM.",
+  leido: "Chess · Luxpowertek sáb 26 dic 6:20 PM (capturas /workspace/lux/chief26pm; Dic oficial vista Año de las 5:35 PM 1118.8/773.4/898.9/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
+  hoy:  { generado: 47.1, consumido: 8.8, exportada: 42.1, descargada: 0, nota: "Chess · Luxpowertek sáb 26 dic 6:20 PM (Normal): hoy 47.1/8.8/42.1 (gen/cons/exp), descarga 0 · batería 0 W, SOC 100%, 54.3 V · paneles 0 W, casa 443 W, red exportando 443 W." },
   ayer: { generado: 23.6, consumido: 11.7, exportada: 20.3, descargada: 0, nota: "vie 25 dic, día cerrado: gen 23.6 / cons 11.7 / exp 20.3 / descarga 0." },
-  mesActual:   { nombre: "Diciembre", dias: "1–26", gen: 1118.8, cons: 773.4, exportada: 898.9, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año, leídos por Chess · Luxpowertek sáb 26 dic 5:35 PM: Energético barra 12 producción 1118.8 / consumo 773.4 / exportada 898.9 / descarga 1.1; Datos → Energía mes 12 generación 1118.8 / exportada 898.9 / importado 579.7 / batería cargada 32.0 / descargada 1.1. No se suman los días." },
+  mesActual:   { nombre: "Diciembre", dias: "1–26", gen: 1118.8, cons: 773.4, exportada: 898.9, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año, leídos por Chess · Luxpowertek sáb 26 dic 5:35 PM: Energético barra 12 producción 1118.8 / consumo 773.4 / exportada 898.9 / descarga 1.1; Datos → Energía mes 12 generación 1118.8 / exportada 898.9 / importado 579.7 / batería cargada 32.0 / descargada 1.1. No se suman los días. La lectura de las 6:20 PM no trajo la vista Año." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
@@ -49,10 +49,12 @@ const SOLAR = {
     { dia: 23, gen: 52.7, cons: 14.4, exportada: 45.5, descargada: 0 },
     { dia: 24, gen: 19.7, cons: 13.7, exportada: 15.7, descargada: 0 },
     { dia: 25, gen: 23.6, cons: 11.7, exportada: 20.3, descargada: 0 },
-    { dia: 26, gen: 47.1, cons: 8.4, exportada: 42.1, descargada: 0, enCurso: true },
+    { dia: 26, gen: 47.1, cons: 8.8, exportada: 42.1, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
+
+
 
 const G   = id => "https://mail.google.com/mail/u/0/#inbox/" + id;
 /* ids de correo para el botón "Hecho": cuenta + conector + threadId + messageId (último mensaje del hilo) */
@@ -6715,13 +6717,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1226-1852-ipostal", "txt": "Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
-  {"id": "s-1226-1852-jesus-camioneta", "txt": "Ya contestaste a las 4:49 PM el aviso de que Jesús fue operado; solo falta definir qué hacer con la camioneta de la empresa que quedó en casa de su mamá (si alguien pasa por ella o se resguarda ahí)."},
-  {"id": "s-1226-1852-fredy-llamada", "txt": "Confirmar si ya ocurrió la llamada con Fredy Castillo: hoy a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2» (sin confirmación posterior en el chat)."},
-  {"id": "s-1226-1852-tc-vencidas", "txt": "Revisar los cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id": "s-1226-1852-pase-seguridad", "txt": "Confirmar si reconoces la actividad de PASE de hoy por la tarde: código de un solo uso (3:42 PM), activación de dispositivo móvil (3:45 PM), tag nuevo IMDM31266939 (3:46 PM) y cargo de $5.00 en Scotia ••••1586 (3:50 PM). A las 6:06 PM Scotia avisó otra compra de $102.00 en PASE ALPUYECA con la misma tarjeta ••••1586."},
-  {"id": "s-1226-1852-domingo-vuelo", "txt": "Mañana domingo 27 dic a las 9:00 AM toca aviso de pagar WALMART y Coche Kix Nr (vencen el 29) y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida (conf. DMVFSY)."},
-  {"id": "s-1226-1852-salud-hoy", "txt": "Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.04 h, 5,759 pasos) y Ultrahuman Recovery 74 (sueño 78). Whoop sigue sin lectura de hoy porque la sesión web está cerrada desde ayer 5:26 PM."}
+  {"id": "s-1226-1952-ipostal", "txt": "Hoy sábado 26 dic decide sobre el correo M84756 del buzón iPostal1 en Wilshire: mañana domingo 27 vence el almacenamiento gratis y cobrarían otro mes; descartarlo en línea hoy es gratis (March lo recordó hoy 9:09 AM)."},
+  {"id": "s-1226-1952-jesus-camioneta", "txt": "Ya contestaste a las 4:49 PM el aviso de que Jesús fue operado; solo falta definir qué hacer con la camioneta de la empresa que quedó en casa de su mamá (si alguien pasa por ella o se resguarda ahí)."},
+  {"id": "s-1226-1952-fredy-llamada", "txt": "Confirmar si ya ocurrió la llamada con Fredy Castillo: hoy a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2» (sin confirmación posterior en el chat)."},
+  {"id": "s-1226-1952-tc-vencidas", "txt": "Revisar los cuatro pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id": "s-1226-1952-pase-seguridad", "txt": "Confirmar si reconoces la actividad de PASE de hoy por la tarde: código de un solo uso (3:42 PM), activación de dispositivo móvil (3:45 PM), tag nuevo (3:46 PM) y cargo de $5.00 en Scotia ••••1586 (3:50 PM). A las 6:06 PM Scotia avisó otra compra de $102.00 en PASE ALPUYECA con la misma tarjeta ••••1586."},
+  {"id": "s-1226-1952-domingo-vuelo", "txt": "Mañana domingo 27 dic a las 9:00 AM toca aviso de pagar WALMART y Coche Kix Nr y a las 10:15 PM sale tu vuelo Aeroméxico AM 842 CDMX → Mérida."},
+  {"id": "s-1226-1952-salud-hoy", "txt": "Salud hoy: Oura marca Preparación 64/100 (sueño 89, 10.04 h) y Ultrahuman Recovery 74 (sueño 78). Whoop sigue sin lectura de hoy; la última es del viernes 25 dic a las 5:26 PM."}
 ]
 const SALUD = {
   avisos: [
