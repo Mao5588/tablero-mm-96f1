@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Domingo 27 dic 2026 · 10:52 AM (hora de Mérida)",
+  updated: "Domingo 27 dic 2026 · 12:00 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6724,14 +6724,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1227-1052-checkin","txt":"Hoy domingo 27 dic, March preguntó a las 9:30 AM si ya hicieron el check-in del vuelo AM 842 o si lo hace con la reserva DMVFSY. El check-in ya está abierto; el vuelo sale a las 10:15 PM de la Terminal 2 y llega a las 12:20 AM del lunes 28."},
-  {"id":"s-1227-1052-telmex","txt":"Hoy domingo 27 dic, a las 9:10 AM, Telmex avisó en Hotmail que el servicio 9999484229 tiene un saldo vencido de $444.00 y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre. El límite anterior era el 26 dic."},
-  {"id":"s-1227-1052-ipostal","txt":"Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; si no lo descartas, cobrarían otro mes (aviso de March del sáb 26, 9:09 AM)."},
-  {"id":"s-1227-1052-posada","txt":"Hoy domingo 27 dic, como a las 6:00 PM, Gabriel Canto llega a Mérida y en Carteras credimotors definen la fecha de la posada."},
-  {"id":"s-1227-1052-tc-vencidas","txt":"Siguen 4 pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 en total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
-  {"id":"s-1227-1052-tc-semana","txt":"La semana que viene (lun 28 dic–dom 3 ene) vencen Scotiabank Infinite ••••1586 $59,785.38 (lun 28), RappiCard ••••7806 $9,332.67 (mié 30), y el jue 31 AmEx Platinum ••••6007 $28,304.04, Volaris INVEX ••••3189 $54,269.16, Volaris INVEX 2.0 ••••4110 $3,612.50 y el 2º pago de Scotia Travel Oro ••••9387 $1,615.00; de Control_Gastos enero, HSBC Viva Plus ••••9904 $3,090.57 (sáb 2 ene), y HSBC Viva Plus ••••5670 $1,475.93 y Aeroméxico Horizon ••••6603 $22,607.46 (dom 3 ene). Home Depot ••••8700 está en $0."},
-  {"id":"s-1227-1052-lunes28","txt":"Mañana lunes 28 dic: Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 $59,785.38. March también avisó que mañana vencen Rappi, Scotia Juan, Home Depot y Telcel."},
-  {"id":"s-1227-1052-fredy","txt":"Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sáb 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."}
+  {"id": "s-1227-1200-checkin", "txt": "Hoy domingo 27 dic, March preguntó a las 9:30 AM si ya hicieron el check-in del vuelo AM 842 o si lo hace con la reserva DMVFSY. El check-in ya está abierto; el vuelo sale a las 10:15 PM de la Terminal 2 y llega a las 12:20 AM del lunes 28."},
+  {"id": "s-1227-1200-telmex", "txt": "Hoy domingo 27 dic, a las 9:10 AM, Telmex avisó en Hotmail que el servicio 9999484229 tiene un saldo vencido de $444.00 y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre. El límite anterior era el 26 dic."},
+  {"id": "s-1227-1200-ipostal", "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; si no lo descartas, cobrarían otro mes (aviso de March del sáb 26, 9:09 AM)."},
+  {"id": "s-1227-1200-posada", "txt": "Hoy domingo 27 dic, como a las 6:00 PM, Gabriel Canto llega a Mérida y en Carteras credimotors definen la fecha de la posada."},
+  {"id": "s-1227-1200-tc-vencidas", "txt": "Siguen 4 pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 en total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."},
+  {"id": "s-1227-1200-tc-semana", "txt": "La semana que viene (lun 28 dic–dom 3 ene) vencen Scotiabank Infinite ••••1586 $59,785.38 (lun 28), RappiCard ••••7806 $9,332.67 (mié 30), y el jue 31 AmEx Platinum ••••6007 $28,304.04, Volaris INVEX ••••3189 $54,269.16, Volaris INVEX 2.0 ••••4110 $3,612.50 y el 2º pago de Scotia Travel Oro ••••9387 $1,615.00; de Control_Gastos enero, HSBC Viva Plus ••••9904 $3,090.57 (sáb 2 ene), y HSBC Viva Plus ••••5670 $1,475.93 y Aeroméxico Horizon ••••6603 $22,607.46 (dom 3 ene). Home Depot ••••8700 está en $0."},
+  {"id": "s-1227-1200-lunes28", "txt": "Mañana lunes 28 dic: Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 $59,785.38. March también avisó que mañana vencen Rappi, Scotia Juan, Home Depot y Telcel."},
+  {"id": "s-1227-1200-fredy", "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sáb 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."}
 ]
 const SALUD = {
   avisos: [
