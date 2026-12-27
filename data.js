@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Actualizado 1:53 PM",
+  updated: "Actualizado 2:51 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -66,7 +66,8 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
-  {"id": "r-1231-marigabys-after", "urg": "amarillo", "dia": "jue 31 dic · hora no mencionada", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste hoy dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Falta que contesten Geraldine Gracia y Jose Sabido.", "det": "wa-hourly-2026-12-27-1323.md (ronda 1:23 PM, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
+  {"id": "r-1228-cumple-aaron-gallo", "urg": "verde", "dia": "lun 28 dic · todo el día", "txt": "Mañana lun 28 dic: cumpleaños de aaron Gallo (recordatorio de tu calendario de Hotmail, todo el día).", "det": "Hotmail «Recordatorio: aaron Gallo's birthday» dom 27 dic 2:00 PM (hora de Mérida)", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgQP6wAA"}, "hasta": "2026-12-28T23:59:00-06:00"},
+  {"id": "r-1231-marigabys-after", "urg": "amarillo", "dia": "jue 31 dic · hora no mencionada", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste hoy dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Falta que conteste Geraldine Gracia.", "det": "wa-hourly-2026-12-27-1422.md (ronda 2:22 PM, hora de Mérida): Jose Sabido dijo que sí", "hasta": "2026-12-31T23:59:00-06:00"},
   {"id": "r-1227-1800-posada-credimotors", "urg": "amarillo", "dia": "hoy dom 27 dic · ~6:00 PM", "txt": "Hoy dom 27 ~6:00 PM: Gabriel Canto llega a Mérida y definen la fecha de la posada (chat Carteras credimotors). A las 6:47 AM escribió: «Estoy llegando a Cancún, en la tarde llego a Mérida como a las 6 pm y definimos».", "det": "wa-hourly-2026-12-27-0828.md", "hasta": "2026-12-27T23:59:00-06:00"},
   { id: "r-1228-instalacion-veronica", fecha: "2026-12-28", hora: "Sin hora", cat: "recordatorio", titulo: "Instalación (lun 28 al jue 31 dic · solo faltarían mamparas de los baños)", detalle: "Confirmado en chat Match Veronica Mendicuti (sáb 26 dic 2:45 PM): el lunes 28 entran a instalar, debe quedar todo el jueves 31 y solo faltarían las mamparas de los baños.", fuente: "WhatsApp · Match Veronica Mendicuti (confirmado por Mauricio)" },
     {"id": "r-0114-1300-ana-paola-alaciado", "urg": "verde", "dia": "jue 14 ene 2027 1:00 PM", "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada ayer sáb 26 dic en WhatsApp y agendada en Google Calendar.", "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)", "hasta": "2027-01-14T14:30:00-06:00"},
@@ -508,7 +509,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  {"id": "w-1227-1323-marigabys-after", "urg": "amarillo", "whatsapp": {"chat": "Geraldine Gracia", "verificado": false, "nota": "La ronda 13:23 dice que invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido (12:29–12:30 PM); no indica si fue un solo chat o chats separados."}, "dia": "jue 31 dic · invitación hoy 12:29–12:30 PM", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Hoy dom 27, entre 12:29 y 12:30 PM, invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben contestó que su hermana ya compró boletos para un evento familiar de Año Nuevo y que, si termina temprano, con gusto va. Geraldine y Jose no han contestado. No se mencionó la hora.", "det": "wa-hourly-2026-12-27-1323.md", "hasta": "2026-12-31T23:59:00-06:00"},
+  {"id": "w-1227-1323-marigabys-after", "urg": "amarillo", "whatsapp": {"chat": "Geraldine Gracia", "verificado": false, "nota": "La ronda 13:23 dice que invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido (12:29–12:30 PM); no indica si fue un solo chat o chats separados."}, "dia": "jue 31 dic · invitación hoy 12:29–12:30 PM", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Hoy dom 27, entre 12:29 y 12:30 PM, invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben contestó que su hermana ya compró boletos para un evento familiar de Año Nuevo y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Falta que conteste Geraldine Gracia. No se mencionó la hora.", "det": "wa-hourly-2026-12-27-1422.md", "hasta": "2026-12-31T23:59:00-06:00"},
   {"id": "w-1227-1031-march-checkin", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy dom 27 dic · 9:30 AM", "txt": "9:30 AM: March avisa que el regreso de hoy a Mérida va en tiempo. El vuelo AM 842 sale a las 10:15 PM de la Terminal 2 y llega a las 12:20 AM. El check-in ya está abierto. March pregunta si ya lo hicieron o si lo hace con la reserva DMVFSY, y espera tu respuesta.", "det": "wa-hourly-2026-12-27-1031.md"},
   {"id": "w-1227-0828-march-pagos-lun28", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy dom 27 dic · 8:14 AM", "txt": "8:14 AM: March avisa que mañana lun 28 vencen Rappi, Scotia Juan, Home Depot y Telcel; Amex: pagar antes del 31, mínimo $8,750, saldo $28,304.04. No consta pago de ninguna.", "det": "wa-hourly-2026-12-27-0828.md"},
   {"id": "w-1227-0828-march-hsbc-pase-plata", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy dom 27 dic · 8:14 AM", "txt": "8:14 AM: March pregunta si fuiste tú ayer sáb 26. Cambios de seguridad en HSBC (10:24–11:07), tag PASE activado con cargos Scotia de $5 y $102, y Banco Plata abrió Ahorro Fijo 9% a 30 días.", "det": "wa-hourly-2026-12-27-0828.md"},
@@ -6727,31 +6728,35 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-1353-checkin",
+    "id": "s-1227-1448-checkin",
     "txt": "Hoy domingo 27 dic, March sigue esperando respuesta sobre el check-in del vuelo AM 842 (reserva DMVFSY). El vuelo sale a las 10:15 PM de la Terminal 2 y llega a las 12:20 AM del lunes 28."
   },
   {
-    "id": "s-1227-1353-posada",
+    "id": "s-1227-1448-posada",
     "txt": "Hoy domingo 27 dic, como a las 6:00 PM, Gabriel Canto llega a Mérida y en Carteras credimotors definen la fecha de la posada."
   },
   {
-    "id": "s-1227-1353-ipostal",
+    "id": "s-1227-1448-ipostal",
     "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; March preguntó si lo descartan o si dejas que cobren otro mes."
   },
   {
-    "id": "s-1227-1353-telmex",
+    "id": "s-1227-1448-telmex",
     "txt": "Hoy domingo 27 dic, Telmex recordó en Hotmail a las 12:22 PM el saldo vencido de $444.00 del servicio 9999484229. El aviso de las 9:10 AM pide pagar para evitar la suspensión el jueves 31 de diciembre."
   },
   {
-    "id": "s-1227-1353-lunes28",
-    "txt": "Mañana lunes 28 dic: instalación (del lunes 28 al jueves 31; solo faltarían las mamparas de los baños), Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 por $59,785.38. March avisó que mañana también vencen Rappi, Scotia Juan, Home Depot y Telcel."
+    "id": "s-1227-1448-marigabys",
+    "txt": "Para el after del jueves 31 dic en Marigabys, Jose Sabido dijo hoy a la 1:36 PM que sí y que no tiene planes; le contestaste «Escríbeles». Falta que conteste Geraldine Gracia. Ruben va solo si termina temprano."
   },
   {
-    "id": "s-1227-1353-tc-vencidas",
+    "id": "s-1227-1448-lunes28",
+    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, instalación (del lunes 28 al jueves 31; solo faltarían las mamparas de los baños), Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 por $59,785.38."
+  },
+  {
+    "id": "s-1227-1448-tc-vencidas",
     "txt": "Siguen 4 pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 en total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."
   },
   {
-    "id": "s-1227-1353-fredy",
+    "id": "s-1227-1448-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
   }
 ]
