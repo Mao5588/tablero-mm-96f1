@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Actualizado 7:00 PM",
+  updated: "Actualizado 8:00 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6729,35 +6729,35 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-1900-checkin",
-    "txt": "Hoy domingo 27 dic, antes del vuelo AM 842 de las 10:15 PM (Terminal 2, llegada 12:20 AM del lunes 28), haz el check-in con la reserva DMVFSY si aún no lo hiciste; March sigue preguntando por él."
+    "id": "s-1227-2000-checkin",
+    "txt": "Hoy domingo 27 dic, antes del vuelo AM 842 de las 10:15 PM (Terminal 2, llegada 12:20 AM del lunes 28), haz el check-in con la reserva DMVFSY si aún no lo hiciste. En Mau y Juan llegó un pase de Priority Pass a las 6:50 PM."
   },
   {
-    "id": "s-1227-1900-ipostal",
+    "id": "s-1227-2000-ipostal",
     "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; March preguntó si lo descartan o si dejas que cobren otro mes."
   },
   {
-    "id": "s-1227-1900-telmex",
+    "id": "s-1227-2000-telmex",
     "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy o mañana lunes 28."
   },
   {
-    "id": "s-1227-1900-posada",
+    "id": "s-1227-2000-posada",
     "txt": "Hoy domingo 27 dic, Gabriel Canto llegaba a Mérida como a las 6:00 PM para definir en Carteras credimotors la fecha de la posada; si no quedó definida, ciérralo hoy."
   },
   {
-    "id": "s-1227-1900-lunes28-pagos",
+    "id": "s-1227-2000-lunes28-pagos",
     "txt": "Mañana lunes 28 dic vencen Rappi, Scotia Juan, Home Depot y Telcel, según March; en Control_Gastos diciembre vence Scotiabank Infinite ••••1586 por $59,785.38."
   },
   {
-    "id": "s-1227-1900-lunes28-planes",
-    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, empieza la instalación (del lunes 28 al jueves 31; solo faltarían las mamparas de los baños), y Costco con comida con Mary (hora por definir). Saul Cervera Merca quedó en decirte mañana su plan."
+    "id": "s-1227-2000-lunes28-planes",
+    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, empieza la instalación (del lunes 28 al jueves 31), y Costco con comida con Mary (hora por definir). Saul Cervera Merca quedó en decirte mañana su plan. También está el aviso de calendario Pagar TC — BBVA CASA a las 9:00 AM."
   },
   {
-    "id": "s-1227-1900-naturaldry",
-    "txt": "Mañana lunes 28 dic llega el pedido NaturalDry de Amazon.mx ($339); Kiehl's y la funda ORETECH ya se entregaron hoy."
+    "id": "s-1227-2000-naturaldry",
+    "txt": "Mañana lunes 28 dic llega el pedido NaturalDry de Amazon.mx; Kiehl's y la funda ORETECH ya se entregaron hoy."
   },
   {
-    "id": "s-1227-1900-fredy",
+    "id": "s-1227-2000-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
   }
 ]
