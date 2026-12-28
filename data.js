@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Actualizado 9:53 PM",
+  updated: "Actualizado 11:58 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6729,32 +6729,36 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-2300-vuelo",
-    "txt": "Hoy domingo 27 dic, el vuelo AM 842 salió a las 10:15 PM por la puerta 71 de la Terminal 2 y llega a Mérida a las 12:20 AM del lunes 28 (reserva DMVFSY). March avisó a las 8:39 PM que seguía en tiempo."
+    "id": "s-1227-2355-vuelo",
+    "txt": "Hoy domingo 27 dic, el vuelo AM 842 salió a las 10:15 PM de la puerta 71 de la Terminal 2 y llega a Mérida a las 12:20 AM del lunes 28 (reserva DMVFSY). En la ronda de WhatsApp de las 11:03 PM March no había mandado nada después del aviso de las 8:39 PM."
   },
   {
-    "id": "s-1227-2300-ipostal",
+    "id": "s-1227-2355-ipostal",
     "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1; March preguntó si lo descartan o si dejas que cobren otro mes."
   },
   {
-    "id": "s-1227-2300-telmex",
-    "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy o mañana lunes 28."
+    "id": "s-1227-2355-telmex",
+    "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy domingo 27 o mañana lunes 28."
   },
   {
-    "id": "s-1227-2300-scotia1586",
+    "id": "s-1228-2355-scotia1586",
     "txt": "Mañana lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre). March también avisó que mañana vencen Rappi, Scotia Juan, Home Depot y Telcel."
   },
   {
-    "id": "s-1227-2300-lunes",
-    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, Costco y comida con Mary Llamadas (hora por definir)."
+    "id": "s-1228-2355-lunes",
+    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, Costco y comida con Mary Llamadas (hora por definir), y empieza la instalación (lun 28 al jue 31; solo faltarían las mamparas de los baños)."
   },
   {
-    "id": "s-1227-2300-saul",
+    "id": "s-1228-2355-saul",
     "txt": "Saul Cervera Merca quedó en decirte mañana lunes 28 dic su plan; decide a más tardar el martes 29."
   },
   {
-    "id": "s-1227-2300-fredy",
+    "id": "s-1227-2355-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
+  },
+  {
+    "id": "s-1227-2355-posada",
+    "txt": "Hoy domingo 27, hacia las 6:00 PM, Gabriel Canto llegaba a Mérida para definir la fecha de la posada (chat Carteras credimotors). En la ronda de WhatsApp de las 11:03 PM seguía como pendiente abierto."
   }
 ]
 const SALUD = {
