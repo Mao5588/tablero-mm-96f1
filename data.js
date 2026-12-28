@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 1:01 PM",
+  updated: "Actualizado 1:56 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -222,6 +222,7 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  {"id": "c-1228-1343-bodega-herraje", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "hoy lun 28 dic, 1:43 PM · sin leer", "asunto": "solicitud de herraje", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide apoyo para Herramax con 23 pzas de JALA552 Jaladera Zamak L-3 Eurovent Negro 12803 Herralum; pide entregarlas al chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a2be2d7e72f7310", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2be2d7e72f7310", "messageId": "1a2be2d7e72f7310"}},
   {"id": "c-1227-0910-telmex-444", "urg": "rojo", "de": "TELMEX (informacion@aviso.telmex.com)", "cuenta": "Hotmail", "cuando": "ayer dom 27 dic, 9:10 AM · leído", "asunto": "Aviso. Conserva tu conexión pagando hoy", "porque": "Telmex avisa que el servicio 9999484229 presenta un saldo vencido de $444.00, con fecha de pago inmediato, y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre y los gastos de reconexión. El aviso anterior (vie 18 dic) daba como límite el 26 dic 2026.", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgPwrwAA"}},
   {"id": "c-1226-1546-pase-tag", "urg": "amarillo", "de": "PASE (no-reply@mail.pase.com.mx)", "cuenta": "Gmail mau5588", "cuando": "sáb 26 dic, 3:46 PM · sin leer", "asunto": "Tag agregado a tu cuenta", "porque": "PASE avisa que se agregó el tag nuevo IMDM31266939 a tu cuenta. Si no reconoces la operación, piden comunicarte al 55-5950-1440. A las 3:45 PM PASE también avisó que se activó un dispositivo móvil, y a las 3:50 PM Scotiabank registró una domiciliación PASE de $5.00 en la TDC ••••1586.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b451db25b49a2", "messageId": "1a2b451db25b49a2"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b451db25b49a2"},
   {"id": "c-1224-1036-erika-viva-anterior", "urg": "verde", "de": "Erika Lopez Gener (erikalgener@gmail.com)", "cuenta": "Gmail mau5588", "cuando": "jue 24 dic, 10:36 AM · leído", "asunto": "Fwd: Confirmación de reservación | Viva", "porque": "Erika reenvió la confirmación Viva de la reserva MJ4L3X del itinerario anterior: lunes 4 ene 2027 GDL 9:35 AM → MID 11:53 AM, y sábado 9 ene MID 9:10 AM → GDL 11:45 AM. La visita ya se movió al 10–15 de enero. Los horarios nuevos se confirmaron después por WhatsApp, entre 10:46 y 10:48 AM: llegada el domingo 10 a las 10:54 PM y regreso el viernes 15 a las 5:35 PM.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2a8e99c85dd5ea", "messageId": "1a2a8e99c85dd5ea"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2a8e99c85dd5ea"},
@@ -513,6 +514,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id": "w-1228-1316-credimotors-miercoles", "urg": "amarillo", "whatsapp": {"chat": "Carteras credimotors", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 1:14–1:16 PM", "txt": "Preguntaste (1:14 PM) «¿Entonces el miércoles?» y «@Fatima Mendicuti tú cómo andas ese día?». Fatima Mendicuti contestó (1:16 PM): «Si puedo 👍🏻». Falta que confirmen Gabriel Canto y los demás; todavía no hay hora ni lugar para el miércoles 30 dic.", "det": "wa-hourly-2026-12-28-1331.md"},
   {"id":"w-1228-1233-liz-escrituras","urg":"rojo","whatsapp":{"chat":"Liz Caja Chica","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 12:32–12:33 PM","txt":"Liz Caja Chica avisó que ya está informada con las escrituras y rentas, mandó foto de que las puso en orden y ya captura el control, y pregunta: «Solo tengo 2 de Cancún, ¿esas igual las resguardo?». Espera tu respuesta.","det":"wa-hourly-2026-12-28-1228.md"},
   {"id":"w-1228-1151-va-circuito-pizarron","urg":"amarillo","whatsapp":{"chat":"VA CIRCUITO","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 11:51 AM","txt":"Ángeles avisó trabajo autorizado por Alexander Tejero: pizarrón 2.15 × 1.00 m, sala nueva, aluminio bronce, marco semilujo («Ya es para hacer»).","det":"wa-hourly-2026-12-28-1228.md"},
   {"id":"w-1228-1158-mau-juan-coche","urg":"amarillo","whatsapp":{"chat":"Mau y Juan","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 11:58 AM–12:01 PM","txt":"Juan ya escribió por su coche; le dijeron que van a checar y le avisan más tarde. Esperan respuesta del taller/agencia.","det":"wa-hourly-2026-12-28-1228.md"},
@@ -6737,32 +6739,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1228-1300-kia-eddie",
-    "txt": "Hoy ~1:30 PM: marcarle a Carlos Blanco antes de pasar a casa de Eddie Manuel Mendicuti por el Kia K3 prestado."
+    "id": "s-1228-1356-herraje",
+    "txt": "Hoy 1:43 PM: Bodega Circuito Herramax pidió 23 pzas de JALA552 (jaladera Zamak L-3 Eurovent negro) para entregar al chofer de Herramax. Revisa si hay que dar seguimiento."
   },
   {
-    "id": "s-1228-1300-liz-escrituras",
-    "txt": "Responder a Liz Caja Chica (12:33 PM) si también resguarda las 2 escrituras/documentos de Cancún."
+    "id": "s-1228-1356-credimotors",
+    "txt": "Carteras credimotors: Fatima Mendicuti sí puede el miércoles 30 dic (1:16 PM). Falta que confirmen Gabriel Canto y los demás, y definir hora y lugar."
   },
   {
-    "id": "s-1228-1300-scotia-hoy",
+    "id": "s-1228-1356-liz",
+    "txt": "Responder a Liz Caja Chica (12:33 PM) si también resguarda las 2 de Cancún."
+  },
+  {
+    "id": "s-1228-1356-scotia",
     "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre)."
   },
   {
-    "id": "s-1228-1300-march-pagos",
-    "txt": "Contestar a March (9:13 AM) si ya quedaron pagadas las de hoy (Rappi, Scotia Juan, Home Depot y Telcel) o si te junta los montos."
+    "id": "s-1228-1356-kia",
+    "txt": "El Kia K3 estaba para recogerse hoy ~1:30 PM en casa de Eddie Manuel Mendicuti; la ronda de WhatsApp de la 1:31 PM todavía lo deja pendiente (marcarle a Carlos Blanco por la llave)."
   },
   {
-    "id": "s-1228-1300-junta-herramax",
-    "txt": "Hoy sacar los 4 reportes del sistema (primero ventas de diciembre y existencias) y revisar la presentación de cierre de Herramax para la junta de mañana martes 29 a las 6:00 PM."
+    "id": "s-1228-1356-march",
+    "txt": "Contestar a March (9:13 AM) si ya quedaron pagadas las de hoy (Rappi, Scotia Juan, Home Depot y Telcel)."
   },
   {
-    "id": "s-1228-1300-telmex",
-    "txt": "Revisar hoy en la app oficial de Telmex el saldo vencido de $444.00 del servicio 9999484229 (aviso de suspensión el jueves 31 dic)."
-  },
-  {
-    "id": "s-1228-1300-manana-tc",
-    "txt": "Mañana martes 29 dic a las 9:00 AM salen los avisos de calendario «Pagar TC — Inbursa», «Pagar TC — Renta» y «Pagar TC — HSBC» (también vencen Walmart y Coche Kix)."
+    "id": "s-1228-1356-manana",
+    "txt": "Mañana martes 29 dic: avisos de calendario a las 9:00 AM para pagar TC Inbursa, Renta y HSBC, y junta de cierre de Herramax a las 6:00 PM (sacar hoy los reportes de ventas de diciembre y existencias)."
   }
 ]
 const SALUD = {
