@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 7:55 AM",
+  updated: "Actualizado 8:56 AM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -511,9 +511,9 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
   {"id": "w-1227-1422-saul-plan", "urg": "amarillo", "whatsapp": {"chat": "Saul Cervera Merca", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "lun 28 dic · avisa su plan", "txt": "Saul Cervera Merca quedó en decirte hoy lunes 28 dic su plan; decide a más tardar el martes 29. El domingo 27, entre 1:30 y 2:10 PM, estaba esperando a que regrese «la mujer de Campeche»; su papá quiere ir a Telchac.", "det": "wa-hourly-2026-12-27-1723.md"},
-  {"id": "w-1227-1323-marigabys-after", "urg": "amarillo", "whatsapp": {"chat": "Geraldine Gracia", "verificado": false, "nota": "La ronda 13:23 dice que invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido (12:29–12:30 PM); no indica si fue un solo chat o chats separados."}, "dia": "jue 31 dic · invitación hoy 12:29–12:30 PM", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Hoy dom 27, entre 12:29 y 12:30 PM, invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben contestó que su hermana ya compró boletos para un evento familiar de Año Nuevo y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado. No se mencionó la hora.", "det": "wa-hourly-2026-12-27-1723.md", "hasta": "2026-12-31T23:59:00-06:00"},
-  {"id": "w-1227-1031-march-checkin", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "ayer dom 27 dic · 9:30 AM", "txt": "8:39 PM: March avisa que el AM 842 sigue en tiempo, puerta 71 de la Terminal 2; salió ayer 10:15 PM y llega a Mérida 12:20 AM (reserva DMVFSY). Reemplaza la pregunta del check-in de las 9:30 AM.", "det": "wa-hourly-2026-12-27-2030.md"},
-  {"id": "w-1227-0828-march-pagos-lun28", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "ayer dom 27 dic · 8:14 AM", "txt": "8:14 AM: March avisa que hoy lun 28 vencen Rappi, Scotia Juan, Home Depot y Telcel; Amex: pagar antes del 31, mínimo $8,750, saldo $28,304.04. No consta pago de ninguna.", "det": "wa-hourly-2026-12-27-0828.md"},
+  {"id": "w-1227-1323-marigabys-after", "urg": "amarillo", "whatsapp": {"chat": "Geraldine Gracia", "verificado": false, "nota": "La ronda 13:23 dice que invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido (12:29–12:30 PM); no indica si fue un solo chat o chats separados."}, "dia": "jue 31 dic · invitación dom 27 12:29–12:30 PM", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. El domingo 27, entre 12:29 y 12:30 PM, invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben contestó que su hermana ya compró boletos para un evento familiar de Año Nuevo y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado. No se mencionó la hora.", "det": "wa-hourly-2026-12-27-1723.md", "hasta": "2026-12-31T23:59:00-06:00"},
+  {"id": "w-1227-0828-march-pagos-lun28", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy lun 28 dic · 8:14 AM", "txt": "8:14 AM: March avisa que hoy lunes 28 vencen Rappi, Scotia de Juan, AMEX, Home Depot y Telcel, sin confirmación de pago. Mañana martes 29 vencen Walmart y Coche Kix.", "det": "wa-hourly-2026-12-27-0828.md"},
+  {"id": "w-1228-0814-march-cargos", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy lun 28 dic · 8:14 AM", "txt": "March pide verificar los cargos de ayer: Scotia Priority Pass $921.09, Google $20 y PASE Tlalpan $159. También avisa que entró un depósito Banamex de $7,525.", "det": "wa-hourly-2026-12-28-0822.md"},
   {"id": "w-1227-0828-march-hsbc-pase-plata", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "ayer dom 27 dic · 8:14 AM", "txt": "8:14 AM: March pregunta si fuiste tú ayer sáb 26. Cambios de seguridad en HSBC (10:24–11:07), tag PASE activado con cargos Scotia de $5 y $102, y Banco Plata abrió Ahorro Fijo 9% a 30 días.", "det": "wa-hourly-2026-12-27-0828.md"},
   {"id": "w-1226-1749-credimotors-posada", "urg": "amarillo", "whatsapp": {"chat": "Carteras credimotors", "verificado": true, "nota": "grupo"}, "dia": "ayer dom 27 dic · 6:47 AM", "txt": "Gabriel Canto contestó ayer dom 27 a las 6:47 AM: «Estoy llegando a Cancún, en la tarde llego a Mérida como a las 6 pm y definimos». Lo de la posada se definía ayer como a las 6 PM. Ayer sáb 26 a las 5:49 PM preguntaste «Que onda? / Que día es la posada? / A quien le decimos?».", "det": "wa-hourly-2026-12-27-0828.md"},
   {"id": "w-1226-1720-club-privee-videos", "urg": "verde", "whatsapp": {"chat": "Club privee", "verificado": true, "nota": "grupo"}, "dia": "ayer sáb 26 dic · 5:20 PM", "txt": "5:20 PM: Match Veronica Mendicuti envió dos videos familiares (20 s sin texto y 29 s con «Nos equivocamos de año / Era esperar 1 mas 🥹❤️»). No piden acción concreta; si quieres, verlos y contestar en el grupo.", "det": "wa-hourly-2026-12-26-1724.md"},
@@ -525,7 +525,6 @@ const WHATSAPP = [
   {"id": "w-1226-1056-mary-costco", "urg": "amarillo", "whatsapp": {"chat": "Mary Llamadas", "verificado": true, "nota": "chat"}, "dia": "ayer sáb 26 dic · 10:38–10:56 AM", "txt": "10:38–10:56 AM: Mary Llamadas confirmó («Chiiii») ir a Costco el lunes 28 dic (falta definir hora); comentó que ayer estuvo en casa todo el día aburrida y hoy se escapan a Izamal.", "det": "wa-hourly-2026-12-26-1133.md"},
   {"id": "w-1226-1005-sweethome-areli-perros", "urg": "rojo", "whatsapp": {"chat": "Sweet home", "verificado": true, "nota": "chat"}, "dia": "ayer sáb 26 dic · 10:05–10:07 AM", "txt": "10:05 AM: Areli avisó que se quedó dormida en Huhí y tomaría el día de hoy de sus vacaciones porque ya es tarde para ir. Le contestaste (10:05–10:07 AM) que necesitas que vaya para que coman los perros, porque ayer no comieron y regresan hasta la madrugada del lunes. A las 11:33 AM tus mensajes siguen con una sola palomita (✓), sin respuesta: falta confirmar si va hoy o coordinar a alguien más para darles de comer.", "det": "wa-hourly-2026-12-26-1133.md"},
   {"id": "w-1226-0920-jesus-camioneta", "urg": "amarillo", "whatsapp": {"chat": "Jesús Aluminiero", "verificado": true, "nota": "chat"}, "dia": "ayer sáb 26 dic · 4:49 PM", "txt": "4:49 PM: ya respondiste al aviso de la operación de Jesús («Bendito», «Muchas gracias», «Les deseamos lo mejor de Vidrios y Aluminios Circuito»; reaccionaron 🙏). Sigue pendiente definir lo de la camioneta de la empresa (9:20 AM), que está en casa de su mamá: si alguien pasa por ella o se queda resguardada ahí.", "det": "wa-hourly-2026-12-26-1724.md"},
-  {"id": "w-1226-0909-march-ipostal-m84756", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "ayer sáb 26 dic · 9:09 AM", "txt": "9:09 AM: March avisa que hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 del buzón iPostal1 en Wilshire y cobrarían otro mes; descartarlo en línea el sáb 26 era gratis. Pregunta si lo revisan para descartarlo o lo dejas y pagas otro mes.", "det": "wa-hourly-2026-12-26-0935.md"},
   {"id": "w-1226-0814-march-telmex-withings", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "ayer sáb 26 dic · 8:14 AM", "txt": "8:14 AM: March pide confirmar si fuiste tú el viernes 25 dic: el pago Telmex de $349 a las 2:31 PM con tu Scotia ••••1586, y el código de inicio de sesión de Withings a las 2:36 PM.", "det": "wa-hourly-2026-12-26-0835.md"},
   {"id": "w-1225-1441-tio-rafa-clinica", "urg": "rojo", "whatsapp": {"chat": "Mendicuti Enseñat Arjona", "verificado": true, "nota": "grupo"}, "dia": "anteayer vie 25 dic · 2:41 PM", "txt": "2:41 PM: Eddie Manuel Mendicuti avisó que a tu tío Rafa lo operaron en el IMSS por una hernia, se complicó con una fuerte infección y lo ingresaron el mié 23 dic en la Clínica Pensiones, Cuarto 115. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben.", "det": "wa-hourly-2026-12-25-1529.md"},
   {"id": "w-1225-0902-march-tarjetas-lunes28", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "anteayer vie 25 dic · 9:02 AM", "txt": "9:02 AM: March avisó que el lunes 28 dic, al regresar de CDMX, vencen 5 tarjetas (Telcel, Rappi, Scotia Juan, AMEX y Home Depot) y que llegas a Mérida ese día a las 00:20. Los recordatorios salen el sábado 26 a las 9:00 AM. Pregunta si te junta los montos hoy o los pagas mañana con los recordatorios.", "det": "wa-hourly-2026-12-25-0930.md"},
@@ -548,7 +547,6 @@ const WHATSAPP = [
   {"id": "w-1224-0815-march-santander-transferencia", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "jue 24 dic · 8:15 AM", "txt": "8:15 AM: March avisa que el jueves 24 a las 8:06 AM salió una transferencia de $135,739.66 de tu cuenta Santander terminación 4598 a la terminación 3706 en STP. Pregunta: «¿Fuiste tú, sí o no?».", "det": "wa-hourly-2026-12-24-0823.md"},
   {"id": "w-1224-0815-march-seguridad-streaming", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "jue 24 dic · 8:15 AM", "txt": "8:15 AM: March avisa que el mié 23 dic hubo inicios de sesión en Hulu, Disney+, Paramount+ y HBO Max, además de Peacock. Confirmar si fuiste tú.", "det": "wa-hourly-2026-12-24-0823.md"},
   {"id": "w-1224-0815-march-cargos-verificar", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "jue 24 dic · 8:15 AM", "txt": "8:15 AM: March pide verificar Scotiabank Farmacias del Ahorro $4,850, OXXO $262 y Supercenter $298, y la transferencia Scotia de $3,300 a la terminación 8664.", "det": "wa-hourly-2026-12-24-0823.md"},
-  {"id": "w-1224-0815-march-ipostal", "urg": "amarillo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "jue 24 dic · 8:15 AM", "txt": "8:15 AM: March avisa que en iPostal1 el artículo M84756 vence su almacenamiento en unos 2 días (aviso del jueves 24; la ronda de ayer viernes 25 dice ~2 días); conviene descartarlo o reenviarlo desde la app.", "det": "wa-hourly-2026-12-24-0823.md"},
   {"id": "w-1223-2040-march-peacock", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "mié 23 dic · 8:40 PM", "txt": "8:40 PM: March avisó una alerta de seguridad de tu cuenta Peacock: el mié 23 dic registró accesos nuevos a las 5:32 PM desde un iPhone en Washington y a las 6:07 PM desde un Android en Wilmington, EE. UU. Pregunta si fuiste tú con VPN o si no los reconoces. Si no fuiste tú, conviene cambiar la contraseña y cerrar sesiones.", "det": "wa-hourly-2026-12-23-2125.md"},
   {"id": "w-1223-1613-plata-codigos", "urg": "amarillo", "whatsapp": {"chat": "Banco Plata", "verificado": true, "nota": "chat"}, "dia": "mié 23 dic · 4:13–4:27 PM", "txt": "4:13, 4:17, 4:20 y 4:27 PM: Banco Plata mandó 4 avisos de código de acceso de un solo uso por WhatsApp (los códigos no se muestran). Si no los pediste tú, revisa la seguridad de tu cuenta de Banco Plata.", "det": "wa-hourly-2026-12-23-1627.md"},
   {"id": "w-1223-1632-sweethome-salida", "urg": "verde", "whatsapp": {"chat": "Sweet home", "verificado": true, "nota": "grupo"}, "dia": "mié 23 dic · 4:32 PM", "txt": "4:32 PM: Areli avisó «Cierre ya sali» (había llegado a las 11:06 AM). Revisar que la puerta/chapa haya quedado cerrada si corresponde.", "det": "wa-hourly-2026-12-23-1627.md"},
@@ -6730,36 +6728,36 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1228-0755-scotia",
+    "id": "s-1228-0855-scotia",
     "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre). A las 9:00 AM el calendario tiene el aviso «Pagar TC — BBVA CASA»."
   },
   {
-    "id": "s-1228-0755-telmex",
-    "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy lunes 28."
+    "id": "s-1228-0855-march-pagos",
+    "txt": "March avisó a las 8:14 AM que hoy lunes 28 vencen Rappi, Scotia de Juan, AMEX, Home Depot y Telcel, sin confirmación de pago. Mañana martes 29 vencen Walmart y Coche Kix."
   },
   {
-    "id": "s-1228-0755-lunes",
+    "id": "s-1228-0855-telmex",
+    "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene revisarlo hoy."
+  },
+  {
+    "id": "s-1228-0855-cargos",
+    "txt": "March pide verificar cargos de ayer: Scotia Priority Pass $921.09, Google $20 y PASE Tlalpan $159. También entró un depósito Banamex de $7,525."
+  },
+  {
+    "id": "s-1228-0855-lunes",
     "txt": "Hoy lunes 28 dic: cumpleaños de aaron Gallo, y Costco con comida con Mary Llamadas (hora y lugar por definir)."
   },
   {
-    "id": "s-1228-0755-saul",
+    "id": "s-1228-0855-saul",
     "txt": "Saul Cervera Merca quedó en decirte hoy lunes 28 dic su plan; decide a más tardar el martes 29."
   },
   {
-    "id": "s-1228-0755-manana",
+    "id": "s-1228-0855-manana",
     "txt": "Mañana martes 29 dic, a las 9:00 AM, el calendario tiene los avisos «Pagar TC — Inbursa», «Pagar TC — Renta» y «Pagar TC — HSBC». El miércoles 30 vence RappiCard ••••7806 por $9,332.67 sin intereses."
   },
   {
-    "id": "s-1228-0755-fredy",
+    "id": "s-1228-0855-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
-  },
-  {
-    "id": "s-1228-0755-ipostal",
-    "txt": "El domingo 27 dic venció el almacenamiento gratis del correo M84756 en tu buzón iPostal1; March preguntó si lo descartan o si dejas que cobren otro mes."
-  },
-  {
-    "id": "s-1228-0755-posada",
-    "txt": "El domingo 27, hacia las 6:00 PM, Gabriel Canto llegaba a Mérida para definir la fecha de la posada (chat Carteras credimotors). En la ronda de WhatsApp de las 11:03 PM seguía como pendiente abierto."
   }
 ]
 const SALUD = {
