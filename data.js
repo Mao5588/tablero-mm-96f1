@@ -6729,36 +6729,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-2150-vuelo",
-    "txt": "Hoy domingo 27 dic, el vuelo AM 842 sale a las 10:15 PM por la puerta 71 de la Terminal 2 y llega a Mérida a las 12:20 AM del lunes 28 (reserva DMVFSY). March avisó a las 8:39 PM que sigue en tiempo."
+    "id": "s-1227-2300-vuelo",
+    "txt": "Hoy domingo 27 dic, el vuelo AM 842 salió a las 10:15 PM por la puerta 71 de la Terminal 2 y llega a Mérida a las 12:20 AM del lunes 28 (reserva DMVFSY). March avisó a las 8:39 PM que seguía en tiempo."
   },
   {
-    "id": "s-1227-2150-ipostal",
-    "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; March preguntó si lo descartan o si dejas que cobren otro mes."
+    "id": "s-1227-2300-ipostal",
+    "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1; March preguntó si lo descartan o si dejas que cobren otro mes."
   },
   {
-    "id": "s-1227-2150-telmex",
+    "id": "s-1227-2300-telmex",
     "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy o mañana lunes 28."
   },
   {
-    "id": "s-1227-2150-scotia1586",
+    "id": "s-1227-2300-scotia1586",
     "txt": "Mañana lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre). March también avisó que mañana vencen Rappi, Scotia Juan, Home Depot y Telcel."
   },
   {
-    "id": "s-1227-2150-lunes-planes",
-    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, Costco y comida con Mary Llamadas (hora por definir), y empieza la instalación que debe quedar el jueves 31 (solo faltarían las mamparas de los baños)."
+    "id": "s-1227-2300-lunes",
+    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, Costco y comida con Mary Llamadas (hora por definir)."
   },
   {
-    "id": "s-1227-2150-saul",
+    "id": "s-1227-2300-saul",
     "txt": "Saul Cervera Merca quedó en decirte mañana lunes 28 dic su plan; decide a más tardar el martes 29."
   },
   {
-    "id": "s-1227-2150-fredy",
+    "id": "s-1227-2300-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
-  },
-  {
-    "id": "s-1227-2150-plinio",
-    "txt": "Mañana lunes 28 dic hay un plan tentativo con Plinio Lavin, todavía sin hora ni lugar definidos."
   }
 ]
 const SALUD = {
