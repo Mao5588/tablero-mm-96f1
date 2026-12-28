@@ -7880,9 +7880,9 @@ const SEGURIDAD = [
 const URGENTES = [
   {
     "id": "cd-Resumen matutino",
-    "txt": "🤖 Revisar la presentación de cierre (empezar por la lámina 15) y el pago de Telmex que vencía ayer en su app, y decidir si inicias las tareas sugeridas (preparar el lunes de regreso en la tienda; falta saber si llegó el material de un cliente que lo pide antes de fin de mes). Domingo, último día de viaje; vuelo a las 10:15 PM. — Claude Duet · Resumen de la mañana · Entregado (dom 27 dic 2026, 8:02 AM Mérida; act. 8:04 AM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-27 · lectura 27 dic 2026, 9:19 AM Mérida",
-    "fecha": "2026-12-27",
+    "txt": "🤖 Sacar los cuatro reportes para la junta del martes 29 a las 6 PM (primero ventas y existencias), mandar a la tienda la regla de compras a otras empresas del grupo, preguntar si llegó el material pagado de un cliente, y revisar el pago de Scotiabank (vence hoy) y Telmex solo en sus apps oficiales (el recordatorio de Telmex viene de una dirección que no es de Telmex). — Claude Duet · Resumen de la mañana · Entregado (lun 28 dic 2026, 8:02 AM Mérida; act. 8:06 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-28 · lectura 28 dic 2026, 9:24 AM Mérida",
+    "fecha": "2026-12-28",
     "sec": "urgente",
     "urg": "rojo",
     "src": "Trabajin · Claude Duet",
@@ -7890,13 +7890,23 @@ const URGENTES = [
   },
   {
     "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
-    "txt": "🤖 Revisar la presentación de cierre de año (19 láminas, junta del martes 29 a las 6 PM; la lámina 15 trae ocho acuerdos por confirmar) y sacar el lunes 28 los cuatro reportes del sistema que faltan: ventas de diciembre, existencias, cancelaciones y traspasos. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (sáb 26 dic 2026, 9:21 PM Mérida; act. 9:24 PM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-26 · actualizado 26 dic 2026, 9:24 PM · lectura 27 dic 2026, 9:19 AM Mérida",
+    "txt": "🤖 Hoy lunes 28, sacar los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisar la presentación de cierre de año (junta del martes 29 a las 6 PM); a las 8:00 AM todavía no había llegado ninguno. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (sáb 26 dic 2026, 9:21 PM Mérida; act. lun 28 dic, 8:01 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-26 · actualizado 28 dic 2026, 8:01 AM · lectura 28 dic 2026, 9:24 AM Mérida",
     "fecha": "2026-12-26",
     "sec": "urgente",
     "urg": "rojo",
     "src": "Trabajin · Claude Duet",
     "link": "https://drive.google.com/file/d/1-rnWjGjBAZBAsJ-qIqBuV7BNZTtp9NeQ/view"
+  },
+  {
+    "id": "cd-Avisos del día-20261227",
+    "txt": "🤖 Correo a Lizeth enviado pidiendo incidencias de Herramax tienda (21–27 dic), sin acción por ahora (esperar respuesta); también resumió las salas VIP de tus tarjetas. — Claude Duet · Avisos del día · Entregado (dom 27 dic 2026, 6:47 PM Mérida).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-27 · lectura 28 dic 2026, 9:24 AM Mérida",
+    "fecha": "2026-12-27",
+    "sec": "urgente",
+    "urg": "ambar",
+    "src": "Trabajin · Claude Duet",
+    "link": null
   },
   {
     "id": "cd-1226-2038-mac-device",
