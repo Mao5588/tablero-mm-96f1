@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 12:03 AM",
+  updated: "Actualizado 7:55 AM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -71,9 +71,9 @@ const RECORDATORIOS = [
   {"id": "r-1231-marigabys-after", "urg": "amarillo", "dia": "jue 31 dic · hora no mencionada", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste ayer dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado.", "det": "wa-hourly-2026-12-27-1723.md (ronda 5:23 PM, hora de Mérida): Geraldine contestó a las 5:06 PM", "hasta": "2026-12-31T23:59:00-06:00"},
   {"id": "r-1227-1800-posada-credimotors", "urg": "amarillo", "dia": "hoy dom 27 dic · ~6:00 PM", "txt": "Hoy dom 27 ~6:00 PM: Gabriel Canto llega a Mérida y definen la fecha de la posada (chat Carteras credimotors). A las 6:47 AM escribió: «Estoy llegando a Cancún, en la tarde llego a Mérida como a las 6 pm y definimos».", "det": "wa-hourly-2026-12-27-0828.md", "hasta": "2026-12-27T23:59:00-06:00"},
   { id: "r-1228-instalacion-veronica", fecha: "2026-12-28", hora: "Sin hora", cat: "recordatorio", titulo: "Instalación (lun 28 al jue 31 dic · solo faltarían mamparas de los baños)", detalle: "Confirmado en chat Match Veronica Mendicuti (sáb 26 dic 2:45 PM): el lunes 28 entran a instalar, debe quedar todo el jueves 31 y solo faltarían las mamparas de los baños.", fuente: "WhatsApp · Match Veronica Mendicuti (confirmado por Mauricio)" },
-    {"id": "r-0114-1300-ana-paola-alaciado", "urg": "verde", "dia": "jue 14 ene 2027 1:00 PM", "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada ayer sáb 26 dic en WhatsApp y agendada en Google Calendar.", "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)", "hasta": "2027-01-14T14:30:00-06:00"},
+    {"id": "r-0114-1300-ana-paola-alaciado", "urg": "verde", "dia": "jue 14 ene 2027 1:00 PM", "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada el sáb 26 dic en WhatsApp y agendada en Google Calendar.", "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)", "hasta": "2027-01-14T14:30:00-06:00"},
     {"id": "r-0114-ana-paola-alaciado", "urg": "amarillo", "dia": "mié 14 ene 2027 · hora por definir", "txt": "Alaciado (Brazilian) con Ana Paola: miércoles 14 de enero de 2027, hora por definir. Acordaron ese día (mínimo 30 días después del tratamiento previo) y queda pendiente escribirse para agendar la hora.", "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)", "hasta": "2027-01-14T23:59:00-06:00"},
-    {"id": "r-1228-costco-mary", "urg": "amarillo", "dia": "lun 28 dic · hora por definir", "txt": "Ir a Costco y comida con Mary Llamadas (lunes 28 de diciembre de 2026, hora y lugar por definir; comida antes o después de Costco). Costco confirmado ayer sáb 26 a las 10:42 AM («Chiiii») y comida confirmada ayer sáb 26 a las 7:14 PM en WhatsApp.", "det": "WhatsApp chat «Mary Llamadas» (sáb 26 dic 11:33 AM y 7:14 PM vía Chief, confirmado por Mauricio 9:03 PM, hora de Mérida)", "hasta": "2026-12-28T23:59:00-06:00"},
+    {"id": "r-1228-costco-mary", "urg": "amarillo", "dia": "lun 28 dic · hora por definir", "txt": "Ir a Costco y comida con Mary Llamadas (lunes 28 de diciembre de 2026, hora y lugar por definir; comida antes o después de Costco). Costco confirmado el sáb 26 a las 10:42 AM («Chiiii») y comida confirmada el sáb 26 a las 7:14 PM en WhatsApp.", "det": "WhatsApp chat «Mary Llamadas» (sáb 26 dic 11:33 AM y 7:14 PM vía Chief, confirmado por Mauricio 9:03 PM, hora de Mérida)", "hasta": "2026-12-28T23:59:00-06:00"},
     {"id": "r-1231-1400-arely-ahorro", "urg": "amarillo", "dia": "jue 31 dic 2:00 PM", "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).", "det": "Google Calendar (principal) leído vie 25 dic ~2:57 PM (hora de Mérida), refresh horario", "hasta": "2026-12-31T14:15:00-06:00"},
     {"id": "r-1224-2100-cena-nochebuena", "urg": "amarillo", "dia": "jue 24 dic 9:00 PM", "txt": "Cena / reunión familiar de Nochebuena del jueves 24 de diciembre a las 9:00 PM, acordada en el grupo «Viaje a San Francisco». Eddie Manuel Mendicuti propuso las 9:00 PM y confirmó que ya hay de todo y no hace falta llevar nada; Diana Arjona y Match Veronica Mendicuti confirmaron.", "det": "WhatsApp grupo «Viaje a San Francisco», ronda wa-hourly-2026-12-24-1334.md (jue 24 dic, hora de Mérida)", "hasta": "2026-12-24T23:59:00-06:00"},
     {"id": "r-0112-1800-plinio-erika", "urg": "verde", "dia": "mar 12 ene 2027 6:00 PM", "txt": "Cita confirmada con Plinio Lavin y Erika: martes 12 de enero de 2027 a las 6:00 PM. Plinio confirmó («Hermana adorada fantasticooooo / Me encanta / Muchas gracias»).", "det": "WhatsApp chat «Plinio Lavin», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)", "hasta": "2027-01-12T18:30:00-06:00"},
@@ -220,7 +220,7 @@ const RECORDATORIOS = [
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
   {"id": "c-1227-0910-telmex-444", "urg": "rojo", "de": "TELMEX (informacion@aviso.telmex.com)", "cuenta": "Hotmail", "cuando": "ayer dom 27 dic, 9:10 AM · leído", "asunto": "Aviso. Conserva tu conexión pagando hoy", "porque": "Telmex avisa que el servicio 9999484229 presenta un saldo vencido de $444.00, con fecha de pago inmediato, y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre y los gastos de reconexión. El aviso anterior (vie 18 dic) daba como límite el 26 dic 2026.", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgPwrwAA"}},
-  {"id": "c-1226-1546-pase-tag", "urg": "amarillo", "de": "PASE (no-reply@mail.pase.com.mx)", "cuenta": "Gmail mau5588", "cuando": "ayer sáb 26 dic, 3:46 PM · sin leer", "asunto": "Tag agregado a tu cuenta", "porque": "PASE avisa que se agregó el tag nuevo IMDM31266939 a tu cuenta. Si no reconoces la operación, piden comunicarte al 55-5950-1440. A las 3:45 PM PASE también avisó que se activó un dispositivo móvil, y a las 3:50 PM Scotiabank registró una domiciliación PASE de $5.00 en la TDC ••••1586.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b451db25b49a2", "messageId": "1a2b451db25b49a2"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b451db25b49a2"},
+  {"id": "c-1226-1546-pase-tag", "urg": "amarillo", "de": "PASE (no-reply@mail.pase.com.mx)", "cuenta": "Gmail mau5588", "cuando": "sáb 26 dic, 3:46 PM · sin leer", "asunto": "Tag agregado a tu cuenta", "porque": "PASE avisa que se agregó el tag nuevo IMDM31266939 a tu cuenta. Si no reconoces la operación, piden comunicarte al 55-5950-1440. A las 3:45 PM PASE también avisó que se activó un dispositivo móvil, y a las 3:50 PM Scotiabank registró una domiciliación PASE de $5.00 en la TDC ••••1586.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b451db25b49a2", "messageId": "1a2b451db25b49a2"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b451db25b49a2"},
   {"id": "c-1224-1036-erika-viva-anterior", "urg": "verde", "de": "Erika Lopez Gener (erikalgener@gmail.com)", "cuenta": "Gmail mau5588", "cuando": "jue 24 dic, 10:36 AM · leído", "asunto": "Fwd: Confirmación de reservación | Viva", "porque": "Erika reenvió la confirmación Viva de la reserva MJ4L3X del itinerario anterior: lunes 4 ene 2027 GDL 9:35 AM → MID 11:53 AM, y sábado 9 ene MID 9:10 AM → GDL 11:45 AM. La visita ya se movió al 10–15 de enero. Los horarios nuevos se confirmaron después por WhatsApp, entre 10:46 y 10:48 AM: llegada el domingo 10 a las 10:54 PM y regreso el viernes 15 a las 5:35 PM.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2a8e99c85dd5ea", "messageId": "1a2a8e99c85dd5ea"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2a8e99c85dd5ea"},
   {"id": "c-1224-1050-hsbc-5670", "urg": "verde", "de": "HSBC (HSBC_ClientesMX@hsbc.com.mx)", "cuenta": "Gmail mau5588", "cuando": "jue 24 dic, 10:50 AM · sin leer", "asunto": "No olvides realizar tu pago.", "porque": "Recordatorio de HSBC: se aproxima la fecha límite de pago de tu Tarjeta de Crédito ••••5670, $3,345.62 con fecha límite 3 ene 2027. Todavía no está en el Control de Gastos de diciembre; solo aviso.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2a8f63131af958", "messageId": "1a2a8f63131af958"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2a8f63131af958"},
   {"id": "c-1223-2108-ipostal-almacenaje", "urg": "amarillo", "de": "iPostal1 (Wilshire Shipping Center)", "cuenta": "Gmail mau5588", "cuando": "mié 23 dic, 9:08 PM · sin leer", "asunto": "Important Information Regarding your Wilshire Shipping Center Mailbox Storage", "porque": "iPostal1 avisa que el artículo de correo M84756 de tu buzón digital en Wilshire Shipping Center (POB #1331) supera los 30 días de almacenaje gratis en 3 días. Después cobrarán un mes adicional por cada artículo. Para evitar el cargo hay que descartarlo, triturarlo, reenviarlo o recogerlo antes de que venza el almacenaje gratis. Si ya lo recogiste, piden avisar al centro.", "link": "https://mail.google.com/mail/u/0/#inbox/1a2a605dde9fd0be", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2a605dde9fd0be", "messageId": "1a2a605dde9fd0be"}},
@@ -6730,36 +6730,36 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-2355-vuelo",
-    "txt": "Ayer domingo 27 dic, el vuelo AM 842 salió a las 10:15 PM de la puerta 71 de la Terminal 2 y llega a Mérida a las 12:20 AM de hoy lunes 28 (reserva DMVFSY). En la ronda de WhatsApp de las 11:03 PM March no había mandado nada después del aviso de las 8:39 PM."
+    "id": "s-1228-0755-scotia",
+    "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre). A las 9:00 AM el calendario tiene el aviso «Pagar TC — BBVA CASA»."
   },
   {
-    "id": "s-1227-2355-ipostal",
-    "txt": "Ayer domingo 27 dic venció el almacenamiento gratis del correo M84756 en tu buzón iPostal1; March preguntó si lo descartan o si dejas que cobren otro mes."
-  },
-  {
-    "id": "s-1227-2355-telmex",
+    "id": "s-1228-0755-telmex",
     "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy lunes 28."
   },
   {
-    "id": "s-1228-2355-scotia1586",
-    "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre). March también avisó que hoy vencen Rappi, Scotia Juan, Home Depot y Telcel."
+    "id": "s-1228-0755-lunes",
+    "txt": "Hoy lunes 28 dic: cumpleaños de aaron Gallo, y Costco con comida con Mary Llamadas (hora y lugar por definir)."
   },
   {
-    "id": "s-1228-2355-lunes",
-    "txt": "Hoy lunes 28 dic: cumpleaños de aaron Gallo, Costco y comida con Mary Llamadas (hora por definir), y empieza la instalación (lun 28 al jue 31; solo faltarían las mamparas de los baños)."
-  },
-  {
-    "id": "s-1228-2355-saul",
+    "id": "s-1228-0755-saul",
     "txt": "Saul Cervera Merca quedó en decirte hoy lunes 28 dic su plan; decide a más tardar el martes 29."
   },
   {
-    "id": "s-1227-2355-fredy",
+    "id": "s-1228-0755-manana",
+    "txt": "Mañana martes 29 dic, a las 9:00 AM, el calendario tiene los avisos «Pagar TC — Inbursa», «Pagar TC — Renta» y «Pagar TC — HSBC». El miércoles 30 vence RappiCard ••••7806 por $9,332.67 sin intereses."
+  },
+  {
+    "id": "s-1228-0755-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
   },
   {
-    "id": "s-1227-2355-posada",
-    "txt": "Ayer domingo 27, hacia las 6:00 PM, Gabriel Canto llegaba a Mérida para definir la fecha de la posada (chat Carteras credimotors). En la ronda de WhatsApp de las 11:03 PM seguía como pendiente abierto."
+    "id": "s-1228-0755-ipostal",
+    "txt": "El domingo 27 dic venció el almacenamiento gratis del correo M84756 en tu buzón iPostal1; March preguntó si lo descartan o si dejas que cobren otro mes."
+  },
+  {
+    "id": "s-1228-0755-posada",
+    "txt": "El domingo 27, hacia las 6:00 PM, Gabriel Canto llegaba a Mérida para definir la fecha de la posada (chat Carteras credimotors). En la ronda de WhatsApp de las 11:03 PM seguía como pendiente abierto."
   }
 ]
 const SALUD = {
