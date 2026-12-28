@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 4:00 PM",
+  updated: "Actualizado 5:00 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -222,6 +222,7 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  {"id": "c-1228-1614-lizeth-bodega-nomina", "urg": "amarillo", "de": "RH Corah (Lizeth N. Gonzalez Segura)", "cuenta": "Gmail mau5588", "cuando": "hoy lun 28 dic, 4:14 PM · sin leer", "asunto": "Herramax bodega", "porque": "Lizeth mandó el Excel «Herramax bodega información de nomina.xlsx». Para Mejía Campos Widelbardo Rene: sueldo semanal $3,612 y no tiene bono. El archivo lista sueldos y bonos de la bodega.", "link": "https://mail.google.com/mail/u/0/#inbox/1a2beb71c1f33f64", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2beb71c1f33f64", "messageId": "1a2beb71c1f33f64"}},
   {"id": "c-1228-1343-bodega-herraje", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez)", "cuenta": "Gmail mau5588", "cuando": "hoy lun 28 dic, 1:43 PM · sin leer", "asunto": "solicitud de herraje", "porque": "Samuel Can Can (Bodega de ventas Herramax) pide apoyo para Herramax con 23 pzas de JALA552 Jaladera Zamak L-3 Eurovent Negro 12803 Herralum; pide entregarlas al chofer de Herramax. Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a2be2d7e72f7310", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2be2d7e72f7310", "messageId": "1a2be2d7e72f7310"}},
   {"id": "c-1227-0910-telmex-444", "urg": "rojo", "de": "TELMEX (informacion@aviso.telmex.com)", "cuenta": "Hotmail", "cuando": "ayer dom 27 dic, 9:10 AM · leído", "asunto": "Aviso. Conserva tu conexión pagando hoy", "porque": "Telmex avisa que el servicio 9999484229 presenta un saldo vencido de $444.00, con fecha de pago inmediato, y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre y los gastos de reconexión. El aviso anterior (vie 18 dic) daba como límite el 26 dic 2026.", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgPwrwAA"}},
   {"id": "c-1226-1546-pase-tag", "urg": "amarillo", "de": "PASE (no-reply@mail.pase.com.mx)", "cuenta": "Gmail mau5588", "cuando": "sáb 26 dic, 3:46 PM · sin leer", "asunto": "Tag agregado a tu cuenta", "porque": "PASE avisa que se agregó el tag nuevo IMDM31266939 a tu cuenta. Si no reconoces la operación, piden comunicarte al 55-5950-1440. A las 3:45 PM PASE también avisó que se activó un dispositivo móvil, y a las 3:50 PM Scotiabank registró una domiciliación PASE de $5.00 en la TDC ••••1586.", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b451db25b49a2", "messageId": "1a2b451db25b49a2"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b451db25b49a2"},
@@ -514,6 +515,30 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {
+    "id": "w-1228-1559-veronica-cfe",
+    "urg": "amarillo",
+    "whatsapp": {
+      "chat": "Match Veronica Mendicuti",
+      "verificado": true,
+      "nota": "nombre exacto en la ronda de Chief"
+    },
+    "dia": "hoy lun 28 dic · 3:59 PM",
+    "txt": "Match Veronica Mendicuti preguntó: «¿Me puedes pasar un recibo de CFE de casa de abuelito?». Le contestaste «voy». En la ronda de las 4:22 PM no se ve que ya se lo hayas mandado.",
+    "det": "wa-hourly-2026-12-28-1622.md"
+  },
+  {
+    "id": "w-1228-1613-lizzeth-nomina-rene",
+    "urg": "amarillo",
+    "whatsapp": {
+      "chat": "Lizzeth RH",
+      "verificado": true,
+      "nota": "nombre exacto en la ronda de Chief"
+    },
+    "dia": "hoy lun 28 dic · 4:00–4:13 PM",
+    "txt": "Le pediste a Lizzeth RH los datos de nómina de René Mejía (cuánto recibe de nómina y bonos). Contestó «Listo» a las 4:13 PM. A las 4:14 PM llegó el correo «Herramax bodega» con el Excel: Mejía Campos Widelbardo Rene, sueldo semanal $3,612, no tiene bono.",
+    "det": "wa-hourly-2026-12-28-1622.md"
+  },
   {
   "id": "w-1228-1316-credimotors-miercoles",
   "urg": "amarillo",
@@ -6750,32 +6775,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1228-1456-scotia",
+    "id": "s-1228-1656-scotia",
     "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre)."
   },
   {
-    "id": "s-1228-1456-bodega",
-    "txt": "Hoy 1:43 PM: Bodega Circuito Herramax pidió 23 pzas de JALA552 (jaladera Zamak L-3 Eurovent negro) para entregar al chofer de Herramax; revisa si hay que dar seguimiento."
+    "id": "s-1228-1656-veronica",
+    "txt": "Match Veronica Mendicuti pidió a las 3:59 PM un recibo de CFE de la casa del abuelito; le dijiste «voy» y no se ve que ya se lo hayas mandado."
   },
   {
-    "id": "s-1228-1456-credimotors",
-    "txt": "Carteras credimotors: ya confirmaron Fatima Mendicuti (1:16 PM) y Gabriel Canto (1:58 PM) para el miércoles 30 dic; falta definir hora y lugar."
+    "id": "s-1228-1656-nomina",
+    "txt": "Lizeth mandó a las 4:14 PM el Excel de nómina de Herramax bodega: René Mejía tiene sueldo semanal de $3,612 y no tiene bono."
   },
   {
-    "id": "s-1228-1456-liz",
+    "id": "s-1228-1656-liz",
     "txt": "Responder a Liz Caja Chica (12:33 PM) si también resguarda las 2 de Cancún."
   },
   {
-    "id": "s-1228-1456-march",
-    "txt": "Contestar a March (9:13 AM) si ya quedaron pagadas las de hoy (Rappi, Scotia Juan, Home Depot y Telcel)."
+    "id": "s-1228-1656-bodega",
+    "txt": "Bodega Circuito Herramax pidió a la 1:43 PM 23 pzas de JALA552 (jaladera Zamak L-3 Eurovent negro) para entregar al chofer de Herramax."
   },
   {
-    "id": "s-1228-1456-reportes",
-    "txt": "Sacar hoy los cuatro reportes del sistema (primero ventas de diciembre y existencias) para la junta de cierre de Herramax mañana martes 29 a las 6:00 PM."
+    "id": "s-1228-1656-reportes",
+    "txt": "Sacar hoy los cuatro reportes del sistema (primero ventas de diciembre y existencias) para la junta de cierre de mañana martes 29 a las 6:00 PM."
   },
   {
-    "id": "s-1228-1456-manana-tc",
-    "txt": "Mañana martes 29 dic a las 9:00 AM salen los avisos de calendario para pagar TC Inbursa, Renta y HSBC."
+    "id": "s-1228-1656-manana",
+    "txt": "Mañana martes 29 dic a las 9:00 AM salen los avisos de calendario para pagar TC Inbursa, Renta y HSBC. El miércoles 30 faltan hora y lugar de Carteras credimotors."
   }
 ]
 const SALUD = {
