@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 1:56 PM",
+  updated: "Actualizado 2:56 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -68,7 +68,7 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
   {"id": "r-1230-posada-credimotors", "urg": "verde", "dia": "mié 30 dic · hora y lugar por definir", "txt": "Confirmado mié 30 dic: reunión/posada de Carteras credimotors. Confirmaron Fatima Mendicuti (1:16 PM) y Gabriel Canto («Ok», 1:58 PM); todavía faltan hora y lugar.", "det": "WhatsApp chat «Carteras credimotors» (1:16 y 1:58 PM, vía Chief 2:35 PM, hora de Mérida)", "hasta": "2026-12-30T23:59:00-06:00"},
-  {"id": "r-0104-0935-vuelo-vb3068", "urg": "verde", "dia": "lun 4 ene · 9:35–11:53 AM", "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).", "det": "Google Calendar (principal) leído lun 28 dic 1:01 PM Mérida", "hasta": "2027-01-04T12:00:00-06:00"},
+  {"id": "r-0104-0935-vuelo-vb3068", "urg": "verde", "dia": "lun 4 ene · 9:35–11:53 AM", "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).", "det": "Google Calendar (principal) leído lun 28 dic 2:56 PM Mérida", "hasta": "2027-01-04T12:00:00-06:00"},
   {"id": "r-1228-1330-kia-k3-eddie", "urg": "amarillo", "dia": "hoy lun 28 dic · ~1:30 PM", "txt": "Hoy lun 28 dic ~1:30 PM: recoger el Kia K3 en casa de Eddie Manuel Mendicuti. Carlos Blanco te da la llave; Eddie pidió que le marques antes.", "det": "WhatsApp chat «Eddie Manuel Mendicuti» (12:09–12:16 PM, vía Chief 12:43 PM, hora de Mérida)", "hasta": "2026-12-28T17:00:00-06:00"},
   {"id": "r-1228-cumple-aaron-gallo", "urg": "verde", "dia": "lun 28 dic · todo el día", "txt": "Hoy lun 28 dic: cumpleaños de aaron Gallo (recordatorio de tu calendario de Hotmail, todo el día).", "det": "Hotmail «Recordatorio: aaron Gallo's birthday» dom 27 dic 2:00 PM (hora de Mérida)", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgQP6wAA"}, "hasta": "2026-12-28T23:59:00-06:00"},
   {"id": "r-1231-marigabys-after", "urg": "amarillo", "dia": "jue 31 dic · hora no mencionada", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste ayer dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado.", "det": "wa-hourly-2026-12-27-1723.md (ronda 5:23 PM, hora de Mérida): Geraldine contestó a las 5:06 PM", "hasta": "2026-12-31T23:59:00-06:00"},
@@ -514,7 +514,18 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  {"id": "w-1228-1316-credimotors-miercoles", "urg": "amarillo", "whatsapp": {"chat": "Carteras credimotors", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 1:14–1:16 PM", "txt": "Preguntaste (1:14 PM) «¿Entonces el miércoles?» y «@Fatima Mendicuti tú cómo andas ese día?». Fatima Mendicuti contestó (1:16 PM): «Si puedo 👍🏻». Falta que confirmen Gabriel Canto y los demás; todavía no hay hora ni lugar para el miércoles 30 dic.", "det": "wa-hourly-2026-12-28-1331.md"},
+  {
+  "id": "w-1228-1316-credimotors-miercoles",
+  "urg": "amarillo",
+  "whatsapp": {
+    "chat": "Carteras credimotors",
+    "verificado": true,
+    "nota": "nombre exacto en la ronda de Chief"
+  },
+  "dia": "hoy lun 28 dic · 1:14–2:02 PM",
+  "txt": "Plan del miércoles 30 dic: ya confirmaron Fatima Mendicuti («Si puedo 👍🏻», 1:16 PM) y Gabriel Canto («Ok», 1:58 PM), y tú mandaste un sticker (2:02 PM). Falta definir hora y lugar.",
+  "det": "wa-hourly-2026-12-28-1426.md"
+},
   {"id":"w-1228-1233-liz-escrituras","urg":"rojo","whatsapp":{"chat":"Liz Caja Chica","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 12:32–12:33 PM","txt":"Liz Caja Chica avisó que ya está informada con las escrituras y rentas, mandó foto de que las puso en orden y ya captura el control, y pregunta: «Solo tengo 2 de Cancún, ¿esas igual las resguardo?». Espera tu respuesta.","det":"wa-hourly-2026-12-28-1228.md"},
   {"id":"w-1228-1151-va-circuito-pizarron","urg":"amarillo","whatsapp":{"chat":"VA CIRCUITO","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 11:51 AM","txt":"Ángeles avisó trabajo autorizado por Alexander Tejero: pizarrón 2.15 × 1.00 m, sala nueva, aluminio bronce, marco semilujo («Ya es para hacer»).","det":"wa-hourly-2026-12-28-1228.md"},
   {"id":"w-1228-1158-mau-juan-coche","urg":"amarillo","whatsapp":{"chat":"Mau y Juan","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 11:58 AM–12:01 PM","txt":"Juan ya escribió por su coche; le dijeron que van a checar y le avisan más tarde. Esperan respuesta del taller/agencia.","det":"wa-hourly-2026-12-28-1228.md"},
@@ -6739,32 +6750,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1228-1356-herraje",
-    "txt": "Hoy 1:43 PM: Bodega Circuito Herramax pidió 23 pzas de JALA552 (jaladera Zamak L-3 Eurovent negro) para entregar al chofer de Herramax. Revisa si hay que dar seguimiento."
-  },
-  {
-    "id": "s-1228-1356-credimotors",
-    "txt": "Carteras credimotors: Fatima Mendicuti sí puede el miércoles 30 dic (1:16 PM). Falta que confirmen Gabriel Canto y los demás, y definir hora y lugar."
-  },
-  {
-    "id": "s-1228-1356-liz",
-    "txt": "Responder a Liz Caja Chica (12:33 PM) si también resguarda las 2 de Cancún."
-  },
-  {
-    "id": "s-1228-1356-scotia",
+    "id": "s-1228-1456-scotia",
     "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre)."
   },
   {
-    "id": "s-1228-1356-kia",
-    "txt": "El Kia K3 estaba para recogerse hoy ~1:30 PM en casa de Eddie Manuel Mendicuti; la ronda de WhatsApp de la 1:31 PM todavía lo deja pendiente (marcarle a Carlos Blanco por la llave)."
+    "id": "s-1228-1456-bodega",
+    "txt": "Hoy 1:43 PM: Bodega Circuito Herramax pidió 23 pzas de JALA552 (jaladera Zamak L-3 Eurovent negro) para entregar al chofer de Herramax; revisa si hay que dar seguimiento."
   },
   {
-    "id": "s-1228-1356-march",
+    "id": "s-1228-1456-credimotors",
+    "txt": "Carteras credimotors: ya confirmaron Fatima Mendicuti (1:16 PM) y Gabriel Canto (1:58 PM) para el miércoles 30 dic; falta definir hora y lugar."
+  },
+  {
+    "id": "s-1228-1456-liz",
+    "txt": "Responder a Liz Caja Chica (12:33 PM) si también resguarda las 2 de Cancún."
+  },
+  {
+    "id": "s-1228-1456-march",
     "txt": "Contestar a March (9:13 AM) si ya quedaron pagadas las de hoy (Rappi, Scotia Juan, Home Depot y Telcel)."
   },
   {
-    "id": "s-1228-1356-manana",
-    "txt": "Mañana martes 29 dic: avisos de calendario a las 9:00 AM para pagar TC Inbursa, Renta y HSBC, y junta de cierre de Herramax a las 6:00 PM (sacar hoy los reportes de ventas de diciembre y existencias)."
+    "id": "s-1228-1456-reportes",
+    "txt": "Sacar hoy los cuatro reportes del sistema (primero ventas de diciembre y existencias) para la junta de cierre de Herramax mañana martes 29 a las 6:00 PM."
+  },
+  {
+    "id": "s-1228-1456-manana-tc",
+    "txt": "Mañana martes 29 dic a las 9:00 AM salen los avisos de calendario para pagar TC Inbursa, Renta y HSBC."
   }
 ]
 const SALUD = {
