@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 9:53 AM",
+  updated: "Actualizado 10:56 AM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -510,7 +510,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  {"id": "w-1228-0920-gabriel-billetes", "urg": "amarillo", "whatsapp": {"chat": "Gabriel Canto Trabajo", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 9:20 AM", "txt": "9:20 AM: Gabriel Canto Trabajo mandó una foto de un fajo de billetes de $50 con una nota encima, sin texto. La nota no se alcanza a leer. Ver de qué es o confirmar que lo recibiste.", "det": "wa-hourly-2026-12-28-0927.md"},
+  {"id": "w-1228-1015-erika-llamar", "urg": "rojo", "whatsapp": {"chat": "Erika Lopez Gener", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 10:15 AM", "txt": "A las 10:14 AM le preguntaste a Erika Lopez Gener si la podías llamar («Necesito tu asesoría»). A las 10:15 AM contestó «Si dame unos mins para terminar de dar de desayunar». Llámala.", "det": "wa-hourly-2026-12-28-1030.md"},
   {"id": "w-1227-1422-saul-plan", "urg": "amarillo", "whatsapp": {"chat": "Saul Cervera Merca", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "lun 28 dic · avisa su plan", "txt": "Saul Cervera Merca quedó en decirte hoy lunes 28 dic su plan; decide a más tardar el martes 29. El domingo 27, entre 1:30 y 2:10 PM, estaba esperando a que regrese «la mujer de Campeche»; su papá quiere ir a Telchac.", "det": "wa-hourly-2026-12-27-1723.md"},
   {"id": "w-1227-1323-marigabys-after", "urg": "amarillo", "whatsapp": {"chat": "Geraldine Gracia", "verificado": false, "nota": "La ronda 13:23 dice que invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido (12:29–12:30 PM); no indica si fue un solo chat o chats separados."}, "dia": "jue 31 dic · invitación dom 27 12:29–12:30 PM", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. El domingo 27, entre 12:29 y 12:30 PM, invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben contestó que su hermana ya compró boletos para un evento familiar de Año Nuevo y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado. No se mencionó la hora.", "det": "wa-hourly-2026-12-27-1723.md", "hasta": "2026-12-31T23:59:00-06:00"},
   {"id": "w-1227-0828-march-pagos-lun28", "urg": "rojo", "whatsapp": {"chat": "March", "verificado": true, "nota": "chat"}, "dia": "hoy lun 28 dic · 9:13 AM", "txt": "9:13 AM: March aclara que hoy lunes 28 vencen Rappi, Scotia Juan, Home Depot y Telcel; AMEX es antes del 31 (mínimo $8,750) y BBVA Casa vence el 30. Pregunta: «¿Ya quedaron pagadas las cuatro de hoy o te junto los montos?» Mañana martes 29 vencen Walmart y Coche Kix.", "det": "wa-hourly-2026-12-27-0828.md"},
@@ -6729,34 +6729,34 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1228-0948-scotia",
+    "id": "s-1228-1056-scotia",
     "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre)."
   },
   {
-    "id": "s-1228-0948-march-pagos",
+    "id": "s-1228-1056-march-pagos",
     "txt": "March aclaró a las 9:13 AM que hoy lunes 28 vencen Rappi, Scotia Juan, Home Depot y Telcel, y pregunta si ya quedaron pagadas o si te junta los montos. AMEX es antes del 31 (mínimo $8,750) y BBVA Casa vence el 30."
   },
   {
-    "id": "s-1228-0948-gabriel",
-    "txt": "Gabriel Canto Trabajo mandó a las 9:20 AM una foto de un fajo de billetes de $50 con una nota encima, sin texto. Conviene ver de qué es o confirmar que lo recibiste."
+    "id": "s-1228-1056-erika",
+    "txt": "Erika Lopez Gener contestó a las 10:15 AM «Si dame unos mins para terminar de dar de desayunar», después de que le preguntaste si la podías llamar. Llámala."
   },
   {
-    "id": "s-1228-0948-cargos",
+    "id": "s-1228-1056-cargos",
     "txt": "March pide verificar cargos de ayer: Scotia Priority Pass $921.09, Google $20 y PASE Tlalpan $159. También entró un depósito Banamex de $7,525."
   },
   {
-    "id": "s-1228-0948-telmex",
+    "id": "s-1228-1056-telmex",
     "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene revisarlo hoy."
   },
   {
-    "id": "s-1228-0948-manana",
-    "txt": "Mañana martes 29 dic, a las 9:00 AM, el calendario tiene los avisos «Pagar TC — Inbursa», «Pagar TC — Renta» y «Pagar TC — HSBC». Mañana también vencen Walmart y Coche Kix, y a las 6 PM es la junta con los cuatro reportes y la presentación de cierre de año."
+    "id": "s-1228-1056-manana",
+    "txt": "Mañana martes 29 dic, a las 9:00 AM, el calendario tiene los avisos «Pagar TC — Inbursa», «Pagar TC — Renta» y «Pagar TC — HSBC». Mañana también vencen Walmart y Coche Kix."
   },
   {
-    "id": "s-1228-0948-saul",
+    "id": "s-1228-1056-saul",
     "txt": "Saul Cervera Merca quedó en decirte hoy lunes 28 dic su plan; decide a más tardar el martes 29."
   }
-];
+]
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
