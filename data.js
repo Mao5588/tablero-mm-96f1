@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 11:53 AM",
+  updated: "Actualizado 1:01 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -67,6 +67,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {"id": "r-0104-0935-vuelo-vb3068", "urg": "verde", "dia": "lun 4 ene · 9:35–11:53 AM", "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).", "det": "Google Calendar (principal) leído lun 28 dic 1:01 PM Mérida", "hasta": "2027-01-04T12:00:00-06:00"},
   {"id": "r-1228-1330-kia-k3-eddie", "urg": "amarillo", "dia": "hoy lun 28 dic · ~1:30 PM", "txt": "Hoy lun 28 dic ~1:30 PM: recoger el Kia K3 en casa de Eddie Manuel Mendicuti. Carlos Blanco te da la llave; Eddie pidió que le marques antes.", "det": "WhatsApp chat «Eddie Manuel Mendicuti» (12:09–12:16 PM, vía Chief 12:43 PM, hora de Mérida)", "hasta": "2026-12-28T17:00:00-06:00"},
   {"id": "r-1228-cumple-aaron-gallo", "urg": "verde", "dia": "lun 28 dic · todo el día", "txt": "Hoy lun 28 dic: cumpleaños de aaron Gallo (recordatorio de tu calendario de Hotmail, todo el día).", "det": "Hotmail «Recordatorio: aaron Gallo's birthday» dom 27 dic 2:00 PM (hora de Mérida)", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgQP6wAA"}, "hasta": "2026-12-28T23:59:00-06:00"},
   {"id": "r-1231-marigabys-after", "urg": "amarillo", "dia": "jue 31 dic · hora no mencionada", "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste ayer dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado.", "det": "wa-hourly-2026-12-27-1723.md (ronda 5:23 PM, hora de Mérida): Geraldine contestó a las 5:06 PM", "hasta": "2026-12-31T23:59:00-06:00"},
@@ -511,6 +512,9 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {"id":"w-1228-1233-liz-escrituras","urg":"rojo","whatsapp":{"chat":"Liz Caja Chica","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 12:32–12:33 PM","txt":"Liz Caja Chica avisó que ya está informada con las escrituras y rentas, mandó foto de que las puso en orden y ya captura el control, y pregunta: «Solo tengo 2 de Cancún, ¿esas igual las resguardo?». Espera tu respuesta.","det":"wa-hourly-2026-12-28-1228.md"},
+  {"id":"w-1228-1151-va-circuito-pizarron","urg":"amarillo","whatsapp":{"chat":"VA CIRCUITO","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 11:51 AM","txt":"Ángeles avisó trabajo autorizado por Alexander Tejero: pizarrón 2.15 × 1.00 m, sala nueva, aluminio bronce, marco semilujo («Ya es para hacer»).","det":"wa-hourly-2026-12-28-1228.md"},
+  {"id":"w-1228-1158-mau-juan-coche","urg":"amarillo","whatsapp":{"chat":"Mau y Juan","verificado":true,"nota":"nombre exacto en la ronda de Chief"},"dia":"hoy lun 28 dic · 11:58 AM–12:01 PM","txt":"Juan ya escribió por su coche; le dijeron que van a checar y le avisan más tarde. Esperan respuesta del taller/agencia.","det":"wa-hourly-2026-12-28-1228.md"},
   {"id": "w-1228-1125-fatima-manzanilla", "urg": "amarillo", "whatsapp": {"chat": "Fatima Vargas", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 11:25 AM", "txt": "Le preguntaste a Fatima Vargas por Ana María Manzanilla. A las 11:23 AM dijo que supuestamente ya tiene su documentación de dos años de incapacidad temporal, pero aún no la manda, y a las 11:25 AM quedó en avisarte («Claro»). Esperas a Fatima.", "det": "wa-hourly-2026-12-28-1129.md"},
   {"id": "w-1228-1107-herrajes-argentum", "urg": "amarillo", "whatsapp": {"chat": "Herrajes Administración", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 11:07 AM", "txt": "Primo Mario Ek reenvió una foto (11:04–11:07 AM): Argentum Palenque regresa una cerradura defectuosa del envío pasado. No hay correo con la indicación de si se trae el material, y pide a Stocks CORAH y a Moises Serrano que lo validen. No va dirigido a ti.", "det": "wa-hourly-2026-12-28-1129.md"},
   {"id": "w-1228-1102-urgencias-soudal", "urg": "amarillo", "whatsapp": {"chat": "Urgencias herramax", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 11:02 AM", "txt": "Yasmin Herramax avisó a las 11:02 AM que ya no hay sellador Soudal blanco y que lo venden seguido; pide que lo soliciten. Moises Serrano contestó «Enterado» a las 11:09 AM.", "det": "wa-hourly-2026-12-28-1129.md"},
@@ -6731,35 +6735,35 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-    {
-      "id": "s-1228-1152-scotia",
-      "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre)."
-    },
-    {
-      "id": "s-1228-1152-march-pagos",
-      "txt": "March preguntó a las 9:13 AM si ya quedaron pagadas las de hoy (Rappi, Scotia Juan, Home Depot y Telcel) o si te junta los montos. En Control_Gastos, Home Depot ••••8700 está en $0; Rappi ••••7806 vence el 30 por $9,332.67."
-    },
-    {
-      "id": "s-1228-1152-fatima",
-      "txt": "Fatima Vargas dijo a las 11:23 AM que Ana María Manzanilla supuestamente ya tiene su documentación de dos años de incapacidad temporal, pero aún no la manda. Quedó en avisarte."
-    },
-    {
-      "id": "s-1228-1152-herramax",
-      "txt": "En Urgencias herramax, Yasmin pidió solicitar sellador Soudal blanco porque ya no hay y se vende seguido; Moises contestó «Enterado» a las 11:09 AM."
-    },
-    {
-      "id": "s-1228-1152-telmex",
-      "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene revisarlo hoy."
-    },
-    {
-      "id": "s-1228-1152-manana",
-      "txt": "Mañana martes 29 dic, a las 9:00 AM, el calendario tiene los avisos «Pagar TC — Inbursa», «Pagar TC — Renta» y «Pagar TC — HSBC». Mañana también vencen Walmart y Coche Kix."
-    },
-    {
-      "id": "s-1228-1152-saul",
-      "txt": "Saul Cervera Merca quedó en decirte hoy lunes 28 dic su plan; decide a más tardar el martes 29."
-    }
-  ]
+  {
+    "id": "s-1228-1300-kia-eddie",
+    "txt": "Hoy ~1:30 PM: marcarle a Carlos Blanco antes de pasar a casa de Eddie Manuel Mendicuti por el Kia K3 prestado."
+  },
+  {
+    "id": "s-1228-1300-liz-escrituras",
+    "txt": "Responder a Liz Caja Chica (12:33 PM) si también resguarda las 2 escrituras/documentos de Cancún."
+  },
+  {
+    "id": "s-1228-1300-scotia-hoy",
+    "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre)."
+  },
+  {
+    "id": "s-1228-1300-march-pagos",
+    "txt": "Contestar a March (9:13 AM) si ya quedaron pagadas las de hoy (Rappi, Scotia Juan, Home Depot y Telcel) o si te junta los montos."
+  },
+  {
+    "id": "s-1228-1300-junta-herramax",
+    "txt": "Hoy sacar los 4 reportes del sistema (primero ventas de diciembre y existencias) y revisar la presentación de cierre de Herramax para la junta de mañana martes 29 a las 6:00 PM."
+  },
+  {
+    "id": "s-1228-1300-telmex",
+    "txt": "Revisar hoy en la app oficial de Telmex el saldo vencido de $444.00 del servicio 9999484229 (aviso de suspensión el jueves 31 dic)."
+  },
+  {
+    "id": "s-1228-1300-manana-tc",
+    "txt": "Mañana martes 29 dic a las 9:00 AM salen los avisos de calendario «Pagar TC — Inbursa», «Pagar TC — Renta» y «Pagar TC — HSBC» (también vencen Walmart y Coche Kix)."
+  }
+]
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
