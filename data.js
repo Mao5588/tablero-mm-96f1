@@ -17,11 +17,11 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek dom 27 dic 7:02 PM (inversor 53423E0096, deviceTime 2026-12-27 19:02:44): hoy 45.0/9.4/40.2 (gen/cons/exp), descarga 0, de red 5.4 · batería 0 W, SOC 100%, 54.3 V · paneles 0 W (noche), casa 501 W, red importando 501 W. Ayer cerrado (sáb 26 dic): gen 47.1 / cons 12.1 / exp 42.1 / descarga 0. Diciembre oficial (vista Año, mes 12): producción 1163.8 / consumo 786.5 / exportación 939.1 / descarga 1.1; Datos → Energía días 1–27 importación 589.2 / carga 33.3.",
-  leido: "Chess · Luxpowertek dom 27 dic 7:02 PM (Dic oficial vista Año 1163.8/786.5/939.1/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 45.0, consumido: 9.4, exportada: 40.2, descargada: 0, nota: "Chess · Luxpowertek dom 27 dic 7:02 PM (noche): hoy 45.0/9.4/40.2 (gen/cons/exp), descarga 0, de red 5.4 · batería 0 W, SOC 100%, 54.3 V · paneles 0 W, casa 501 W, red importando 501 W." },
-  ayer: { generado: 47.1, consumido: 12.1, exportada: 42.1, descargada: 0, nota: "sáb 26 dic, día cerrado: gen 47.1 / cons 12.1 / exp 42.1 / descarga 0." },
-  mesActual:   { nombre: "Diciembre", dias: "1–27", gen: 1163.8, cons: 786.5, exportada: 939.1, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 12), leídos por Chess dom 27 dic 7:02 PM: producción 1163.8 / consumo 786.5 / exportada 939.1 / descarga 1.1; Datos → Energía días 1–27 importado 589.2 / batería cargada 33.3. No se suman los días." },
+  fuente: "Chess · Luxpowertek lun 28 dic 6:41 AM (inversor 53423E0096, deviceTime 2026-12-28 06:41:35): amanecer, PV 23 W, casa 561 W, red importando 539 W · batería 0 W, SOC 100%, 53.8 V · hoy 0/6.0/0 (gen/cons/exp), de red 6.4, carga 0.5. Ayer cerrado (dom 27 dic): gen 45.0 / cons 12.0 / exp 40.2 / descarga 0, de red 8.2, carga 1.1. Diciembre oficial (vista Año, mes 12): producción 1163.8 / consumo 795.1 / exportación 939.1 / descarga 1.1; Datos → Energía días 1–28 importación 598.4 / carga 34.0. Rendimiento total 15.44 MWh.",
+  leido: "Chess · Luxpowertek lun 28 dic 6:41 AM (Dic oficial vista Año 1163.8/795.1/939.1/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
+  hoy:  { generado: 0, consumido: 6.0, exportada: 0, descargada: 0, nota: "Chess · Luxpowertek lun 28 dic 6:41 AM (amanecer): hoy 0/6.0/0 (gen/cons/exp), descarga 0, de red 6.4, carga 0.5 · PV 23 W, casa 561 W, red importando 539 W, SOC 100%, 53.8 V." },
+  ayer: { generado: 45.0, consumido: 12.0, exportada: 40.2, descargada: 0, nota: "dom 27 dic, día cerrado: gen 45.0 / cons 12.0 / exp 40.2 / descarga 0, de red 8.2, carga 1.1." },
+  mesActual:   { nombre: "Diciembre", dias: "1–28", gen: 1163.8, cons: 795.1, exportada: 939.1, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 12), leídos por Chess lun 28 dic 6:41 AM: producción 1163.8 / consumo 795.1 / exportada 939.1 / descarga 1.1; Datos → Energía días 1–28 importado 598.4 / batería cargada 34.0. No se suman los días." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
@@ -50,7 +50,8 @@ const SOLAR = {
     { dia: 24, gen: 19.7, cons: 13.7, exportada: 15.7, descargada: 0 },
     { dia: 25, gen: 23.6, cons: 11.7, exportada: 20.3, descargada: 0 },
     { dia: 26, gen: 47.1, cons: 12.1, exportada: 42.1, descargada: 0 },
-    { dia: 27, gen: 45.0, cons: 9.4, exportada: 40.2, descargada: 0, enCurso: true },
+    { dia: 27, gen: 45.0, cons: 12.0, exportada: 40.2, descargada: 0 },
+    { dia: 28, gen: 0, cons: 6.0, exportada: 0, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
