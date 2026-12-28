@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Actualizado 8:00 PM",
+  updated: "Actualizado 8:52 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6729,36 +6729,36 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-2000-checkin",
+    "id": "s-1227-2052-checkin",
     "txt": "Hoy domingo 27 dic, antes del vuelo AM 842 de las 10:15 PM (Terminal 2, llegada 12:20 AM del lunes 28), haz el check-in con la reserva DMVFSY si aún no lo hiciste. En Mau y Juan llegó un pase de Priority Pass a las 6:50 PM."
   },
   {
-    "id": "s-1227-2000-ipostal",
+    "id": "s-1227-2052-ipostal",
     "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; March preguntó si lo descartan o si dejas que cobren otro mes."
   },
   {
-    "id": "s-1227-2000-telmex",
+    "id": "s-1227-2052-telmex",
     "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy o mañana lunes 28."
   },
   {
-    "id": "s-1227-2000-posada",
-    "txt": "Hoy domingo 27 dic, Gabriel Canto llegaba a Mérida como a las 6:00 PM para definir en Carteras credimotors la fecha de la posada; si no quedó definida, ciérralo hoy."
-  },
-  {
-    "id": "s-1227-2000-lunes28-pagos",
+    "id": "s-1227-2052-lunes28-pagos",
     "txt": "Mañana lunes 28 dic vencen Rappi, Scotia Juan, Home Depot y Telcel, según March; en Control_Gastos diciembre vence Scotiabank Infinite ••••1586 por $59,785.38."
   },
   {
-    "id": "s-1227-2000-lunes28-planes",
-    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, empieza la instalación (del lunes 28 al jueves 31), y Costco con comida con Mary (hora por definir). Saul Cervera Merca quedó en decirte mañana su plan. También está el aviso de calendario Pagar TC — BBVA CASA a las 9:00 AM."
+    "id": "s-1227-2052-lunes28-planes",
+    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, Costco con Mary (hora por definir) y el aviso de calendario Pagar TC — BBVA CASA a las 9:00 AM. Saul Cervera Merca quedó en decirte mañana su plan."
   },
   {
-    "id": "s-1227-2000-naturaldry",
+    "id": "s-1227-2052-naturaldry",
     "txt": "Mañana lunes 28 dic llega el pedido NaturalDry de Amazon.mx; Kiehl's y la funda ORETECH ya se entregaron hoy."
   },
   {
-    "id": "s-1227-2000-fredy",
+    "id": "s-1227-2052-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
+  },
+  {
+    "id": "s-1227-2052-peacock",
+    "txt": "Peacock Premium Plus (Google Play, casamendicutiensenat) se renovó hoy domingo 27 dic a las 8:09 PM por $19.99 USD al mes, cobrado a Amex-2005."
   }
 ]
 const SALUD = {
@@ -7112,13 +7112,13 @@ const SUSCRIPCIONES = [
 { id:"u-apple-bill-449-1116", servicio:"Cargo Apple.com/BILL (sin recibo que lo identifique)", monto:449, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"Scotiabank TDC ••••1586 cargo $449.00 en APPLE.COM/BILL lun 16 nov 12:02 AM (alerta Hotmail + copia Gmail). No llegó un recibo de Apple por $449; a esa hora solo hay: Whitepaper.mx $265 (compra 15 nov), Ultra Successful prueba gratis 1 semana (renueva $265 el 22 nov), e iCloud+ 6 TB aviso de renovación $499 el 21 nov. No es el Apple One Premier (ese está en $529 y renueva el 19 nov).", gmail:GM("1a1e2f2db23bdc20","1a1e2f2db23bdc20"), outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACaYK4pQAAAA="), link:G("1a1e2f2db23bdc20") },
 { id:"u-loora",   servicio:"Loora AI (cuenta Apple ige.carrillopalma)", monto:399, moneda:"MXN", cadencia:"mensual", mensual:false, proxima:"20 nov", nota:"Apple avisó dom 15 nov 11:41 AM: Loora AI Monthly $399.00/mes, renueva 20 nov (cuenta Apple ige.carrillopalma)", gmail:GM("1a0c068dcfdcfa11","1a0c2413aa41d07d"), link:G("1a0c068dcfdcfa11") },
 { id:"u-vogue-apple", servicio:"Vogue – Yearly Subscription (Apple · Hotmail)", monto:399, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"5 dic", nota:"Apple avisó lun 30 nov 12:46 PM: se renueva automáticamente el 05/12/2026 por $399.00/año. Para evitar el cargo, cancelar al menos un día antes.", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA") },
+{ id:"u-casa-peacock", servicio:"Peacock Premium Plus (Google Play · casamendicutiensenat)", monto:396.82, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"28 ene 2027", nota:"RENOVÓ dom 27 dic 8:09 PM Mérida (recibo Google Play, fecha del recibo 28 dic 2:09 AM GMT): Peacock Premium Plus $19.99 USD/mes ≈ $396.82 MXN con FIX Banxico 19.851 del 24 dic · Amex-2005 · orden GPA.3322-5730-7593-43876..53 · casamendicutiensenat@gmail.com", gmail:GMCASA("1a2ba6925dc7ae7c","1a2ba6925dc7ae7c"), link:GCASA("1a2ba6925dc7ae7c") },
 { id:"u-casa-chatgpt", servicio:"ChatGPT Plus (Apple · casamendicutiensenat)", monto:393, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"28 dic", nota:"$19.99 USD ≈ $393 MXN · FIX Banxico $19.6598 (27 nov) · cobrado lun 30 nov: PayPal $19.99 USD a Apple Services 3:20 AM (Gmail casa 1a22bc1e17c8f2a8) y recibo Apple 7:43 AM Order MQFHZMX0YV «ChatGPT Plus (mensual) Se renovará el diciembre 28, 2026» · no confundir con ChatGPT Pro 100 $1,989 que renueva el 7 dic", gmail:GMCASA("1a22cb21c977954a","1a22cb21c977954a"), link:GCASA("1a22cb21c977954a") },
 { id:"u-healthsync", servicio:"Health Sync license for Withings (AppyHapps · Google Play)", monto:371.05, moneda:"MXN", cadencia:"trimestral", mensual:false, proxima:"~17 feb 2027", nota:"RENOVÓ HOY mar 17 nov 1:28 PM: recibo Google Play GPA.3341-3518-3357-34659..0 por $20.00/3 meses (IVA $2.76 incl.; el recibo no indica moneda: se tomó USD × FIX 18.5525 ≈ $371.05 MXN) · Mastercard-1894", gmail:GM("1a1eafb90bedf0d9","1a1eafb90bedf0d9"), link:G("1a1eafb90bedf0d9") },
 
   { id:"u-grokbot-apple-1208", servicio:"Grok Bot Premium (Apple · X Corp.)", monto:355, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"8 ene 2027", nota:"NUEVA · Apple confirmó mar 8 dic 6:26 PM (Gmail mau5588): oferta $355.00 durante 1 mes desde 08/12/2026; precio de renovación $709.00 al mes a partir del 08/01/2027 · recordatorio Apple jue 24 dic 3:59 PM (Gmail mau5588 y Hotmail): Premium (1 mes) $709.00/mes vence el 8 de enero · Apple «Tu compra reciente» 6:31 PM: compra de Grok Bot en un dispositivo no usado antes", gmail:GM("1a2583194c49fe45","1a258361563e5630"), link:G("1a2583194c49fe45") },
 { id:"u-casa-max", servicio:"HBO Max Standard (Google Play · casamendicutiensenat)", monto:341.46, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"17 dic", nota:"RENOVÓ ayer mar 17 nov 3:59 PM: $18.49 USD × FIX Banxico 18.4677 ≈ $341.46 MXN · casamendicutiensenat@gmail.com · recibo Google Play + PayPal $18.49 USD (id 7VD433085E5965525) · paga con PayPal mau5588@gmail.com · antes 17 oct", gmail:GMCASA("1a1eb85a91853f5c","1a1eb85a91853f5c"), link:GCASA("1a1eb85a91853f5c") },
 { id:"u-casa-hulu", servicio:"Hulu + Disney+ + Starz (PayPal · casamendicutiensenat)", monto:330, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"21 ene 2027", nota:"COBRÓ lun 21 dic 8:08 AM: recibo PayPal (casamendicutiensenat) $18.22 USD a AMEX ••1015 (PAYPAL *HULU). $18.22 USD ≈ $330 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · cobro 21 sep $18.22 (Hulu/Disney+/Starz line items); mes anterior $15.87", gmail:GMCASA("1a0c44c604a8b54c","1a0c44c604a8b54c"), link:GCASA("1a0c44c604a8b54c") },
-{ id:"u-casa-peacock", servicio:"Peacock Premium Plus (Google Play · casamendicutiensenat)", monto:308, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"28 oct", nota:"$16.99 USD ≈ $308 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · renovó 28 sep; sube a $19.99/mes desde 28 oct (aviso Google Play)", gmail:GMCASA("1a0e5c67025ff59d","1a0e5c67025ff59d"), link:GCASA("1a0e5c67025ff59d") },
 { id:"u-jefit", servicio:"JEFIT Elite (Google Play · PayPal)", monto:299, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"8 dic", nota:"renovó HOY dom 8 nov, 9:00 AM Google Play + PayPal $299.00 MXN (GPA.3366-6745-7951-40273..47, IVA $41.24, PayPal txn 476179696G1236015) · próxima 8 dic", gmail:GM("1a1bbad3f1561e0c","1a1bbad3f1561e0c"), link:G("1a1bbad3f1561e0c") },
 { id:"u-lumo",    servicio:"Lumosity Premium (Apple)",     monto:299,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"10 nov (vence, sin renovación automática)", nota:"Apple avisó el 25 oct que vence el 10 nov", gmail:GM("1a174a36cfbb0bab","1a174a36cfbb0bab"), link:G("1a174a36cfbb0bab") },
 { id:"u-windy",   servicio:"Windy Premium (Apple)",        monto:299,  moneda:"MXN", cadencia:"anual", mensual:false, proxima:"24 sep 2027", nota:"renovó 24 sep", gmail:GM("1a0d575d3f9bd4e5","1a0d575d3f9bd4e5"), link:G("1a0d575d3f9bd4e5") },
