@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Domingo 27 de diciembre de 2026",
-  updated: "Actualizado 5:52 PM",
+  updated: "Actualizado 7:00 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6729,35 +6729,35 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1227-1753-checkin",
-    "txt": "Hoy domingo 27 dic, March sigue esperando respuesta sobre el check-in del vuelo AM 842 (reserva DMVFSY). El vuelo sale a las 10:15 PM de la Terminal 2 y llega a las 12:20 AM del lunes 28."
+    "id": "s-1227-1900-checkin",
+    "txt": "Hoy domingo 27 dic, antes del vuelo AM 842 de las 10:15 PM (Terminal 2, llegada 12:20 AM del lunes 28), haz el check-in con la reserva DMVFSY si aún no lo hiciste; March sigue preguntando por él."
   },
   {
-    "id": "s-1227-1753-posada",
-    "txt": "Hoy domingo 27 dic, como a las 6:00 PM, Gabriel Canto llega a Mérida y en Carteras credimotors definen la fecha de la posada."
-  },
-  {
-    "id": "s-1227-1753-ipostal",
+    "id": "s-1227-1900-ipostal",
     "txt": "Hoy domingo 27 dic vence el almacenamiento gratis del correo M84756 en tu buzón iPostal1 de Wilshire; March preguntó si lo descartan o si dejas que cobren otro mes."
   },
   {
-    "id": "s-1227-1753-telmex",
-    "txt": "Hoy domingo 27 dic, Telmex recordó en Hotmail a las 12:22 PM el saldo vencido de $444.00 del servicio 9999484229. El aviso de las 9:10 AM pide pagar para evitar la suspensión el jueves 31 de diciembre."
+    "id": "s-1227-1900-telmex",
+    "txt": "Telmex tiene un saldo vencido de $444.00 del servicio 9999484229 y avisó que la suspensión sería el jueves 31 dic; conviene pagarlo hoy o mañana lunes 28."
   },
   {
-    "id": "s-1227-1753-marigabys",
-    "txt": "Para el after del jueves 31 dic en Marigabys, Geraldine Gracia contestó a las 5:06 PM que ya tiene plan pero quizá llegue; tú no le has contestado. Jose Sabido ya dijo que sí. Ruben va solo si termina temprano."
+    "id": "s-1227-1900-posada",
+    "txt": "Hoy domingo 27 dic, Gabriel Canto llegaba a Mérida como a las 6:00 PM para definir en Carteras credimotors la fecha de la posada; si no quedó definida, ciérralo hoy."
   },
   {
-    "id": "s-1227-1753-lunes28",
-    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, instalación (del lunes 28 al jueves 31; solo faltarían las mamparas de los baños), Costco y comida con Mary (hora por definir), y vence Scotiabank Infinite ••••1586 por $59,785.38. Saul Cervera Merca quedó en decirte mañana su plan."
+    "id": "s-1227-1900-lunes28-pagos",
+    "txt": "Mañana lunes 28 dic vencen Rappi, Scotia Juan, Home Depot y Telcel, según March; en Control_Gastos diciembre vence Scotiabank Infinite ••••1586 por $59,785.38."
   },
   {
-    "id": "s-1227-1753-tc-vencidas",
-    "txt": "Siguen 4 pagos de tarjeta vencidos sin marca de pago en Control_Gastos diciembre ($17,006.32 en total): Plata ••••9109 $5,731.66 (22 dic), Mercado Pago $2,266.02 y Scotia Travel World Elite ••••8664 $3,254.73 (23 dic), y Santander LikeU ••••8728 $5,753.91 (24 dic)."
+    "id": "s-1227-1900-lunes28-planes",
+    "txt": "Mañana lunes 28 dic: cumpleaños de aaron Gallo, empieza la instalación (del lunes 28 al jueves 31; solo faltarían las mamparas de los baños), y Costco con comida con Mary (hora por definir). Saul Cervera Merca quedó en decirte mañana su plan."
   },
   {
-    "id": "s-1227-1753-fredy",
+    "id": "s-1227-1900-naturaldry",
+    "txt": "Mañana lunes 28 dic llega el pedido NaturalDry de Amazon.mx ($339); Kiehl's y la funda ORETECH ya se entregaron hoy."
+  },
+  {
+    "id": "s-1227-1900-fredy",
     "txt": "Sigue pendiente confirmar si ya llamaste a Fredy Castillo: el sábado 26 a las 2:26 PM pidió «Apenas puedas me marcas por favor» y respondiste «te llamo en 2», sin confirmación de que la llamada ocurrió."
   }
 ]
