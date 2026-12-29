@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 9:02 AM (hora de Mérida)",
+  updated: "Actualizado 9:54 AM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6752,14 +6752,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1229-0902-atascon", "txt": "Contesta a El Atascon si los 3 tacos que pediste hoy martes 29 dic a las 8:29 AM son para comer ahí o para llevar; a las 8:34 AM preguntaron «Será para comer acá»."},
-  {"id": "s-1229-0902-costco", "txt": "Hoy martes 29 dic pasa a Costco por 2.5 kg de arrachera y las salsas para la cena del jueves 31 con «Viaje a San Francisco»; también les toca llevar el postre."},
-  {"id": "s-1229-0902-scotia", "txt": "Verifica hoy martes 29 dic el pago de Scotiabank Infinite ••••1586 por $59,785.38: vencía ayer lunes 28 dic y en el tablero sigue sin marca de pago."},
-  {"id": "s-1229-0902-rappi", "txt": "Prepara el pago de RappiCard ••••7806 por $9,332.67 sin intereses: vence mañana miércoles 30 dic y sigue sin marca de pago."},
-  {"id": "s-1229-0902-nomina", "txt": "Revisa el Excel «NOMINA SEM 01 DEL 21 AL 27 DE DICIEMBRE DE 2026 - Herramax tienda.xlsx» que Lizeth mandó hoy martes 29 dic a las 8:25 AM, y crúzalo con la lista de faltas de Daniel Poot."},
-  {"id": "s-1229-0902-herramax", "txt": "Antes de la junta de Herramax de hoy martes 29 dic a las 6:00 PM, saca los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisa la presentación de cierre de año."},
-  {"id": "s-1229-0902-pagos-hoy", "txt": "Hoy martes 29 dic vencen Walmart y Coche Kix, y RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana miércoles 30 dic vence BBVA Casa."},
-  {"id": "s-1229-0902-inbursa", "txt": "Recoge antes del jueves 31 dic la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; hoy martes 29 o mañana miércoles 30 puedes hacerlo para evitar que se cancele la Inbursa Sam's Club."}
+  {"id": "s-1229-0954-atascon", "txt": "Contesta a El Atascon si los 3 tacos que pediste hoy martes 29 dic a las 8:29 AM son para comer ahí o para llevar; a las 8:34 AM preguntaron «Será para comer acá»."},
+  {"id": "s-1229-0954-costco", "txt": "Hoy martes 29 dic pasa a Costco por 2.5 kg de arrachera y las salsas para la cena del jueves 31 con «Viaje a San Francisco»; también les toca llevar el postre."},
+  {"id": "s-1229-0954-scotia", "txt": "Verifica hoy martes 29 dic el pago de Scotiabank Infinite ••••1586 por $59,785.38: vencía ayer lunes 28 dic y sigue sin marca de pago."},
+  {"id": "s-1229-0954-rappi", "txt": "Prepara el pago de RappiCard ••••7806 por $9,332.67 sin intereses: vence mañana miércoles 30 dic y sigue sin marca de pago."},
+  {"id": "s-1229-0954-nomina", "txt": "Revisa el Excel «NOMINA SEM 01 DEL 21 AL 27 DE DICIEMBRE DE 2026 - Herramax tienda.xlsx» que Lizeth mandó hoy martes 29 dic a las 8:25 AM, y crúzalo con la lista de faltas de Daniel Poot. Freddy también mandó a las 9:10 AM la nómina de alumineros (NOM 0102 ALUMINEROS.xlsx)."},
+  {"id": "s-1229-0954-herramax", "txt": "Antes de la junta de Herramax de hoy martes 29 dic a las 6:00 PM, manda a la tienda la regla de compras a otras empresas del grupo y revisa la presentación de cierre, sobre todo las láminas 9 y 15."},
+  {"id": "s-1229-0954-pagos-hoy", "txt": "Hoy martes 29 dic vencen Walmart y Coche Kix, y RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana miércoles 30 dic vence BBVA Casa."},
+  {"id": "s-1229-0954-inbursa", "txt": "Recoge antes del jueves 31 dic la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; hoy martes 29 o mañana miércoles 30 puedes hacerlo para evitar que se cancele la Inbursa Sam's Club."}
 ]
 const SALUD = {
   avisos: [
@@ -7882,9 +7882,9 @@ const SEGURIDAD = [
 const URGENTES = [
   {
     "id": "cd-Resumen matutino",
-    "txt": "🤖 Mandar a la tienda la regla de compras a otras empresas del grupo antes de las 11, confirmar los ocho acuerdos de la lámina 15 para la junta de cierre de Herramax de hoy a las 6 PM, y revisar en la app del banco si ya quedó el pago del lunes 28. — Claude Duet · Resumen de la mañana · Entregado (mar 29 dic 2026, 8:05 AM Mérida; act. 8:08 AM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-29 · lectura 29 dic 2026, 9:24 AM Mérida · tareas sugeridas nuevas: aviso que dice ser de una cobradora, pedidos pagados de clientes y surtido de enero",
-    "fecha": "2026-12-29",
+    "txt": "🤖 Sacar los cuatro reportes para la junta del martes 29 a las 6 PM (primero ventas y existencias), mandar a la tienda la regla de compras a otras empresas del grupo, preguntar si llegó el material pagado de un cliente, y revisar el pago de Scotiabank (vencía el lun 28 dic) y Telmex solo en sus apps oficiales (el recordatorio de Telmex viene de una dirección que no es de Telmex). — Claude Duet · Resumen de la mañana · Entregado (lun 28 dic 2026, 8:02 AM Mérida; act. 8:06 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-28 · lectura 28 dic 2026, 9:24 AM Mérida",
+    "fecha": "2026-12-28",
     "sec": "urgente",
     "urg": "rojo",
     "src": "Trabajin · Claude Duet",
@@ -7892,13 +7892,13 @@ const URGENTES = [
   },
   {
     "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
-    "txt": "🤖 Revisar la presentación de cierre de año (19 láminas, sobre todo la 9 y la 15) antes de la junta de hoy martes 29 a las 6 PM; siguen por confirmar los ocho acuerdos de la lámina 15. Venta 2026 al 27 dic: $40.4 millones (+4.6% vs 2025); inventario por liquidar $2.3 millones en 1,953 claves. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (lun 28 dic 2026, 12:04 PM Mérida; act. 12:06 PM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-28 · actualizado 28 dic 2026, 12:06 PM · lectura 29 dic 2026, 9:24 AM Mérida · la gráfica de material por liquidar llega al 30 nov; cancelaciones y traspasos son opcionales",
-    "fecha": "2026-12-28",
+    "txt": "🤖 Ayer lunes 28, sacar los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisar la presentación de cierre de año (junta del martes 29 a las 6 PM); a las 8:00 AM todavía no había llegado ninguno. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (sáb 26 dic 2026, 9:21 PM Mérida; act. lun 28 dic, 8:01 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-26 · actualizado 28 dic 2026, 8:01 AM · lectura 28 dic 2026, 9:24 AM Mérida",
+    "fecha": "2026-12-26",
     "sec": "urgente",
     "urg": "rojo",
     "src": "Trabajin · Claude Duet",
-    "link": "https://drive.google.com/file/d/1sLP-YU6zTOTz5JF-v-ub5gjL1mzq2s7q/view"
+    "link": "https://drive.google.com/file/d/1-rnWjGjBAZBAsJ-qIqBuV7BNZTtp9NeQ/view"
   },
   {
     "id": "cd-Avisos del día-20261227",
