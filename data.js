@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 4:01 PM (hora de Mérida)",
+  updated: "Actualizado 4:58 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -68,6 +68,15 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {
+  "id": "r-1229-1800-mejora-junta",
+  "prio": true,
+  "urg": "rojo",
+  "dia": "hoy mar 29 dic · 6:00 PM",
+  "txt": "Junta de Herramax Mejora continua a las 6:00 PM. Giovanni avisó que solo Samuel faltará, con permiso.",
+  "det": "wa-hourly-2026-12-29-1629.md · Herramax Mejora continua / Giovanni Herramax (hora de Mérida)",
+  "hasta": "2026-12-29T19:00:00-06:00"
+ },
  {
   "id": "r-1230-1300-va-armando-recibo",
   "urg": "amarillo",
@@ -5244,6 +5253,45 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
  {
+  "id": "w-1229-1628-mejora-junta-6pm",
+  "urg": "rojo",
+  "whatsapp": {
+   "chat": "Herramax Mejora continua",
+   "verificado": true,
+   "nota": "nombre exacto según Chief; Giovanni avisó por privado"
+  },
+  "dia": "hoy mar 29 dic · 4:28–4:35 PM",
+  "txt": "Junta de Herramax Mejora continua hoy a las 6:00 PM. Preguntaste «Nos vemos a las 6 vdd?»; Nabile respondió «hola / 🔜» (4:35 PM). Giovanni avisó por privado que solo Samuel faltará porque pidió permiso (4:32 PM).",
+  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
+  "hasta": "2026-12-29T19:00:00-06:00"
+ },
+ {
+  "id": "w-1229-1621-dario-pizarron",
+  "urg": "amarillo",
+  "whatsapp": {
+   "chat": "Dario Alumayab",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 4:21–4:24 PM",
+  "txt": "Le reenviaste a Darío la lista del material para el pizarrón de la sala de juntas nueva, para ver si hay material raspado rescatable. Respondió «Oki / Lo reviso y te digo» (4:22 PM). Sigues esperando su respuesta.",
+  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
+  "hasta": "2026-12-31T23:59:00-06:00"
+ },
+ {
+  "id": "w-1229-1629-herrajes-carmen",
+  "urg": "amarillo",
+  "whatsapp": {
+   "chat": "Herrajes Administración",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 4:29 PM",
+  "txt": "Sobre el pedido de Ciudad del Carmen, Stocks CORAH respondió: «Solo este quedó pendiente / Ya contacte a Simion probablemente mañana temprano yo les pase respuesta». Se espera respuesta mañana miércoles 30 temprano.",
+  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
   "id": "w-1229-1443-march-cruce-nominas",
   "urg": "rojo",
   "whatsapp": {
@@ -5264,9 +5312,9 @@ const WHATSAPP = [
    "verificado": true,
    "nota": "nombre exacto según Chief"
   },
-  "dia": "hoy mar 29 dic · 2:56 PM",
-  "txt": "Primo Mario Ek avisó que ya se puede afectar el pedido de piso de venta para empezar a recibir; Armando Ojeda preguntó a Alfredo si tiene las hojas de las que ya están listas. A las 3:36 PM seguía sin respuesta en el grupo.",
-  "det": "wa-hourly-2026-12-29-1530.md (terminó 3:37 PM, hora de Mérida)",
+  "dia": "hoy mar 29 dic · 3:55 PM",
+  "txt": "A las 3:55 PM Primo Mario Ek preguntó a Armando si ya acabó las dos hojas de piso de venta que le faltaban desde la mañana. Sigue sin respuesta de Armando ni de Alfredo.",
+  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
   "hasta": "2026-12-31T23:59:00-06:00"
  },
  {
@@ -12754,39 +12802,39 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1229-1554-pagos-hoy",
+  "id": "s-1229-1658-junta-6pm",
   "urg": "rojo",
-  "txt": "Confirma hoy los pagos de Walmart y Coche Kix, que vencen hoy 29 dic, y el de RappiCard ••••7806 (Control de Gastos: $9,332.67; vence mañana 30 dic; mínimo indicado por RappiCard: $963)."
+  "txt": "Hoy a las 6:00 PM es la junta de Herramax Mejora continua. Giovanni avisó que solo Samuel faltará, porque pidió permiso."
  },
  {
-  "id": "s-1229-1554-nominas-march",
+  "id": "s-1229-1658-pagos-hoy",
   "urg": "rojo",
-  "txt": "Responde hoy a March si pides corregir las nóminas o las dejas así: la de Herramax tienda no refleja las incidencias reportadas, y en Alumineros hay tres personas con días o sueldo en $0."
+  "txt": "Confirma hoy los pagos de Walmart y Coche Kix, que vencen hoy 29 dic, y el de RappiCard ••••7806 (vence mañana 30 dic; mínimo indicado por RappiCard: $963)."
  },
  {
-  "id": "s-1229-1554-inbursa-firma",
+  "id": "s-1229-1658-nominas-march",
+  "urg": "rojo",
+  "txt": "Responde hoy a March si pides corregir las nóminas o las dejas así: la de Herramax tienda no refleja las incidencias reportadas, y en Alumineros hay personas con días o sueldo en $0."
+ },
+ {
+  "id": "s-1229-1658-dario-firma",
   "urg": "amarillo",
-  "txt": "Programa hoy o mañana la recogida de la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida (límite jue 31 dic) y recaba la firma de tu tía en la cotización de Alumayab que envió Fredy."
+  "txt": "Espera la respuesta de Darío sobre material raspado para el pizarrón de la sala de juntas nueva, y recaba la firma de tu tía en la cotización de Alumayab que envió Fredy."
  },
  {
-  "id": "s-1229-1554-cierre-herramax",
+  "id": "s-1229-1658-inbursa",
   "urg": "amarillo",
-  "txt": "Antes de la junta de cierre de Herramax de hoy a las 6:00 PM, revisa las láminas 9 y 15 de la presentación; siguen pendientes de confirmar los ocho acuerdos de la lámina 15. Según el grupo Herramax Mejora continua, solo faltará Samuel, con permiso."
+  "txt": "Antes del jueves 31 dic, recoge la tarjeta nueva de Inbursa y revisa el pago de Amex (mínimo $8,750)."
  },
  {
-  "id": "s-1229-1554-mary-renta",
+  "id": "s-1229-1658-sueno",
   "urg": "verde",
-  "txt": "Pide a Mary el monto de la compra de Costco para transferirle y acuerda con Maria Perera cuándo le llevas la renta de diciembre y revisan los préstamos."
+  "txt": "Acuéstate hoy antes de la 1:00 AM: anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura."
  },
  {
-  "id": "s-1229-1554-sueno",
+  "id": "s-1229-1658-manana",
   "urg": "verde",
-  "txt": "Acuéstate hoy antes de la 1:00 AM: anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura (Readiness 60)."
- },
- {
-  "id": "s-1229-1554-manana",
-  "urg": "verde",
-  "txt": "Mañana miércoles 30 dic: Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87) y tienes reunión con Saul Cervera Merca a las 4:30 PM. Confirma todavía la hora y el lugar de la posada de Carteras credimotors."
+  "txt": "Mañana miércoles 30 dic: Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87) y tienes reunión de publicaciones a las 4:30 PM. Stocks CORAH dijo que probablemente mañana temprano responde sobre Ciudad del Carmen."
  }
 ]
 const SALUD = {
