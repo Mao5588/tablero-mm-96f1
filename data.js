@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 12:00 AM (lecturas principales 11:58–11:59 PM del lun 28 dic)",
+  updated: "Actualizado 7:57 AM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6748,15 +6748,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1229-0001-gym", "txt": "Hoy martes 29 dic a las 6:30 AM tienes gimnasio con Alex Santiago; confirmaste que irás y él llegará más temprano."},
-  {"id": "s-1229-0001-costco", "txt": "Hoy martes 29 dic pasa a Costco por la arrachera y las salsas para la cena del jueves 31 con «Viaje a San Francisco»; también les toca llevar el postre."},
-  {"id": "s-1229-0001-herramax", "txt": "Antes de la junta de Herramax de hoy martes 29 dic a las 6:00 PM, saca los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisa la presentación de cierre de año."},
-  {"id": "s-1229-0001-scotia", "txt": "Verifica hoy martes 29 dic el pago de Scotiabank Infinite ••••1586 por $59,785.38: vencía ayer lunes 28 dic y en el tablero sigue sin marca de pago."},
-  {"id": "s-1229-0001-rappi", "txt": "Prepara el pago de RappiCard ••••7806 por $9,332.67 sin intereses: vence mañana miércoles 30 dic y sigue sin marca de pago."},
-  {"id": "s-1229-0001-calendario", "txt": "Hoy martes 29 dic a las 9:00 AM tu calendario tiene avisos de pago de Inbursa, Renta y HSBC. Hacia las 10:00 AM, don Enrique va con el cochito a Cumbres (VA CIRCUITO)."},
-  {"id": "s-1229-0001-cfe", "txt": "Envía a Match Veronica Mendicuti el recibo de CFE de la casa del abuelito; seguía pendiente en la ronda de WhatsApp de ayer lunes 28 dic a las 11:16 PM."},
-  {"id": "s-1229-0001-inbursa", "txt": "Recoge antes del jueves 31 dic la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; hoy martes 29 o mañana miércoles 30 puedes hacerlo para evitar que se cancele la Inbursa Sam's Club."}
-];
+  {"id": "s-1229-0757-costco", "txt": "Hoy martes 29 dic pasa a Costco por la arrachera y las salsas para la cena del jueves 31 con «Viaje a San Francisco»; también les toca llevar el postre."},
+  {"id": "s-1229-0757-scotia", "txt": "Verifica hoy martes 29 dic el pago de Scotiabank Infinite ••••1586 por $59,785.38: vencía ayer lunes 28 dic y en el tablero sigue sin marca de pago."},
+  {"id": "s-1229-0757-rappi", "txt": "Prepara el pago de RappiCard ••••7806 por $9,332.67 sin intereses: vence mañana miércoles 30 dic y sigue sin marca de pago."},
+  {"id": "s-1229-0757-herramax", "txt": "Antes de la junta de Herramax de hoy martes 29 dic a las 6:00 PM, saca los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisa la presentación de cierre de año."},
+  {"id": "s-1229-0757-enrique", "txt": "Hoy martes 29 dic hacia las 10:00 AM, don Enrique va con el cochito a Cumbres (VA CIRCUITO)."},
+  {"id": "s-1229-0757-cfe", "txt": "Envía a Match Veronica Mendicuti el recibo de CFE de la casa del abuelito; seguía pendiente en la ronda de WhatsApp de ayer lunes 28 dic a las 11:16 PM."},
+  {"id": "s-1229-0757-inbursa", "txt": "Recoge antes del jueves 31 dic la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; hoy martes 29 o mañana miércoles 30 puedes hacerlo para evitar que se cancele la Inbursa Sam's Club."},
+  {"id": "s-1229-0757-posada", "txt": "Mañana miércoles 30 dic está confirmada la reunión o posada de Carteras credimotors; todavía faltan hora y lugar."}
+]
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
