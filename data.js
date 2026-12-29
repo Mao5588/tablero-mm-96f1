@@ -70,7 +70,6 @@ const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4
 const RECORDATORIOS = [
   {"id": "r-1230-pasta-fernando-puc", "fijo": true, "urg": "amarillo", "dia": "mié 30 o jue 31 dic", "txt": "Terminar la pasta de Fernando Puc el miércoles 30 o jueves 31 dic (VA CIRCUITO).", "det": "WhatsApp VA CIRCUITO, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
   {"id": "r-0115-bonos-rene-mejia", "urg": "amarillo", "dia": "vie 15 ene 2027 (el 15 de cada mes)", "txt": "Bonos de René Mejía: $8,500 en efectivo el 15 de cada mes ($4,500 CEDIS Herramax y $4,000 Tienda Herramax).", "det": "WhatsApp, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)", "hasta": "2027-01-15T23:59:00-06:00"},
-  {"id":"r-1230-pasta-puc","urg":"amarillo","dia":"mié 30 – jue 31 dic · sin hora","txt":"Terminar la pasta de Fernando Puc entre el miércoles 30 y el jueves 31 dic (lugar no indicado).","det":"wa-hourly-2026-12-29-1025.md · VA CIRCUITO, Ángeles, 10:37 AM (hora de Mérida)","hasta":"2026-12-31T23:59:00-06:00"},
   {"id":"r-1230-amazon-horquillas","urg":"verde","dia":"mañana mié 30 dic · sin hora","txt":"Llegada estimada del pedido de Amazon de 1 artículo (6 horquillas); pago confirmado y ya va en camino.","det":"wa-hourly-2026-12-29-1025.md · Amazon México, 10:06 AM (hora de Mérida)","hasta":"2026-12-30T23:59:00-06:00"},
   {"id":"r-0105-0900-tc-platinum-amex","urg":"verde","dia":"mar 5 ene 2027 9:00 AM","txt":"Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).","det":"Google Calendar (principal) leído mar 29 dic 10:51 AM (hora de Mérida)","hasta":"2027-01-05T09:30:00-06:00"},
   {"id":"r-1229-unani-vacaciones","urg":"verde","dia":"14 dic 2026 – 12 ene 2027","txt":"Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).","det":"Google Calendar (principal) leído mar 29 dic 10:51 AM (hora de Mérida)","hasta":"2027-01-13T00:00:00-06:00"},
@@ -6765,7 +6764,7 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1229-1051-compras","txt":"Manda hoy martes 29 dic a la tienda la regla de compras a otras empresas del grupo; Claude Duet marcó ese pendiente para antes de las 11 AM."},
+  {"id":"s-1229-1051-compras","txt":"Revisa hoy martes 29 dic si ya se mandó a la tienda la regla de compras a otras empresas del grupo; Claude Duet lo marcó para antes de las 11 AM y la junta de Herramax es a las 6:00 PM."},
   {"id":"s-1229-1051-wise","txt":"Respóndele hoy a March si conviertes en Wise a 1 USD = 19.8644 MXN; sigue esperando desde las 9:28 AM."},
   {"id":"s-1229-1051-puc","txt":"Confirma hoy con Fredy Castillo la entrega de los $12,000 en efectivo para el material de Fernando Puc, y responde a Ángeles sobre el perfil que falta para el pizarrón de la sala nueva."},
   {"id":"s-1229-1051-pagos","txt":"Revisa hoy los pagos que March aún ve sin confirmación: Walmart, Coche Kix y el mínimo de RappiCard de $963. Para mañana miércoles 30 dic, RappiCard ••••7806 tiene $9,332.67 para no generar intereses y también vence BBVA Casa."},
