@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 11:57 AM (hora de Mérida)",
+  updated: "Actualizado 12:55 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -482,7 +482,11 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  {"id":"w-1229-1039-angeles-perfil-corah","urg":"rojo","whatsapp":{"chat":"Angeles Vidrios y Aluminios Circuito","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy mar 29 dic · 10:39 AM","txt":"Ángeles avisó que hay un perfil pendiente para CORAH; pidieron un pizarrón para la sala nueva atrás de RH. Alexander Tejero le comentó que se iba a conseguir. Sin respuesta tuya.","det":"wa-hourly-2026-12-29-1025.md","fijo":true},
+  {"id": "w-1229-1111-maria-perera", "urg": "amarillo", "whatsapp": {"chat": "Maria Perera", "verificado": true, "nota": "nombre exacto según Chief"}, "dia": "hoy mar 29 dic · 11:11 AM", "txt": "Maria Perera pidió revisar los préstamos y que le lleves la renta de diciembre si la tienes. Respondiste «sip»; no hay día ni hora acordados.", "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"},
+  {"id": "w-1229-1144-mau-juan-llamada", "urg": "amarillo", "whatsapp": {"chat": "Mau y Juan", "verificado": true, "nota": "nombre exacto según Chief"}, "dia": "hoy mar 29 dic · 11:44 AM", "txt": "Propusiste una llamada; a las 11:44 AM avisaron que te marcarían al terminar un corte en el taller de maquila. A las 12:01 PM propusiste reunirse en equipos de 3, sin fecha. La llamada y la reunión siguen sin confirmar.", "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"},
+  {"id": "w-1229-1159-match-sears", "urg": "amarillo", "whatsapp": {"chat": "Match Veronica Mendicuti", "verificado": true, "nota": "nombre exacto según Chief"}, "dia": "hoy mar 29 dic · 11:59 AM", "txt": "Quieres que Gabriel vea algo del número de la empresa, aparentemente una oferta de seguros. También sigue sin hora el plan de pasar a Sears con Match antes de buscar a su hijo.", "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)", "hasta": "2026-12-29T23:59:00-06:00"},
+  {"id": "w-1229-1108-klar-activacion", "urg": "amarillo", "whatsapp": {"chat": "Klar", "verificado": true, "nota": "nombre exacto según Chief"}, "dia": "hoy mar 29 dic · 11:08 AM", "txt": "Klar pide completar en la app los pasos pendientes de activación del crédito para que envíen la tarjeta física.", "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"},
+  {"id":"w-1229-1039-angeles-perfil-corah","urg":"rojo","whatsapp":{"chat":"Angeles Vidrios y Aluminios Circuito","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy mar 29 dic · 10:39 AM","txt":"Ángeles mandó la lista de materiales del pizarrón para CORAH (sala nueva atrás de RH). No tienen cristal de 1.00 × 2.15; sería prácticamente una hoja completa de 1.20 × 2.60. Falta conseguir el material.","det":"wa-hourly-2026-12-29-1025.md","fijo":true},
   {"id":"w-1229-0945-fredy-12000-puc","urg":"rojo","whatsapp":{"chat":"Fredy Castillo","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy mar 29 dic · 9:45 AM","txt":"Fredy pidió a las 9:45 AM $12,000 en efectivo para pagar el material de Fernando Puc; respondiste «Enseguida». Sigue sin confirmación la entrega del dinero a Fredy (VA CIRCUITO, 10:37 AM: a Fernando Puc le falta la pasta y debería quedar entre el miércoles 30 y el jueves 31).","det":"wa-hourly-2026-12-29-1025.md","fijo":true},
   {"id":"w-1229-1037-va-pasta-puc","urg":"amarillo","whatsapp":{"chat":"VA CIRCUITO","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy mar 29 dic · 10:37 AM","txt":"Ángeles informó que a Fernando Puc le falta la pasta y debería quedar entre mañana miércoles 30 y el jueves 31.","det":"wa-hourly-2026-12-29-1025.md","hasta":"2026-12-31T23:59:00-06:00","fijo":true},
   {"id":"w-1229-0815-march-pagos-29","urg":"rojo","whatsapp":{"chat":"March","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy mar 29 dic · 8:15 AM","txt":"Urgente: siguen sin confirmación los pagos de hoy mar 29 dic: Walmart, Coche Kix y Rappi, mínimo $963. Mañana miércoles 30 vence BBVA Casa. March también sigue esperando desde las 9:28 AM tu respuesta si conviertes hoy en Wise, a 1 USD = 19.8644 MXN.","det":"wa-hourly-2026-12-29-1025.md","hasta":"2026-12-30T23:59:00-06:00","fijo":true},
@@ -6766,14 +6770,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1229-1157-compras","txt":"Ya pasaron las 11 AM: revisa hoy martes 29 dic si se mandó a la tienda la regla de compras a otras empresas del grupo, que Claude Duet marcó para antes de esa hora. La junta de Herramax es a las 6:00 PM."},
-  {"id":"s-1229-1157-wise","txt":"Respóndele hoy a March si conviertes en Wise a 1 USD = 19.8644 MXN; sigue esperando desde las 9:28 AM."},
-  {"id":"s-1229-1157-puc","txt":"Confirma hoy con Fredy Castillo la entrega de los $12,000 en efectivo para el material de Fernando Puc, y responde a Ángeles sobre el perfil que falta para el pizarrón de la sala nueva."},
-  {"id":"s-1229-1157-pagos","txt":"Revisa hoy los pagos que March aún ve sin confirmación: Walmart, Coche Kix y el mínimo de RappiCard de $963. Mañana miércoles 30 dic vence RappiCard ••••7806, con $9,332.67 para no generar intereses."},
-  {"id":"s-1229-1157-plata","txt":"Confirma que reconoces las solicitudes de código de Banco Plata: una hoy a las 10:09 AM y dos ayer a las 5:19 PM."},
-  {"id":"s-1229-1157-junta","txt":"Antes de la junta de Herramax de hoy a las 6:00 PM, revisa la presentación de cierre de 19 láminas, sobre todo las láminas 9 y 15, y confirma los ocho acuerdos de la lámina 15."},
-  {"id":"s-1229-1157-sueno","txt":"Anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura, y te acostaste después de las 12 AM. Esta noche procura acostarte antes de la 1 AM."},
-  {"id":"s-1229-1157-manana","txt":"Mañana miércoles 30 dic define hora y lugar de la reunión de Carteras credimotors. Ángeles dijo que la pasta de Fernando Puc debería quedar entre el miércoles 30 y el jueves 31."}
+  {"id": "s-1229-1255-puc", "txt": "Confirma hoy con Fredy Castillo la entrega de los $12,000 en efectivo para el material de Fernando Puc. A las 11:26 AM Liz dijo que tiene $10,990.00."},
+  {"id": "s-1229-1255-pizarron", "txt": "Consigue hoy el material del pizarrón de CORAH: Ángeles dijo que no tienen cristal de 1.00 × 2.15 y que sería casi una hoja de 1.20 × 2.60."},
+  {"id": "s-1229-1255-wise", "txt": "Respóndele hoy a March si conviertes en Wise a 1 USD = 19.8644 MXN; sigue esperando desde las 9:28 AM."},
+  {"id": "s-1229-1255-pagos", "txt": "Revisa hoy los pagos que March aún ve sin confirmación: Walmart, Coche Kix y el mínimo de RappiCard de $963. Mañana miércoles 30 dic vence RappiCard ••••7806, con $9,332.67 para no generar intereses."},
+  {"id": "s-1229-1255-maria", "txt": "Acuerda con Maria Perera cuándo revisar los préstamos y llévale la renta de diciembre si la tienes; le respondiste «sip» a las 11:15 AM, sin fecha."},
+  {"id": "s-1229-1255-junta", "txt": "Antes de la junta de Herramax de hoy a las 6:00 PM, revisa la presentación de cierre, sobre todo las láminas 9 y 15, y confirma los ocho acuerdos de la lámina 15."},
+  {"id": "s-1229-1255-sueno", "txt": "Anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura, y te acostaste después de las 12 AM. Esta noche procura acostarte antes de la 1 AM."},
+  {"id": "s-1229-1255-manana", "txt": "Mañana miércoles 30 dic: reunión con Saul Cervera Merca a las 4:30 PM para las publicaciones del mes, y falta definir hora y lugar de Carteras credimotors. La pasta de Fernando Puc debería quedar entre el miércoles 30 y el jueves 31."}
 ]
 const SALUD = {
   avisos: [
