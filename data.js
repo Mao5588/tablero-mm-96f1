@@ -145,7 +145,7 @@ const RECORDATORIOS = [
  },
  {
   "id": "r-1229-mary-llamadas",
-  "prio": true,
+  "pendiente": false,
   "urg": "amarillo",
   "dia": "hoy mar 29 dic",
   "txt": "Avisarle a Mary Llamadas cuando llegues.",
