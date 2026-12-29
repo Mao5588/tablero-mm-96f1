@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 1:56 PM (hora de Mérida)",
+  updated: "Actualizado 2:57 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -69,6 +69,14 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-1230-1300-va-armando-recibo",
+  "urg": "amarillo",
+  "dia": "mañana mié 30 dic · 1:00 PM",
+  "txt": "Visita de Armando para pasar por recibo (zona Calle 64 / Calle 87, confirmada por Ángeles y VAC).",
+  "det": "wa-hourly-2026-12-29-1426.md · VA CIRCUITO, 2:00 PM (hora de Mérida)",
+  "hasta": "2026-12-30T14:00:00-06:00"
+ },
+ {
   "id": "r-1230-pasta-fernando-puc",
   "prio": true,
   "urg": "amarillo",
@@ -98,7 +106,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
  {
@@ -106,7 +114,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -209,7 +217,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -250,7 +258,7 @@ const RECORDATORIOS = [
   "urg": "amarillo",
   "dia": "jue 31 dic 2:00 PM",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2026-12-31T14:15:00-06:00"
  },
  {
@@ -282,7 +290,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 30 dic 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Volaris J (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2026-12-30T10:00:00-06:00"
  },
  {
@@ -290,7 +298,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 30 dic 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — HSBC Juan (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2026-12-30T10:00:00-06:00"
  },
  {
@@ -298,7 +306,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 30 dic 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Volaris (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2026-12-30T10:00:00-06:00"
  },
  {
@@ -306,7 +314,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído mar 29 dic 1:55 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 2:57 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
  },
  {
@@ -776,6 +784,54 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+ {
+  "id": "c-1229-1438-hsbc-9904",
+  "urg": "rojo",
+  "de": "HSBC México (HSBC_ClientesMX@hsbc.com.mx)",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy mar 29 dic, 2:38 PM · sin leer",
+  "asunto": "No olvides realizar tu pago. (HSBC Juan ••••9904)",
+  "porque": "Recordatorio de pago HSBC para tarjeta ••••9904 (Juan Zamorano Felix): monto $7,297.73, fecha límite 2 ene 2027.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2c386de7533891",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2c386de7533891",
+   "messageId": "1a2c386de7533891"
+  }
+ },
+ {
+  "id": "c-1229-1412-herramax-selladores",
+  "urg": "amarillo",
+  "de": "Suc. Leandro Valle Alumik (Didier Ramirez) / Bodega Circuito Herramax",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy mar 29 dic, 2:12 PM · sin leer",
+  "asunto": "RE: solicitud de selladores",
+  "porque": "Bodega Herramax pidió surtir 50 pzas de ACRYRUB Sellador Acrílico Blanco 300ml SOUDAL para Herramax-tienda (pasa el chofer); Didier (Alumik) pide apoyo con la reposición del producto.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2c36efaef7c357",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2c362e655e4702",
+   "messageId": "1a2c36efaef7c357"
+  }
+ },
+ {
+  "id": "c-1229-1357-hsbc-5670",
+  "urg": "rojo",
+  "de": "HSBC México (HSBC_ClientesMX@hsbc.com.mx)",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy mar 29 dic, 1:57 PM · sin leer",
+  "asunto": "No olvides realizar tu pago. (HSBC ••••5670)",
+  "porque": "Recordatorio de pago HSBC para tarjeta ••••5670 (Mauricio): monto $3,345.62, fecha límite 3 ene 2027.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2c36144818d71c",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2c36144818d71c",
+   "messageId": "1a2c36144818d71c"
+  }
+ },
  {
   "id": "c-1229-0825-lizeth-nomina-tienda",
   "urg": "amarillo",
@@ -5196,6 +5252,68 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+ {
+  "id": "w-1229-1435-mau-juan-vds",
+  "urg": "amarillo",
+  "whatsapp": {
+   "chat": "Mau y Juan",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 2:35 PM",
+  "txt": "Preguntaste a las 2:35 PM «Saldrás en algún momento de VDS? / Irás para Donde?» y estás en espera de respuesta.",
+  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)"
+ },
+ {
+  "id": "w-1229-1402-mary-llegada",
+  "urg": "amarillo",
+  "whatsapp": {
+   "chat": "Mary Llamadas",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 2:02 PM",
+  "txt": "Pediste Uber rumbo a casa de Mary; a las 2:02 PM pidió «Avísame cuando llegues / Toy en mi cusrto». Sigue pendiente cuánto le debes de Costco.",
+  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)"
+ },
+ {
+  "id": "w-1229-1400-va-armando-recibo",
+  "urg": "amarillo",
+  "whatsapp": {
+   "chat": "VA CIRCUITO",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 2:00 PM",
+  "txt": "Ángeles y VAC confirmaron visita para Armando mañana mié 30 dic a la 1:00 PM (ubicación zona Calle 64 / Calle 87) para pasar por un recibo.",
+  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)"
+ },
+ {
+  "id": "w-1229-1322-fredy-firma-alumayab",
+  "urg": "rojo",
+  "whatsapp": {
+   "chat": "Fredy Castillo",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 1:22 PM",
+  "txt": "Fredy envió foto de la cotización impresa de Alumayab; queda pendiente recabar la firma de tu tía para darle salida (sigue sin confirmar si aplica el mismo descuento a las 3 puertas adicionales).",
+  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
+  "prio": true
+ },
+ {
+  "id": "w-1229-1318-rappicard-aviso2",
+  "urg": "rojo",
+  "whatsapp": {
+   "chat": "RappiCard",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 1:18 PM",
+  "txt": "Segundo aviso del día: recuerda pagar antes de la fecha límite (mañana mié 30 dic; mínimo $963 hoy) para evitar intereses adicionales y comisión por pago tardío de hasta $400 + IVA.",
+  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
+  "prio": true
+ },
  {
   "id": "w-1229-1307-fredy-descuento-puertas",
   "urg": "rojo",
@@ -12643,36 +12761,39 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1229-1355-fredy",
-  "txt": "Respóndele hoy a Fredy Castillo si aplica el mismo descuento al aluminio de las 3 puertas adicionales, y confirma la entrega de los $12,000 en efectivo para el material de Fernando Puc."
+  "id": "s-1229-1457-pagos-hoy",
+  "urg": "rojo",
+  "txt": "Confirma o realiza hoy los pagos pendientes: RappiCard (segundo aviso 1:18 PM, mínimo $963, límite mañana 30 dic para evitar comisión tardía de hasta $400 + IVA), Walmart y Coche Kix."
  },
  {
-  "id": "s-1229-1355-pagos",
-  "txt": "Revisa hoy los pagos sin confirmación en WhatsApp: Walmart, Coche Kix y el mínimo de RappiCard de $963. Mañana miércoles 30 dic vence RappiCard ••••7806, con $9,332.67 para no generar intereses."
+  "id": "s-1229-1457-hsbc-enero",
+  "urg": "amarillo",
+  "txt": "Programa los dos pagos HSBC recién recordados por correo: HSBC Juan ••••9904 ($7,297.73, vence 2 ene) y HSBC ••••5670 ($3,345.62, vence 3 ene)."
  },
  {
-  "id": "s-1229-1355-junta",
-  "txt": "Antes de la junta de cierre de Herramax de hoy a las 6:00 PM, revisa las láminas 9 y 15 de la presentación y confirma los ocho acuerdos de la lámina 15."
+  "id": "s-1229-1457-alumayab-firma",
+  "urg": "amarillo",
+  "txt": "Recaba la firma de tu tía en la cotización impresa de Alumayab que envió Fredy a la 1:22 PM para darle salida, y confirma si aplica el mismo descuento a las 3 puertas adicionales."
  },
  {
-  "id": "s-1229-1355-chapa",
-  "txt": "Hoy puedes pedir el material de chapa industria: Carlos Madariaga avisó a las 12:41 PM que ya es posible. Los molinetes siguen pendientes."
+  "id": "s-1229-1457-selladores",
+  "urg": "amarillo",
+  "txt": "Revisa la solicitud de 50 selladores ACRYRUB blancos para Herramax-tienda (Didier en Alumik pidió apoyo con la reposición a las 2:12 PM) antes del cierre de hoy."
  },
  {
-  "id": "s-1229-1355-sears-noemi",
-  "txt": "Si vas hoy al lugar de Match Veronica, recuerda que pidió no hablar porque Jenny está grabando; acuerda con ella la hora para ir a Sears. También sigue pendiente recoger hoy la nevera con Noemi."
+  "id": "s-1229-1457-mary-renta",
+  "urg": "verde",
+  "txt": "Avisa a Mary al llegar y pídele el monto de Costco para transferirle; aprovecha hoy o mañana para acordar con Maria Perera la entrega de la renta de diciembre y revisión de préstamos."
  },
  {
-  "id": "s-1229-1355-personales",
-  "txt": "Acuerda hoy o mañana con Maria Perera cuándo revisar los préstamos y llevarle la renta de diciembre, y decide si haces la conversión en Wise que te consultó March."
+  "id": "s-1229-1457-sueno",
+  "urg": "verde",
+  "txt": "Procura acostarte antes de la 1:00 AM hoy: dormiste 5 h 17 min según Ultrahuman (recuperación 77) y 4.47 h según Oura (Readiness 60, sueño 53)."
  },
  {
-  "id": "s-1229-1355-sueno",
-  "txt": "Esta noche procura acostarte antes de la 1 AM: anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura. Oura marcó hoy una disposición de 60."
- },
- {
-  "id": "s-1229-1355-manana",
-  "txt": "Mañana miércoles 30 dic tienes reunión con Saul Cervera Merca a las 4:30 PM; define hora y lugar de la posada de Carteras credimotors."
+  "id": "s-1229-1457-manana",
+  "urg": "verde",
+  "txt": "Mañana miércoles 30 dic tienes visita de Armando por recibo (1:00 PM, zona Calle 64 / Calle 87) y junta de REDES VA PRIVADO (4:30 PM); además confirma hora y lugar de Carteras credimotors."
  }
 ]
 const SALUD = {
