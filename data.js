@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 7:54 PM",
+  updated: "Actualizado 8:57 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -475,7 +475,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  {"id": "w-1228-1715-viaje-sf-cena", "whatsapp": {"chat": "Viaje a San Francisco", "verificado": true, "nota": "nombre exacto según Chief"}, "dia": "hoy lun 28 dic · 7:15–7:17 PM", "txt": "Viaje a San Francisco: pendiente contestar a Match Veronica, quien propone cenar juntos el 31 de diciembre y espera respuesta del grupo. Opciones: carnes asadas (las haría Rodolfo), encargar algo, comparar arracheras, la picaña ahumada para 7–8 personas o lo «clásico» de la señora que cocinó el brisket.", "det": "wa-hourly-2026-12-28-1922.md", "urg": "amarillo", "hasta": "2026-12-31T23:59:00-06:00"},
+  {"id": "w-1228-1715-viaje-sf-cena", "whatsapp": {"chat": "Viaje a San Francisco", "verificado": true, "nota": "nombre exacto según Chief"}, "dia": "hoy lun 28 dic · 7:29–7:40 PM", "txt": "Viaje a San Francisco: la cena del 31 dic ya quedó definida (7:29–7:40 PM). Serán 6 personas y Diana pide no llevar nada; ella encargó jamón con Schirp y hará espagueti, arrachera de Costco y una ensalada. De botana habrá jamón serrano. A ustedes les toca llevar el postre. Todavía falta la hora.", "det": "wa-hourly-2026-12-28-2024.md", "urg": "amarillo", "hasta": "2026-12-31T23:59:00-06:00"},
   {
     "id": "w-1228-1714-va-enrique-cumbres",
     "urg": "amarillo",
@@ -6748,15 +6748,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id": "s-1228-1954-scotia", "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses; en el tablero sigue sin marca de pago. Verifica en tu app antes de que termine el día."},
-  {"id": "s-1228-1954-reportes", "txt": "Termina hoy lunes 28 dic los cuatro reportes del sistema (primero ventas de diciembre, existencias, cancelaciones y traspasos) y revisa la presentación de cierre de Herramax para la junta de mañana martes 29 a las 6:00 PM."},
-  {"id": "s-1228-1954-cfe", "txt": "Manda a Match Veronica Mendicuti el recibo de CFE de la casa del abuelito, que pidió hoy a las 3:59 PM; en la ronda de WhatsApp de las 7:22 PM todavía no se ve enviado."},
-  {"id": "s-1228-1954-san-francisco", "txt": "Contesta en «Viaje a San Francisco» a la propuesta de Veronica para la cena del 31 de diciembre; faltan por definir la hora, el lugar y el menú."},
-  {"id": "s-1228-1954-sueno", "txt": "Hoy Ultrahuman registró 5h 41m de sueño (01:48–08:45) y Oura marca Readiness 63; procura dormirte esta noche antes de la 1:00 AM."},
-  {"id": "s-1228-1954-enrique", "txt": "Mañana martes 29 dic, alrededor de las 10:00 AM, don Enrique va con el cochito a Cumbres (VA CIRCUITO)."},
-  {"id": "s-1228-1954-calendario-manana", "txt": "Mañana martes 29 dic a las 9:00 AM tu calendario tiene avisos de pago de TC Inbursa, Renta y HSBC; revisa cada uno en Control_Gastos."},
-  {"id": "s-1228-1954-inbursa", "txt": "Aprovecha mañana martes 29 dic para recoger la nueva Tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; el límite es el jueves 31 dic."},
-]
+  { id: "s-1228-2057-scotia", txt: "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por \$59,785.38 sin intereses; en Control_Gastos sigue sin marca de pago. Verifica en tu app antes de que termine el día." },
+  { id: "s-1228-2057-reportes", txt: "Termina hoy lunes 28 dic los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisa la presentación de cierre de Herramax para la junta del martes 29 a las 6:00 PM." },
+  { id: "s-1228-2057-postre", txt: "Para la cena del jueves 31 dic con el grupo «Viaje a San Francisco», a ustedes les toca llevar el postre; la hora todavía no está definida." },
+  { id: "s-1228-2057-cfe", txt: "Manda a Match Veronica Mendicuti el recibo de CFE de la casa del abuelito, que pidió hoy a las 3:59 PM; en la ronda de WhatsApp de las 8:24 PM sigue entre los pendientes." },
+  { id: "s-1228-2057-sueno", txt: "Hoy Ultrahuman registró 5 h 41 min de sueño (01:48–08:45) y Oura marca Readiness 63; procura dormirte esta noche antes de la 1:00 AM." },
+  { id: "s-1228-2057-enrique", txt: "Mañana martes 29 dic, alrededor de las 10:00 AM, don Enrique va con el cochito a Cumbres (VA CIRCUITO)." },
+  { id: "s-1228-2057-calendario-manana", txt: "Mañana martes 29 dic a las 9:00 AM tu calendario tiene avisos de pago de TC Inbursa, Renta y HSBC; revisa cada uno en Control_Gastos." },
+  { id: "s-1228-2057-inbursa", txt: "Aprovecha mañana martes 29 dic para recoger la nueva Tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; el límite es el jueves 31 dic." },
+];
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
