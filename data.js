@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 4:58 PM (hora de Mérida)",
+  updated: "Actualizado 5:55 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -68,6 +68,14 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {
+  "id": "r-1230-pedro-alejandro-cumple",
+  "urg": "verde",
+  "dia": "mañana mié 30 dic · todo el día",
+  "txt": "Cumpleaños de Pedro Alejandro.",
+  "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
  {
   "id": "r-1229-1800-mejora-junta",
   "prio": true,
@@ -5262,6 +5270,32 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
  {
+  "id": "w-1229-1731-dany-motores",
+  "urg": "rojo",
+  "whatsapp": {
+   "chat": "Dany Dany Pot",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 5:23–5:31 PM",
+  "txt": "Dany avisó a las 5:23 PM: «Buenas tardes mau tengo venta sin factura de motores te lo llevo» (respondiste «Gracias»). A las 5:31 PM preguntó: «Te lo alcanzo o vienes mau». Espera tu respuesta para coordinar la entrega.",
+  "det": "wa-hourly-2026-12-29-1726.md (terminó 5:37 PM, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "w-1229-1641-giovanni-incidencia",
+  "urg": "amarillo",
+  "whatsapp": {
+   "chat": "Giovanni Herramax",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy mar 29 dic · 4:37–4:41 PM",
+  "txt": "Giovanni envió foto de una empleada frente a la computadora de mostrador de Herramax con una pantalla de juego o dibujo: «No se si un juego o este asiendo su tarea de la escuela pero así desaprovechar su tiempo envés de contar remache o tornillos» (4:37 PM). Reaccionaste con 😕 (4:39 PM) y Giovanni preguntó a las 4:41 PM: «Le comento a Daniel». Sigue sin respuesta.",
+  "det": "wa-hourly-2026-12-29-1726.md (terminó 5:37 PM, hora de Mérida)",
+  "hasta": "2026-12-31T23:59:00-06:00"
+ },
+ {
   "id": "w-1229-1628-mejora-junta-6pm",
   "urg": "rojo",
   "whatsapp": {
@@ -5270,7 +5304,7 @@ const WHATSAPP = [
    "nota": "nombre exacto según Chief; Giovanni avisó por privado"
   },
   "dia": "hoy mar 29 dic · 4:28–4:35 PM",
-  "txt": "Junta de Herramax Mejora continua hoy a las 6:00 PM. Preguntaste «Nos vemos a las 6 vdd?»; Nabile respondió «hola / 🔜» (4:35 PM). Giovanni avisó por privado que solo Samuel faltará porque pidió permiso (4:32 PM).",
+  "txt": "Junta de Herramax Mejora continua hoy a las 6:00 PM. Preguntaste «Nos vemos a las 6 vdd?»; Nabile respondió «hola / 🔜» (4:35 PM). Giovanni avisó por privado que Samuel faltará porque pidió permiso (4:32 PM). A las 4:41 PM Don Charlie Dominguez avisó que por una urgencia pidió permiso a Daniel y tampoco podrá asistir.",
   "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
   "hasta": "2026-12-29T19:00:00-06:00"
  },
@@ -12811,41 +12845,41 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1229-1658-junta-6pm",
+  "id": "s-1229-1755-junta-6pm",
   "urg": "rojo",
-  "txt": "Hoy a las 6:00 PM es la junta de Herramax Mejora continua. Giovanni avisó que solo Samuel faltará, porque pidió permiso."
+  "txt": "Hoy a las 6:00 PM es la junta de Herramax Mejora continua. Faltarán Samuel y Don Charlie Dominguez, los dos con permiso."
  },
  {
-  "id": "s-1229-1658-pagos-hoy",
+  "id": "s-1229-1755-dany-motores",
+  "urg": "rojo",
+  "txt": "Responde a Dany Dany Pot si te alcanza los motores de la venta sin factura o si vas tú: a las 5:31 PM preguntó «Te lo alcanzo o vienes mau»."
+ },
+ {
+  "id": "s-1229-1755-pagos-hoy",
   "urg": "rojo",
   "txt": "Confirma hoy los pagos de Walmart y Coche Kix, que vencen hoy 29 dic, y el de RappiCard ••••7806 (vence mañana 30 dic; mínimo indicado por RappiCard: $963)."
  },
  {
-  "id": "s-1229-1658-nominas-march",
+  "id": "s-1229-1755-nominas-march",
   "urg": "rojo",
   "txt": "Responde hoy a March si pides corregir las nóminas o las dejas así: la de Herramax tienda no refleja las incidencias reportadas, y en Alumineros hay personas con días o sueldo en $0."
  },
  {
-  "id": "s-1229-1658-dario-firma",
+  "id": "s-1229-1755-giovanni",
   "urg": "amarillo",
-  "txt": "Espera la respuesta de Darío sobre material raspado para el pizarrón de la sala de juntas nueva, y recaba la firma de tu tía en la cotización de Alumayab que envió Fredy."
+  "txt": "Giovanni preguntó si le comenta a Daniel lo de la empleada en la computadora de mostrador de Herramax. Sigue sin tu respuesta."
  },
  {
-  "id": "s-1229-1658-inbursa",
-  "urg": "amarillo",
-  "txt": "Antes del jueves 31 dic, recoge la tarjeta nueva de Inbursa y revisa el pago de Amex (mínimo $8,750)."
- },
- {
-  "id": "s-1229-1658-sueno",
+  "id": "s-1229-1755-sueno",
   "urg": "verde",
   "txt": "Acuéstate hoy antes de la 1:00 AM: anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura."
  },
  {
-  "id": "s-1229-1658-manana",
+  "id": "s-1229-1755-manana",
   "urg": "verde",
-  "txt": "Mañana miércoles 30 dic: Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87) y tienes reunión de publicaciones a las 4:30 PM. Stocks CORAH dijo que probablemente mañana temprano responde sobre Ciudad del Carmen."
+  "txt": "Mañana miércoles 30 dic: cumpleaños de Pedro Alejandro, Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87), y vence RappiCard ••••7806."
  }
-]
+];
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
@@ -13965,6 +13999,14 @@ const SEGURIDAD = [
 
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
+  {
+    "id": "cd-1229-1654-mac-device",
+    "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on Mac» (Mexico City) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (mar 29 dic 2026, 4:54 PM Mérida).",
+    "det": "Gmail mau5588 · Anthropic · 29 dic 2026 4:54 PM Mérida · id 1a2c4038c8097668",
+    "fecha": "2026-12-29",
+    "sec": "urgente",
+    "urg": "rojo"
+  },
   {
     "id": "cd-Resumen matutino",
     "txt": "🤖 Mandar a la tienda la regla de compras a otras empresas del grupo antes de las 11, confirmar los ocho acuerdos de la lámina 15 y revisar en la app del banco si ya quedó el pago del lunes 28; hoy es la junta de cierre de Herramax a las 6 PM y la presentación ya está lista. — Claude Duet · Resumen de la mañana · Entregado (mar 29 dic 2026, 8:05 AM Mérida; act. 8:08 AM).",
