@@ -475,7 +475,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
-  {"id": "w-1228-1715-viaje-sf-cena", "whatsapp": {"chat": "Viaje a San Francisco", "verificado": true, "nota": "nombre exacto en la ronda de Chief"}, "dia": "hoy lun 28 dic · 7:15–7:17 PM", "txt": "Viaje a San Francisco: Match Veronica propone cenar juntos el 31 de diciembre y espera respuesta del grupo. Opciones: carnes asadas (las haría Rodolfo), encargar algo, comparar arracheras, la picaña ahumada para 7–8 personas o lo «clásico» de la señora que cocinó el brisket.", "det": "wa-hourly-2026-12-28-1922.md", "urg": "amarillo", "hasta": "2026-12-31T23:59:00-06:00"},
+  {"id": "w-1228-1715-viaje-sf-cena", "whatsapp": {"chat": "Viaje a San Francisco", "verificado": true, "nota": "nombre exacto según Chief"}, "dia": "hoy lun 28 dic · 7:15–7:17 PM", "txt": "Viaje a San Francisco: pendiente contestar a Match Veronica, quien propone cenar juntos el 31 de diciembre y espera respuesta del grupo. Opciones: carnes asadas (las haría Rodolfo), encargar algo, comparar arracheras, la picaña ahumada para 7–8 personas o lo «clásico» de la señora que cocinó el brisket.", "det": "wa-hourly-2026-12-28-1922.md", "urg": "amarillo", "hasta": "2026-12-31T23:59:00-06:00"},
   {
     "id": "w-1228-1714-va-enrique-cumbres",
     "urg": "amarillo",
