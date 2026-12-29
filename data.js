@@ -119,11 +119,29 @@ const RECORDATORIOS = [
  },
  {
   "id": "r-1229-sears-veronica",
-  "prio": true,
+  "pendiente": false,
   "urg": "amarillo",
   "dia": "hoy mar 29 dic",
   "txt": "Ir a Sears con Match Veronica antes de buscar a su hijo: ella dijo «Vamos» (12:43 PM), sin hora fija. Si pasas a su lugar, no hables: Jenny está grabando.",
   "det": "WhatsApp de hoy mar 29 dic (vía Chief 1:18 PM, hora de Mérida)",
+  "hasta": "2026-12-29T23:59:00-06:00"
+ },
+ {
+  "id": "r-1230-1300-armando-recibo",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "mié 30 dic, 1:00 PM",
+  "txt": "Armando pasa por un recibo en Calle 64 con Calle 87 (VA CIRCUITO).",
+  "det": "WhatsApp VA CIRCUITO (vía Chief 2:40 PM mar 29 dic, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "r-1229-mary-llamadas",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "hoy mar 29 dic",
+  "txt": "Avisarle a Mary Llamadas cuando llegues.",
+  "det": "WhatsApp de hoy mar 29 dic (vía Chief 2:40 PM, hora de Mérida)",
   "hasta": "2026-12-29T23:59:00-06:00"
  },
  {
