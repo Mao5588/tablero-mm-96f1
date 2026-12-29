@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 8:57 PM",
+  updated: "Actualizado 9:53 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6748,14 +6748,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  { id: "s-1228-2057-scotia", txt: "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por \$59,785.38 sin intereses; en Control_Gastos sigue sin marca de pago. Verifica en tu app antes de que termine el día." },
-  { id: "s-1228-2057-reportes", txt: "Termina hoy lunes 28 dic los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisa la presentación de cierre de Herramax para la junta del martes 29 a las 6:00 PM." },
-  { id: "s-1228-2057-postre", txt: "Para la cena del jueves 31 dic con el grupo «Viaje a San Francisco», a ustedes les toca llevar el postre; la hora todavía no está definida." },
-  { id: "s-1228-2057-cfe", txt: "Manda a Match Veronica Mendicuti el recibo de CFE de la casa del abuelito, que pidió hoy a las 3:59 PM; en la ronda de WhatsApp de las 8:24 PM sigue entre los pendientes." },
-  { id: "s-1228-2057-sueno", txt: "Hoy Ultrahuman registró 5 h 41 min de sueño (01:48–08:45) y Oura marca Readiness 63; procura dormirte esta noche antes de la 1:00 AM." },
-  { id: "s-1228-2057-enrique", txt: "Mañana martes 29 dic, alrededor de las 10:00 AM, don Enrique va con el cochito a Cumbres (VA CIRCUITO)." },
-  { id: "s-1228-2057-calendario-manana", txt: "Mañana martes 29 dic a las 9:00 AM tu calendario tiene avisos de pago de TC Inbursa, Renta y HSBC; revisa cada uno en Control_Gastos." },
-  { id: "s-1228-2057-inbursa", txt: "Aprovecha mañana martes 29 dic para recoger la nueva Tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; el límite es el jueves 31 dic." },
+  { id: "s-1228-2153-scotia", txt: "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por \$59,785.38 sin intereses; en Control_Gastos sigue sin marca de pago. Verifica en tu app antes de que termine el día." },
+  { id: "s-1228-2153-reportes", txt: "Termina hoy lunes 28 dic los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisa la presentación de cierre de Herramax para la junta del martes 29 a las 6:00 PM." },
+  { id: "s-1228-2153-postre", txt: "Para la cena del jueves 31 dic con el grupo «Viaje a San Francisco», a ustedes les toca llevar el postre; la hora todavía no está definida." },
+  { id: "s-1228-2153-cfe", txt: "Manda a Match Veronica Mendicuti el recibo de CFE de la casa del abuelito, que pidió hoy a las 3:59 PM; en la ronda de WhatsApp de las 9:31 PM sigue entre los pendientes." },
+  { id: "s-1228-2153-sueno", txt: "Hoy Ultrahuman registró 5 h 41 min de sueño (01:48–08:45) y Oura marca Readiness 63; procura dormirte esta noche antes de la 1:00 AM." },
+  { id: "s-1228-2153-enrique", txt: "Mañana martes 29 dic, alrededor de las 10:00 AM, don Enrique va con el cochito a Cumbres (VA CIRCUITO)." },
+  { id: "s-1228-2153-calendario-manana", txt: "Mañana martes 29 dic a las 9:00 AM tu calendario tiene avisos de pago de TC Inbursa, Renta y HSBC; revisa cada uno en Control_Gastos." },
+  { id: "s-1228-2153-inbursa", txt: "Aprovecha mañana martes 29 dic para recoger la nueva Tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; el límite es el jueves 31 dic." },
 ];
 const SALUD = {
   avisos: [
