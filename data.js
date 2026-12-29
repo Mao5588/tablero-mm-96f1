@@ -7882,9 +7882,9 @@ const SEGURIDAD = [
 const URGENTES = [
   {
     "id": "cd-Resumen matutino",
-    "txt": "🤖 Sacar los cuatro reportes para la junta del martes 29 a las 6 PM (primero ventas y existencias), mandar a la tienda la regla de compras a otras empresas del grupo, preguntar si llegó el material pagado de un cliente, y revisar el pago de Scotiabank (vencía el lun 28 dic) y Telmex solo en sus apps oficiales (el recordatorio de Telmex viene de una dirección que no es de Telmex). — Claude Duet · Resumen de la mañana · Entregado (lun 28 dic 2026, 8:02 AM Mérida; act. 8:06 AM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-28 · lectura 28 dic 2026, 9:24 AM Mérida",
-    "fecha": "2026-12-28",
+    "txt": "🤖 Mandar a la tienda la regla de compras a otras empresas del grupo antes de las 11, confirmar los ocho acuerdos de la lámina 15 para la junta de cierre de Herramax de hoy a las 6 PM, y revisar en la app del banco si ya quedó el pago del lunes 28. — Claude Duet · Resumen de la mañana · Entregado (mar 29 dic 2026, 8:05 AM Mérida; act. 8:08 AM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-29 · lectura 29 dic 2026, 9:24 AM Mérida · tareas sugeridas nuevas: aviso que dice ser de una cobradora, pedidos pagados de clientes y surtido de enero",
+    "fecha": "2026-12-29",
     "sec": "urgente",
     "urg": "rojo",
     "src": "Trabajin · Claude Duet",
@@ -7892,13 +7892,13 @@ const URGENTES = [
   },
   {
     "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
-    "txt": "🤖 Ayer lunes 28, sacar los cuatro reportes del sistema (primero ventas de diciembre y existencias) y revisar la presentación de cierre de año (junta del martes 29 a las 6 PM); a las 8:00 AM todavía no había llegado ninguno. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (sáb 26 dic 2026, 9:21 PM Mérida; act. lun 28 dic, 8:01 AM).",
-    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-26 · actualizado 28 dic 2026, 8:01 AM · lectura 28 dic 2026, 9:24 AM Mérida",
-    "fecha": "2026-12-26",
+    "txt": "🤖 Revisar la presentación de cierre de año (19 láminas, sobre todo la 9 y la 15) antes de la junta de hoy martes 29 a las 6 PM; siguen por confirmar los ocho acuerdos de la lámina 15. Venta 2026 al 27 dic: $40.4 millones (+4.6% vs 2025); inventario por liquidar $2.3 millones en 1,953 claves. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (lun 28 dic 2026, 12:04 PM Mérida; act. 12:06 PM).",
+    "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-28 · actualizado 28 dic 2026, 12:06 PM · lectura 29 dic 2026, 9:24 AM Mérida · la gráfica de material por liquidar llega al 30 nov; cancelaciones y traspasos son opcionales",
+    "fecha": "2026-12-28",
     "sec": "urgente",
     "urg": "rojo",
     "src": "Trabajin · Claude Duet",
-    "link": "https://drive.google.com/file/d/1-rnWjGjBAZBAsJ-qIqBuV7BNZTtp9NeQ/view"
+    "link": "https://drive.google.com/file/d/1sLP-YU6zTOTz5JF-v-ub5gjL1mzq2s7q/view"
   },
   {
     "id": "cd-Avisos del día-20261227",
