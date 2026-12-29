@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 10:54 AM (hora de Mérida)",
+  updated: "Actualizado 11:57 AM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -6764,14 +6764,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1229-1051-compras","txt":"Revisa hoy martes 29 dic si ya se mandó a la tienda la regla de compras a otras empresas del grupo; Claude Duet lo marcó para antes de las 11 AM y la junta de Herramax es a las 6:00 PM."},
-  {"id":"s-1229-1051-wise","txt":"Respóndele hoy a March si conviertes en Wise a 1 USD = 19.8644 MXN; sigue esperando desde las 9:28 AM."},
-  {"id":"s-1229-1051-puc","txt":"Confirma hoy con Fredy Castillo la entrega de los $12,000 en efectivo para el material de Fernando Puc, y responde a Ángeles sobre el perfil que falta para el pizarrón de la sala nueva."},
-  {"id":"s-1229-1051-pagos","txt":"Revisa hoy los pagos que March aún ve sin confirmación: Walmart, Coche Kix y el mínimo de RappiCard de $963. Para mañana miércoles 30 dic, RappiCard ••••7806 tiene $9,332.67 para no generar intereses y también vence BBVA Casa."},
-  {"id":"s-1229-1051-plata","txt":"Confirma que reconoces las solicitudes de código de Banco Plata: una hoy a las 10:09 AM y dos ayer a las 5:19 PM."},
-  {"id":"s-1229-1051-junta","txt":"Antes de la junta de Herramax de hoy a las 6:00 PM, revisa la presentación de cierre de 19 láminas, sobre todo las láminas 9 y 15, y confirma los ocho acuerdos de la lámina 15."},
-  {"id":"s-1229-1051-sueno","txt":"Anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura, y te acostaste después de las 12 AM. Esta noche procura acostarte antes de la 1 AM; el tablero sugiere 9:45 PM."},
-  {"id":"s-1229-1051-manana","txt":"Mañana miércoles 30 dic define hora y lugar de la reunión de Carteras credimotors y ten presente la reunión de publicaciones del mes a las 4:30 PM con Saul Cervera Merca. Aprovecha hoy o mañana para recoger la tarjeta Inbursa antes del 31 dic."}
+  {"id":"s-1229-1157-compras","txt":"Ya pasaron las 11 AM: revisa hoy martes 29 dic si se mandó a la tienda la regla de compras a otras empresas del grupo, que Claude Duet marcó para antes de esa hora. La junta de Herramax es a las 6:00 PM."},
+  {"id":"s-1229-1157-wise","txt":"Respóndele hoy a March si conviertes en Wise a 1 USD = 19.8644 MXN; sigue esperando desde las 9:28 AM."},
+  {"id":"s-1229-1157-puc","txt":"Confirma hoy con Fredy Castillo la entrega de los $12,000 en efectivo para el material de Fernando Puc, y responde a Ángeles sobre el perfil que falta para el pizarrón de la sala nueva."},
+  {"id":"s-1229-1157-pagos","txt":"Revisa hoy los pagos que March aún ve sin confirmación: Walmart, Coche Kix y el mínimo de RappiCard de $963. Mañana miércoles 30 dic vence RappiCard ••••7806, con $9,332.67 para no generar intereses."},
+  {"id":"s-1229-1157-plata","txt":"Confirma que reconoces las solicitudes de código de Banco Plata: una hoy a las 10:09 AM y dos ayer a las 5:19 PM."},
+  {"id":"s-1229-1157-junta","txt":"Antes de la junta de Herramax de hoy a las 6:00 PM, revisa la presentación de cierre de 19 láminas, sobre todo las láminas 9 y 15, y confirma los ocho acuerdos de la lámina 15."},
+  {"id":"s-1229-1157-sueno","txt":"Anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura, y te acostaste después de las 12 AM. Esta noche procura acostarte antes de la 1 AM."},
+  {"id":"s-1229-1157-manana","txt":"Mañana miércoles 30 dic define hora y lugar de la reunión de Carteras credimotors. Ángeles dijo que la pasta de Fernando Puc debería quedar entre el miércoles 30 y el jueves 31."}
 ]
 const SALUD = {
   avisos: [
