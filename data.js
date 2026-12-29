@@ -73,7 +73,7 @@ const RECORDATORIOS = [
   "prio": true,
   "urg": "rojo",
   "dia": "hoy mar 29 dic · 6:00 PM",
-  "txt": "Junta de Herramax Mejora continua a las 6:00 PM. Giovanni avisó que solo Samuel faltará, con permiso.",
+  "txt": "Junta de Herramax Mejora continua a las 6:00 PM. Faltarán dos: Samuel (con permiso) y Don Charlie Dominguez (urgencia, con permiso de Daniel).",
   "det": "wa-hourly-2026-12-29-1629.md · Herramax Mejora continua / Giovanni Herramax (hora de Mérida)",
   "hasta": "2026-12-29T19:00:00-06:00"
  },
@@ -151,6 +151,15 @@ const RECORDATORIOS = [
   "txt": "Armando pasa por un recibo en Calle 64 con Calle 87 (VA CIRCUITO).",
   "det": "WhatsApp VA CIRCUITO (vía Chief 2:40 PM mar 29 dic, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "r-1231-liz-reporte-credimotors",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "jue 31 dic",
+  "txt": "Liz te envía el reporte de Credimotors por el cierre (ya estuviste de acuerdo).",
+  "det": "WhatsApp (vía Chief 5:38 PM mar 29 dic, hora de Mérida)",
+  "hasta": "2026-12-31T23:59:00-06:00"
  },
  {
   "id": "r-1229-nevera-noemi",
