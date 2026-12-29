@@ -12771,7 +12771,7 @@ const SUGERENCIAS = [
  {
   "id": "s-1229-1554-cierre-herramax",
   "urg": "amarillo",
-  "txt": "Antes de la junta de cierre de Herramax de hoy a las 6:00 PM, revisa las láminas 9 y 15 de la presentación; siguen pendientes de confirmar los ocho acuerdos de la lámina 15."
+  "txt": "Antes de la junta de cierre de Herramax de hoy a las 6:00 PM, revisa las láminas 9 y 15 de la presentación; siguen pendientes de confirmar los ocho acuerdos de la lámina 15. Según el grupo Herramax Mejora continua, solo faltará Samuel, con permiso."
  },
  {
   "id": "s-1229-1554-mary-renta",
