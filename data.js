@@ -68,9 +68,11 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {"id": "r-1229-nevera-noemi", "fijo": true, "urg": "amarillo", "dia": "hoy mar 29 dic", "txt": "Recoger nevera con Noemi (RH).", "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida)", "hasta": "2026-12-29T23:59:00-06:00"},
+  {"id": "r-1230-1630-saul-publicaciones", "fijo": true, "urg": "amarillo", "dia": "mié 30 dic · 4:30 PM", "txt": "Mié 30 dic a las 4:30 PM: reunión con Saul Cervera Merca para revisar las publicaciones del mes (lugar no indicado).", "det": "WhatsApp REDES VA PRIVADO, mar 29 dic (vía Chief 10:02 AM, hora de Mérida)", "hasta": "2026-12-30T18:00:00-06:00"},
   {"id": "r-1229-pagos-march", "urg": "rojo", "dia": "hoy mar 29 dic", "txt": "Hoy vencen Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana mié 30 dic vence BBVA Casa.", "det": "Según March, WhatsApp 8:15 AM (vía Chief 8:45 AM, hora de Mérida)", "hasta": "2026-12-30T23:59:00-06:00"},
   {"id": "r-1229-0630-gym-alex", "urg": "amarillo", "dia": "hoy mar 29 dic · 6:30 AM", "txt": "Hoy mar 29 dic a las 6:30 AM: gimnasio con Alex Santiago.", "det": "WhatsApp, ronda de las 11:00 PM (vía Chief 11:16 PM, hora de Mérida)", "hasta": "2026-12-29T08:00:00-06:00"},
-  {"id": "r-1229-costco-cena-31", "fijo": true, "urg": "amarillo", "dia": "hoy mar 29 dic", "txt": "Costco: 2.5 kg de arrachera + salsas para la cena del 31.", "det": "WhatsApp chat «Viaje a San Francisco», 7:35 AM (vía Chief 8:45 AM, hora de Mérida)", "hasta": "2026-12-30T23:59:00-06:00"},
+  {"id": "r-1229-costco-cena-31", "fijo": true, "urg": "amarillo", "dia": "hoy mar 29 dic", "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.", "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida)", "hasta": "2026-12-30T23:59:00-06:00"},
   {"id": "r-1231-cena-viaje-sf", "urg": "amarillo", "dia": "jue 31 dic · hora por definir", "txt": "Jue 31 dic: cena de Año Nuevo con el grupo «Viaje a San Francisco» (6 personas), organizada por Diana Arjona. A ustedes les toca llevar el postre; todavía falta la hora.", "det": "WhatsApp chat «Viaje a San Francisco» (28 dic 7:29–7:40 PM, vía Chief 8:30 PM, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
   {"id": "r-1229-1000-enrique-cumbres", "urg": "amarillo", "dia": "hoy mar 29 dic · ~10 AM", "txt": "Hoy martes 29 dic ~10 AM: don Enrique va con el cochito a Cumbres (VA CIRCUITO; «Fredy: Ok», 5:14 PM).", "det": "wa-hourly-2026-12-28-1823.md (ronda 6:23 PM, hora de Mérida)", "hasta": "2026-12-29T12:00:00-06:00"},
   {"id": "r-1231-inbursa-super-credito", "fijo": true, "urg": "rojo", "dia": "a más tardar jue 31 dic", "txt": "Recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida a más tardar el jueves 31 dic 2026; si no, se cancela la Inbursa Sam's Club.", "det": "WhatsApp chat «Inbursa» (28 dic 5:24 PM, vía Chief 5:48 PM, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
@@ -495,14 +497,14 @@ const WHATSAPP = [
   },
   {
     "id": "w-1228-1559-veronica-cfe",
-    "urg": "amarillo",
+    "urg": "verde",
     "whatsapp": {
       "chat": "Match Veronica Mendicuti",
       "verificado": true,
       "nota": "nombre exacto en la ronda de Chief"
     },
     "dia": "ayer lun 28 dic · 3:59 PM",
-    "txt": "Match Veronica Mendicuti preguntó: «¿Me puedes pasar un recibo de CFE de casa de abuelito?». Le contestaste «voy». En la ronda de las 4:22 PM no se ve que ya se lo hayas mandado.",
+    "txt": "Resuelto: Match Veronica Mendicuti te pidió un recibo de CFE de casa de abuelito y ya se lo mandaste hoy mar 29 dic a las 9:43–9:45 AM.", "pendiente": false,
     "det": "wa-hourly-2026-12-28-1622.md"
   },
   {
