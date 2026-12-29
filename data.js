@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Lunes 28 de diciembre de 2026",
-  updated: "Actualizado 5:51 PM",
+  updated: "Actualizado 6:57 PM",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -67,6 +67,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {"id": "r-1229-1000-enrique-cumbres", "urg": "amarillo", "dia": "mañana mar 29 dic · ~10 AM", "txt": "Mañana martes 29 dic ~10 AM: don Enrique va con el cochito a Cumbres (VA CIRCUITO; «Fredy: Ok», 5:14 PM).", "det": "wa-hourly-2026-12-28-1823.md (ronda 6:23 PM, hora de Mérida)", "hasta": "2026-12-29T12:00:00-06:00"},
   {"id": "r-1231-inbursa-super-credito", "urg": "rojo", "dia": "a más tardar jue 31 dic", "txt": "Recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida a más tardar el jueves 31 dic 2026; si no, se cancela la Inbursa Sam's Club.", "det": "WhatsApp chat «Inbursa» (28 dic 5:24 PM, vía Chief 5:48 PM, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
   {"id": "r-1230-posada-credimotors", "urg": "verde", "dia": "mié 30 dic · hora y lugar por definir", "txt": "Confirmado mié 30 dic: reunión/posada de Carteras credimotors. Confirmaron Fatima Mendicuti (1:16 PM) y Gabriel Canto («Ok», 1:58 PM); todavía faltan hora y lugar.", "det": "WhatsApp chat «Carteras credimotors» (1:16 y 1:58 PM, vía Chief 2:35 PM, hora de Mérida)", "hasta": "2026-12-30T23:59:00-06:00"},
   {"id": "r-0104-0935-vuelo-vb3068", "urg": "verde", "dia": "lun 4 ene · 9:35–11:53 AM", "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).", "det": "Google Calendar (principal) leído lun 28 dic 2:56 PM Mérida", "hasta": "2027-01-04T12:00:00-06:00"},
@@ -223,6 +224,7 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+  {"id": "c-1228-1835-poot-faltas-herramax", "urg": "amarillo", "de": "Daniel Poot (CORAH)", "cuenta": "Gmail mau5588", "cuando": "hoy lun 28 dic, 6:35 PM · sin leer", "asunto": "LISTA DE FALTA DE LOS EMPLEADOS DE HERRAMAX TIENDA", "porque": "Daniel Poot le envió a Lizeth Gonzalez (RH) la lista de faltas de Herramax tienda: Valentina Bersabe Guevara, miércoles 23 (se reportó enferma del estómago y mandó receta); Grety Gisela Itza, miércoles 23 (2 días de vacaciones) y sábado 26; Nabile Margarita Mangas, jueves 24 (1 día de vacaciones); Daniel Alejandro Puc y Samuel Can, sábado 26 (1 día de vacaciones); Manuel Alejandro Cabralez, lunes 28 (permiso/falta); Catalina Marrufo, lunes 28 (1 día de vacaciones, si ya le corresponde). Tú vas como destinatario, junto con René Mejía.", "link": "https://mail.google.com/mail/u/0/#inbox/1a2bf39851aacfb2", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2bf39851aacfb2", "messageId": "1a2bf39851aacfb2"}},
   {"id": "c-1228-1614-lizeth-bodega-nomina", "urg": "amarillo", "de": "RH Corah (Lizeth N. Gonzalez Segura)", "cuenta": "Gmail mau5588", "cuando": "hoy lun 28 dic, 4:14 PM · sin leer", "asunto": "Herramax bodega", "porque": "Lizeth mandó el Excel «Herramax bodega información de nomina.xlsx». Para Mejía Campos Widelbardo Rene: sueldo semanal $3,612 y no tiene bono. El archivo lista sueldos y bonos de la bodega.", "link": "https://mail.google.com/mail/u/0/#inbox/1a2beb71c1f33f64", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2beb71c1f33f64", "messageId": "1a2beb71c1f33f64"}},
   {"id": "c-1228-1343-bodega-herraje", "urg": "amarillo", "de": "Bodega Circuito Herramax (Carlos Dominguez) / Argentum Suc. Tanlum (Montse Chan)", "cuenta": "Gmail mau5588", "cuando": "hoy lun 28 dic, 1:43 PM; seguimiento 5:06–5:43 PM · sin leer", "asunto": "solicitud de herraje / RV: solicitud de herraje", "porque": "A la 1:43 PM Samuel Can Can pidió 23 pzas de JALA552. A las 5:06 PM pidió surtir a Herramax-tienda 27 pzas de JALA552 y 2 kg de vinil VINI66 (567-4.4). A las 5:31 PM aclaró que la JALA552 del CEDIS no se envíe (estaba comprometida y la pasan a piso de venta) y que los 35 kg de vinil que marca Raygoza son faltante; sí necesita que Argentum apoye con 2 kg de vinil para completar una venta confirmada. A las 5:43 PM Montse Chan (Argentum Tanlum) contestó: «CLARO QUE PASE EL CHOFER». Tú vas en copia.", "link": "https://mail.google.com/mail/u/0/#inbox/1a2be2d7e72f7310", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2be2d7e72f7310", "messageId": "1a2bf095ce763c94"}},
   {"id": "c-1227-0910-telmex-444", "urg": "rojo", "de": "TELMEX (informacion@aviso.telmex.com)", "cuenta": "Hotmail", "cuando": "ayer dom 27 dic, 9:10 AM · leído", "asunto": "Aviso. Conserva tu conexión pagando hoy", "porque": "Telmex avisa que el servicio 9999484229 presenta un saldo vencido de $444.00, con fecha de pago inmediato, y pide pagar hoy para evitar la suspensión el jueves 31 de diciembre y los gastos de reconexión. El aviso anterior (vie 18 dic) daba como límite el 26 dic 2026.", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook-xai", "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgPwrwAA"}},
@@ -516,6 +518,19 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {
+    "id": "w-1228-1714-va-enrique-cumbres",
+    "urg": "amarillo",
+    "whatsapp": {
+      "chat": "VA CIRCUITO",
+      "verificado": true,
+      "nota": "nombre exacto en la ronda de Chief"
+    },
+    "dia": "hoy lun 28 dic · 5:14 PM",
+    "txt": "VA CIRCUITO: don Enrique va mañana martes 29 con el cochito a Cumbres ~10 AM. En la lista se ve «Fredy: Ok» (5:14 PM), parece confirmado.",
+    "det": "wa-hourly-2026-12-28-1823.md",
+    "hasta": "2026-12-29T12:00:00-06:00"
+  },
   {
     "id": "w-1228-1559-veronica-cfe",
     "urg": "amarillo",
@@ -6776,32 +6791,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1228-1751-scotia",
+    "id": "s-1228-1857-scotia",
     "txt": "Hoy lunes 28 dic vence Scotiabank Infinite ••••1586 por $59,785.38 sin intereses (Control_Gastos diciembre)."
   },
   {
-    "id": "s-1228-1751-herraje",
+    "id": "s-1228-1857-faltas",
+    "txt": "Daniel Poot mandó a las 6:35 PM la lista de faltas de Herramax tienda a Lizeth (RH), con copia a ti: revisa vacaciones y el permiso de Manuel Cabralez del lunes 28."
+  },
+  {
+    "id": "s-1228-1857-herraje",
     "txt": "Bodega Herramax aclaró a las 5:31 PM que la JALA552 no se envíe; pide a Argentum 2 kg de vinil 567-4.4. Montse Chan contestó a las 5:43 PM que pase el chofer."
   },
   {
-    "id": "s-1228-1751-inbursa",
+    "id": "s-1228-1857-inbursa",
     "txt": "Recoger la nueva Tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida a más tardar el jueves 31 dic; si no, se cancela la Inbursa Sam's Club."
   },
   {
-    "id": "s-1228-1751-veronica",
-    "txt": "Match Veronica Mendicuti pidió a las 3:59 PM un recibo de CFE de la casa del abuelito; le dijiste «voy» y no se ve que ya se lo hayas mandado."
+    "id": "s-1228-1857-veronica",
+    "txt": "Match Veronica Mendicuti pidió a las 3:59 PM un recibo de CFE de la casa del abuelito; le dijiste «voy» y en la ronda de las 6:23 PM todavía no se ve enviado."
   },
   {
-    "id": "s-1228-1751-liz",
-    "txt": "Responder a Liz Caja Chica (12:33 PM) si también resguarda las 2 de Cancún."
-  },
-  {
-    "id": "s-1228-1751-reportes",
+    "id": "s-1228-1857-reportes",
     "txt": "Sacar hoy los cuatro reportes del sistema (primero ventas de diciembre y existencias) para la junta de cierre de mañana martes 29 a las 6:00 PM."
   },
   {
-    "id": "s-1228-1751-manana",
-    "txt": "Mañana martes 29 dic a las 9:00 AM salen los avisos de calendario para pagar TC Inbursa, Renta y HSBC. El miércoles 30 faltan hora y lugar de Carteras credimotors."
+    "id": "s-1228-1857-manana",
+    "txt": "Mañana martes 29 dic: don Enrique va con el cochito a Cumbres ~10 AM, y a las 9:00 AM salen los avisos de calendario para pagar TC Inbursa, Renta y HSBC."
   }
 ]
 const SALUD = {
