@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 5:55 PM (hora de Mérida)",
+  updated: "Actualizado 7:01 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -12845,39 +12845,34 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1229-1755-junta-6pm",
+  "id": "s-1229-1901-pagos-hoy",
   "urg": "rojo",
-  "txt": "Hoy a las 6:00 PM es la junta de Herramax Mejora continua. Faltarán Samuel y Don Charlie Dominguez, los dos con permiso."
+  "txt": "Confirma antes de cerrar el día los pagos de Walmart y Coche Kix (vencen hoy mar 29 dic) y prepara RappiCard ••••7806 (vence mañana mié 30 dic; mínimo reportado $963)."
  },
  {
-  "id": "s-1229-1755-dany-motores",
+  "id": "s-1229-1901-dany-motores",
   "urg": "rojo",
-  "txt": "Responde a Dany Dany Pot si te alcanza los motores de la venta sin factura o si vas tú: a las 5:31 PM preguntó «Te lo alcanzo o vienes mau»."
+  "txt": "Responde a Dany Dany Pot si te alcanza los motores de la venta sin factura o si pasas tú (preguntó a las 5:31 PM: «Te lo alcanzo o vienes mau»)."
  },
  {
-  "id": "s-1229-1755-pagos-hoy",
+  "id": "s-1229-1901-nominas-march",
   "urg": "rojo",
-  "txt": "Confirma hoy los pagos de Walmart y Coche Kix, que vencen hoy 29 dic, y el de RappiCard ••••7806 (vence mañana 30 dic; mínimo indicado por RappiCard: $963)."
+  "txt": "Define con March si pides corregir las nóminas o las dejas así: Herramax tienda no trae las incidencias reportadas y en Alumineros hay personas con días o sueldo en $0."
  },
  {
-  "id": "s-1229-1755-nominas-march",
-  "urg": "rojo",
-  "txt": "Responde hoy a March si pides corregir las nóminas o las dejas así: la de Herramax tienda no refleja las incidencias reportadas, y en Alumineros hay personas con días o sueldo en $0."
- },
- {
-  "id": "s-1229-1755-giovanni",
+  "id": "s-1229-1901-giovanni",
   "urg": "amarillo",
-  "txt": "Giovanni preguntó si le comenta a Daniel lo de la empleada en la computadora de mostrador de Herramax. Sigue sin tu respuesta."
+  "txt": "Responde a Giovanni Herramax si le comenta a Daniel lo de la empleada en la computadora de mostrador."
  },
  {
-  "id": "s-1229-1755-sueno",
+  "id": "s-1229-1901-sueno",
   "urg": "verde",
-  "txt": "Acuéstate hoy antes de la 1:00 AM: anoche dormiste 5 h 17 min según Ultrahuman y 4.47 h según Oura."
+  "txt": "Meta de hoy: acostarte antes de la 1:00 AM. Anoche dormiste 5 h 17 min (Ultrahuman) / 4.47 h (Oura), con recuperación de 76 (Ultrahuman), 62% (Whoop) y 60 (Oura)."
  },
  {
-  "id": "s-1229-1755-manana",
+  "id": "s-1229-1901-manana-agenda",
   "urg": "verde",
-  "txt": "Mañana miércoles 30 dic: cumpleaños de Pedro Alejandro, Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87), y vence RappiCard ••••7806."
+  "txt": "Mañana mié 30 dic: cumpleaños de Pedro Alejandro, Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87), llegada estimada de Amazon (6 horquillas) y avanzar pasta de Fernando Puc (mié 30 o jue 31)."
  }
 ];
 const SALUD = {
