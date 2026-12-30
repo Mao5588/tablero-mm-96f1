@@ -69,6 +69,39 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {
+  "id": "r-1230-almuerzo-mary",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "hoy mié 30 dic · hora y lugar por definir",
+  "txt": "Almuerzo con Mary; mencionaron Hot Spicy China Food, falta confirmar hora y lugar.",
+  "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "r-1230-herramax-hojas-piso",
+  "urg": "verde",
+  "dia": "hoy mié 30 dic",
+  "txt": "Surtido tienda Herramax: ya terminaron las hojas de piso de venta; solo falta entregarlas.",
+  "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "r-0101-hsbc-inbursa",
+  "urg": "amarillo",
+  "dia": "vie 1 ene 2027",
+  "txt": "Vencen las tarjetas HSBC e Inbursa.",
+  "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
+  "hasta": "2027-01-01T23:59:00-06:00"
+ },
+ {
+  "id": "r-0104-nrfm-cobro",
+  "urg": "verde",
+  "dia": "lun 4 ene 2027",
+  "txt": "Se cobra NRFM por $4,182.23.",
+  "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
+  "hasta": "2027-01-04T23:59:00-06:00"
+ },
   {
     "id": "r-1230-amex-fechas",
     "urg": "amarillo",
