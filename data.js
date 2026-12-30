@@ -7,8 +7,8 @@
 (function(){
 const META = {
   "nombre": "Mau",
-  "fecha": "Martes 29 de diciembre de 2026",
-  "updated": "Actualizado 11:56 PM (hora de Mérida)",
+  "fecha": "Miércoles 30 de diciembre de 2026",
+  "updated": "Actualizado 8:03 AM (hora de Mérida)",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -80,7 +80,7 @@ const RECORDATORIOS = [
   {
     "id": "r-1230-mary-salida",
     "urg": "verde",
-    "dia": "mañana mié 30 dic · después de la comida",
+    "dia": "hoy mié 30 dic · después de la comida",
     "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
     "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
     "hasta": "2026-12-30T23:59:00-06:00"
@@ -88,7 +88,7 @@ const RECORDATORIOS = [
   {
     "id": "r-1230-alex-imss",
     "urg": "verde",
-    "dia": "mañana mié 30 dic · 7:00",
+    "dia": "hoy mié 30 dic · 7:00",
     "txt": "Alex Santiago no va al gimnasio: tiene capacitación del IMSS a las 7 en la T1.",
     "det": "WhatsApp Alex Santiago (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
     "hasta": "2026-12-30T23:59:00-06:00"
@@ -97,7 +97,7 @@ const RECORDATORIOS = [
     "id": "r-1230-agenda-vac",
     "prio": true,
     "urg": "verde",
-    "dia": "mañana mié 30 dic",
+    "dia": "hoy mié 30 dic",
     "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
     "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
     "hasta": "2026-12-30T23:59:00-06:00"
@@ -114,7 +114,7 @@ const RECORDATORIOS = [
   {
     "id": "r-1230-pedro-alejandro-cumple",
     "urg": "verde",
-    "dia": "mañana mié 30 dic · todo el día",
+    "dia": "hoy mié 30 dic · todo el día",
     "txt": "Cumpleaños de Pedro Alejandro.",
     "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
     "hasta": "2026-12-30T23:59:00-06:00"
@@ -122,7 +122,7 @@ const RECORDATORIOS = [
   {
     "id": "r-1230-1300-va-armando-recibo",
     "urg": "amarillo",
-    "dia": "mañana mié 30 dic · 1:00 PM",
+    "dia": "hoy mié 30 dic · 1:00 PM",
     "txt": "Visita de Armando para pasar por recibo (zona Calle 64 / Calle 87, confirmada por Ángeles y VAC).",
     "det": "wa-hourly-2026-12-29-1426.md · VA CIRCUITO, 2:00 PM (hora de Mérida)",
     "hasta": "2026-12-30T14:00:00-06:00"
@@ -147,7 +147,7 @@ const RECORDATORIOS = [
   {
     "id": "r-1230-amazon-horquillas",
     "urg": "verde",
-    "dia": "mañana mié 30 dic · sin hora",
+    "dia": "hoy mié 30 dic · sin hora",
     "txt": "Llegada estimada del pedido de Amazon de 1 artículo (6 horquillas); pago confirmado y ya va en camino.",
     "det": "wa-hourly-2026-12-29-1025.md · Amazon México, 10:06 AM (hora de Mérida)",
     "hasta": "2026-12-30T23:59:00-06:00"
@@ -174,15 +174,15 @@ const RECORDATORIOS = [
     "urg": "amarillo",
     "dia": "sin fecha",
     "txt": "Llevarle la renta de diciembre a Maria Perera y revisar con ella los préstamos.",
-    "det": "WhatsApp de hoy mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
+    "det": "WhatsApp de ayer mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
   },
   {
     "id": "r-1229-sears-veronica",
     "pendiente": false,
     "urg": "amarillo",
-    "dia": "hoy mar 29 dic",
+    "dia": "ayer mar 29 dic",
     "txt": "Ir a Sears con Match Veronica antes de buscar a su hijo: ella dijo «Vamos» (12:43 PM), sin hora fija. Si pasas a su lugar, no hables: Jenny está grabando.",
-    "det": "WhatsApp de hoy mar 29 dic (vía Chief 1:18 PM, hora de Mérida)",
+    "det": "WhatsApp de ayer mar 29 dic (vía Chief 1:18 PM, hora de Mérida)",
     "hasta": "2026-12-29T23:59:00-06:00"
   },
   {
@@ -207,16 +207,16 @@ const RECORDATORIOS = [
     "id": "r-1229-nevera-noemi",
     "prio": true,
     "urg": "amarillo",
-    "dia": "hoy mar 29 dic",
+    "dia": "ayer mar 29 dic",
     "txt": "Recoger nevera con Noemi (RH).",
-    "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
+    "det": "WhatsApp de ayer mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
     "hasta": "2026-12-29T23:59:00-06:00"
   },
   {
     "id": "r-1230-1630-saul-publicaciones",
     "prio": true,
     "urg": "amarillo",
-    "dia": "mañana mié 30 dic · 4:30 PM",
+    "dia": "hoy mié 30 dic · 4:30 PM",
     "txt": "Mié 30 dic a las 4:30 PM: reunión con Saul Cervera Merca para revisar las publicaciones del mes (lugar no indicado).",
     "det": "WhatsApp REDES VA PRIVADO, mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
     "hasta": "2026-12-30T18:00:00-06:00"
@@ -224,8 +224,8 @@ const RECORDATORIOS = [
   {
     "id": "r-1229-pagos-march",
     "urg": "rojo",
-    "dia": "hoy mar 29 dic",
-    "txt": "Hoy vencen Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana mié 30 dic vence BBVA Casa.",
+    "dia": "ayer mar 29 dic",
+    "txt": "Hoy vencen Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; hoy mié 30 dic vence BBVA Casa.",
     "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
     "hasta": "2026-12-30T23:59:00-06:00"
   },
@@ -233,9 +233,9 @@ const RECORDATORIOS = [
     "id": "r-1229-costco-cena-31",
     "prio": true,
     "urg": "amarillo",
-    "dia": "hoy mar 29 dic",
+    "dia": "ayer mar 29 dic",
     "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
-    "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
+    "det": "WhatsApp de ayer mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
     "hasta": "2026-12-30T23:59:00-06:00"
   },
   {
@@ -259,7 +259,7 @@ const RECORDATORIOS = [
     "id": "r-1230-posada-credimotors",
     "prio": true,
     "urg": "amarillo",
-    "dia": "mañana mié 30 dic, 8:30 PM · en casa de Gabriel",
+    "dia": "hoy mié 30 dic, 8:30 PM · en casa de Gabriel",
     "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
     "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
     "hasta": "2026-12-30T23:59:00-06:00"
@@ -12907,41 +12907,37 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1229-2356-dormir",
+    "id": "s-1230-0803-pagos-hoy",
     "urg": "rojo",
-    "txt": "Esta noche apaga pantallas y acuéstate antes de la 1:00 AM: Ultrahuman registró 5 h 17 min de sueño (índice 76, recuperación 71) y Oura 4.47 h (sueño 53, preparación 60)."
+    "txt": "Hoy mié 30 dic vence RappiCard ••••7806 ($9,332.67). También confirma si Scotiabank Infinite ••••1586 ($59,785.38, vencida el 28 dic) ya quedó cubierta y valida la fecha de AmEx Platinum ••••6007 ($28,304.04, vence mañana 31 dic en Control de Gastos)."
   },
   {
-    "id": "s-1230-2356-rappi",
+    "id": "s-1230-0803-pagos-manana",
     "urg": "rojo",
-    "txt": "Mañana mié 30 dic vence RappiCard ••••7806: $9,332.67 para no generar intereses."
+    "txt": "Prepara liquidez para mañana jue 31 dic: vencen $87,795.70 en 4 tarjetas (Volaris INVEX Platino ••••3189 $54,269.16, AmEx Platinum ••••6007 $28,304.04, Volaris INVEX 2.0 ••••4110 $3,612.50 y Scotia Travel Oro ••••9387 $1,615.00)."
   },
   {
-    "id": "s-1230-2356-vencidos",
-    "urg": "rojo",
-    "txt": "Sigue sin marca de pago Scotiabank Infinite ••••1586, $59,785.38, que venció el 28 dic. Confirma si ya se pagó antes de mañana."
-  },
-  {
-    "id": "s-1230-2356-amex",
-    "urg": "amarillo",
-    "txt": "Aclara la fecha de Amex: un recordatorio decía que se paga el 30 dic, y Control de Gastos marca AmEx Platinum ••••6007 el jue 31 dic, con $28,304.04 para no generar intereses."
-  },
-  {
-    "id": "s-1230-2356-agenda",
-    "urg": "amarillo",
-    "txt": "Mañana mié 30 dic, a la 1:00 PM, Carlos Molina se reúne con Josue y Armando pasa por un recibo en Calle 64 con Calle 87. A las 4:30 PM es la revisión de publicaciones con Saul Cervera Merca."
-  },
-  {
-    "id": "s-1230-2356-mary",
+    "id": "s-1230-0803-sueno-oura",
     "urg": "verde",
-    "txt": "Mañana después de la comida Mary Llamadas dijo que va a ir a un lugar que no especificó, después de hablar con Manuel."
+    "txt": "Excelente descanso hoy en Oura: 9 h 32 min de sueño (90 pts, eficiencia 92%, Readiness 81 pts, acostado 9:33 PM → 7:55 AM). Aprovecha la buena recuperación para entrenar hoy y mantener el hábito de acostarte antes de la 1:00 AM."
   },
   {
-    "id": "s-1230-2356-movimiento",
+    "id": "s-1230-0803-agenda-hoy",
+    "urg": "amarillo",
+    "txt": "Agenda de hoy mié 30 dic: 1:00 PM visita de Armando por recibo (zona Calle 64/87) y cita de Carlos Molina con Josue en VAC; 8:30 PM reunión en casa de Gabriel; y felicitar a Pedro Alejandro por su cumpleaños."
+  },
+  {
+    "id": "s-1230-0803-vac-nominas",
+    "urg": "amarillo",
+    "txt": "Entre hoy miércoles y mañana jueves cierra la pasta de Fernando Puc (VA Circuito) y responde a March sobre si se corrigen o se dejan así las nóminas de Herramax tienda y Alumineros."
+  },
+  {
+    "id": "s-1230-0803-arely-manana",
     "urg": "verde",
-    "txt": "Hoy Ultrahuman cuenta 9,864 pasos y un índice de movimiento de 85. Mañana conviene mantener actividad moderada."
+    "txt": "Mañana jue 31 dic a las 2:00 PM tienes recordatorio para pedirle a Arely cuánto ahorra, cuánto se le paga y foto cada hora (esta semana falta confirmar la salida del lun 28 dic)."
   }
-]
+];
+
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
