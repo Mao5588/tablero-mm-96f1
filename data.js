@@ -70,6 +70,15 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-0102-1000-respuesta-cotizaciones",
+  "prio": true,
+  "urg": "rojo",
+  "dia": "sáb 2 ene 2027, 10:00 AM",
+  "txt": "URGENTE: hacer una respuesta guardada con la información para las cotizaciones y revisarla con Yatz y Lizeth.",
+  "det": "Pedido por Mauricio en Grok Bot, mié 30 dic 5:17 PM (hora de Mérida)",
+  "hasta": "2027-01-02T23:59:00-06:00"
+ },
+ {
   "id": "r-1231-alumineros-horario", "prio": true,
   "urg": "verde",
   "dia": "jue 31 dic, hasta las 2:00 PM",
