@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 9:06 PM (hora de Mérida)",
+  updated: "Actualizado 9:52 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -68,760 +68,768 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
- {
-  "id": "r-1230-mary-salida",
-  "urg": "verde",
-  "dia": "mañana mié 30 dic · después de la comida",
-  "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
-  "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1230-alex-imss",
-  "urg": "verde",
-  "dia": "mañana mié 30 dic · 7:00",
-  "txt": "Alex Santiago no va al gimnasio: tiene capacitación del IMSS a las 7 en la T1.",
-  "det": "WhatsApp Alex Santiago (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1230-agenda-vac",
-  "prio": true,
-  "urg": "verde",
-  "dia": "mañana mié 30 dic",
-  "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
-  "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-0101-reunion-amigos",
-  "prio": true,
-  "urg": "verde",
-  "dia": "vie 1 o sáb 2 ene · hora por definir",
-  "txt": "Reunión con los amigos (Saúl propuso «1 o 2» y un cafecito con pan). Jose Sabido no puede el sábado porque tiene boda.",
-  "det": "WhatsApp «Ya no corremos ni leemos» 6:06–8:30 PM (vía Chief 8:41 PM, hora de Mérida)",
-  "hasta": "2027-01-02T23:59:00-06:00"
- },
- {
-  "id": "r-1230-pedro-alejandro-cumple",
-  "urg": "verde",
-  "dia": "mañana mié 30 dic · todo el día",
-  "txt": "Cumpleaños de Pedro Alejandro.",
-  "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1230-1300-va-armando-recibo",
-  "urg": "amarillo",
-  "dia": "mañana mié 30 dic · 1:00 PM",
-  "txt": "Visita de Armando para pasar por recibo (zona Calle 64 / Calle 87, confirmada por Ángeles y VAC).",
-  "det": "wa-hourly-2026-12-29-1426.md · VA CIRCUITO, 2:00 PM (hora de Mérida)",
-  "hasta": "2026-12-30T14:00:00-06:00"
- },
- {
-  "id": "r-1230-pasta-fernando-puc",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "mié 30 o jue 31 dic",
-  "txt": "Terminar la pasta de Fernando Puc el miércoles 30 o jueves 31 dic (VA CIRCUITO).",
-  "det": "WhatsApp VA CIRCUITO, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "r-0115-bonos-rene-mejia",
-  "urg": "amarillo",
-  "dia": "vie 15 ene 2027 (el 15 de cada mes)",
-  "txt": "Bonos de René Mejía: $8,500 en efectivo el 15 de cada mes ($4,500 CEDIS Herramax y $4,000 Tienda Herramax).",
-  "det": "WhatsApp, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
-  "hasta": "2027-01-15T23:59:00-06:00"
- },
- {
-  "id": "r-1230-amazon-horquillas",
-  "urg": "verde",
-  "dia": "mañana mié 30 dic · sin hora",
-  "txt": "Llegada estimada del pedido de Amazon de 1 artículo (6 horquillas); pago confirmado y ya va en camino.",
-  "det": "wa-hourly-2026-12-29-1025.md · Amazon México, 10:06 AM (hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
 {
-  "id": "r-0105-0900-tc-platinum-amex",
-  "urg": "verde",
-  "dia": "mar 5 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2027-01-05T09:30:00-06:00"
- },
+ "id": "r-1230-amex-fechas",
+ "urg": "amarillo",
+ "dia": "mié 30 a jue 31 dic",
+ "txt": "Revisar la fecha de pago de Amex: un recordatorio en la Mac decía «Amex se paga el 30»; en Control de Gastos, AmEx Platinum ••••6007 vence el jue 31 dic.",
+ "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida) + Control_Gastos_Diciembre_2026.xlsx",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
 {
-  "id": "r-1229-unani-vacaciones",
-  "urg": "verde",
-  "dia": "14 dic 2026 – 12 ene 2027",
-  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2027-01-13T00:00:00-06:00"
- },
- {
-  "id": "r-1229-renta-maria-perera",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "sin fecha",
-  "txt": "Llevarle la renta de diciembre a Maria Perera y revisar con ella los préstamos.",
-  "det": "WhatsApp de hoy mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
- },
- {
-  "id": "r-1229-sears-veronica",
-  "pendiente": false,
-  "urg": "amarillo",
-  "dia": "hoy mar 29 dic",
-  "txt": "Ir a Sears con Match Veronica antes de buscar a su hijo: ella dijo «Vamos» (12:43 PM), sin hora fija. Si pasas a su lugar, no hables: Jenny está grabando.",
-  "det": "WhatsApp de hoy mar 29 dic (vía Chief 1:18 PM, hora de Mérida)",
-  "hasta": "2026-12-29T23:59:00-06:00"
- },
- {
-  "id": "r-1230-1300-armando-recibo",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "mié 30 dic, 1:00 PM",
-  "txt": "Armando pasa por un recibo en Calle 64 con Calle 87 (VA CIRCUITO).",
-  "det": "WhatsApp VA CIRCUITO (vía Chief 2:40 PM mar 29 dic, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1231-liz-reporte-credimotors",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "jue 31 dic",
-  "txt": "Liz te envía el reporte de Credimotors por el cierre (ya estuviste de acuerdo).",
-  "det": "WhatsApp (vía Chief 5:38 PM mar 29 dic, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "r-1229-nevera-noemi",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "hoy mar 29 dic",
-  "txt": "Recoger nevera con Noemi (RH).",
-  "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
-  "hasta": "2026-12-29T23:59:00-06:00"
- },
- {
-  "id": "r-1230-1630-saul-publicaciones",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "mañana mié 30 dic · 4:30 PM",
-  "txt": "Mié 30 dic a las 4:30 PM: reunión con Saul Cervera Merca para revisar las publicaciones del mes (lugar no indicado).",
-  "det": "WhatsApp REDES VA PRIVADO, mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
-  "hasta": "2026-12-30T18:00:00-06:00"
- },
- {
-  "id": "r-1229-pagos-march",
-  "urg": "rojo",
-  "dia": "hoy mar 29 dic",
-  "txt": "Hoy vencen Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana mié 30 dic vence BBVA Casa.",
-  "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1229-costco-cena-31",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "hoy mar 29 dic",
-  "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
-  "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1231-cena-viaje-sf",
-  "urg": "amarillo",
-  "dia": "jue 31 dic · hora por definir",
-  "txt": "Jue 31 dic: cena de Año Nuevo con el grupo «Viaje a San Francisco» (6 personas), organizada por Diana Arjona. A ustedes les toca llevar el postre; todavía falta la hora.",
-  "det": "WhatsApp chat «Viaje a San Francisco» (28 dic 7:29–7:40 PM, vía Chief 8:30 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "r-1231-inbursa-super-credito",
-  "prio": true,
-  "urg": "rojo",
-  "dia": "a más tardar jue 31 dic",
-  "txt": "Recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida a más tardar el jueves 31 dic 2026; si no, se cancela la Inbursa Sam's Club.",
-  "det": "WhatsApp chat «Inbursa» (28 dic 5:24 PM, vía Chief 5:48 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "r-1230-posada-credimotors",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "mañana mié 30 dic, 8:30 PM · en casa de Gabriel",
-  "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
-  "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ "id": "r-1230-mary-salida",
+ "urg": "verde",
+ "dia": "mañana mié 30 dic · después de la comida",
+ "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
+ "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
 {
-  "id": "r-0104-0935-vuelo-vb3068",
-  "urg": "verde",
-  "dia": "lun 4 ene · 9:35–11:53 AM",
-  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2027-01-04T12:00:00-06:00"
- },
- {
-  "id": "r-1231-marigabys-after",
-  "urg": "amarillo",
-  "dia": "jue 31 dic · hora no mencionada",
-  "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste el dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado.",
-  "det": "wa-hourly-2026-12-27-1723.md (ronda 5:23 PM, hora de Mérida): Geraldine contestó a las 5:06 PM",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "r-1228-instalacion-veronica",
-  "fecha": "2026-12-28",
-  "hora": "Sin hora",
-  "cat": "recordatorio",
-  "titulo": "Instalación (lun 28 al jue 31 dic · solo faltarían mamparas de los baños)",
-  "detalle": "Confirmado en chat Match Veronica Mendicuti (sáb 26 dic 2:45 PM): el lunes 28 entran a instalar, debe quedar todo el jueves 31 y solo faltarían las mamparas de los baños.",
-  "fuente": "WhatsApp · Match Veronica Mendicuti (confirmado por Mauricio)"
- },
- {
-  "id": "r-0114-1300-ana-paola-alaciado",
-  "urg": "verde",
-  "dia": "jue 14 ene 2027 1:00 PM",
-  "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada el sáb 26 dic en WhatsApp y agendada en Google Calendar.",
-  "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)",
-  "hasta": "2027-01-14T14:30:00-06:00"
- },
- {
-  "id": "r-0114-ana-paola-alaciado",
-  "urg": "amarillo",
-  "dia": "mié 14 ene 2027 · hora por definir",
-  "txt": "Alaciado (Brazilian) con Ana Paola: miércoles 14 de enero de 2027, hora por definir. Acordaron ese día (mínimo 30 días después del tratamiento previo) y queda pendiente escribirse para agendar la hora.",
-  "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)",
-  "hasta": "2027-01-14T23:59:00-06:00"
- },
+ "id": "r-1230-alex-imss",
+ "urg": "verde",
+ "dia": "mañana mié 30 dic · 7:00",
+ "txt": "Alex Santiago no va al gimnasio: tiene capacitación del IMSS a las 7 en la T1.",
+ "det": "WhatsApp Alex Santiago (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
 {
-  "id": "r-1231-1400-arely-ahorro",
-  "urg": "amarillo",
-  "dia": "jue 31 dic 2:00 PM",
-  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2026-12-31T14:15:00-06:00"
- },
- {
-  "id": "r-0112-1800-plinio-erika",
-  "urg": "verde",
-  "dia": "mar 12 ene 2027 6:00 PM",
-  "txt": "Cita confirmada con Plinio Lavin y Erika: martes 12 de enero de 2027 a las 6:00 PM. Plinio confirmó («Hermana adorada fantasticooooo / Me encanta / Muchas gracias»).",
-  "det": "WhatsApp chat «Plinio Lavin», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
-  "hasta": "2027-01-12T18:30:00-06:00"
- },
- {
-  "id": "r-0112-1930-saul-erika",
-  "urg": "verde",
-  "dia": "mar 12 ene 2027 7:30 PM (confirmada)",
-  "txt": "Cita confirmada con Saul Cervera Merca y Erika: martes 12 de enero de 2027 a las 7:30 PM. Saul confirmó el jue 24 dic a las 11:42 AM («está perfecto Mau / muchas gracias!»).",
-  "det": "WhatsApp chat «Saul Cervera Merca», ronda wa-hourly-2026-12-24-1233.md (jue 24 dic, hora de Mérida)",
-  "hasta": "2027-01-12T20:00:00-06:00"
- },
- {
-  "id": "r-1227-nacho-dzitya",
-  "urg": "amarillo",
-  "dia": "después del dom 27 dic (por definir)",
-  "txt": "Visita o cita con Nacho en Dzityá, por definir: después de llegar el domingo 27 de diciembre de 2026. Fecha y hora exactas pendientes; Nacho mandó notas de voz y espera respuesta.",
-  "det": "WhatsApp chat «Nacho», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
-  "hasta": "2027-01-05T23:59:00-06:00"
- },
+ "id": "r-1230-agenda-vac",
+ "prio": true,
+ "urg": "verde",
+ "dia": "mañana mié 30 dic",
+ "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
+ "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
 {
-  "id": "r-1230-0900-tc-volaris-j",
-  "urg": "verde",
-  "dia": "mié 30 dic 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Volaris J (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2026-12-30T10:00:00-06:00"
- },
+ "id": "r-0101-reunion-amigos",
+ "prio": true,
+ "urg": "verde",
+ "dia": "vie 1 o sáb 2 ene · hora por definir",
+ "txt": "Reunión con los amigos (Saúl propuso «1 o 2» y un cafecito con pan). Jose Sabido no puede el sábado porque tiene boda.",
+ "det": "WhatsApp «Ya no corremos ni leemos» 6:06–8:30 PM (vía Chief 8:41 PM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
 {
-  "id": "r-1230-0900-tc-hsbc-juan",
-  "urg": "verde",
-  "dia": "mié 30 dic 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — HSBC Juan (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2026-12-30T10:00:00-06:00"
- },
+ "id": "r-1230-pedro-alejandro-cumple",
+ "urg": "verde",
+ "dia": "mañana mié 30 dic · todo el día",
+ "txt": "Cumpleaños de Pedro Alejandro.",
+ "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
 {
-  "id": "r-1230-0900-tc-volaris",
-  "urg": "verde",
-  "dia": "mié 30 dic 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Volaris (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2026-12-30T10:00:00-06:00"
- },
+ "id": "r-1230-1300-va-armando-recibo",
+ "urg": "amarillo",
+ "dia": "mañana mié 30 dic · 1:00 PM",
+ "txt": "Visita de Armando para pasar por recibo (zona Calle 64 / Calle 87, confirmada por Ángeles y VAC).",
+ "det": "wa-hourly-2026-12-29-1426.md · VA CIRCUITO, 2:00 PM (hora de Mérida)",
+ "hasta": "2026-12-30T14:00:00-06:00"
+},
 {
-  "id": "r-0101-0900-tc-costco",
-  "urg": "verde",
-  "dia": "vie 1 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
-  "hasta": "2027-01-01T10:00:00-06:00"
- },
- {
-  "id": "r-0104-erika-visita-merida",
-  "urg": "verde",
-  "dia": "dom 10 ene 2027 10:54 PM – vie 15 ene 2027 5:35 PM",
-  "txt": "Visita de Erika Lopez Gener a Mérida: se movió del 4–9 de enero al domingo 10 al viernes 15 de enero de 2027. El jue 24 dic, entre 10:10 y 10:12 AM, ella propuso el cambio y tú confirmaste «Del 10 al 15 está perfecto amiga». Los vuelos quedaron confirmados entre 10:46 y 10:48 AM: VivaAerobus clave MJ4L3X. Llega el domingo 10 de enero, sale de GDL a las 8:30 PM y llega a MID a las 10:54 PM. Regresa el viernes 15 de enero, sale de MID a las 5:35 PM y llega a GDL a las 8:10 PM. Le mandaste la captura preguntando «Amiga así?» y contestó «Si así Mau / Está perfecto».",
-  "det": "WhatsApp chat «Erika Lopez Gener», rondas wa-hourly-2026-12-24-1028.md y wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
-  "hasta": "2027-01-15T23:59:00-06:00"
- },
- {
-  "id": "r-1216-2251-amazon-efectivo",
-  "urg": "amarillo",
-  "dia": "mié 16 dic, antes de las 10:51 PM",
-  "txt": "Pagar en efectivo el pedido de Amazon reservado (cargador inalámbrico 3 en 1, pedido 701-1663287-1435405): $399.98 MXN con PayNet ref. 425-005-282 en Oxxo, 7-Eleven o Circle K. Si no lo pagas, se cancela solo.",
-  "det": "Correo Amazon (Hotmail) dom 13 dic 10:51 PM + captura en chat Tia Gaby Nuevo (ronda WhatsApp de Chief lun 14 dic 8:30 AM)",
-  "link": "https://outlook.live.com/mail/0/inbox"
- },
- {
-  "id": "r-cena-jose-sabido",
-  "urg": "verde",
-  "dia": "sin fecha ni lugar",
-  "txt": "Cena con Jose Sabido («la Josa») en un restaurante, llevando pastel (sugiere pistache); fecha, hora y lugar por definir.",
-  "det": "WhatsApp Jose Sabido y Nacho (ronda jue 17 dic 2:28 PM, hora de Mérida; vía Chief 2:43 PM)",
-  "hasta": "2027-01-15T23:59:00-06:00",
-  "prio": true
- },
- {
-  "id": "r-1224-vac-nomina-instaladores",
-  "urg": "amarillo",
-  "dia": "desde jue 24 dic (antes de 2:00 PM)",
-  "txt": "En VAC, la nómina de los instaladores se hace antes de las 2:00 PM a partir del jueves 24 de diciembre.",
-  "det": "WhatsApp Manufactura VAC (jue 17 dic 12:20 PM, hora de Mérida; vía Chief 12:46 PM)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "r-etelvina-merida",
-  "urg": "amarillo",
-  "dia": "sin fecha",
-  "txt": "Etelvina se va a quedar contigo en Mérida (fecha pendiente de confirmar).",
-  "det": "WhatsApp Etelvina / Mau y Juan (ronda jue 17 dic 9:27 AM, hora de Mérida; vía Chief 9:34 AM)",
-  "hasta": "2027-01-31T23:59:00-06:00"
- },
- {
-  "id": "r-1202-walmart",
-  "pendiente": false,
-  "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
-  "urg": "rojo",
-  "dia": "HOY mié 2 dic",
-  "txt": "Pagar Walmart INVEX Clásica ••••5072 $2,525.76 (vence hoy; Control de Gastos diciembre).",
-  "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
-  "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
- },
- {
-  "id": "r-1202-unani",
-  "urg": "amarillo",
-  "dia": "hoy mié 2 dic 12:00–2:00 PM",
-  "txt": "Unani, clase en vivo con David Duarte, de 12:00 p.m. a 2:00 p.m.",
-  "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento 4guiucqgp2eu9jo20953pd7bms)",
-  "link": "https://www.google.com/calendar/event?eid=NGd1aXVjcWdwMmV1OWpvMjA5NTNwZDdibXMgbWF1NTU4OEBt&ctz=America/Merida"
- },
- {
-  "id": "r-1202-nrfinance",
-  "urg": "rojo",
-  "dia": "ayer 7:51 PM (reintento pendiente)",
-  "txt": "NR Finance no pudo cobrar la mensualidad del contrato 992025061824014 ($4,182.23) por falta de fondos. Van a reintentar; deja saldo en la cuenta domiciliada o paga por sus medios oficiales.",
-  "det": "Hotmail, Información Cobranza NRFM, 1 dic 7:51 PM"
- },
- {
-  "id": "r-1203-aeromex",
-  "urg": "amarillo",
-  "dia": "mañana jue 3 dic",
-  "txt": "Pagar Aeroméxico Horizon ••••6603 (Juan) $41,747.46 (vence 3 dic; Control de Gastos diciembre).",
-  "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
-  "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
- },
- {
-  "id": "r-1202-princesa",
-  "urg": "amarillo",
-  "dia": "HOY mié 2 dic",
-  "txt": "Amazon.com.mx #701-1235249-3197837 (Ropa de Vestir de Princesa para Niñas) estaba para llegar hoy; aún no hay correo de entrega.",
-  "det": "paquetes.json + correos 10:21 AM",
-  "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-1235249-3197837"
- },
- {
-  "id": "r-1204-inbursa",
-  "pendiente": false,
-  "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
-  "urg": "rojo",
-  "dia": "VENCIDO vie 4 dic",
-  "txt": "Pagar Inbursa Clásica ••••9142 $2,587.44 (venció 4 dic; Inbursa avisó por WhatsApp sáb 5 dic 12:19 PM que el pago mínimo $2,485.00 no se ha reflejado).",
-  "det": "Control_Gastos_Diciembre_2026 + WhatsApp Inbursa sáb 5 dic 12:19 PM",
-  "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
- },
- {
-  "id": "r-1203-arely",
-  "urg": "amarillo",
-  "dia": "jue 3 dic 2:00 PM",
-  "txt": "Arely: pedirle cuánto ahorra y cuánto se le paga, y la foto de cada hora (jueves).",
-  "det": "Google Calendar re-leído mié 2 dic 10:22 AM",
-  "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjEyMDNUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
- },
- {
-  "id": "r-1201-usps-iphone",
-  "urg": "rojo",
-  "dia": "desde vie 27 nov 9:45 PM",
-  "txt": "USPS 9438308106245810620280 (eBay iPhone 18 Pro Max a Laredo) sigue en Awaiting Delivery Scan. Solicitud eBay 5391597727 (artículo no recibido); el vendedor dice que USPS Laredo está investigando. eBay puede intervenir desde el sáb 5 dic.",
-  "det": "Correo eBay mié 2 dic 8:42 AM; último evento USPS vie 27 nov 9:45 PM",
-  "link": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9438308106245810620280"
- },
- {
-  "id": "r-1207-chatgpt",
-  "urg": "verde",
-  "dia": "lun 7 dic (renovación automática)",
-  "txt": "ChatGPT Pro (Apple) se renueva el 7 dic por $1,989.00/mes. Cancela un día antes si no lo quieres conservar.",
-  "det": "Apple / Hotmail mar 1 dic 12:46 PM",
-  "link": "https://mail.google.com/mail/u/0/#inbox/1a232ee0b4e68049",
-  "gmail": {
-   "cuenta": "mau5588@gmail.com",
-   "conector": "user-Gmail",
-   "threadId": "1a232ee0b4e68049",
-   "messageId": "1a232ee0b4e68049"
-  }
- },
- {
-  "id": "r-1201-renta",
-  "urg": "amarillo",
-  "dia": "venció ayer 1 dic",
-  "txt": "Pagar la renta (la hoja TC la tiene para el 1 dic, sin monto en saldo ni corte).",
-  "det": "Hoja TC Sheet1; vencimiento 1 dic, sigue pendiente el 2 dic 10:22 AM",
-  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
- },
- {
-  "id": "r-1202-erika-etel",
-  "urg": "amarillo",
-  "dia": "hoy mié 2 dic 10:00–11:00 AM",
-  "txt": "Cita con Etel (Erika) hoy 10:00–11:00 AM. Sigue en el calendario.",
-  "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento u39578lqhci64akeiipstebhsk)",
-  "link": "https://www.google.com/calendar/event?eid=dTM5NTc4bHFoY2k2NGFrZWlpcHN0ZWJoc2sgbWF1NTU4OEBt&ctz=America/Merida"
- },
- {
-  "id": "r-1205-vogue",
-  "urg": "verde",
-  "dia": "sáb 5 dic (renovación automática)",
-  "txt": "Vogue – Yearly Subscription (Apple) se renueva automáticamente el 5 dic por $399.00/año. Cancela un día antes si no la quieres conservar.",
-  "det": "Apple / Hotmail lun 30 nov 12:46 PM",
-  "outlook": {
-   "cuenta": "mau5588@hotmail.com",
-   "conector": "user-Outlook-xai",
-   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA"
-  }
- },
- {
-  "id": "r-1126-1400-arely-ahorro",
-  "urg": "amarillo",
-  "dia": "HOY jue 26 nov (pendiente foto y monto de pago)",
-  "txt": "Arely ya contestó a las 3:57 PM que esta semana no va a ahorrar. Todavía faltan la foto de la libreta y que escriba cuánto se le va a pagar esta semana.",
-  "det": "WhatsApp Ahorro Areli / Google Calendar",
-  "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjExMjZUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
- },
- {
-  "id": "r-1126-tc-sab28",
-  "pendiente": false,
-  "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
-  "urg": "amarillo",
-  "dia": "hoja TC sáb 28 nov 10:40 AM",
-  "txt": "AMEX ••••6007: la hoja TC ya la marca saldo $0 y el límite pasó al 28 dic (corte $71,200.29). Siguen con saldo en la hoja, fecha 28 nov: Volaris INVEX $56,856.12, Inbursa Juan $41,747.46, Volaris J $21,798.56, Signature SC $9,500, Rappi $7,233.03 y Scotia Juan $1,530.69. WALMART $2,587.44 aparece al 29 nov. Mauricio confirmó (dom 29 nov ~11:10 PM) que ya pagó AMEX ••••6007 $71,200.29; sale del 30 nov y del pendiente.",
-  "det": "Hoja TC Sheet1 re-leída dom 29 nov ~11:15 PM: AMEX Due 28 dic, Corte $71,200.29, Saldo $0. Pago confirmado por Mauricio.",
-  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
- },
- {
-  "id": "r-1126-arely-compras",
-  "urg": "amarillo",
-  "dia": "HOY jue 26 nov (pendiente de ayer 5:10 PM)",
-  "txt": "Compras de Arely: detergente para ropa blanca, Fabuloso y fibra para trastes.",
-  "det": "WhatsApp Sweet home"
- },
- {
-  "id": "r-1126-izzi-vegas",
-  "urg": "amarillo",
-  "dia": "HOY (desde ayer 7:33 PM)",
-  "txt": "Pasarle a Mauricio Izzi lo de los boletos del show de Las Vegas.",
-  "det": "WhatsApp Mau y Juan"
- },
- {
-  "id": "r-1127-m365",
-  "urg": "amarillo",
-  "dia": "vie 27 nov (renovación); cancelar a más tardar HOY",
-  "txt": "Microsoft 365 Family se renueva mañana por $169/mes. Si no lo quieres conservar, cancélalo hoy en el enlace de Apple.",
-  "det": "Apple / correo 21 nov"
- },
- {
-  "id": "r-1127-walmart",
-  "pendiente": false,
-  "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
-  "urg": "amarillo",
-  "dia": "dom 29 nov (aviso mañana vie 27)",
-  "txt": "Pagar TC WALMART $2,587.44 (vence domingo 29).",
-  "det": "Hoja TC Sheet1 leída 3:55 PM (texto previo decía 9:06 AM; la frescura de tarjetas es 3:55 PM)",
-  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
- },
- {
-  "id": "r-1127-kix",
-  "pendiente": false,
-  "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
-  "urg": "amarillo",
-  "dia": "dom 29 nov (aviso mañana vie 27)",
-  "txt": "Pagar TC Coche Kix Nr (vence domingo 29; la hoja de las 3:55 PM no traía monto).",
-  "det": "Google Calendar / Hoja TC",
-  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
- },
- {
-  "id": "r-1128-carol",
-  "urg": "amarillo",
-  "dia": "sáb 28 nov 7:00–10:00 PM",
-  "txt": "Cumpleaños 39 de Carol en Sushi Sama, Francisco de Montejo.",
-  "det": "Google Calendar",
-  "link": "https://www.google.com/calendar/event?eid=cDQ3ODdidGFtZHFibTZtdDg5cnN2Z21yZHMgbWF1NTU4OEBt&ctz=America/Merida"
- },
- {
-  "id": "r-1130-1200-unani",
-  "urg": "amarillo",
-  "dia": "HOY lun 30 nov 12:00–14:00",
-  "txt": "Unani – Clase dinámica con asesores (calendario). La descripción del evento nota que la imagen del calendario Unani pone las clases en miércoles; confirma que sí es hoy.",
-  "det": "Google Calendar · event 9ioafla7l3u7v503lh73ggirj0",
-  "link": "https://www.google.com/calendar/event?eid=OWlvYWZsYTdsM3U3djUwM2xoNzNnZ2lyajAgbWF1NTU4OEBt&ctz=America/Merida"
- },
- {
-  "id": "r-1130-gema",
-  "urg": "amarillo",
-  "dia": "lun 30 nov (límite)",
-  "txt": "Pago Gema Celeste (compromiso de pago a más tardar el 30 de noviembre).",
-  "det": "Google Calendar / WhatsApp",
-  "link": "https://www.google.com/calendar/event?eid=MnBsNXR0b2wwNjJhc3JhNTFqcWRqaXVsOG8gbWF1NTU4OEBt&ctz=America/Merida"
- },
- {
-  "id": "r-1206-oura",
-  "urg": "verde",
-  "dia": "dom 6 dic (renovación)",
-  "txt": "La suscripción a Oura se renueva el 6 de diciembre (aviso de Oura hoy en Hotmail).",
-  "det": "Hotmail"
- },
- {
-  "id": "r-1123-1200-unani",
-  "urg": "amarillo",
-  "dia": "lun 23 nov 12:00–14:00 (ya pasó)",
-  "txt": "Unani – Clase dinámica con asesores (calendario, lun 23 nov). March la marcaba dudosa (las clases son los miércoles).",
-  "det": "Google Calendar · March"
- },
- {
-  "id": "r-1124-0900-gabri",
-  "urg": "amarillo",
-  "dia": "mañana mar 24 nov 9:00 AM",
-  "txt": "Darle las carteras a Gabri",
-  "det": "Google Calendar"
- },
- {
-  "id": "r-1127-pavo-macarrones",
-  "urg": "amarillo",
-  "dia": "vie 27 nov (Thanksgiving)",
-  "txt": "Club privee: a Mau y Juan les tocan los macarrones. Tía Gaby confirmó que la comida es el viernes.",
-  "det": "WhatsApp Club privee"
- },
- {
-  "id": "r-1128-signature",
-  "urg": "amarillo",
-  "dia": "sáb 28 nov",
-  "txt": "Pagar Signature SC $9,500 (hoja TC, vence 28 nov). No está en el recuento de March de los pagos del 26.",
-  "det": "Hoja TC Sheet1 leída 5:32 AM"
- },
- {
-  "id": "r-1211-telmex-infinitum",
-  "urg": "amarillo",
-  "dia": "vie 11 dic (límite)",
-  "txt": "Pagar recibo Telmex Infinitum noviembre $899 (número 9999446330; corte 18 nov). El aviso llegó a spam el dom 22 a las 3:42 PM.",
-  "det": "Gmail mau5588 spam"
- },
- {
-  "id": "r-1111-1240-armadora-placita",
-  "urg": "amarillo",
-  "dia": "mié 11 nov 12:40 PM (pendiente)",
-  "txt": "Armadora Placita: autorizar plano especial (bomberos/protección civil) y $2,000 que pide Jurídico (Alan Puc)",
-  "det": "Gmail mau5588"
- },
- {
-  "id": "r-1109-1204-va-material",
-  "urg": "rojo",
-  "dia": "lun 9 nov (pendiente)",
-  "txt": "VA CIRCUITO: confirmar a Ángeles si ya se pagó el material (pregunta 12:04 PM)",
-  "det": "VA CIRCUITO"
- },
- {
-  "id": "r-1109-1000-calidad-herramax",
-  "urg": "rojo",
-  "dia": "lun 9 nov 10:00 AM (pendiente)",
-  "txt": "Calidad urgente: ir a Herramax y pararte ahí 1 hora",
-  "det": "Recordatorio WhatsApp / pantalla"
- },
- {
-  "id": "r-1109-0931-scotia-consultorio",
-  "urg": "rojo",
-  "dia": "lun 9 nov (pendiente)",
-  "txt": "Pasar al consultorio la Scotiabank ••••5074 de Juan (Mau y Juan 9:13)",
-  "det": "Mau y Juan"
- },
- {
-  "id": "r-1109-0931-gio-stock",
-  "urg": "rojo",
-  "dia": "lun 9 nov (pendiente)",
-  "txt": "Mandar stock de la semana a Giovanni (re-pedido 9:14; sáb «sip»)",
-  "det": "Giovanni Herramax"
- },
- {
-  "id": "r-1109-0828-jorge-audio",
-  "urg": "amarillo",
-  "dia": "lun 9 nov (pendiente)",
-  "txt": "Escuchar nota de voz 19 s de jorge lavador (7:33 AM)",
-  "det": "jorge nuevo lavador Ultimo"
- },
- {
-  "id": "r-1107-1025-gio-stock",
-  "urg": "rojo",
-  "dia": "sáb 7 (pendiente)",
-  "txt": "Mandar stock de la semana a Giovanni (pidió 10:02; Mau dijo «sip» 10:23)",
-  "det": "Giovanni Herramax"
- },
- {
-  "id": "r-1107-1025-mejora-hora",
-  "urg": "amarillo",
-  "dia": "venció jue 12 nov (pendiente)",
-  "txt": "Confirmar hora de junta Mejora continua (era jueves 12 nov; los 5 ya confirmaron fecha)",
-  "det": "Herramax Mejora continua"
- },
- {
-  "id": "r-1106-2255-danny",
-  "urg": "rojo",
-  "dia": "sáb 7 (pendiente)",
-  "txt": "Danny Poot iba a pasar ayer por cobro/ajuste telas (reconfirmó WA vie ~14:35; sin mensaje nuevo 10:25)",
-  "det": "O. Danny Poot"
- },
- {
-  "id": "r-1106-2255-amex",
-  "urg": "rojo",
-  "dia": "vencía sáb 7 (pendiente)",
-  "txt": "Pagar PLATINUM AMEX $32,700 (hoja TC 10:58 AM Corte/Saldo $0 Due 7 dic; se mantiene hasta Hecho)",
-  "det": "≠ AMEX ••••6007",
-  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
- },
- {
-  "id": "r-1107-1126-gina",
-  "urg": "amarillo",
-  "dia": "esta semana",
-  "txt": "O. Gina: indicar plan para Antonio Cinta; casa tentativamente lista la próxima semana",
-  "det": "O. Gina"
- },
- {
-  "id": "r-1107-0855-manuf-material",
-  "urg": "rojo",
-  "dia": "sáb 7 ~8:18 AM (pendiente)",
-  "txt": "Manufactura: Ángeles solicita el material para pagarlo",
-  "det": "Manufactura VAC"
- },
- {
-  "id": "r-1106-2255-material-pago",
-  "urg": "rojo",
-  "dia": "vie 6 nov",
-  "txt": "VA: Ángeles pide pagar lista de material (~16:03; sin «ya pagué»; tapa 2\" ya llegó)",
-  "det": "VA CIRCUITO"
- },
- {
-  "id": "r-1106-2255-puerto",
-  "urg": "amarillo",
-  "dia": "vie 6 nov",
-  "txt": "VA Puerto pendiente — días del cliente ya pasaron (Ángeles ~15:38; sin update)",
-  "det": "VA CIRCUITO"
- },
- {
-  "id": "r-1107-1155-ytm-cobro",
-  "urg": "verde",
-  "dia": "sáb 7 ~11:02 AM",
-  "txt": "YouTube Music Premium (Apple) renovó: PayPal $169 a Apple Services LATAM · Id. 3V2232889H986533X · próxima 7 dic",
-  "det": "Suscripciones"
- },
- {
-  "id": "r-1107-0435-chatgpt-cobro",
-  "urg": "verde",
-  "dia": "sáb 7 ~4:35 AM",
-  "txt": "ChatGPT Pro (Apple) renovó: PayPal $1,989 a Apple Services LATAM · próxima 7 dic",
-  "det": "Suscripciones"
- },
- {
-  "id": "r-1107-1155-imprint",
-  "pendiente": false,
-  "nota_oculto": "29 dic: aviso del 7 nov ya viejo; el cobro y el método de pago viven en Suscripciones",
-  "urg": "amarillo",
-  "dia": "sáb 7",
-  "txt": "Imprint Learn Visually (Google Play) cobrado ayer sáb 7 $229 (recibo 4:41 PM) · Google Play avisó 4:43 PM que Amex-1008 está vencida: actualiza el método de pago",
-  "det": "Suscripciones"
- },
- {
-  "id": "r-1106-2255-substack",
-  "urg": "amarillo",
-  "dia": "jue 12 nov",
-  "txt": "Substack Predictive History (Apple) renueva $135/mes",
-  "det": "Suscripciones"
- },
- {
-  "id": "r-1108-0954-telcel",
-  "urg": "verde",
-  "dia": "ya no está en la hoja",
-  "txt": "La fila de Telcel que vencía el 10 nov ya no aparece en la hoja TC (actualizada vie 20 nov 9:34 AM). Quedan Telcel el 28 nov y el 10 dic, sin monto de corte. El 19 nov se vio un pago de $1,399.99 en htech.com/telcel con TDC Scotia **1586.",
-  "det": "Drive TC",
-  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
- },
- {
-  "id": "r-1108-0900-jefit",
-  "urg": "verde",
-  "dia": "dom 8 nov ~9:00 AM",
-  "txt": "JEFIT Elite (Google Play) renovó HOY: $299.00 MXN vía PayPal (GPA.3366-6745-7951-40273..47) · próxima 8 dic",
-  "det": "Suscripciones"
- },
- {
-  "id": "r-1108-1257-claude",
-  "urg": "verde",
-  "dia": "dom 8 nov 12:57 PM",
-  "txt": "Claude Max renovó HOY: $100.00 USD = $1,862.97 MXN con TDC Scotiabank 1586 (antes $200 USD) · próxima 8 dic",
-  "det": "Suscripciones"
- },
- {
-  "id": "r-1115-1000-tia-imper",
-  "urg": "amarillo",
-  "dia": "dom 15 nov 10:00 AM (ya pasó; pendiente)",
-  "txt": "Urgente (calendario): decirle a la tía que ves lo de la impermeabilización",
-  "det": "Google Calendar",
-  "link": "https://www.google.com/calendar/event?eid=MW44cnRlOXJyZ2hoZHJoYm9sMTVjY3A3NjggbWF1NTU4OEBt&ctz=America/Merida"
- },
- {
-  "id": "r-1119-0900-scotia",
-  "urg": "verde",
-  "dia": "jue 19 nov 9:00 AM (ya pasó; pendiente)",
-  "txt": "Calendario: aviso Pagar TC Scotiabank (vence ~21)",
-  "det": "Google Calendar"
- },
- {
-  "id": "r-1120-0900-santj",
-  "urg": "verde",
-  "dia": "vie 20 nov 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC Santander J (vence ~22)",
-  "det": "Google Calendar"
- },
- {
-  "id": "r-1106-2255-igome",
-  "urg": "verde",
-  "dia": "jue 3 dic 6:30 PM",
-  "txt": "IGOME Encuentro Comunidad 2026 — Rodium Business Center (registro previo)",
-  "det": "correo Esther Rodríguez"
- },
- {
-  "id": "r-1107-1923-festejos",
-  "urg": "verde",
-  "dia": "27 nov / 13, 20 y 24 dic",
-  "txt": "Familia: 27 nov Thanksgiving · 13 dic desayuno López y Enseñat · 20 dic posada con intercambio · 24 dic cena de Navidad (Tía Gaby 18:37; todos invitados)",
-  "det": "WhatsApp FAMILIA"
+ "id": "r-1230-pasta-fernando-puc",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "mié 30 o jue 31 dic",
+ "txt": "Terminar la pasta de Fernando Puc el miércoles 30 o jueves 31 dic (VA CIRCUITO).",
+ "det": "WhatsApp VA CIRCUITO, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "r-0115-bonos-rene-mejia",
+ "urg": "amarillo",
+ "dia": "vie 15 ene 2027 (el 15 de cada mes)",
+ "txt": "Bonos de René Mejía: $8,500 en efectivo el 15 de cada mes ($4,500 CEDIS Herramax y $4,000 Tienda Herramax).",
+ "det": "WhatsApp, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
+ "hasta": "2027-01-15T23:59:00-06:00"
+},
+{
+ "id": "r-1230-amazon-horquillas",
+ "urg": "verde",
+ "dia": "mañana mié 30 dic · sin hora",
+ "txt": "Llegada estimada del pedido de Amazon de 1 artículo (6 horquillas); pago confirmado y ya va en camino.",
+ "det": "wa-hourly-2026-12-29-1025.md · Amazon México, 10:06 AM (hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "r-0105-0900-tc-platinum-amex",
+ "urg": "verde",
+ "dia": "mar 5 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2027-01-05T09:30:00-06:00"
+},
+{
+ "id": "r-1229-unani-vacaciones",
+ "urg": "verde",
+ "dia": "14 dic 2026 – 12 ene 2027",
+ "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2027-01-13T00:00:00-06:00"
+},
+{
+ "id": "r-1229-renta-maria-perera",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "sin fecha",
+ "txt": "Llevarle la renta de diciembre a Maria Perera y revisar con ella los préstamos.",
+ "det": "WhatsApp de hoy mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
+},
+{
+ "id": "r-1229-sears-veronica",
+ "pendiente": false,
+ "urg": "amarillo",
+ "dia": "hoy mar 29 dic",
+ "txt": "Ir a Sears con Match Veronica antes de buscar a su hijo: ella dijo «Vamos» (12:43 PM), sin hora fija. Si pasas a su lugar, no hables: Jenny está grabando.",
+ "det": "WhatsApp de hoy mar 29 dic (vía Chief 1:18 PM, hora de Mérida)",
+ "hasta": "2026-12-29T23:59:00-06:00"
+},
+{
+ "id": "r-1230-1300-armando-recibo",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "mié 30 dic, 1:00 PM",
+ "txt": "Armando pasa por un recibo en Calle 64 con Calle 87 (VA CIRCUITO).",
+ "det": "WhatsApp VA CIRCUITO (vía Chief 2:40 PM mar 29 dic, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "r-1231-liz-reporte-credimotors",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "jue 31 dic",
+ "txt": "Liz te envía el reporte de Credimotors por el cierre (ya estuviste de acuerdo).",
+ "det": "WhatsApp (vía Chief 5:38 PM mar 29 dic, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "r-1229-nevera-noemi",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "hoy mar 29 dic",
+ "txt": "Recoger nevera con Noemi (RH).",
+ "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
+ "hasta": "2026-12-29T23:59:00-06:00"
+},
+{
+ "id": "r-1230-1630-saul-publicaciones",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "mañana mié 30 dic · 4:30 PM",
+ "txt": "Mié 30 dic a las 4:30 PM: reunión con Saul Cervera Merca para revisar las publicaciones del mes (lugar no indicado).",
+ "det": "WhatsApp REDES VA PRIVADO, mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
+ "hasta": "2026-12-30T18:00:00-06:00"
+},
+{
+ "id": "r-1229-pagos-march",
+ "urg": "rojo",
+ "dia": "hoy mar 29 dic",
+ "txt": "Hoy vencen Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana mié 30 dic vence BBVA Casa.",
+ "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "r-1229-costco-cena-31",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "hoy mar 29 dic",
+ "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
+ "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "r-1231-cena-viaje-sf",
+ "urg": "amarillo",
+ "dia": "jue 31 dic · hora por definir",
+ "txt": "Jue 31 dic: cena de Año Nuevo con el grupo «Viaje a San Francisco» (6 personas), organizada por Diana Arjona. A ustedes les toca llevar el postre; todavía falta la hora.",
+ "det": "WhatsApp chat «Viaje a San Francisco» (28 dic 7:29–7:40 PM, vía Chief 8:30 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "r-1231-inbursa-super-credito",
+ "prio": true,
+ "urg": "rojo",
+ "dia": "a más tardar jue 31 dic",
+ "txt": "Recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida a más tardar el jueves 31 dic 2026; si no, se cancela la Inbursa Sam's Club.",
+ "det": "WhatsApp chat «Inbursa» (28 dic 5:24 PM, vía Chief 5:48 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "r-1230-posada-credimotors",
+ "prio": true,
+ "urg": "amarillo",
+ "dia": "mañana mié 30 dic, 8:30 PM · en casa de Gabriel",
+ "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
+ "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "r-0104-0935-vuelo-vb3068",
+ "urg": "verde",
+ "dia": "lun 4 ene · 9:35–11:53 AM",
+ "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2027-01-04T12:00:00-06:00"
+},
+{
+ "id": "r-1231-marigabys-after",
+ "urg": "amarillo",
+ "dia": "jue 31 dic · hora no mencionada",
+ "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste el dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado.",
+ "det": "wa-hourly-2026-12-27-1723.md (ronda 5:23 PM, hora de Mérida): Geraldine contestó a las 5:06 PM",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "r-1228-instalacion-veronica",
+ "fecha": "2026-12-28",
+ "hora": "Sin hora",
+ "cat": "recordatorio",
+ "titulo": "Instalación (lun 28 al jue 31 dic · solo faltarían mamparas de los baños)",
+ "detalle": "Confirmado en chat Match Veronica Mendicuti (sáb 26 dic 2:45 PM): el lunes 28 entran a instalar, debe quedar todo el jueves 31 y solo faltarían las mamparas de los baños.",
+ "fuente": "WhatsApp · Match Veronica Mendicuti (confirmado por Mauricio)"
+},
+{
+ "id": "r-0114-1300-ana-paola-alaciado",
+ "urg": "verde",
+ "dia": "jue 14 ene 2027 1:00 PM",
+ "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada el sáb 26 dic en WhatsApp y agendada en Google Calendar.",
+ "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)",
+ "hasta": "2027-01-14T14:30:00-06:00"
+},
+{
+ "id": "r-0114-ana-paola-alaciado",
+ "urg": "amarillo",
+ "dia": "mié 14 ene 2027 · hora por definir",
+ "txt": "Alaciado (Brazilian) con Ana Paola: miércoles 14 de enero de 2027, hora por definir. Acordaron ese día (mínimo 30 días después del tratamiento previo) y queda pendiente escribirse para agendar la hora.",
+ "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)",
+ "hasta": "2027-01-14T23:59:00-06:00"
+},
+{
+ "id": "r-1231-1400-arely-ahorro",
+ "urg": "amarillo",
+ "dia": "jue 31 dic 2:00 PM",
+ "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2026-12-31T14:15:00-06:00"
+},
+{
+ "id": "r-0112-1800-plinio-erika",
+ "urg": "verde",
+ "dia": "mar 12 ene 2027 6:00 PM",
+ "txt": "Cita confirmada con Plinio Lavin y Erika: martes 12 de enero de 2027 a las 6:00 PM. Plinio confirmó («Hermana adorada fantasticooooo / Me encanta / Muchas gracias»).",
+ "det": "WhatsApp chat «Plinio Lavin», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
+ "hasta": "2027-01-12T18:30:00-06:00"
+},
+{
+ "id": "r-0112-1930-saul-erika",
+ "urg": "verde",
+ "dia": "mar 12 ene 2027 7:30 PM (confirmada)",
+ "txt": "Cita confirmada con Saul Cervera Merca y Erika: martes 12 de enero de 2027 a las 7:30 PM. Saul confirmó el jue 24 dic a las 11:42 AM («está perfecto Mau / muchas gracias!»).",
+ "det": "WhatsApp chat «Saul Cervera Merca», ronda wa-hourly-2026-12-24-1233.md (jue 24 dic, hora de Mérida)",
+ "hasta": "2027-01-12T20:00:00-06:00"
+},
+{
+ "id": "r-1227-nacho-dzitya",
+ "urg": "amarillo",
+ "dia": "después del dom 27 dic (por definir)",
+ "txt": "Visita o cita con Nacho en Dzityá, por definir: después de llegar el domingo 27 de diciembre de 2026. Fecha y hora exactas pendientes; Nacho mandó notas de voz y espera respuesta.",
+ "det": "WhatsApp chat «Nacho», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
+ "hasta": "2027-01-05T23:59:00-06:00"
+},
+{
+ "id": "r-1230-0900-tc-volaris-j",
+ "urg": "verde",
+ "dia": "mié 30 dic 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Volaris J (aviso 2 días antes).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2026-12-30T10:00:00-06:00"
+},
+{
+ "id": "r-1230-0900-tc-hsbc-juan",
+ "urg": "verde",
+ "dia": "mié 30 dic 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — HSBC Juan (aviso 2 días antes).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2026-12-30T10:00:00-06:00"
+},
+{
+ "id": "r-1230-0900-tc-volaris",
+ "urg": "verde",
+ "dia": "mié 30 dic 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Volaris (aviso 2 días antes).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2026-12-30T10:00:00-06:00"
+},
+{
+ "id": "r-0101-0900-tc-costco",
+ "urg": "verde",
+ "dia": "vie 1 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
+ "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
+ "hasta": "2027-01-01T10:00:00-06:00"
+},
+{
+ "id": "r-0104-erika-visita-merida",
+ "urg": "verde",
+ "dia": "dom 10 ene 2027 10:54 PM – vie 15 ene 2027 5:35 PM",
+ "txt": "Visita de Erika Lopez Gener a Mérida: se movió del 4–9 de enero al domingo 10 al viernes 15 de enero de 2027. El jue 24 dic, entre 10:10 y 10:12 AM, ella propuso el cambio y tú confirmaste «Del 10 al 15 está perfecto amiga». Los vuelos quedaron confirmados entre 10:46 y 10:48 AM: VivaAerobus clave MJ4L3X. Llega el domingo 10 de enero, sale de GDL a las 8:30 PM y llega a MID a las 10:54 PM. Regresa el viernes 15 de enero, sale de MID a las 5:35 PM y llega a GDL a las 8:10 PM. Le mandaste la captura preguntando «Amiga así?» y contestó «Si así Mau / Está perfecto».",
+ "det": "WhatsApp chat «Erika Lopez Gener», rondas wa-hourly-2026-12-24-1028.md y wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
+ "hasta": "2027-01-15T23:59:00-06:00"
+},
+{
+ "id": "r-1216-2251-amazon-efectivo",
+ "urg": "amarillo",
+ "dia": "mié 16 dic, antes de las 10:51 PM",
+ "txt": "Pagar en efectivo el pedido de Amazon reservado (cargador inalámbrico 3 en 1, pedido 701-1663287-1435405): $399.98 MXN con PayNet ref. 425-005-282 en Oxxo, 7-Eleven o Circle K. Si no lo pagas, se cancela solo.",
+ "det": "Correo Amazon (Hotmail) dom 13 dic 10:51 PM + captura en chat Tia Gaby Nuevo (ronda WhatsApp de Chief lun 14 dic 8:30 AM)",
+ "link": "https://outlook.live.com/mail/0/inbox"
+},
+{
+ "id": "r-cena-jose-sabido",
+ "urg": "verde",
+ "dia": "sin fecha ni lugar",
+ "txt": "Cena con Jose Sabido («la Josa») en un restaurante, llevando pastel (sugiere pistache); fecha, hora y lugar por definir.",
+ "det": "WhatsApp Jose Sabido y Nacho (ronda jue 17 dic 2:28 PM, hora de Mérida; vía Chief 2:43 PM)",
+ "hasta": "2027-01-15T23:59:00-06:00",
+ "prio": true
+},
+{
+ "id": "r-1224-vac-nomina-instaladores",
+ "urg": "amarillo",
+ "dia": "desde jue 24 dic (antes de 2:00 PM)",
+ "txt": "En VAC, la nómina de los instaladores se hace antes de las 2:00 PM a partir del jueves 24 de diciembre.",
+ "det": "WhatsApp Manufactura VAC (jue 17 dic 12:20 PM, hora de Mérida; vía Chief 12:46 PM)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "r-etelvina-merida",
+ "urg": "amarillo",
+ "dia": "sin fecha",
+ "txt": "Etelvina se va a quedar contigo en Mérida (fecha pendiente de confirmar).",
+ "det": "WhatsApp Etelvina / Mau y Juan (ronda jue 17 dic 9:27 AM, hora de Mérida; vía Chief 9:34 AM)",
+ "hasta": "2027-01-31T23:59:00-06:00"
+},
+{
+ "id": "r-1202-walmart",
+ "pendiente": false,
+ "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+ "urg": "rojo",
+ "dia": "HOY mié 2 dic",
+ "txt": "Pagar Walmart INVEX Clásica ••••5072 $2,525.76 (vence hoy; Control de Gastos diciembre).",
+ "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
+ "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
+},
+{
+ "id": "r-1202-unani",
+ "urg": "amarillo",
+ "dia": "hoy mié 2 dic 12:00–2:00 PM",
+ "txt": "Unani, clase en vivo con David Duarte, de 12:00 p.m. a 2:00 p.m.",
+ "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento 4guiucqgp2eu9jo20953pd7bms)",
+ "link": "https://www.google.com/calendar/event?eid=NGd1aXVjcWdwMmV1OWpvMjA5NTNwZDdibXMgbWF1NTU4OEBt&ctz=America/Merida"
+},
+{
+ "id": "r-1202-nrfinance",
+ "urg": "rojo",
+ "dia": "ayer 7:51 PM (reintento pendiente)",
+ "txt": "NR Finance no pudo cobrar la mensualidad del contrato 992025061824014 ($4,182.23) por falta de fondos. Van a reintentar; deja saldo en la cuenta domiciliada o paga por sus medios oficiales.",
+ "det": "Hotmail, Información Cobranza NRFM, 1 dic 7:51 PM"
+},
+{
+ "id": "r-1203-aeromex",
+ "urg": "amarillo",
+ "dia": "mañana jue 3 dic",
+ "txt": "Pagar Aeroméxico Horizon ••••6603 (Juan) $41,747.46 (vence 3 dic; Control de Gastos diciembre).",
+ "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
+ "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
+},
+{
+ "id": "r-1202-princesa",
+ "urg": "amarillo",
+ "dia": "HOY mié 2 dic",
+ "txt": "Amazon.com.mx #701-1235249-3197837 (Ropa de Vestir de Princesa para Niñas) estaba para llegar hoy; aún no hay correo de entrega.",
+ "det": "paquetes.json + correos 10:21 AM",
+ "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-1235249-3197837"
+},
+{
+ "id": "r-1204-inbursa",
+ "pendiente": false,
+ "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+ "urg": "rojo",
+ "dia": "VENCIDO vie 4 dic",
+ "txt": "Pagar Inbursa Clásica ••••9142 $2,587.44 (venció 4 dic; Inbursa avisó por WhatsApp sáb 5 dic 12:19 PM que el pago mínimo $2,485.00 no se ha reflejado).",
+ "det": "Control_Gastos_Diciembre_2026 + WhatsApp Inbursa sáb 5 dic 12:19 PM",
+ "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
+},
+{
+ "id": "r-1203-arely",
+ "urg": "amarillo",
+ "dia": "jue 3 dic 2:00 PM",
+ "txt": "Arely: pedirle cuánto ahorra y cuánto se le paga, y la foto de cada hora (jueves).",
+ "det": "Google Calendar re-leído mié 2 dic 10:22 AM",
+ "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjEyMDNUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
+},
+{
+ "id": "r-1201-usps-iphone",
+ "urg": "rojo",
+ "dia": "desde vie 27 nov 9:45 PM",
+ "txt": "USPS 9438308106245810620280 (eBay iPhone 18 Pro Max a Laredo) sigue en Awaiting Delivery Scan. Solicitud eBay 5391597727 (artículo no recibido); el vendedor dice que USPS Laredo está investigando. eBay puede intervenir desde el sáb 5 dic.",
+ "det": "Correo eBay mié 2 dic 8:42 AM; último evento USPS vie 27 nov 9:45 PM",
+ "link": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9438308106245810620280"
+},
+{
+ "id": "r-1207-chatgpt",
+ "urg": "verde",
+ "dia": "lun 7 dic (renovación automática)",
+ "txt": "ChatGPT Pro (Apple) se renueva el 7 dic por $1,989.00/mes. Cancela un día antes si no lo quieres conservar.",
+ "det": "Apple / Hotmail mar 1 dic 12:46 PM",
+ "link": "https://mail.google.com/mail/u/0/#inbox/1a232ee0b4e68049",
+ "gmail": {
+  "cuenta": "mau5588@gmail.com",
+  "conector": "user-Gmail",
+  "threadId": "1a232ee0b4e68049",
+  "messageId": "1a232ee0b4e68049"
  }
+},
+{
+ "id": "r-1201-renta",
+ "urg": "amarillo",
+ "dia": "venció ayer 1 dic",
+ "txt": "Pagar la renta (la hoja TC la tiene para el 1 dic, sin monto en saldo ni corte).",
+ "det": "Hoja TC Sheet1; vencimiento 1 dic, sigue pendiente el 2 dic 10:22 AM",
+ "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+},
+{
+ "id": "r-1202-erika-etel",
+ "urg": "amarillo",
+ "dia": "hoy mié 2 dic 10:00–11:00 AM",
+ "txt": "Cita con Etel (Erika) hoy 10:00–11:00 AM. Sigue en el calendario.",
+ "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento u39578lqhci64akeiipstebhsk)",
+ "link": "https://www.google.com/calendar/event?eid=dTM5NTc4bHFoY2k2NGFrZWlpcHN0ZWJoc2sgbWF1NTU4OEBt&ctz=America/Merida"
+},
+{
+ "id": "r-1205-vogue",
+ "urg": "verde",
+ "dia": "sáb 5 dic (renovación automática)",
+ "txt": "Vogue – Yearly Subscription (Apple) se renueva automáticamente el 5 dic por $399.00/año. Cancela un día antes si no la quieres conservar.",
+ "det": "Apple / Hotmail lun 30 nov 12:46 PM",
+ "outlook": {
+  "cuenta": "mau5588@hotmail.com",
+  "conector": "user-Outlook-xai",
+  "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA"
+ }
+},
+{
+ "id": "r-1126-1400-arely-ahorro",
+ "urg": "amarillo",
+ "dia": "HOY jue 26 nov (pendiente foto y monto de pago)",
+ "txt": "Arely ya contestó a las 3:57 PM que esta semana no va a ahorrar. Todavía faltan la foto de la libreta y que escriba cuánto se le va a pagar esta semana.",
+ "det": "WhatsApp Ahorro Areli / Google Calendar",
+ "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjExMjZUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
+},
+{
+ "id": "r-1126-tc-sab28",
+ "pendiente": false,
+ "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+ "urg": "amarillo",
+ "dia": "hoja TC sáb 28 nov 10:40 AM",
+ "txt": "AMEX ••••6007: la hoja TC ya la marca saldo $0 y el límite pasó al 28 dic (corte $71,200.29). Siguen con saldo en la hoja, fecha 28 nov: Volaris INVEX $56,856.12, Inbursa Juan $41,747.46, Volaris J $21,798.56, Signature SC $9,500, Rappi $7,233.03 y Scotia Juan $1,530.69. WALMART $2,587.44 aparece al 29 nov. Mauricio confirmó (dom 29 nov ~11:10 PM) que ya pagó AMEX ••••6007 $71,200.29; sale del 30 nov y del pendiente.",
+ "det": "Hoja TC Sheet1 re-leída dom 29 nov ~11:15 PM: AMEX Due 28 dic, Corte $71,200.29, Saldo $0. Pago confirmado por Mauricio.",
+ "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+},
+{
+ "id": "r-1126-arely-compras",
+ "urg": "amarillo",
+ "dia": "HOY jue 26 nov (pendiente de ayer 5:10 PM)",
+ "txt": "Compras de Arely: detergente para ropa blanca, Fabuloso y fibra para trastes.",
+ "det": "WhatsApp Sweet home"
+},
+{
+ "id": "r-1126-izzi-vegas",
+ "urg": "amarillo",
+ "dia": "HOY (desde ayer 7:33 PM)",
+ "txt": "Pasarle a Mauricio Izzi lo de los boletos del show de Las Vegas.",
+ "det": "WhatsApp Mau y Juan"
+},
+{
+ "id": "r-1127-m365",
+ "urg": "amarillo",
+ "dia": "vie 27 nov (renovación); cancelar a más tardar HOY",
+ "txt": "Microsoft 365 Family se renueva mañana por $169/mes. Si no lo quieres conservar, cancélalo hoy en el enlace de Apple.",
+ "det": "Apple / correo 21 nov"
+},
+{
+ "id": "r-1127-walmart",
+ "pendiente": false,
+ "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+ "urg": "amarillo",
+ "dia": "dom 29 nov (aviso mañana vie 27)",
+ "txt": "Pagar TC WALMART $2,587.44 (vence domingo 29).",
+ "det": "Hoja TC Sheet1 leída 3:55 PM (texto previo decía 9:06 AM; la frescura de tarjetas es 3:55 PM)",
+ "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+},
+{
+ "id": "r-1127-kix",
+ "pendiente": false,
+ "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+ "urg": "amarillo",
+ "dia": "dom 29 nov (aviso mañana vie 27)",
+ "txt": "Pagar TC Coche Kix Nr (vence domingo 29; la hoja de las 3:55 PM no traía monto).",
+ "det": "Google Calendar / Hoja TC",
+ "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+},
+{
+ "id": "r-1128-carol",
+ "urg": "amarillo",
+ "dia": "sáb 28 nov 7:00–10:00 PM",
+ "txt": "Cumpleaños 39 de Carol en Sushi Sama, Francisco de Montejo.",
+ "det": "Google Calendar",
+ "link": "https://www.google.com/calendar/event?eid=cDQ3ODdidGFtZHFibTZtdDg5cnN2Z21yZHMgbWF1NTU4OEBt&ctz=America/Merida"
+},
+{
+ "id": "r-1130-1200-unani",
+ "urg": "amarillo",
+ "dia": "HOY lun 30 nov 12:00–14:00",
+ "txt": "Unani – Clase dinámica con asesores (calendario). La descripción del evento nota que la imagen del calendario Unani pone las clases en miércoles; confirma que sí es hoy.",
+ "det": "Google Calendar · event 9ioafla7l3u7v503lh73ggirj0",
+ "link": "https://www.google.com/calendar/event?eid=OWlvYWZsYTdsM3U3djUwM2xoNzNnZ2lyajAgbWF1NTU4OEBt&ctz=America/Merida"
+},
+{
+ "id": "r-1130-gema",
+ "urg": "amarillo",
+ "dia": "lun 30 nov (límite)",
+ "txt": "Pago Gema Celeste (compromiso de pago a más tardar el 30 de noviembre).",
+ "det": "Google Calendar / WhatsApp",
+ "link": "https://www.google.com/calendar/event?eid=MnBsNXR0b2wwNjJhc3JhNTFqcWRqaXVsOG8gbWF1NTU4OEBt&ctz=America/Merida"
+},
+{
+ "id": "r-1206-oura",
+ "urg": "verde",
+ "dia": "dom 6 dic (renovación)",
+ "txt": "La suscripción a Oura se renueva el 6 de diciembre (aviso de Oura hoy en Hotmail).",
+ "det": "Hotmail"
+},
+{
+ "id": "r-1123-1200-unani",
+ "urg": "amarillo",
+ "dia": "lun 23 nov 12:00–14:00 (ya pasó)",
+ "txt": "Unani – Clase dinámica con asesores (calendario, lun 23 nov). March la marcaba dudosa (las clases son los miércoles).",
+ "det": "Google Calendar · March"
+},
+{
+ "id": "r-1124-0900-gabri",
+ "urg": "amarillo",
+ "dia": "mañana mar 24 nov 9:00 AM",
+ "txt": "Darle las carteras a Gabri",
+ "det": "Google Calendar"
+},
+{
+ "id": "r-1127-pavo-macarrones",
+ "urg": "amarillo",
+ "dia": "vie 27 nov (Thanksgiving)",
+ "txt": "Club privee: a Mau y Juan les tocan los macarrones. Tía Gaby confirmó que la comida es el viernes.",
+ "det": "WhatsApp Club privee"
+},
+{
+ "id": "r-1128-signature",
+ "urg": "amarillo",
+ "dia": "sáb 28 nov",
+ "txt": "Pagar Signature SC $9,500 (hoja TC, vence 28 nov). No está en el recuento de March de los pagos del 26.",
+ "det": "Hoja TC Sheet1 leída 5:32 AM"
+},
+{
+ "id": "r-1211-telmex-infinitum",
+ "urg": "amarillo",
+ "dia": "vie 11 dic (límite)",
+ "txt": "Pagar recibo Telmex Infinitum noviembre $899 (número 9999446330; corte 18 nov). El aviso llegó a spam el dom 22 a las 3:42 PM.",
+ "det": "Gmail mau5588 spam"
+},
+{
+ "id": "r-1111-1240-armadora-placita",
+ "urg": "amarillo",
+ "dia": "mié 11 nov 12:40 PM (pendiente)",
+ "txt": "Armadora Placita: autorizar plano especial (bomberos/protección civil) y $2,000 que pide Jurídico (Alan Puc)",
+ "det": "Gmail mau5588"
+},
+{
+ "id": "r-1109-1204-va-material",
+ "urg": "rojo",
+ "dia": "lun 9 nov (pendiente)",
+ "txt": "VA CIRCUITO: confirmar a Ángeles si ya se pagó el material (pregunta 12:04 PM)",
+ "det": "VA CIRCUITO"
+},
+{
+ "id": "r-1109-1000-calidad-herramax",
+ "urg": "rojo",
+ "dia": "lun 9 nov 10:00 AM (pendiente)",
+ "txt": "Calidad urgente: ir a Herramax y pararte ahí 1 hora",
+ "det": "Recordatorio WhatsApp / pantalla"
+},
+{
+ "id": "r-1109-0931-scotia-consultorio",
+ "urg": "rojo",
+ "dia": "lun 9 nov (pendiente)",
+ "txt": "Pasar al consultorio la Scotiabank ••••5074 de Juan (Mau y Juan 9:13)",
+ "det": "Mau y Juan"
+},
+{
+ "id": "r-1109-0931-gio-stock",
+ "urg": "rojo",
+ "dia": "lun 9 nov (pendiente)",
+ "txt": "Mandar stock de la semana a Giovanni (re-pedido 9:14; sáb «sip»)",
+ "det": "Giovanni Herramax"
+},
+{
+ "id": "r-1109-0828-jorge-audio",
+ "urg": "amarillo",
+ "dia": "lun 9 nov (pendiente)",
+ "txt": "Escuchar nota de voz 19 s de jorge lavador (7:33 AM)",
+ "det": "jorge nuevo lavador Ultimo"
+},
+{
+ "id": "r-1107-1025-gio-stock",
+ "urg": "rojo",
+ "dia": "sáb 7 (pendiente)",
+ "txt": "Mandar stock de la semana a Giovanni (pidió 10:02; Mau dijo «sip» 10:23)",
+ "det": "Giovanni Herramax"
+},
+{
+ "id": "r-1107-1025-mejora-hora",
+ "urg": "amarillo",
+ "dia": "venció jue 12 nov (pendiente)",
+ "txt": "Confirmar hora de junta Mejora continua (era jueves 12 nov; los 5 ya confirmaron fecha)",
+ "det": "Herramax Mejora continua"
+},
+{
+ "id": "r-1106-2255-danny",
+ "urg": "rojo",
+ "dia": "sáb 7 (pendiente)",
+ "txt": "Danny Poot iba a pasar ayer por cobro/ajuste telas (reconfirmó WA vie ~14:35; sin mensaje nuevo 10:25)",
+ "det": "O. Danny Poot"
+},
+{
+ "id": "r-1106-2255-amex",
+ "urg": "rojo",
+ "dia": "vencía sáb 7 (pendiente)",
+ "txt": "Pagar PLATINUM AMEX $32,700 (hoja TC 10:58 AM Corte/Saldo $0 Due 7 dic; se mantiene hasta Hecho)",
+ "det": "≠ AMEX ••••6007",
+ "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+},
+{
+ "id": "r-1107-1126-gina",
+ "urg": "amarillo",
+ "dia": "esta semana",
+ "txt": "O. Gina: indicar plan para Antonio Cinta; casa tentativamente lista la próxima semana",
+ "det": "O. Gina"
+},
+{
+ "id": "r-1107-0855-manuf-material",
+ "urg": "rojo",
+ "dia": "sáb 7 ~8:18 AM (pendiente)",
+ "txt": "Manufactura: Ángeles solicita el material para pagarlo",
+ "det": "Manufactura VAC"
+},
+{
+ "id": "r-1106-2255-material-pago",
+ "urg": "rojo",
+ "dia": "vie 6 nov",
+ "txt": "VA: Ángeles pide pagar lista de material (~16:03; sin «ya pagué»; tapa 2\" ya llegó)",
+ "det": "VA CIRCUITO"
+},
+{
+ "id": "r-1106-2255-puerto",
+ "urg": "amarillo",
+ "dia": "vie 6 nov",
+ "txt": "VA Puerto pendiente — días del cliente ya pasaron (Ángeles ~15:38; sin update)",
+ "det": "VA CIRCUITO"
+},
+{
+ "id": "r-1107-1155-ytm-cobro",
+ "urg": "verde",
+ "dia": "sáb 7 ~11:02 AM",
+ "txt": "YouTube Music Premium (Apple) renovó: PayPal $169 a Apple Services LATAM · Id. 3V2232889H986533X · próxima 7 dic",
+ "det": "Suscripciones"
+},
+{
+ "id": "r-1107-0435-chatgpt-cobro",
+ "urg": "verde",
+ "dia": "sáb 7 ~4:35 AM",
+ "txt": "ChatGPT Pro (Apple) renovó: PayPal $1,989 a Apple Services LATAM · próxima 7 dic",
+ "det": "Suscripciones"
+},
+{
+ "id": "r-1107-1155-imprint",
+ "pendiente": false,
+ "nota_oculto": "29 dic: aviso del 7 nov ya viejo; el cobro y el método de pago viven en Suscripciones",
+ "urg": "amarillo",
+ "dia": "sáb 7",
+ "txt": "Imprint Learn Visually (Google Play) cobrado ayer sáb 7 $229 (recibo 4:41 PM) · Google Play avisó 4:43 PM que Amex-1008 está vencida: actualiza el método de pago",
+ "det": "Suscripciones"
+},
+{
+ "id": "r-1106-2255-substack",
+ "urg": "amarillo",
+ "dia": "jue 12 nov",
+ "txt": "Substack Predictive History (Apple) renueva $135/mes",
+ "det": "Suscripciones"
+},
+{
+ "id": "r-1108-0954-telcel",
+ "urg": "verde",
+ "dia": "ya no está en la hoja",
+ "txt": "La fila de Telcel que vencía el 10 nov ya no aparece en la hoja TC (actualizada vie 20 nov 9:34 AM). Quedan Telcel el 28 nov y el 10 dic, sin monto de corte. El 19 nov se vio un pago de $1,399.99 en htech.com/telcel con TDC Scotia **1586.",
+ "det": "Drive TC",
+ "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+},
+{
+ "id": "r-1108-0900-jefit",
+ "urg": "verde",
+ "dia": "dom 8 nov ~9:00 AM",
+ "txt": "JEFIT Elite (Google Play) renovó HOY: $299.00 MXN vía PayPal (GPA.3366-6745-7951-40273..47) · próxima 8 dic",
+ "det": "Suscripciones"
+},
+{
+ "id": "r-1108-1257-claude",
+ "urg": "verde",
+ "dia": "dom 8 nov 12:57 PM",
+ "txt": "Claude Max renovó HOY: $100.00 USD = $1,862.97 MXN con TDC Scotiabank 1586 (antes $200 USD) · próxima 8 dic",
+ "det": "Suscripciones"
+},
+{
+ "id": "r-1115-1000-tia-imper",
+ "urg": "amarillo",
+ "dia": "dom 15 nov 10:00 AM (ya pasó; pendiente)",
+ "txt": "Urgente (calendario): decirle a la tía que ves lo de la impermeabilización",
+ "det": "Google Calendar",
+ "link": "https://www.google.com/calendar/event?eid=MW44cnRlOXJyZ2hoZHJoYm9sMTVjY3A3NjggbWF1NTU4OEBt&ctz=America/Merida"
+},
+{
+ "id": "r-1119-0900-scotia",
+ "urg": "verde",
+ "dia": "jue 19 nov 9:00 AM (ya pasó; pendiente)",
+ "txt": "Calendario: aviso Pagar TC Scotiabank (vence ~21)",
+ "det": "Google Calendar"
+},
+{
+ "id": "r-1120-0900-santj",
+ "urg": "verde",
+ "dia": "vie 20 nov 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC Santander J (vence ~22)",
+ "det": "Google Calendar"
+},
+{
+ "id": "r-1106-2255-igome",
+ "urg": "verde",
+ "dia": "jue 3 dic 6:30 PM",
+ "txt": "IGOME Encuentro Comunidad 2026 — Rodium Business Center (registro previo)",
+ "det": "correo Esther Rodríguez"
+},
+{
+ "id": "r-1107-1923-festejos",
+ "urg": "verde",
+ "dia": "27 nov / 13, 20 y 24 dic",
+ "txt": "Familia: 27 nov Thanksgiving · 13 dic desayuno López y Enseñat · 20 dic posada con intercambio · 24 dic cena de Navidad (Tía Gaby 18:37; todos invitados)",
+ "det": "WhatsApp FAMILIA"
+}
 ];;
 
 
@@ -5296,7608 +5304,7647 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
 {
-  "id": "w-1229-1731-dany-motores",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Dany Dany Pot",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 5:23–5:37 PM",
-  "txt": "Dany avisó de una venta sin factura de motores («te lo llevo») y preguntó si te lo lleva o pasas por él. A las 5:37 PM le respondiste «Dame un momento / Si no a las 6». Falta confirmar que recibiste el efectivo de la venta.",
-  "det": "wa-hourly-2026-12-29-2025.md (terminó 8:40 PM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "w-1229-1641-giovanni-incidencia",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Giovanni Herramax",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 4:37–4:41 PM",
-  "txt": "Giovanni envió foto de una empleada frente a la computadora de mostrador de Herramax con una pantalla de juego o dibujo: «No se si un juego o este asiendo su tarea de la escuela pero así desaprovechar su tiempo envés de contar remache o tornillos» (4:37 PM). Reaccionaste con 😕 (4:39 PM) y Giovanni preguntó a las 4:41 PM: «Le comento a Daniel». Sigue sin respuesta.",
-  "det": "wa-hourly-2026-12-29-1726.md (terminó 5:37 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "w-1229-1628-mejora-junta-6pm",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Herramax Mejora continua",
-   "verificado": true,
-   "nota": "nombre exacto según Chief; Giovanni avisó por privado"
-  },
-  "dia": "hoy mar 29 dic · 4:28–4:35 PM",
-  "txt": "Junta de Herramax Mejora continua hoy a las 6:00 PM. Preguntaste «Nos vemos a las 6 vdd?»; Nabile respondió «hola / 🔜» (4:35 PM). Giovanni avisó por privado que Samuel faltará porque pidió permiso (4:32 PM). A las 4:41 PM Don Charlie Dominguez avisó que por una urgencia pidió permiso a Daniel y tampoco podrá asistir.",
-  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
-  "hasta": "2026-12-29T19:00:00-06:00"
- },
- {
-  "id": "w-1229-1621-dario-pizarron",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Dario Alumayab",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 4:21–4:24 PM",
-  "txt": "Le reenviaste a Darío la lista del material para el pizarrón de la sala de juntas nueva, para ver si hay material raspado rescatable. Respondió «Oki / Lo reviso y te digo» (4:22 PM). Sigues esperando su respuesta.",
-  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "w-1229-1629-herrajes-carmen",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herrajes Administración",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 4:29 PM",
-  "txt": "Sobre el pedido de Ciudad del Carmen, Stocks CORAH respondió: «Solo este quedó pendiente / Ya contacte a Simion probablemente mañana temprano yo les pase respuesta». Se espera respuesta mañana miércoles 30 temprano.",
-  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "w-1229-1443-march-cruce-nominas",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 2:43 PM",
-  "txt": "March espera tu decisión sobre el cruce de nóminas de hoy («¿Pido que corrijan estos puntos o las dejas así?»): Herramax tienda 21–27 dic (neto $27,309.85) paga semana completa sin reflejar incidencias; en Alumineros 28 dic–3 ene ($47,812.22), Irving y Brayan traen 7 días en $0 y Ana María sigue en $0 por incapacidad.",
-  "det": "wa-hourly-2026-12-29-1530.md (terminó 3:37 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "w-1229-1456-surtido-herramax-piso",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Surtido tienda Herramax",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 3:55 PM",
-  "txt": "A las 3:55 PM Primo Mario Ek preguntó a Armando si ya acabó las dos hojas de piso de venta que le faltaban desde la mañana. Sigue sin respuesta de Armando ni de Alfredo.",
-  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "w-1229-1400-va-armando-recibo",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 2:00 PM",
-  "txt": "Ángeles y VAC confirmaron visita para Armando mañana mié 30 dic a la 1:00 PM (ubicación zona Calle 64 / Calle 87) para pasar por un recibo.",
-  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)"
- },
- {
-  "id": "w-1229-1322-fredy-firma-alumayab",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 1:22 PM",
-  "txt": "Fredy envió foto de la cotización impresa de Alumayab; queda pendiente recabar la firma de tu tía para darle salida (sigue sin confirmar si aplica el mismo descuento a las 3 puertas adicionales).",
-  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
-  "prio": true
- },
- {
-  "id": "w-1229-1318-rappicard-aviso2",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "RappiCard",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 1:18 PM",
-  "txt": "Segundo aviso del día: recuerda pagar antes de la fecha límite (mañana mié 30 dic; mínimo $963 hoy) para evitar intereses adicionales y comisión por pago tardío de hasta $400 + IVA.",
-  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
-  "prio": true
- },
- {
-  "id": "w-1229-1307-fredy-descuento-puertas",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 1:07 PM",
-  "txt": "Fredy Castillo ya tiene la cotización del aluminio de las 3 puertas adicionales y pregunta si aplica el mismo descuento. Sigue sin respuesta; la cotización no apareció adjunta.",
-  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
-  "prio": true
- },
- {
-  "id": "w-1229-1233-rappicard-minimo",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "RappiCard",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 12:33 PM",
-  "txt": "RappiCard pidió pagar desde la app al menos $963 hoy martes 29 dic; según RappiCard, la fecha límite es mañana miércoles 30 dic. Sigue sin confirmación en WhatsApp.",
-  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00",
-  "prio": true
- },
- {
-  "id": "w-1229-1101-mary-monto",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mary Llamadas",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 11:01 AM",
-  "txt": "Esperas desde las 11:01 AM que Mary diga cuánto le debes para transferirle.",
-  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)"
- },
- {
-  "id": "w-1229-1111-maria-perera",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Maria Perera",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 11:11 AM",
-  "txt": "Maria Perera pidió revisar los préstamos y que le lleves la renta de diciembre si la tienes. Respondiste «sip»; no hay día ni hora acordados.",
-  "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"
- },
- {
-  "id": "w-1229-1144-mau-juan-llamada",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 11:44 AM",
-  "txt": "Propusiste una llamada; a las 11:44 AM avisaron que te marcarían al terminar un corte en el taller de maquila. A las 12:01 PM propusiste reunirse en equipos de 3, sin fecha. La llamada y la reunión siguen sin confirmar. Pendiente: retomar el tema de Andrea Luna; a las 12:06–12:08 PM la otra persona no pudo ver su estado y dijiste «a ver esperame».",
-  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
-  "prio": true
- },
- {
-  "id": "w-1229-1159-match-sears",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 11:59 AM",
-  "txt": "Quieres que Gabriel vea algo del número de la empresa, aparentemente una oferta de seguros; no hay confirmación de que lo haya revisado. A las 12:43 PM Match escribió «Vamos» y pidió que, si vas a su lugar, no hables porque Jenny está grabando. El plan de Sears sigue sin hora.",
-  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
-  "hasta": "2026-12-29T23:59:00-06:00"
- },
- {
-  "id": "w-1229-1108-klar-activacion",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Klar",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 11:08 AM",
-  "txt": "Klar pide completar en la app los pasos pendientes de activación del crédito para que envíen la tarjeta física.",
-  "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"
- },
- {
-  "id": "w-1229-1039-angeles-perfil-corah",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Angeles Vidrios y Aluminios Circuito",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 10:39 AM",
-  "txt": "Ángeles mandó la lista de materiales del pizarrón para CORAH (sala nueva atrás de RH). No tienen cristal de 1.00 × 2.15; sería prácticamente una hoja completa de 1.20 × 2.60. Falta conseguir el material.",
-  "det": "wa-hourly-2026-12-29-1025.md",
-  "fijo": true
- },
- {
-  "id": "w-1229-0945-fredy-12000-puc",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 9:45 AM",
-  "txt": "Fredy pidió a las 9:45 AM $12,000 en efectivo para pagar el material de Fernando Puc; respondiste «Enseguida». Sigue sin confirmación la entrega del dinero a Fredy (VA CIRCUITO, 10:37 AM: a Fernando Puc le falta la pasta y debería quedar entre el miércoles 30 y el jueves 31). Pendiente desde la 1:07 PM: Fredy pregunta si aplica el mismo descuento al aluminio de las 3 puertas adicionales; espera tu respuesta.",
-  "det": "wa-hourly-2026-12-29-1025.md",
-  "fijo": true
- },
- {
-  "id": "w-1229-1037-va-pasta-puc",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 10:37 AM",
-  "txt": "Ángeles informó que a Fernando Puc le falta la pasta y debería quedar entre mañana miércoles 30 y el jueves 31.",
-  "det": "wa-hourly-2026-12-29-1025.md",
-  "hasta": "2026-12-31T23:59:00-06:00",
-  "fijo": true
- },
- {
-  "id": "w-1229-0815-march-pagos-29",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 8:15 AM",
-  "txt": "Urgente: siguen sin confirmación los pagos de hoy mar 29 dic: Walmart, Coche Kix y Rappi, mínimo $963. Mañana miércoles 30 vence BBVA Casa. March también sigue esperando desde las 9:28 AM tu respuesta si conviertes hoy en Wise, a 1 USD = 19.8644 MXN.",
-  "det": "wa-hourly-2026-12-29-1025.md",
-  "hasta": "2026-12-30T23:59:00-06:00",
-  "fijo": true
- },
- {
-  "id": "w-1229-1009-plata-codigos",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Banco Plata",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 10:09 AM",
-  "txt": "Banco Plata avisó de un código de un solo uso hoy a las 10:09 AM y de otros dos ayer lunes 28 a las 5:19 PM. Los códigos solo se ven en el dispositivo principal; confirma que reconoces estas solicitudes.",
-  "det": "wa-hourly-2026-12-29-1025.md",
-  "fijo": true
- },
- {
-  "id": "w-1229-1000-calidad-herramax",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Recordatorio de macOS",
-   "verificado": false,
-   "nota": "nombre probable según Chief"
-  },
-  "dia": "hoy mar 29 dic · 10:00 AM",
-  "txt": "Pendiente: Recordatorio de macOS visible en pantalla: «Calidad urgente ir a Herramax a pararme ahí 1 hora», hoy mar 29 dic 10:00 AM.",
-  "det": "wa-hourly-2026-12-29-1025.md",
-  "hasta": "2026-12-29T23:59:00-06:00",
-  "fijo": true
- },
- {
-  "id": "w-1229-0950-liz-pagares",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 9:50–9:51 AM",
-  "txt": "Liz iba a entregar hoy el dinero del taller junto con los pagarés de enero 2027; preguntó el concepto a las 9:50 AM y no se ve una respuesta directa. Le dijiste a las 9:51 AM que le pasabas su pago en un momento; no se ve confirmación.",
-  "det": "wa-hourly-2026-12-29-1025.md"
- },
- {
-  "id": "w-1229-1006-fatima-cartera",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Fatima Mendicuti",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 10:06 AM",
-  "txt": "Fatima dijo que tiene una cartera de $280 mil menos el 2. Le preguntaste «te llevo 28?»; sigue sin respuesta.",
-  "det": "wa-hourly-2026-12-29-1025.md"
- },
- {
-  "id": "w-1229-0944-herrajes-pedidos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herrajes Administración",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy mar 29 dic · 9:44–9:54 AM",
-  "txt": "Falta respuesta sobre los pedidos de Valladolid, Tizimín y Ciudad del Carmen. Primo Mario Ek preguntó a las 9:44 AM; Stocks CORAH respondió que seguían sin respuesta.",
-  "det": "wa-hourly-2026-12-29-1025.md"
- },
- {
-  "id": "w-1229-0834-atascon-tacos",
-  "whatsapp": {
-   "chat": "El Atascon",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "hoy mar 29 dic · 8:29–8:34 AM",
-  "txt": "El Atascon espera respuesta: a las 8:29 AM pediste 3 tacos y dijiste «ahora voy». A las 8:34 AM preguntaron «Será para comer acá» y «?». En la ronda de las 8:28 AM no hay respuesta tuya.",
-  "det": "wa-hourly-2026-12-29-0828.md",
-  "urg": "rojo"
- },
- {
-  "id": "w-1229-0826-angeles-avance1",
-  "whatsapp": {
-   "chat": "Angeles Vidrios y Aluminios Circuito",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "hoy mar 29 dic · 8:26 AM",
-  "txt": "Desde tu cuenta se envió a Ángeles la lista de 16 clientes pendientes para que actualice su estado en Avance1 (10 en proceso, 3 pendientes, 3 en pausa). En la ronda de las 8:28 AM Ángeles todavía no había contestado.",
-  "det": "wa-hourly-2026-12-29-0828.md",
-  "urg": "amarillo"
- },
- {
-  "id": "w-1228-1715-viaje-sf-cena",
-  "whatsapp": {
-   "chat": "Viaje a San Francisco",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "ayer lun 28 dic · 7:29–7:40 PM",
-  "txt": "Viaje a San Francisco: la cena del 31 dic ya quedó definida (7:29–7:40 PM). Serán 6 personas y Diana pide no llevar nada; ella encargó jamón con Schirp y hará espagueti, arrachera de Costco y una ensalada. De botana habrá jamón serrano. A ustedes les toca llevar el postre. Todavía falta la hora.",
-  "det": "wa-hourly-2026-12-28-2024.md",
-  "urg": "amarillo",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "w-1228-1714-va-enrique-cumbres",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 5:14 PM",
-  "txt": "VA CIRCUITO: don Enrique va hoy martes 29 con el cochito a Cumbres ~10 AM. En la lista se ve «Fredy: Ok» (5:14 PM), parece confirmado.",
-  "det": "wa-hourly-2026-12-28-1823.md",
-  "hasta": "2026-12-29T12:00:00-06:00"
- },
- {
-  "id": "w-1228-1559-veronica-cfe",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 3:59 PM",
-  "txt": "Resuelto: Match Veronica Mendicuti te pidió un recibo de CFE de casa de abuelito y ya se lo mandaste hoy mar 29 dic a las 9:43–9:45 AM.",
-  "pendiente": false,
-  "det": "wa-hourly-2026-12-28-1622.md"
- },
- {
-  "id": "w-1228-1613-lizzeth-nomina-rene",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Lizzeth RH",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 4:00–4:13 PM",
-  "txt": "Le pediste a Lizzeth RH los datos de nómina de René Mejía (cuánto recibe de nómina y bonos). Contestó «Listo» a las 4:13 PM. A las 4:14 PM llegó el correo «Herramax bodega» con el Excel: Mejía Campos Widelbardo Rene, sueldo semanal $3,612, no tiene bono.",
-  "det": "wa-hourly-2026-12-28-1622.md"
- },
- {
-  "id": "w-1228-1233-liz-escrituras",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 12:32–12:33 PM",
-  "txt": "Liz Caja Chica avisó que ya está informada con las escrituras y rentas, mandó foto de que las puso en orden y ya captura el control, y pregunta: «Solo tengo 2 de Cancún, ¿esas igual las resguardo?». Espera tu respuesta.",
-  "det": "wa-hourly-2026-12-28-1228.md"
- },
- {
-  "id": "w-1228-1151-va-circuito-pizarron",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 11:51 AM",
-  "txt": "Ángeles avisó trabajo autorizado por Alexander Tejero: pizarrón 2.15 × 1.00 m, sala nueva, aluminio bronce, marco semilujo («Ya es para hacer»).",
-  "det": "wa-hourly-2026-12-28-1228.md"
- },
- {
-  "id": "w-1228-1158-mau-juan-coche",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 11:58 AM–12:01 PM",
-  "txt": "Juan ya escribió por su coche; le dijeron que van a checar y le avisan más tarde. Esperan respuesta del taller/agencia.",
-  "det": "wa-hourly-2026-12-28-1228.md"
- },
- {
-  "id": "w-1228-1125-fatima-manzanilla",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Fatima Vargas",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 11:25 AM",
-  "txt": "Le preguntaste a Fatima Vargas por Ana María Manzanilla. A las 11:23 AM dijo que supuestamente ya tiene su documentación de dos años de incapacidad temporal, pero aún no la manda, y a las 11:25 AM quedó en avisarte («Claro»). Esperas a Fatima.",
-  "det": "wa-hourly-2026-12-28-1129.md"
- },
- {
-  "id": "w-1228-1107-herrajes-argentum",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herrajes Administración",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 11:07 AM",
-  "txt": "Primo Mario Ek reenvió una foto (11:04–11:07 AM): Argentum Palenque regresa una cerradura defectuosa del envío pasado. No hay correo con la indicación de si se trae el material, y pide a Stocks CORAH y a Moises Serrano que lo validen. No va dirigido a ti.",
-  "det": "wa-hourly-2026-12-28-1129.md"
- },
- {
-  "id": "w-1228-1102-urgencias-soudal",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Urgencias herramax",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 11:02 AM",
-  "txt": "Yasmin Herramax avisó a las 11:02 AM que ya no hay sellador Soudal blanco y que lo venden seguido; pide que lo soliciten. Moises Serrano contestó «Enterado» a las 11:09 AM.",
-  "det": "wa-hourly-2026-12-28-1129.md"
- },
- {
-  "id": "w-1227-1422-saul-plan",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Saul Cervera Merca",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "lun 28 dic · avisa su plan",
-  "txt": "Saul Cervera Merca quedó en decirte ayer lunes 28 dic su plan; decide a más tardar el martes 29. El domingo 27, entre 1:30 y 2:10 PM, estaba esperando a que regrese «la mujer de Campeche»; su papá quiere ir a Telchac.",
-  "det": "wa-hourly-2026-12-27-1723.md"
- },
- {
-  "id": "w-1227-1323-marigabys-after",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Geraldine Gracia",
-   "verificado": false,
-   "nota": "La ronda 13:23 dice que invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido (12:29–12:30 PM); no indica si fue un solo chat o chats separados."
-  },
-  "dia": "jue 31 dic · invitación dom 27 12:29–12:30 PM",
-  "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. El domingo 27, entre 12:29 y 12:30 PM, invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben contestó que su hermana ya compró boletos para un evento familiar de Año Nuevo y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado. No se mencionó la hora.",
-  "det": "wa-hourly-2026-12-27-1723.md",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
-  "id": "w-1227-0828-march-pagos-lun28",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "ayer lun 28 dic · 9:13 AM",
-  "txt": "9:13 AM: March aclara que ayer lunes 28 vencen Rappi, Scotia Juan, Home Depot y Telcel; AMEX es antes del 31 (mínimo $8,750) y BBVA Casa vence el 30. Pregunta: «¿Ya quedaron pagadas las cuatro de hoy o te junto los montos?» Hoy martes 29 vencen Walmart y Coche Kix.",
-  "det": "wa-hourly-2026-12-27-0828.md"
- },
- {
-  "id": "w-1228-0814-march-cargos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "ayer lun 28 dic · 8:14 AM",
-  "txt": "March pide verificar los cargos del dom 27 dic: Scotia Priority Pass $921.09, Google $20 y PASE Tlalpan $159. También avisa que entró un depósito Banamex de $7,525.",
-  "det": "wa-hourly-2026-12-28-0822.md"
- },
- {
-  "id": "w-1227-0828-march-hsbc-pase-plata",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Dom 27 dic · 8:14 AM",
-  "txt": "8:14 AM: March pregunta si fuiste tú el sáb 26. Cambios de seguridad en HSBC (10:24–11:07), tag PASE activado con cargos Scotia de $5 y $102, y Banco Plata abrió Ahorro Fijo 9% a 30 días.",
-  "det": "wa-hourly-2026-12-27-0828.md"
- },
- {
-  "id": "w-1226-1749-credimotors-posada",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Carteras credimotors",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "Dom 27 dic · 6:47 AM",
-  "txt": "Gabriel Canto contestó el dom 27 a las 6:47 AM: «Estoy llegando a Cancún, en la tarde llego a Mérida como a las 6 pm y definimos». Lo de la posada se definía ayer como a las 6 PM. El sáb 26 a las 5:49 PM preguntaste «Que onda? / Que día es la posada? / A quien le decimos?».",
-  "det": "wa-hourly-2026-12-27-0828.md"
- },
- {
-  "id": "w-1226-1720-club-privee-videos",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Club privee",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "Sáb 26 dic · 5:20 PM",
-  "txt": "5:20 PM: Match Veronica Mendicuti envió dos videos familiares (20 s sin texto y 29 s con «Nos equivocamos de año / Era esperar 1 mas 🥹❤️»). No piden acción concreta; si quieres, verlos y contestar en el grupo.",
-  "det": "wa-hourly-2026-12-26-1724.md"
- },
- {
-  "id": "w-1226-1542-pase-codigo",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "PASE Notifica",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Sáb 26 dic · 3:42 PM",
-  "txt": "3:42 PM: PASE Notifica avisó que recibiste un código de acceso de un solo uso, visible solo en el dispositivo principal. El código no se ve en la Mac. Si no pediste ese código, conviene revisarlo en el teléfono.",
-  "det": "wa-hourly-2026-12-26-1524.md"
- },
- {
-  "id": "w-1226-1456-mau-juan-personal",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Sáb 26 dic · 2:56–3:14 PM",
-  "txt": "2:56–3:14 PM: mensajes personales («Te amo», «Necesitas ayuda con algo?», «Te amo mucho, perdóname 💞», «Jijii» y un sticker a las 3:14 PM). No hay respuesta tuya posterior a las 2:34 PM y no hay un pedido concreto de trabajo.",
-  "det": "wa-hourly-2026-12-26-1524.md"
- },
- {
-  "id": "w-1226-1426-fredy-marcas",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Sáb 26 dic · 2:26–2:27 PM",
-  "txt": "2:26 PM: Fredy Castillo pidió «Apenas puedas me marcas por favor». Respondiste a las 2:27 PM «te llamo en 2». No hay confirmación en el chat de que la llamada ya ocurrió.",
-  "det": "wa-hourly-2026-12-26-1430.md"
- },
- {
-  "id": "w-1226-1152-ana-paola-alaciado",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ana Paola",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Sáb 26 dic · 11:46–11:52 AM",
-  "txt": "11:46–11:52 AM: Ana Paola comentó que con el tratamiento previo el alaciado Brazilian funcionará mejor y que deben pasar mínimo 30 días. Propusiste el 14 de enero y ella confirmó («Sip»). Queda pendiente escribirse para definir la hora.",
-  "det": "wa-hourly-2026-12-26-1235.md"
- },
- {
-  "id": "w-1226-1233-va-pendientes-abiertos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "Sáb 26 dic · 11:55 AM–12:33 PM",
-  "txt": "11:55 AM: Ángeles cerró los pendientes 1, 2, 7, 8, 10, 12 y 14 del recordatorio del sáb 26. 12:33 PM: VAC marcó el 4 como listo. Siguen abiertos 3, 5, 6, 9, 11, 13 y 15 (entre ellos la cotización prioritaria de Facebook, la ventana de la Sra. Suemi Ávalos, los cristales del sistema Chetumal y el reilete prestado).",
-  "det": "wa-hourly-2026-12-26-1235.md"
- },
- {
-  "id": "w-1226-1056-mary-costco",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mary Llamadas",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Sáb 26 dic · 10:38–10:56 AM",
-  "txt": "10:38–10:56 AM: Mary Llamadas confirmó («Chiiii») ir a Costco el lunes 28 dic (falta definir hora); comentó que ayer estuvo en casa todo el día aburrida y hoy se escapan a Izamal.",
-  "det": "wa-hourly-2026-12-26-1133.md"
- },
- {
-  "id": "w-1226-1005-sweethome-areli-perros",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "ayer sáb 26 dic · 10:05–10:07 AM",
-  "txt": "10:05 AM: Areli avisó que se quedó dormida en Huhí y tomaría el día de hoy de sus vacaciones porque ya es tarde para ir. Le contestaste (10:05–10:07 AM) que necesitas que vaya para que coman los perros, porque ayer no comieron y regresan hasta la madrugada del lunes. A las 11:33 AM tus mensajes siguen con una sola palomita (✓), sin respuesta: falta confirmar si va hoy o coordinar a alguien más para darles de comer.",
-  "det": "wa-hourly-2026-12-26-1133.md"
- },
- {
-  "id": "w-1226-0920-jesus-camioneta",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Jesús Aluminiero",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Sáb 26 dic · 4:49 PM",
-  "txt": "4:49 PM: ya respondiste al aviso de la operación de Jesús («Bendito», «Muchas gracias», «Les deseamos lo mejor de Vidrios y Aluminios Circuito»; reaccionaron 🙏). Sigue pendiente definir lo de la camioneta de la empresa (9:20 AM), que está en casa de su mamá: si alguien pasa por ella o se queda resguardada ahí.",
-  "det": "wa-hourly-2026-12-26-1724.md"
- },
- {
-  "id": "w-1226-0814-march-telmex-withings",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "Sáb 26 dic · 8:14 AM",
-  "txt": "8:14 AM: March pide confirmar si fuiste tú el viernes 25 dic: el pago Telmex de $349 a las 2:31 PM con tu Scotia ••••1586, y el código de inicio de sesión de Withings a las 2:36 PM.",
-  "det": "wa-hourly-2026-12-26-0835.md"
- },
- {
-  "id": "w-1225-1441-tio-rafa-clinica",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mendicuti Enseñat Arjona",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "anteayer vie 25 dic · 2:41 PM",
-  "txt": "2:41 PM: Eddie Manuel Mendicuti avisó que a tu tío Rafa lo operaron en el IMSS por una hernia, se complicó con una fuerte infección y lo ingresaron el mié 23 dic en la Clínica Pensiones, Cuarto 115. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben.",
-  "det": "wa-hourly-2026-12-25-1529.md"
- },
- {
-  "id": "w-1225-0902-march-tarjetas-lunes28",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "anteayer vie 25 dic · 9:02 AM",
-  "txt": "9:02 AM: March avisó que el lunes 28 dic, al regresar de CDMX, vencen 5 tarjetas (Telcel, Rappi, Scotia Juan, AMEX y Home Depot) y que llegas a Mérida ese día a las 00:20. Los recordatorios salen el sábado 26 a las 9:00 AM. Pregunta si te junta los montos hoy o los pagas mañana con los recordatorios.",
-  "det": "wa-hourly-2026-12-25-0930.md"
- },
- {
-  "id": "w-1225-0814-march-spin-oxxo",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "anteayer vie 25 dic · 8:14 AM",
-  "txt": "8:14 AM: March avisó un incidente de seguridad de Spin by OXXO con exposición de algunos datos personales; Spin dice que está bajo control. No compartir códigos si te contactan.",
-  "det": "wa-hourly-2026-12-25-0830.md"
- },
- {
-  "id": "w-1225-0814-march-hsbc-5670",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "anteayer vie 25 dic · 8:14 AM",
-  "txt": "8:14 AM: March avisó que la tarjeta HSBC terminación 5670 se acerca a su límite de crédito (sin fecha ni monto en el correo). Conviene revisar saldo y límite en la app de HSBC.",
-  "det": "wa-hourly-2026-12-25-0830.md"
- },
- {
-  "id": "w-1225-0814-march-cargos-24dic",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "anteayer vie 25 dic · 8:14 AM",
-  "txt": "8:14 AM: March pidió verificar los cargos del jueves 24 dic: Scotiabank H&M $398 y 7-Eleven $342; VivaAerobus $238.88; Nintendo $49.99 USD.",
-  "det": "wa-hourly-2026-12-25-0830.md"
- },
- {
-  "id": "w-1224-1535-sweethome-modem",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "jue 24 dic · 2:46–2:58 PM",
-  "txt": "2:47 PM: Areli mandó fotos de los módems Totalplay/Infinitum; el de Totalplay aparece con luz roja encendida. A las 2:54 PM avisó «Cierre» / «Ya sali». Sigue vigente en la ronda de las 7:34 PM. La consulta a Alarmas Kanan quedó cerrada a las 6:37 PM: la alarma tiene comunicador SIM y batería de respaldo.",
-  "det": "wa-hourly-2026-12-24-1535.md; sigue en wa-hourly-2026-12-24-1832.md"
- },
- {
-  "id": "w-1224-1628-veronica-movistar",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 4:06–6:32 PM",
-  "txt": "4:06 PM: Verónica te pidió checar el saldo de Movistar y a las 4:13 PM dijo que ya tiene como 3 días que no jala. Le dijiste «Espera» a las 4:14 PM. A las 4:20–4:21 PM escribiste a Movistar México «No tengo internet»; a las 4:22 PM respondieron probar modo avión y reiniciar el equipo, y si sigue, Atención a Clientes. A las 5:44 PM volviste a escribir a Movistar «No tengo internet»; a las 5:51 PM pidieron comunicarte con Atención a Clientes por la falla técnica. A las 6:09 PM le dijiste a Verónica «Olvídalo / Que no tienen sistema :/». La línea sigue sin internet: falta levantar el reporte con Atención a Clientes cuando tengan sistema. A las 6:32 PM Verónica mandó 3 fotos nuevas.",
-  "det": "wa-hourly-2026-12-24-1628.md; actualización wa-hourly-2026-12-24-1832.md"
- },
- {
-  "id": "w-1224-1628-veronica-regalo-kixoi",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 4:28 PM",
-  "txt": "4:28 PM: Verónica preguntó «Oye que le regalarías a kixoi? Un perfume ?» y espera tu respuesta.",
-  "det": "wa-hourly-2026-12-24-1628.md"
- },
- {
-  "id": "w-1224-1535-march-erika-enero",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 2:39 PM",
-  "txt": "2:39 PM: March dice que la visita de Erika en enero llega a Mérida el lunes 4 a las 11:53 AM en Viva desde Guadalajara y regresa el sábado 9, y pregunta si la agrega al calendario con recordatorio el 3. Ojo: esa visita ya se movió y quedó confirmada del domingo 10 al viernes 15 de enero (VivaAerobus MJ4L3X). Conviene verificar la fecha antes de responderle a March.",
-  "det": "wa-hourly-2026-12-24-1535.md"
- },
- {
-  "id": "w-1224-1305-geraldine-confirmar",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Geraldine Gracia",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 12:53–1:05 PM",
-  "txt": "Le preguntaste a Geraldine si en enero querrá ir con Erika (del 10 al 15). Contestó que al parecer pedirá vacaciones y estará en Campeche, y a la 1:05 PM dijo «Dame chance y te confirmo en un ratito» (reaccionaste con 👍). Espera la confirmación de Geraldine.",
-  "det": "wa-hourly-2026-12-24-1334.md; sigue en wa-hourly-2026-12-24-1429.md"
- },
- {
-  "id": "w-1224-1445-manufactura-sabado26",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "jue 24 dic · 1:44–1:45 PM",
-  "txt": "Yatziri Citlaly compartió fotos de la agenda: el viernes 25 no se labora. Pendientes del sábado 26: Manuel Castro 10:00 AM – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús. Josué no aparece asignado el sábado, y del jueves 24 sigue sin definirse en el grupo la asignación de Josué y Santiago.",
-  "det": "wa-hourly-2026-12-24-1429.md"
- },
- {
-  "id": "w-1224-1132-fredy-papa-pague",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 11:32 AM",
-  "txt": "11:32 AM: Fredy Castillo te escribió «Habla con tu papá, para que ya pague» (seguimiento del caso con don Rafael Morcillo / obra principal y extras). A las 12:02 PM le contestaste «Sip» y dejaste el chat marcado como no leído, como recordatorio de hablar con tu papá.",
-  "det": "wa-hourly-2026-12-24-1138.md"
- },
- {
-  "id": "w-1224-1121-nacho-dzitya",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Nacho",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 11:14–11:21 AM",
-  "txt": "Nacho espera respuesta tuya para coordinar en Dzityá después de tu regreso el domingo 27 dic. Dijo «Es por dzitya» y «Por eso me gustaría llevarla. Para que ella me diga si ella ve...», y mandó 2 notas de voz (0:30 y 0:05) que la ronda no pudo escuchar. Fecha y hora exactas pendientes.",
-  "det": "wa-hourly-2026-12-24-1138.md"
- },
- {
-  "id": "w-1224-1106-klar-activar-credito",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Klar",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 11:06 AM",
-  "txt": "11:06 AM: Klar avisa que, para continuar con el envío de tu tarjeta física, debes completar la activación de tu crédito y revisar los requisitos pendientes en la app de Klar.",
-  "det": "wa-hourly-2026-12-24-1138.md"
- },
- {
-  "id": "w-1224-0931-erika-marcame",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Erika Lopez Gener",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 9:04–9:31 AM",
-  "txt": "A las 9:04 AM le escribiste a Erika: «Oye amiga te puedo llamar?». A las 9:31 AM ella contestó «Si márcame» (por el tema de la posible doble visita del 4 al 9 de enero). Después, entre 10:10 y 10:12 AM, acordaron mover su visita del domingo 10 al viernes 15 de enero de 2027. Los vuelos quedaron confirmados entre 10:46 y 10:48 AM: VivaAerobus MJ4L3X, llegada el domingo 10 de enero a las 10:54 PM y regreso el viernes 15 a las 5:35 PM.",
-  "det": "wa-hourly-2026-12-24-0934.md; actualización wa-hourly-2026-12-24-1138.md"
- },
- {
-  "id": "w-1224-0925-fredy-morcillo-factura",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 8:55–9:25 AM",
-  "txt": "8:55 AM: Fredy reenvió lo que dijo don Rafael Morcillo: «Si envíala y te la pago, sobre la obra principal dile que lo veré con su papá, que con el hice el trato». Comentaste que los 700 los tiene tu papá en su cajón y que hay que ver todos los extras (8:58–8:59 AM). 9:25 AM: Fredy respondió «Si lo que se hizo ahorita voy a enviar la factura». Queda revisar los extras y confirmar el pago de don Rafael.",
-  "det": "wa-hourly-2026-12-24-0934.md"
- },
- {
-  "id": "w-1224-0834-mau-juan-doble-visita",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 8:19–8:44 AM",
-  "txt": "Posible doble visita: Erika Lopez Gener viene a Mérida del lunes 4 al sábado 9 de enero de 2027, y Beto y María también vendrían en esas fechas. A las 8:34 AM le preguntaste a Juan: «¿Crees poderle decir a Beto? O le decimos a Erika?». A las 8:44 AM Juan contestó «No shee 😱». Después, a las 9:04 AM, le escribiste a Erika «Oye amiga te puedo llamar?» y ella contestó a las 9:31 AM «Si márcame». Después, entre 10:10 y 10:12 AM, acordaste con Erika mover su visita del domingo 10 al viernes 15 de enero de 2027.",
-  "det": "wa-hourly-2026-12-24-0934.md; actualización wa-hourly-2026-12-24-1028.md"
- },
- {
-  "id": "w-1224-0815-march-santander-transferencia",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 8:15 AM",
-  "txt": "8:15 AM: March avisa que el jueves 24 a las 8:06 AM salió una transferencia de $135,739.66 de tu cuenta Santander terminación 4598 a la terminación 3706 en STP. Pregunta: «¿Fuiste tú, sí o no?».",
-  "det": "wa-hourly-2026-12-24-0823.md"
- },
- {
-  "id": "w-1224-0815-march-seguridad-streaming",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 8:15 AM",
-  "txt": "8:15 AM: March avisa que el mié 23 dic hubo inicios de sesión en Hulu, Disney+, Paramount+ y HBO Max, además de Peacock. Confirmar si fuiste tú.",
-  "det": "wa-hourly-2026-12-24-0823.md"
- },
- {
-  "id": "w-1224-0815-march-cargos-verificar",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "jue 24 dic · 8:15 AM",
-  "txt": "8:15 AM: March pide verificar Scotiabank Farmacias del Ahorro $4,850, OXXO $262 y Supercenter $298, y la transferencia Scotia de $3,300 a la terminación 8664.",
-  "det": "wa-hourly-2026-12-24-0823.md"
- },
- {
-  "id": "w-1223-2040-march-peacock",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 8:40 PM",
-  "txt": "8:40 PM: March avisó una alerta de seguridad de tu cuenta Peacock: el mié 23 dic registró accesos nuevos a las 5:32 PM desde un iPhone en Washington y a las 6:07 PM desde un Android en Wilmington, EE. UU. Pregunta si fuiste tú con VPN o si no los reconoces. Si no fuiste tú, conviene cambiar la contraseña y cerrar sesiones.",
-  "det": "wa-hourly-2026-12-23-2125.md"
- },
- {
-  "id": "w-1223-1613-plata-codigos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Banco Plata",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 4:13–4:27 PM",
-  "txt": "4:13, 4:17, 4:20 y 4:27 PM: Banco Plata mandó 4 avisos de código de acceso de un solo uso por WhatsApp (los códigos no se muestran). Si no los pediste tú, revisa la seguridad de tu cuenta de Banco Plata.",
-  "det": "wa-hourly-2026-12-23-1627.md"
- },
- {
-  "id": "w-1223-1632-sweethome-salida",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mié 23 dic · 4:32 PM",
-  "txt": "4:32 PM: Areli avisó «Cierre ya sali» (había llegado a las 11:06 AM). Revisar que la puerta/chapa haya quedado cerrada si corresponde.",
-  "det": "wa-hourly-2026-12-23-1627.md"
- },
- {
-  "id": "w-1223-1440-march-nomina-alumineros",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 2:40 PM",
-  "txt": "2:40 PM: March avisa que Freddy mandó la nómina de alumineros de la semana 21–27 dic por validar: total $43,922.75, cuadra línea por línea y Armando ya no trae comidas sumadas. Ojo: Brayan va con 7 días en $0 y Ana María en $0 por incapacidad. March pregunta si así va o si le pregunta a Freddy por esos dos.",
-  "det": "wa-hourly-2026-12-23-1530.md"
- },
- {
-  "id": "w-1223-1320-plinio-audio",
-  "hasta": "2026-12-23T13:50:00-06:00",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Plinio Lavin",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 1:20 PM",
-  "txt": "1:20 PM: le mandaste a Plinio Lavin una nota de voz de 0:07 y él respondió con una nota de voz de 0:06 que sigue sin escuchar (el audio no se puede reproducir en la ronda de solo lectura).",
-  "det": "wa-hourly-2026-12-23-1324.md"
- },
- {
-  "id": "w-1223-1027-club-privee-schirp",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Club privee",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mié 23 dic · 10:27–10:32 AM",
-  "txt": "10:27 AM: Mary Llamadas compartió la foto del menú Schirp — Navidad 2026 (carnes frías, pavo y pollo, paquetes navideños, complementos) y preguntó «Alguien necesita algo de schirpe». 10:32 AM: tu tía Gaby preguntó «Qué tal la ensalada navideña 2 kilos?». Pendiente: avisar si quieres pedir algo de Schirp para la cena de Navidad.",
-  "det": "wa-hourly-2026-12-23-1029.md"
- },
- {
-  "id": "w-1223-0814-march-mercado-hoy",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 8:14 AM",
-  "txt": "8:14 AM: March recordó que el miércoles 23 vence la tarjeta Mercado, sin confirmación de pago todavía. Plata ya trae nuevo estado de cuenta por $3,730.35, con fecha límite 22 de enero.",
-  "det": "wa-hourly-2026-12-23-0831.md"
- },
- {
-  "id": "w-1223-0814-march-cargos-verificar",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 8:14 AM",
-  "txt": "8:14 AM: March pidió verificar cargos bancarios nuevos: Scotiabank reporta MINISO $599.70 y Substack $265; Amex autorizó ayer una compra mayor a 250 UDIS (el correo no especifica el monto).",
-  "det": "wa-hourly-2026-12-23-0831.md"
- },
- {
-  "id": "w-1223-0825-armando-plan-pagos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Armando Borges Aluminiero",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 7:13–8:25 AM",
-  "txt": "8:24 AM: le propusiste a Armando pagar la pintura Berel/Alpina ($2,839.00) en ~$265 semanales por tres meses. 8:25 AM: Armando respondió «Me parece bien asi / 3 meses». A las 8:41 AM le contestaste «perfecto». Pendiente: confirmar el esquema con RH y esperar que Verónica Mendicuti confirme si Davis o alguien de Dondé le entrega los productos a Armando (se lo pediste a las 8:21 AM, aún sin respuesta).",
-  "det": "wa-hourly-2026-12-23-0831.md"
- },
- {
-  "id": "w-1223-0814-march-vac-anio-nuevo",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mié 23 dic · 8:14 AM",
-  "txt": "8:14 AM: March avisó que Google pide confirmar el horario de VAC para Año Nuevo. (Alumayab abrió el jue 24 de 8:00 AM a 2:00 PM y el vie 25 es inhábil.)",
-  "det": "wa-hourly-2026-12-23-0831.md"
- },
- {
-  "id": "w-1222-1628-mauyjuan-starbucks",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 4:27–4:28 PM",
-  "txt": "4:27 PM: enviaste una foto a Juan; respondió «Aaanjalas» y «Ya voy», y a las 4:28 PM preguntó «Fueron directo a Starbucks?». Pendiente: responderle a Juan.",
-  "det": "wa-hourly-2026-12-22-1630.md"
- },
- {
-  "id": "w-1222-1611-tia-gaby-cargador",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Tia Gaby Nuevo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 4:11–7:03 PM",
-  "txt": "4:11 PM: le preguntaste a tu tía Gaby «Te dieron tu cargador?» y contestó «Jeje todavía». 7:03 PM: le diste seguimiento («Pfff / Avísame si te acomoda jejeje»), ya leído por ella y sin respuesta nueva. Sigue pendiente también el cobro de los $9,000 del iPhone (se esperaba para mié 23 al entregarlo a Vero; la ronda de hoy 8:41 AM lo sigue marcando abierto).",
-  "det": "wa-hourly-2026-12-22-1930.md"
- },
- {
-  "id": "w-1222-1539-armando-cotizacion",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Armando Borges Aluminiero",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 3:29 PM–7:03 PM",
-  "txt": "4:56–5:02 PM: Armando envió la foto de una cotización nueva Berel/Alpina por $2,839.00 y escribió «Se perdió la Cotización anterior, me hicieron una nueva». 6:38–7:03 PM: le contestaste («perdon / me quede sin inttternet y estaba en la calle / Que fue?»). El mié 23 a las 8:25 AM Armando aceptó el plan que le propusiste: «Me parece bien asi / 3 meses» (~$265 semanal por 3 meses); sigue pendiente confirmarlo con RH y la entrega de los productos. Sigue pendiente también su tercer tema personal.",
-  "det": "wa-hourly-2026-12-22-1930.md"
- },
- {
-  "id": "w-1222-1435-fredy-prestamo-angeles",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 2:35 PM",
-  "txt": "2:35 PM: Fredy Castillo pidió autorización para que, de la venta del aluminio, Ángeles le preste $2,000; el sábado 26 dic, cuando Don Simón Gaber le pague, se los repone. Le contestaste «Gracias» citando su mensaje. Pendiente: confirmar si quedó autorizado y dar seguimiento a la reposición el sábado 26.",
-  "det": "wa-hourly-2026-12-22-1525.md"
- },
- {
-  "id": "w-1222-1445-santander-deposito",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Roberto Cruz Gutiérrez Santander Select",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 2:43–2:45 PM",
-  "txt": "2:45 PM: Roberto (Santander Select) confirmó que ya recibieron los documentos y solo están en espera del depósito; le indicaron que desde anteayer lunes 21 dic no demora más de 5 días hábiles. Seguimiento: vigilar que caiga el depósito.",
-  "det": "wa-hourly-2026-12-22-1525.md"
- },
- {
-  "id": "w-1222-1508-va-judith-mosquitera",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mar 22 dic · 3:08–3:09 PM",
-  "txt": "3:08 PM: Fredy Castillo preguntó a Ángeles cuándo se instala la puerta mosquitera de Judith. 3:09 PM: Ángeles respondió que apenas hoy trajeron el material y que le avisa en cuanto esté lista. En el mismo grupo siguen sin respuesta el material del trabajo autorizado de Fernando Puc y quién atiende la visita en Progreso con el Sr. Rodrigo. Agenda de miércoles 23 (Ángeles a Yatziri): Jesús → L. Mendizabal, Armando → al piña, Santiago → Crío a las 10:00 AM.",
-  "det": "wa-hourly-2026-12-22-1525.md"
- },
- {
-  "id": "w-1222-1308-va-fernando-puc-material",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mar 22 dic · 1:08 PM",
-  "txt": "1:08 PM: VAC subió la imagen del presupuesto de Fernando Puc (cel. 9999005665, cancelería de aluminio bronce oscuro: ventanas de proyección Eurovent Classic S-35, mosquiteros, puertas abatibles línea estándar y puerta mosquitero corredizo oculta a paredes laterales) y escribió «Autorizaron este trabajo que midió jesús por favor para que soliciten su material». Pendiente: solicitar el material del trabajo autorizado.",
-  "det": "wa-hourly-2026-12-22-1325.md"
- },
- {
-  "id": "w-1222-1251-va-visita-progreso",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mar 22 dic · 12:51–1:17 PM",
-  "txt": "12:51–1:17 PM: VAC pidió a Ángeles pasar a ver una visita en Progreso («Angeles podrías passar a verr está visita ? Es en progreso») y compartió la ubicación, atrás del malecón, con el Señor Rodrigo: hay gente a partir de las 8:00 AM y hay que avisarle una hora antes para que esté presente. Sin respuesta aún en el grupo. Sigue abierta la cotización prioritaria del cliente de Facebook.",
-  "det": "wa-hourly-2026-12-22-1325.md"
- },
- {
-  "id": "w-1222-1230-manufactura-nomina",
-  "hasta": "2026-12-23T14:40:00-06:00",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mar 22 dic · 12:30 PM",
-  "txt": "12:30 PM: Fredy Castillo escribió «Por favor que me envíen lo que tienen de nómina, mañana por la mañana la envío». A las 9:43 AM Freddy Castillo envió por correo a Lizeth (con copia a ti) «NOMINA» con el archivo NOM 1226 ALUMINEROS.xlsx: la nómina de esta semana ya salió. La ronda de WhatsApp de 9:24 AM todavía lo marcaba abierto en el grupo.",
-  "det": "wa-hourly-2026-12-22-1228.md"
- },
- {
-  "id": "w-1222-1137-sweethome-abre",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mar 22 dic · 11:37 AM",
-  "txt": "11:37 AM: Arely escribió «Buen dia m abre». Sin respuesta visible en el grupo hasta las 12:30 PM; confirmar que ya le abrieron.",
-  "det": "wa-hourly-2026-12-22-1228.md"
- },
- {
-  "id": "w-1222-1136-mauyjuan-audio",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 11:36 AM",
-  "txt": "11:36 AM: Juan mandó un mensaje de voz de 0:57 sin escuchar (no se reproduce en la ronda de solo lectura). Siguen sin respuesta tuya sus mensajes de las 11:15 AM («Todo bien chicuela? / Cómo está tu pancita?»), de la influenza (9:35–9:36 AM) y del aviso «Malware Blocked: ChatGPT» (8:06 AM).",
-  "det": "wa-hourly-2026-12-22-1228.md"
- },
- {
-  "id": "w-1222-0941-va-cotizacion-facebook-datos",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "mar 22 dic · 9:41, 10:28 y 11:41 AM",
-  "txt": "9:41 AM: VAC respondió a Ángeles que le falta información para cotizar la solicitud del cliente de Facebook: «la de tres hojas dice que considerar herrajes, pero ¿qué herrajes necesitamos considerar? ¿Qué color son? ¿Qué línea es o son puros templados?». 10:28 AM insistió: «O pueden venir a explicarlo, los resaques ¿sí son del sistema Chetumal? ¿Va a ir oculta a pared? No se entiende muy bien la cotización». Pendiente: aclarar herrajes, color, línea, resaques y si va oculta a pared (sigue la cotización pedida ayer 3:57 PM). 11:41 AM: Ángeles respondió «Una disculpa ando fuera del taller»; VAC sigue esperando las especificaciones faltantes (herrajes de la de 3 hojas, color, línea o templados, resaques del sistema Chetumal, si va oculta a pared) para poder cotizar.",
-  "det": "wa-hourly-2026-12-22-1228.md + wa-hourly-2026-12-22-1030.md"
- },
- {
-  "id": "w-1222-0930-armando-llamada",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Armando Borges Aluminiero",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 9:28–9:34 AM",
-  "txt": "9:30 AM: sobre su «tercer tema» (personal, directo contigo), le ofreciste a Armando «Con mucho gusto si quieres te llamo en un ratito». Antes Armando preguntó «No se pueden los 3mil?» y respondiste «No :/»; a las 9:34 AM dijo «Pues el si consideraba eso pero si no se puede pues ni modo». Actualización 10:47 AM: le escribiste «Si quieres primero mándame por mensaje de que va :)»; ya no está pendiente que le llames, ahora se espera su respuesta.",
-  "det": "wa-hourly-2026-12-22-0931.md"
- },
- {
-  "id": "w-1222-0859-farmacias-foundayz",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Farmacias Del Ahorro / Farmacias Guadalajara",
-   "verificado": true,
-   "nota": "chats de empresa"
-  },
-  "dia": "mar 22 dic · 8:59–9:00 AM",
-  "txt": "8:59–9:00 AM: preguntaste por Foundayz 14.5 mg (caja con 30 tabletas) en las sucursales de Av. Palmira en Cuernavaca (o cercanas). Los bots de ambas farmacias solo respondieron con su menú automático, sin decir si hay existencia. Pendiente: elegir opción o consultar por otra vía si aún buscas existencia.",
-  "det": "wa-hourly-2026-12-22-0931.md"
- },
- {
-  "id": "w-1221-2040-march-telcel-amazon",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "lun 21 dic · 8:40 PM",
-  "txt": "8:40 PM: March avisó que el pedido Telcel de Amazon no se pudo cobrar el 15 y el martes 22 hacia el mediodía se cancela si no se paga. Pregunta si lo pagas o lo dejas cancelar.",
-  "det": "wa-hourly-2026-12-22-0828.md"
- },
- {
-  "id": "w-1222-0814-march-seguridad",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 8:14 AM",
-  "txt": "8:14 AM: March reportó avisos de seguridad: Netflix registró un dispositivo nuevo hoy a las 2:33, 3:06 y 3:23 AM, y Whoop un inicio de sesión a las 2:51 AM. Pregunta si fuiste tú en CDMX o si hay que revisarlo.",
-  "det": "wa-hourly-2026-12-22-0828.md"
- },
- {
-  "id": "w-1222-0814-march-pagos-hoy",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 8:14 AM",
-  "txt": "8:14 AM: March recordó que el martes 22 vencen Plata Crédito (mínimo $3,330.35, confirmar en la app) y Santander J. Mercado vence el miércoles 23.",
-  "det": "wa-hourly-2026-12-22-0828.md"
- },
- {
-  "id": "w-1222-0806-juan-malware",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 8:06 AM",
-  "txt": "8:06 AM: Juan mandó foto de su Mac con el aviso de macOS «Malware Blocked: \"ChatGPT\" was not opened because it contains malware» y escribió «Siempre me sale eso». Después, a las 9:35–9:36 AM, preguntó por la influenza («No estaremos contagiados nosotros?»), y a las 11:15 AM «Todo bien chicuela?» y «Cómo está tu pancita?»; siguen sin respuesta tuya.",
-  "det": "wa-hourly-2026-12-22-0828.md"
- },
- {
-  "id": "w-1222-0814-march-carlos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "mar 22 dic · 8:14 AM",
-  "txt": "8:14 AM: March resumió que Carlos pidió bisagra, plásticos para la Sra. Sharon Anahí y codo SA409, y reportó un faltante en bodega de ventas.",
-  "det": "wa-hourly-2026-12-22-0828.md"
- },
- {
-  "id": "w-1221-1752-inbursa-tarjeta-sucursal",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Inbursa",
-   "verificado": true,
-   "nota": "cuenta de empresa"
-  },
-  "dia": "lun 21 dic · 5:52 PM",
-  "txt": "5:52 PM: Inbursa avisó que tu nueva Tarjeta Súper Crédito Inbursa te está esperando en la sucursal Yucatán Mérida (repite el aviso del 14 dic). Pendiente: recogerla en sucursal si quieres activarla.",
-  "det": "wa-hourly-2026-12-21-1827.md"
- },
- {
-  "id": "w-1221-1557-va-cotizacion-facebook",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "lun 21 dic · 3:57 PM",
-  "txt": "3:57 PM: Ángeles mandó la foto de un croquis a mano con medidas y pidió cotizar lo antes posible para el cliente que fue a ver, que le comentó que vio la publicación en Facebook: instalación con suministro de herrajes y silicón de fachada, corrediza Chetumal (2 hojas) con herrajes y vidrio existente, y puerta italiana completa con herrajes y vidrio (claros 100 × 239.3, 310 × 239.5 y 114.5 × 233.5). Pendiente la cotización.",
-  "det": "wa-hourly-2026-12-21-1630.md"
- },
- {
-  "id": "w-1221-1525-va-nayeli-puc",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "lun 21 dic · 2:35–3:10 PM",
-  "txt": "2:35 PM: VAC mandó el Presupuesto #18521 de la Sra. Nayeli (Col. Jesús Carranza, $3,604.67: desinstalar y reinstalar la corrediza para cambiar carretillas línea 3\") y preguntó si había alguien disponible hoy. Ángeles confirmó hoy de 4:30 a 5:00 PM; Yatziri pidió que pasen por un recibo y VAC pidió que el aluminiero revise si el mosquitero se repara o se hace nuevo. 2:47 PM: el Sr. Fernando Puc reportó que ya le instalaron la ventana pero faltó el mosquitero; Ángeles respondió «Lo checo y te aviso». Sigue sin actualización lo de Proyectos Agrícolas.",
-  "det": "wa-hourly-2026-12-21-1525.md"
- },
- {
-  "id": "w-1221-1348-va-proyectos-agricolas",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "lun 21 dic · 12:31–1:32 PM",
-  "txt": "12:31 PM: VAC avisó que hoy en la tarde vienen a buscar las ventanas de Proyectos Agrícolas y pidió armarlas y devolver los cristales sobrantes. 12:37 PM: Ángeles respondió que no están terminadas y que Santiago no se presentó a trabajar hoy. 1:06 PM: Fredy Castillo reportó que faltó un tubular de 2×1 bronce oscuro de 2.03 mts. 1:24 PM: VAC pidió a Ángeles sus pendientes de mañana. 1:32 PM: Ángeles confirmó que ese tubular faltante es para Proyectos Agrícolas («Ya se para agrícola») y respondió «Ok» a enviar sus pendientes de mañana.",
-  "det": "wa-hourly-2026-12-21-1330.md"
- },
- {
-  "id": "w-1221-1222-primo-testamento",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Lic. José Luis Muñoz Primo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "lun 21 dic · 12:22–12:23 PM",
-  "txt": "12:22–12:23 PM: el Lic. José Luis Muñoz Primo respondió tu consulta sobre el testamento: preguntó si es sencillo o muy complejo y cotizó $3,500 MXN si es sencillo y entre $5,000 y $6,500 MXN si es complejo. Falta responderle.",
-  "det": "wa-hourly-2026-12-21-1230.md"
- },
- {
-  "id": "w-1221-1103-va-circuito-mosquitero",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "lun 21 dic · 10:59–11:13 AM",
-  "txt": "11:03 AM: la Ing. Judith preguntó con urgencia «¿para cuándo instalan el mosquitero? Sí me urge porque sí se me están metiendo muchas moscas»; aún sin respuesta en el grupo. 10:59–11:00 AM: la Sra. Suemi Ávalos pidió otra ventana igual (aluminio bronce con transparente, mosquitero fijo, base 89.5 × alto 119). 11:04–11:13 AM: Ángeles preguntó si ya se pagó el zoclo hérculite de Crío; VAC respondió que se pasó a pago el sábado, pero aún no le mandan el comprobante.",
-  "det": "wa-hourly-2026-12-21-1135.md"
- },
- {
-  "id": "w-1221-1002-urgencias-conectores-esquineros",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Urgencias herramax",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "lun 21 dic · 10:02 AM",
-  "txt": "10:02–10:04 AM: Nabile pidió a Moisés Serrano solicitar stock de 20 piezas del Conector Esquinero Rectangular 3 Ac Inox Satín Escuadra (agotado; reponer exhibición y tener inventario). Moisés preguntó la cantidad y Nabile confirmó 20. Seguimiento operativo entre ellos.",
-  "det": "wa-hourly-2026-12-21-1042.md"
- },
- {
-  "id": "w-1221-0917-va-circuito-respuesta",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "lun 21 dic · 9:17 AM",
-  "txt": "9:17 AM: el taller de Vidrios y Aluminios Circuito respondió al resumen de pendientes de la mañana: 1) Lic. Mendizábal se programa para el miércoles 23; 2) don Freddy atendió la queja (Sra. Aida Barrera); 5) instalación pendiente por lluvia, 6) vidrios de Alpina (6 mm), 7) felpa S-80, 9) material del Sr. Manuel Castro y 11) comprobante de la compra de Jesús: finalizados. Siguen sin respuesta los puntos 3, 4, 8, 10 y 12 (presupuesto Gustavo García, plástico José Brito, cotización doña Lilian, costo adicional Fernando Pug, andamios).",
-  "det": "lectura directa solo lectura de la base local de WhatsApp (home's pro, serie LK2TXYMG7R), lun 21 dic 9:23 AM"
- },
- {
-  "id": "w-1221-0918-va-circuito-jonathan",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "lun 21 dic · 9:18 AM",
-  "txt": "9:18 AM: el taller avisó «Va Jonathan por papel sanitario y detergente en polvo, porfa se lo facilitan». Coordinación interna del equipo.",
-  "det": "lectura directa solo lectura de la base local de WhatsApp (home's pro, serie LK2TXYMG7R), lun 21 dic 9:23 AM"
- },
- {
-  "id": "w-1221-0836-urgencias-herramax-tapas",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Urgencias herramax",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "lun 21 dic · 8:36 AM",
-  "txt": "8:36 AM: Moisés Serrano avisó que las 4 tapas de 1 1/2 negras (1380009NE, pagadas desde el 30 nov) no las maneja Vitec y ningún proveedor las maneja en esa medida. Falta definir una alternativa o solución con el cliente/equipo. 8:37 AM: Moisés agregó que los demás pedidos están a la espera de llegar hoy o en el transcurso de la semana.",
-  "det": "wa-hourly-2026-12-21-0835.md + lectura directa solo lectura de la base local de WhatsApp (home's pro, serie LK2TXYMG7R), lun 21 dic 9:23 AM"
- },
- {
-  "id": "w-1221-0814-march-pagos-verificar",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "lun 21 dic · 8:14 AM",
-  "txt": "8:14 AM: March recordó los pagos (Scotiabank vence el lun 21; Plata, mínimo corregido $3,330.35, y Santander J vencen el mar 22; Mercado el 23) y pidió verificar cargos y accesos: Scotiabank $78 y $359, PayPal Uber $93.75 y Disney $18.22 USD, acceso Whoop y suscripción Ultrahuman Max.",
-  "det": "wa-hourly-2026-12-21-0835.md"
- },
- {
-  "id": "w-1221-0759-tia-gaby-iphone",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Tia Gaby Nuevo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "lun 21 dic · 7:59 AM–2:10 PM",
-  "txt": "7:59 AM: le escribiste a tu tía Gaby «Se me olvidó decirte ayer de los 9 mil del iPhone». 2:10 PM: respondió que lo tiene súper pendiente, que se los dará a Vero con su corte, que anda atrasada y que te avisa el mar 22 o el mié 23. Seguimiento cuando avise.",
-  "det": "wa-hourly-2026-12-21-0835.md"
- },
- {
-  "id": "w-1220-2126-plinio-trofeos",
-  "hasta": "2026-12-20T22:30:00-06:00",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Eduardo Conde Plinioo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "ayer dom 20 dic · 9:15 PM",
-  "txt": "9:15 PM: Eduardo Conde Plinioo avisó que estaba terminando de cenar para pasar hoy por tus 2 trofeos y preguntó si estarías en tu casa; le respondiste «Si / Gracias nn» (9:22 PM). Queda esperar a que pase esta noche, antes del viaje de mañana.",
-  "det": "wa-hourly-2026-12-20-2126.md"
- },
- {
-  "id": "w-1220-0645-reservandonos-casa-wawa",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Reservándonos",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "ayer dom 20 dic",
-  "txt": "6:45 AM: recordatorio para confirmar asistencia («Asistiré» o «Cancelar») a la reserva de hoy domingo 20 dic a las 9:00 AM, 12 personas, a nombre de Veronica Mendicuti, en Casa Wawa Mérida.",
-  "det": "wa-hourly-2026-12-20-0835.md",
-  "hasta": "2026-12-20T12:00:00-06:00"
- },
- {
-  "id": "w-1220-0824-athletedata-checkins",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Athletedata",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "ayer dom 20 dic",
-  "txt": "8:24 AM: Athletedata avisó que tus check-ins diarios están en pausa por ahora y que puedes responder en ese chat cuando quieras retomarlos.",
-  "det": "wa-hourly-2026-12-20-0835.md"
- },
- {
-  "id": "w-1219-1807-gabs-total-super",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Gabs",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "sáb 19 dic",
-  "txt": "6:07 PM: tras la captura del pedido de súper que le mandaste a las 5:55 PM (subtotal visible $1,558.00), Gabs pregunta «Ok cuanto fue nn / Porfa». Pendiente: pasarle el total.",
-  "det": "wa-hourly-2026-12-19-1840.md"
- },
- {
-  "id": "w-1219-1733-mauyjuan-elliot",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "sáb 19 dic",
-  "txt": "5:33 PM: Juan preguntó «Como que Elliot tiene Parkinson... No?» y está pendiente que le contestes (a las 6:38 PM solo salió el reporte solar automático).",
-  "det": "wa-hourly-2026-12-19-1840.md"
- },
- {
-  "id": "w-1219-1819-rappi-retrasado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Rappi",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "sáb 19 dic",
-  "txt": "6:19 PM: Rappi avisó que tu pedido en Chedraui, Mérida Norte (estimado 5:58 PM) estaba retrasado. Cerrado: Hotmail recibió «Tu pedido de Chedraui, Merida Norte - 253_Super fue entregado» a las 6:48 PM.",
-  "det": "wa-hourly-2026-12-19-1840.md",
-  "hasta": "2026-12-19T18:49:00-06:00"
- },
- {
-  "id": "w-1219-1623-sweethome-faltantes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "sáb 19 dic",
-  "txt": "3:55–3:56 PM: Areli mandó foto de libreta con faltantes de casa (huevo, tortillas, pan) y avisó «Cierre ya sali»; le respondiste «Gracias» (3:57 PM).",
-  "det": "wa-hourly-2026-12-19-1623.md"
- },
- {
-  "id": "w-1219-1454-miriam-comisiones",
-  "hasta": "2026-12-21T07:45:00-06:00",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Miriam Gestión Cobranza",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "sáb 19 dic",
-  "txt": "2:54 PM: le avisaste a Miriam «Disculpa se me olvidaron las comisiones de Juan / Jeje / Fueron 4 mil». Entregado, aún sin respuesta de ella; probable seguimiento el lunes.",
-  "det": "wa-hourly-2026-12-19-1526.md"
- },
- {
-  "id": "w-1219-1203-plata-pago",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Banco Plata",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "ayer dom 20 dic",
-  "txt": "11:04 AM: Banco Plata recuerda que quedan 2 días para cuidar tu historial crediticio: si el pago de $3,330.35 no se aplica antes del 22 de diciembre, el atraso puede reflejarse en tu historial. Para no generar intereses: $5,331.66. (Ayer sáb 19, 12:03 PM, el mismo aviso decía que faltaban 3 días.)",
-  "det": "wa-hourly-2026-12-20-1128.md"
- },
- {
-  "id": "w-1219-0803-klar-activar",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Klar",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "sáb 19 dic",
-  "txt": "Sáb 19, 8:03 AM: faltaban pasos en la app de Klar para activar el crédito y el envío de la tarjeta física. Hoy dom 20, 9:03 AM: Klar recordó que antes de continuar con el envío de tu tarjeta física debe concluir la activación de tu crédito en la app.",
-  "det": "wa-hourly-2026-12-19-1332.md"
- },
- {
-  "id": "w-1219-0854-urgencias-herramax-tapas",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Urgencias herramax",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "dia": "sáb 19 dic",
-  "txt": "8:48–8:54 AM: Moisés Serrano confirmó 12 pzas de 1332000sa para el lunes 21 o martes 22 y busca en Vitec las 4 tapas de 1 1/2 color negro. Dar seguimiento.",
-  "det": "wa-hourly-2026-12-19-1332.md"
- },
- {
-  "id": "w-1219-0814-angeles-alpina",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Angeles Vidrios y Aluminios Circuito",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "Vie 18 dic, 3:45 PM: sin respuesta en el chat directo sobre el acceso a la obra de Alpina para que Armando instalara el sábado 19 (en Manufactura VAC aparece Alpina-Armando también el lunes 21 a las 10:00).",
-  "det": "wa-hourly-2026-12-19-1332.md"
- },
- {
-  "id": "w-1218-1328-rene-costco",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "René Herramax",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "1:28 PM: René mandó foto del ticket de Costco de hoy (9:14 AM) por $1,655.00 pagado en efectivo («Lo de las haburguesas»). Pendiente revisar, confirmar o reembolsar."
- },
- {
-  "id": "w-1218-1254-stori-mauyjuan",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "12:44–12:54 PM: tu inversión de Stori ($14,735, ganancia esperada $389.38) vencía el sáb 19 dic; el vie 18 era el último día para cambiar la reinversión automática. Juan contestó «Yo no tengo stori… Vélo»: revísalo en tu app."
- },
- {
-  "id": "w-1218-1212-casa-wawa",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Reservándonos",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "12:12 PM: reserva confirmada en Casa Wawa Mérida para el dom 20 dic, 9:00 AM, 12 personas, a nombre de Veronica Mendicuti (Plaza Mangus Local 16). Validar por tu viaje a CDMX."
- },
- {
-  "id": "w-1218-1217-vac-presupuesto-gineres",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "12:15–12:17 PM: Ángeles pidió presupuesto para el Sr. Gustavo García Ginerés (1.22 × 60, 2\" blanco, transparente, mosquitero fijo con ángulo). Pendiente elaborarlo."
- },
- {
-  "id": "w-1218-1102-giovanni-stock",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Giovanni Herramax",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "10:53–11:02 AM: Giovanni espera que le envíes el stock para esta semana (le confirmaste «Sip» a las 11:00 AM)."
- },
- {
-  "id": "w-1218-1103-erika-susanita",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Erika López Gener",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "11:03 AM: Erika te pidió que le marques («Márcame / Aquí ando / De Susanita»). Pendiente devolverle la llamada si aún no han hablado."
- },
- {
-  "id": "w-1218-1115-eduardo-trofeo",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Eduardo Conde Plinioo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "10:39–11:15 AM: confirmar con Eduardo el texto del segundo trofeo («Al supermercado héroe» o fue el autocorrector) antes del sáb 19 dic."
- },
- {
-  "id": "w-1218-0845-totalplay",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "8:45 AM: Totalplay mandó la factura por $1,469.82. Pendiente revisar/pagar."
- },
- {
-  "id": "w-1218-1153-sweethome-sabanas",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "dia": "vie 18 dic",
-  "txt": "11:53 AM: Areli avisó que iba en camino con lluvia fuerte. Confirmar cuando llegue lo de las sábanas limpias del cuarto de visita."
- },
- {
-  "id": "w-1212-1731-eduardo-conde",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Eduardo Conde Plinioo",
-   "verificado": true,
-   "nota": "chat 1:1"
-  },
-  "txt": "5:31 PM: Eduardo Conde mandó «Olí», «Mira» y un video (parece un trofeo de los premios de las categorías). Espera tu respuesta tras tu «Te puedo pagar en efectivo?» de 2:15 PM.",
-  "det": "wa-hourly-2026-12-12-1729.md",
-  "dia": "sáb 12 dic"
- },
- {
-  "id": "w-1212-1448-alexander-tejeiro",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Alexander Tejeiro",
-   "verificado": true,
-   "nota": "chat 1:1; ya lo leíste"
-  },
-  "txt": "2:48 PM: Alexander Tejeiro solo escribió «Mau»; ya lo leíste desde tu teléfono. Falta ver qué quiere.",
-  "det": "wa-hourly-2026-12-12-1625.md (ronda 4:25 PM)",
-  "cuando": "sáb 12 dic 2:48 PM",
-  "ts": "2:48 PM"
- },
- {
-  "id": "w-1212-1223-hertz",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan (Hertz Cuernavaca)",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "11:49 AM: tu otra cuenta reenvió «reserva Hertz Cuernavaca» con el PDF «Hertz CVA 2026.pdf» (2 páginas). No se abrió el PDF, así que no se ven fechas; parece renta de coche en Cuernavaca, quizá para el viaje a CDMX del 20 dic (sin confirmar). Revisa el PDF.",
-  "det": "wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)",
-  "cuando": "sáb 12 dic 11:49 AM",
-  "ts": "11:49 AM"
- },
- {
-  "id": "w-1212-1027-cancun-hotel",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "toptravelmexico Lozardo",
-   "verificado": true,
-   "nota": "chat 1:1"
-  },
-  "txt": "11:51 AM: toptravelmexico ya mandó precios para 8 adultos y un menor en 4 habitaciones: Crown Paradise $65,140 (menor gratis), Hilton Cancún $79,833, Wyndham $81,724, Planet Hollywood $96,992, Fiesta Americana Condesa $99,873. Le pediste que sea en Cancún; espera que elijas hotel (19–22 feb 2027).",
-  "det": "wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)",
-  "cuando": "sáb 12 dic 11:51 AM",
-  "ts": "11:51 AM"
- },
- {
-  "id": "w-1211-1725-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 5:25 PM · Rodrigo / VAC puerta Bastarrachea / Areli sueldo",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda 5:25 PM (home's pro): VAC: Ángeles (4:36 PM) responde «Sería el lunes por favor», o sea que la revisión de la puerta del despacho Bastarrachea quedaría el lunes 14 dic (lo lleva el equipo). Rodrigo preguntó si necesitas Herramax noviembre y las automatizaciones del grupo; le contestaste «Si pf» (5:01 PM): falta que te mande el archivo. Areli: ibas en camino a la casa para su sueldo (5:08 PM). Siguen abiertos: cotización de trofeos de Eduardo Conde, Match Veronica (papeles de la cobranza), Lizzeth RH (comisiones Herramax / consolidado de Rodrigo), confirmar con Paca del Bienestar y avisar a la doctora de la renta del consultorio. No se pudo ver: fotos y la mayoría de los 18 mensajes del grupo Viaje a San Francisco.",
-  "det": "wa-hourly-2026-12-11-1725.md (ronda 5:25 PM)",
-  "cuando": "vie 11 dic 5:25 PM",
-  "ts": "5:25 PM"
- },
- {
-  "id": "w-1211-1130-prestamo-2500",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "+52 999 388 5571",
-   "verificado": true,
-   "nota": "chat 1:1; no abierto (solo vista previa)"
-  },
-  "txt": "~11:3x AM: el +52 999 388 5571 te pide un préstamo de $2,500 («Hola Mau buenos días, oye una preguntota…»). Solo se vio la vista previa; sigue no leído. Tú decides.",
-  "det": "wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)",
-  "cuando": "vie 11 dic ~11:30 AM",
-  "ts": "11:3x AM"
- },
- {
-  "id": "w-1211-0751-juan-renta",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "7:51 AM: Juan dice que anoche cayó el pago de la renta del consultorio y que le avises a la doctora que ya está en firme en su cuenta. Juan espera.",
-  "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
-  "cuando": "vie 11 dic 7:51 AM",
-  "ts": "7:51 AM"
- },
- {
-  "id": "w-1211-0651-plinio-audio",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Plinio Lavin",
-   "verificado": true,
-   "nota": "chat 1:1"
-  },
-  "txt": "6:51 AM: Plinio te mandó un audio de 46 s y la tarjeta de contacto de «Eduardo Conde» (respuesta a tu pregunta de anoche sobre cómo funciona Conde). Falta escuchar el audio.",
-  "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
-  "cuando": "vie 11 dic 6:51 AM",
-  "ts": "6:51 AM"
- },
- {
-  "id": "w-1211-0621-tesla-app",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Tesla",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "6:21 AM: hay un mensaje nuevo de Tesla; WhatsApp no muestra el contenido, hay que verlo en la app de Tesla.",
-  "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
-  "cuando": "vie 11 dic 6:21 AM",
-  "ts": "6:21 AM"
- },
- {
-  "id": "w-1211-0742-paca-posada",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Paca del Bienestar",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "7:22–7:42 AM: Saul propone para la posada/intercambio que los invitados extra no cuenten para regalos y que cada quien lleve postre, botana, refresco o entrada; espera opiniones.",
-  "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
-  "cuando": "vie 11 dic 7:42 AM",
-  "ts": "7:42 AM"
- },
- {
-  "id": "w-1210-2130-festival-alex",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mendicuti Enseñat Arjona",
-   "verificado": true,
-   "nota": "grupo; re-marcado como no leído"
-  },
-  "txt": "NUEVO 7:22 PM: mañana vie 11 dic es el festival «El Taller de Santa» de Alex: empieza 4:30 PM, llegar desde las 4:00 PM. Rodolfo estará abajo con los boletos.",
-  "det": "wa-hourly-2026-12-10-2130.md",
-  "ts": "7:22 PM"
- },
- {
-  "id": "w-1210-1723-sweet-erika",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "NUEVO 5:23 PM: le dijiste a Areli (4:55) «todavía no quites lo del cuarto de Erika, regresa el lunes»; ella contestó que ya lo quitó. Tú decides si lo vuelve a poner antes del lunes. También pediste programar lavar sábanas la próxima semana.",
-  "det": "wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)",
-  "cuando": "jue 10 dic 5:23 PM",
-  "ts": "5:23 PM"
- },
- {
-  "id": "w-1210-1848-vac-pendientes-manana",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo; re-marcado como no leído"
-  },
-  "txt": "NUEVO 6:48 PM: VAC mandó la foto «Pendientes para mañana» (no se pudo ver qué dice). Sigue sin confirmarse la nómina de los instaladores.",
-  "det": "wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)",
-  "cuando": "jue 10 dic 6:48 PM",
-  "ts": "6:48 PM"
- },
- {
-  "id": "w-1210-1524-lizzeth-comisiones",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Lizzeth RH",
-   "verificado": true,
-   "nota": "chat; re-marcado como no leído"
-  },
-  "txt": "NUEVO 3:24 PM: Lizzeth (RH) pregunta si este mes aplican las comisiones extras para Herramax tienda. Espera tu respuesta.",
-  "det": "wa-hourly-2026-12-10-1524.md (ronda 3:24 PM)",
-  "cuando": "jue 10 dic 3:24 PM",
-  "ts": "3:24 PM"
- },
- {
-  "id": "w-1210-1531-vac-aida-barrera",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo; quedó leído"
-  },
-  "txt": "4:07 PM: VAC pregunta cuándo rectificar una ventana y cuándo instalan las 2 ventanas de la Sra. Aida Barrera. Ángeles propuso ir mañana 10 AM por ese trabajo y mandó foto de la agenda (no se pudo ver). Fredy reclamó 2:51 PM que la instalación de Carmina no estaba considerada.",
-  "det": "wa-hourly-2026-12-10-1631.md (ronda 4:31 PM, lectura parcial)",
-  "cuando": "jue 10 dic 4:07 PM",
-  "ts": "4:07 PM"
- },
- {
-  "id": "w-1210-1438-maujuan-arely",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "grupo; re-marcado como no leído"
-  },
-  "txt": "NUEVO 2:38 PM: Juan te dijo que no le han dicho a Arely que no le entregue nada a nadie si ustedes no se lo dicen primero, y no sabe si ya le platicaste lo de la carpeta de la casa de Vero. Espera tu respuesta.",
-  "det": "wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)",
-  "cuando": "jue 10 dic 2:38 PM",
-  "ts": "2:38 PM"
- },
- {
-  "id": "w-1210-1443-jose-sabido",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Jose Sabido",
-   "verificado": true,
-   "nota": "chat 1:1; re-marcado como no leído"
-  },
-  "txt": "NUEVO 3:24 PM: para el café tú propusiste a las 6 y Jose propone a las 7 (va a consulta y luego al gimnasio); te mandó nota de voz de 12 s (3:24, sin escuchar). Falta confirmarle.",
-  "det": "wa-hourly-2026-12-10-1524.md (ronda 3:24 PM)",
-  "cuando": "jue 10 dic 3:24 PM",
-  "ts": "3:24 PM"
- },
- {
-  "id": "w-1210-1436-mary-noche",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mary Llamadas",
-   "verificado": true,
-   "nota": "chat; re-marcado como no leído"
-  },
-  "txt": "NUEVO 2:36 PM: le preguntaste qué hacer en la noche y Mary contestó «Ver a Alex si puede Vero» y «Y taquitos». Falta que le respondas.",
-  "det": "wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)",
-  "cuando": "jue 10 dic 2:36 PM",
-  "ts": "2:36 PM"
- },
- {
-  "id": "w-1210-1258-reparto-tornillos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Reparto de tienda",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "12:58 PM: a la pieza de Mari le faltan tornillos (Rolando Ek). 2:07 PM: faltó una jaladera en el pedido de Juan Ramón y un monopunto en el de Hernán Peón. Contestaste a los choferes 2:26 PM; falta que alguien revise el material antes de salir.",
-  "det": "wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)",
-  "cuando": "jue 10 dic 2:26 PM",
-  "ts": "2:26 PM"
- },
- {
-  "id": "w-1210-1154-armando-pintura",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Armando Borges Aluminiero",
-   "verificado": true,
-   "nota": "chat directo; sin leer al empezar la ronda 12:30"
-  },
-  "txt": "NUEVO 11:54 AM: Armando Borges (aluminiero) preguntó si la pintura que necesite se le puede descontar vía nómina; le dijiste «Claro que sí, ahora te digo cómo funciona». Te falta explicarle cómo funciona.",
-  "det": "wa-hourly-2026-12-10-1230.md (ronda 12:30 PM)",
-  "cuando": "jue 10 dic 11:54 AM",
-  "ts": "11:54 AM"
- },
- {
-  "id": "w-1210-1117-va-lista-abiertos",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo; Ángeles respondió la lista de las 10:48"
-  },
-  "txt": "NUEVO 11:17 AM: Ángeles marcó realizados el 1, 2, 5, 6 y 7 de tu lista. Siguen ABIERTOS el 3, 4, 8, 9 y 10: la hora de doña Yuli para el sábado, la fecha del mantenimiento que preguntó VAC, la cotización del Arq. Calderón, la cotización de Biomédicos y las puertas de la escuela.",
-  "det": "wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)",
-  "cuando": "jue 10 dic 11:17 AM",
-  "ts": "11:17 AM"
- },
- {
-  "id": "w-1210-1118-manufactura-nomina",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo; re-marcado como no leído"
-  },
-  "txt": "NUEVO 11:18 AM: Ángeles respondió «1 realizado» (agenda de hoy). Falta el punto 2: confirmar la nómina de los instaladores (lo preguntaste a las 11:00 AM).",
-  "det": "wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)",
-  "cuando": "jue 10 dic 11:18 AM",
-  "ts": "11:18 AM"
- },
- {
-  "id": "w-1210-1105-limbert-carta",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Limbert",
-   "verificado": false,
-   "nota": "nombre exacto del chat no confirmado en la ronda 11:23"
-  },
-  "txt": "11:05 AM: Limbert te pidió que pases a la oficina a firmar una carta; le contestaste 11:17 «sip voy en un momento». Te toca ir.",
-  "det": "wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)",
-  "cuando": "jue 10 dic 11:05 AM",
-  "ts": "11:05 AM"
- },
- {
-  "id": "w-1210-0928-vac-carta-entrega",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat grupo; re-marcado como no leído"
-  },
-  "txt": "NUEVO 9:28 AM: Ángeles pidió la carta de entrega de Proyectos Agrícolas (entrega hoy). VAC ya le reenvió la dirección a las 9:27: Calle 7 #189 x 24 y 26, García Ginerés. Sigue la queja de calidad (películas con polvo, aluminio rayado/sucio).",
-  "det": "wa-hourly-2026-12-10-0925.md",
-  "cuando": "jue 10 dic 9:28 AM"
- },
- {
-  "id": "w-1209-1746-va-calidad-peliculas",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat; re-marcado como no leído"
-  },
-  "txt": "NUEVO 5:46–5:58 PM: Ángeles reporta queja de calidad en la entrega de mañana: las películas instaladas tienen partículas de polvo, rayaron el aluminio y quedaron sucios aluminio y vidrio. Fredy: el cristal está sucio de un lado u otro; solo la puerta de aluminio se subió a los burritos, las ventanas se pegaron a la pared. Ángeles: «solo es comentario, se entrega mañana». Falta repaso/limpieza antes de entregar.",
-  "det": "wa-hourly-2026-12-09-1827.md (ronda 6:27 PM)",
-  "ts": "5:58 PM"
- },
- {
-  "id": "w-1209-1738-va-mantenimiento",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo; re-marcado como no leído"
-  },
-  "txt": "NUEVO 4:38 PM: VAC mandó una foto y preguntó «¿Cuándo podrían hacer este mantenimiento?» (cliente pide fecha). Nadie ha contestado. Además Ángeles 4:32 PM le presta la camioneta a Lizzzeth mañana después de que Santiago entregue en Proyectos Agrícolas.",
-  "det": "wa-hourly-2026-12-09-1722.md (ronda 5:23–5:28 PM)",
-  "ts": "4:38 PM"
- },
- {
-  "id": "w-1209-1721-dany-taller",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Dany Dany Pot",
-   "verificado": true,
-   "nota": "chat directo"
-  },
-  "txt": "Dany quedó en pasar a tu taller; le preguntaste 5:21 PM «¿vienes?» y aún no responde.",
-  "det": "wa-hourly-2026-12-09-1722.md (ronda 5:23–5:28 PM)",
-  "ts": "5:21 PM"
- },
- {
-  "id": "w-1209-1431-va-agenda-jue10",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo; agenda también en Manufactura VAC 2:30 PM"
-  },
-  "txt": "Agenda de mañana jue 10 dic (foto de Ángeles/Yatziri «Pendientes de mañana», VA CIRCUITO 2:22 PM y Manufactura VAC 2:30 PM): Jesús, Seminario Mayor 8:30–9:00 AM; Santiago, Proyectos Agrícolas 10:00 AM; Armando, Adrián Uc 8:30 AM–?; Ángeles, Seminario Mayor 10:30 AM (con Fredy).",
-  "det": "wa-hourly-2026-12-09-1431.md (ronda 2:31–2:37 PM)",
-  "ts": "2:22 PM"
- },
- {
-  "id": "w-1209-1233-fredy-direccion",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "chat directo"
-  },
-  "txt": "NUEVO 12:33 PM: Fredy: «La dirección de dónde van a ver lo de la mesa de cristal templado de tu prima». Espera que le mandes la dirección de tu prima Marisol Luna.",
-  "det": "wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)",
-  "ts": "12:33 PM"
- },
- {
-  "id": "w-1209-1221-va-seminario",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 12:04–12:21 PM: visita al Seminario Mayor mañana jue 10 dic ~10–10:30 AM con Fredy, por confirmar con la ing. Judith. Ángeles (12:21 PM): «Lo checo con ella sin problema».",
-  "det": "wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)",
-  "ts": "12:21 PM"
- },
- {
-  "id": "w-1209-1144-va-peliculas",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 11:44 AM: le pediste a Ángeles coordinar con Santiago la entrega de las películas de las ventanas de proyectos agrícolas para mañana jue 10 dic antes de las 4:00 PM (García Gineres; la dirección exacta se manda cuando la tengas). Pediste que confirme si la entrega de mañana es posible; espera respuesta de Ángeles/equipo.",
-  "det": "wa-hourly-2026-12-09-1124.md (ronda 11:24 AM, lectura 11:25–11:48)",
-  "ts": "11:44 AM"
- },
- {
-  "id": "w-1209-1644-va-marisol",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Escritorio de cristal de tu prima Marisol Luna (ayer mar 8 dic 4:44 PM): pediste respuesta hoy; la ronda de las 11:24 AM no vio respuesta.",
-  "det": "wa-hourly-2026-12-09-1124.md (ronda 11:24 AM)",
-  "ts": "ayer 4:44 PM"
- },
- {
-  "id": "w-1209-1005-fredy-ahorro",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 10:05 AM: Fredy: «me urge que le digan si alguien va a ahorrar; necesito entregarlo hoy antes de las 2 PM». Nadie ha contestado: decide o avisa antes de las 2:00 PM.",
-  "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
-  "ts": "10:05 AM"
- },
- {
-  "id": "w-1209-march-scrypted",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": false,
-   "nota": "chat no encontrado tras revincular"
-  },
-  "txt": "Siguen abiertos con March: la prueba de Scrypted termina hoy 8:33 PM y falta tu OK a la nómina de la semana 50.",
-  "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
-  "ts": "10:55 AM"
- },
- {
-  "id": "w-1209-liz-cajachica",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Pendiente verte hoy con Liz (caja chica).",
-  "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
-  "ts": "10:55 AM"
- },
- {
-  "id": "w-1209-cutae-hydrafacial",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Cutae Central",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Cutae Spa: falta decidir si aceptas o no las 2 Hydrafacial Plus.",
-  "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
-  "ts": "10:37 AM"
- },
- {
-  "id": "w-1209-1001-mesa-prima",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Emmanuel va con don Enrique 12:30–1:00 PM a ver la mesa de cristal de tu prima; espera el resultado. Rossana: instalación vie 11 y sáb 12.",
-  "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
-  "ts": "10:01 AM"
- },
- {
-  "id": "w-1207-1618-rodrigo",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Rodrigo Martinez Martínez",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 4:18 PM: Rodrigo dice que tu gente de Herramax no le entiende y que «están duro y dale con un reporte de algo para ti». Aclárale qué reporte necesitas.",
-  "det": "wa-hourly-2026-12-07-1630.md",
-  "ts": "4:18 PM"
- },
- {
-  "id": "w-1207-1529-amanda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Amanda Paqueteria Cruce Laredo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 3:29 PM: Amanda mandó el recibo DHL del envío del teléfono (≈ $1,094.55 MXN) y por su servicio te cobra 80 USD. Págale.",
-  "det": "wa-hourly-2026-12-07-1529.md",
-  "ts": "3:29 PM"
- },
- {
-  "id": "w-1207-1501-biomedicos",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 3:01 PM: Ángeles avisa que la cotización de Biomédicos no se ha pasado (la visita fue hace 2 semanas) y pregunta si hay dudas. Falta mandarla o responder.",
-  "det": "wa-hourly-2026-12-07-1529.md",
-  "ts": "3:01 PM"
- },
- {
-  "id": "w-1207-1357-liz",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 1:57 PM: Liz te pide apoyo con «estos dos pendientes» y manda foto de un documento de pagos: «Ya está pagando diciembre y no he reportado noviembre». Revísalo con ella.",
-  "det": "wa-hourly-2026-12-07-1427.md",
-  "ts": "1:57 PM"
- },
- {
-  "id": "w-1207-1311-liz",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 1:11 PM: Liz pregunta si le puede dejar a Ángeles el dinero (renta y tu comisión) y mandó foto (1:21). Ya le confirmaste que abone 30 mil a Mari. Contéstale.",
-  "det": "wa-hourly-2026-12-07-1322.md",
-  "ts": "1:11 PM"
- },
- {
-  "id": "w-1207-1306-juan",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 1:06 PM: Juan pregunta «¿en la casa o VIPS?» para verse a las 2:30. Contéstale.",
-  "det": "wa-hourly-2026-12-07-1322.md",
-  "ts": "1:06 PM"
- },
- {
-  "id": "w-1207-1322-eddie",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Eddie Manuel Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "1:22 PM: Eddie ya le pagó a tu tía Fátima (champagne pulido). Puedes avisarle a Freddy.",
-  "det": "wa-hourly-2026-12-07-1322.md",
-  "ts": "1:22 PM"
- },
- {
-  "id": "w-1207-1107-redes",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "REDES VA PRIVADO ",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 11:07 AM: Ruben Aldana te avisa que el martes pasado mandaron a tu correo la factura de VA para aprobación de pago. Revísala y apruébala.",
-  "det": "wa-hourly-2026-12-07-1125.md",
-  "ts": "11:07 AM"
- },
- {
-  "id": "w-1207-1041-herrajes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herrajes obras especiales",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 10:41 AM: Hector Martinez Alumayab reenvió correo de bodega Herramax: muchos productos básicos sin existencia y un artículo no disponible; pide a Moises Serrano «dale una checada». Revisa existencias.",
-  "det": "wa-hourly-2026-12-07-1125.md",
-  "ts": "10:41 AM"
- },
- {
-  "id": "w-1207-1012-hector",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Hector Front Desk Corah",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 10:12 AM: la puerta corrediza de la sala de juntas de Herramax se salió de su riel (la bajaron de la guía). Le dijiste «lo checamos enseguida» (10:17): manda a alguien a revisarla.",
-  "det": "wa-hourly-2026-12-07-1025.md",
-  "ts": "10:18 AM"
- },
- {
-  "id": "w-1207-1023-giovanni",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Giovanni Herramax",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 10:23 AM: Giovanni pide el stock para esta semana; le dijiste «sip». Falta mandárselo.",
-  "det": "wa-hourly-2026-12-07-1025.md",
-  "ts": "10:24 AM"
- },
- {
-  "id": "w-1207-0932-freddy",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "O. Freddy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 9:32 AM: Freddy, sobre su cotización de riel en champagne pulido (foto de ayer, 3:41 PM): «Buenos días Mau. ¿El dinero ya lo tiene tu tía? Para decirle a Elda que lo surta, por favor». Respóndele.",
-  "det": "wa-hourly-2026-12-07-0928.md",
-  "ts": "9:32 AM"
- },
- {
-  "id": "w-1207-0928-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 9:28 AM · O. Freddy: ¿tu tía ya tiene el dinero del champagne pulido?",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 7 dic 9:29–9:40 AM (home's pro): NUEVO O. Freddy Castillo (9:32 AM), sobre su cotización de riel en champagne pulido: «¿el dinero ya lo tiene tu tía? Para decirle a Elda que lo surta». Respóndele. VA CIRCUITO: coordinación interna (camioneta y ayuda para Enrique), nada para ti. SIGUE: Mau y Juan, a qué son los $304 de Mauricio Izzi; Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; Amanda cruza hoy el paquete; Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-07-0928.md",
-  "ts": "9:32 AM"
- },
- {
-  "id": "w-1206-1531-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 3:31 PM · subasta eBay cerró sin respuesta / BBVA cheque $40,000",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 3:32–3:44 PM (Juan's MacBook Pro): la subasta eBay 117549570400 CERRÓ a las 3:29 PM sin que le contestaras a March y March no ha dicho cómo terminó: revisa en eBay si la ganaste (máximo $1,324). SIGUE: llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00) por el cheque de caja de $40,000 (nada nuevo de March). Nol sigue sin contestar (tu «Pax» de 1:25 con palomitas grises; escribiste 9, la reserva era 8:30 PM). NUEVO: Amanda Paquetería (3:30–3:31) contestó tu «???»: el paquete (USPS entregado en Laredo el 5 dic) debe estar en el buzón, no ha podido cruzar; mañana a mediodía cruza y te lo envía mañana mismo. Club privee: plática social. Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1531.md",
-  "ts": "3:31 PM"
- },
- {
-  "id": "w-1206-1631-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 4:31 PM · Nol: ¿a la carta o degustación? (avisar antes del mar 15)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 4:32–4:39 PM (Juan's MacBook Pro): NUEVO Restaurante Nol (4:03–4:08) preguntó si será menú a la carta o degustación; la degustación tiene que ser para la mesa completa y el límite para avisarles es 3 días antes (reserva vie 18 dic → a más tardar mar 15 dic). Revisar hora 9 vs 8:30 PM. SIGUE: revisar en eBay si ganaste la subasta 117549570400 (cerró 3:29 PM; March no dijo el resultado) y llamar a Línea BBVA (hoy hasta 22:00) por el cheque de caja de $40,000. Amanda: cruza mañana con el paquete. Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1631.md",
-  "ts": "4:31 PM"
- },
- {
-  "id": "w-1206-1729-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 5:29 PM · sin urgencias nuevas",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 5:30–5:37 PM (Juan's MacBook Pro): nada nuevo urgente. Jose Sabido: estabas platicando en vivo con él por notas de voz (no se escucharon). Ricardo Allen te mandó la sala Henredon Corvin de Costco a $29,999 (hasta el 27 dic). SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1729.md",
-  "ts": "5:29 PM"
- },
- {
-  "id": "w-1206-1828-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 6:28 PM · sin novedades",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 6:32–6:37 PM (Juan's MacBook Pro): no hay no leídos nuevos. Jose Sabido, Nol, Club privee y Banco Plata ya los leíste tú. SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1828.md",
-  "ts": "6:28 PM"
- },
- {
-  "id": "w-1206-1924-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 7:24 PM · sin novedades importantes",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 7:25–7:37 PM (Juan's MacBook Pro): solo cosas sociales. Saul y Jose Sabido (te esperan en H&M / Gandhi), stickers en Club privee y Mauricio Izzi en Memes and Sht. SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1924.md",
-  "ts": "7:24 PM"
- },
- {
-  "id": "w-1206-2028-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 8:28 PM · sin novedades",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 8:29–8:32 PM (Juan's MacBook Pro): solo llegó publicidad de NaturalSlim (magnesio). SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-2028.md",
-  "ts": "8:28 PM"
- },
- {
-  "id": "w-1206-1430-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 2:30 PM · eBay sin decidir (cierra 3:29) / BBVA cheque $40,000",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 2:31–2:43 PM (Juan's MacBook Pro): SIGUE SIN RESPUESTA la subasta eBay 117549570400 ($1,299, máximo $1,324) que cierra HOY 3:29 PM; March espera si sube la máxima o la deja pasar. SIGUE: llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00) por el cheque de caja de $40,000. Nol todavía no confirma la reserva del vie 18 (ojo: escribiste 9, la reserva era 8:30 PM). NUEVO: Amazon recibió el pedido 701-4751207-6037864 (2 artículos, llega 7–11 dic); Veronica mandó una foto. Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1430.md",
-  "ts": "2:40 PM"
- },
- {
-  "id": "w-1206-1327-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 1:27 PM · eBay sin decidir (cierra 3:29) / BBVA cheque $40,000",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 1:28–1:33 PM (Juan's MacBook Pro): SIGUE SIN RESPUESTA la subasta eBay 117549570400 ($1,299, máximo $1,324) que cierra HOY 3:29 PM; March espera si sube la máxima o la deja pasar. SIGUE: llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00) por el cheque de caja de $40,000. NUEVO: mandaste a Nol el comprobante de Plata (1:24) y «viernes 18 a las 9, 10 pax»; Nol aún no confirma (ojo: la reserva era 8:30 PM). Club privee: Tía Gaby pregunta si alguien va a almorzar. Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1327.md",
-  "ts": "1:28 PM"
- },
- {
-  "id": "w-1206-1227-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 12:27 PM · March: BBVA cheque $40,000 / eBay sin decidir",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 12:28–12:35 PM (Juan's MacBook Pro): NUEVO March 11:37: BBVA dio procedente la aclaración de $40,000 (folio 0000018024095) pero no pudo depositar por el tope mensual; hay que llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00), sacar folio nuevo y recoger cheque de caja con INE. SIGUE SIN RESPUESTA: subasta eBay 117549570400 ($1,299, máximo $1,324) cierra HOY 3:29 PM; March espera si sube la máxima o la deja pasar. Geraldine (12:07) contestó «Si loba» + audio de 7 s a lo de los 350 pesos. Amado García preguntó por tu Subaru (ya contestaste Forester). Siguen Nol (anticipo y reserva de 10) e Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1227.md",
-  "ts": "12:07 PM"
- },
- {
-  "id": "w-1206-1128-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 11:28 AM · March: ¿subir la máxima del iPhone?",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 11:29–11:34 AM (Juan's MacBook Pro): NUEVO March 11:07: venció la oferta a j0eblues; solo queda la subasta 117549570400 ($1,299, máximo $1,324, cierra 3:29 PM). March pregunta si sube la máxima o la deja pasar. Paca del Bienestar y Jose Sabido: plática social (cruda/gripa). Siguen Nol (anticipo y reserva de 10) e Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1128.md",
-  "ts": "11:27 AM"
- },
- {
-  "id": "w-1206-1026-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 10:26 AM · March: decidir iPhone eBay",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 10:27–10:32 AM (Juan's MacBook Pro): NUEVO March 9:47: reembolso de la orden 14-15452-89613 ($1,531.68); vas ganando la subasta 117549570400 ($1,299, cierra 3:29 PM) y la oferta de $1,350 a j0eblues vencía 10:21 AM: elegir una sola vía. Saúl Cervera: ya platicaron (10:00–10:05). Le escribiste a Geraldine «quiero empezar a hacer lo de los 350 pesos… quiero tu bendición» (9:52) y no contesta. Siguen Nol (anticipo y reserva de 10) e Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-1026.md",
-  "ts": "10:13 AM"
- },
- {
-  "id": "w-1206-0926-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 9:26 AM · sin novedad accionable",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 9:27–9:29 AM (Juan's MacBook Pro): nada nuevo urgente. Juan ya aterrizó (8:43). Siguen: depositar anticipo y confirmar la reserva de 10 en Nol, contestar a Saúl Cervera y Geraldine, e Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-0926.md",
-  "ts": "8:43 AM"
- },
- {
-  "id": "w-1206-0826-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 8:26 AM · Nol mandó cuenta y precio / Saúl pregunta",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 6 dic 8:27–8:35 AM (Juan's MacBook Pro): NUEVO Restaurante Nol (11:01 PM sáb): $1,300 por persona y datos del anticipo (BBVA, Avec Amour SA de CV, CLABE 012 910 001 216 801 293; comprobante a nolrestaurante.merida@gmail.com). Falta depositar y confirmar la reserva de 10. Saul Cervera pregunta «¿qué pasó?» (5:47) tras tu «¿Te puedo llamar?»; Geraldine se durmió (7:41). Juan ya va en el avión (6:36). Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-06-0826.md",
-  "ts": "7:41 AM"
- },
- {
-  "id": "w-1205-2129-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 9:29 · sin novedad accionable",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 9:29–9:32 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Ricardo Allen Rosali (9:12–9:24) y Mendicuti Enseñat Arjona (9:17): pláticas ya atendidas por ti. Nol sigue sin contestar la cuenta y el precio (7:43). Siguen reservar 10 en Nol e Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-05-2129.md",
-  "ts": "9:24 PM"
- },
- {
-  "id": "w-1205-2027-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 8:27 · sin novedad accionable",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 8:28–8:34 PM (Juan's MacBook Pro): nada nuevo urgente. Nol: le preguntaste la cuenta del depósito y el precio (7:43) y no contesta. Erika (aniversario) ya contestado. Veronica ya puede hablar («Ya», 7:45). Siguen reservar 10 en Nol e Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-05-2027.md",
-  "ts": "8:27 PM"
- },
- {
-  "id": "w-1205-1922-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 7:22 · sin novedad accionable",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 7:23–7:34 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Veronica: ya le contestaste (7:08–7:09) y quedó en avisarte cuándo puede hablar. Amanda Paquetería Laredo: le preguntaste «¿qué pasó?» (7:09) sobre el iPhone y no contesta. Tilapios (turrón) y Mendicuti Enseñat Arjona: pláticas sociales. Siguen reservar 10 en Nol e Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-05-1922.md",
-  "ts": "7:22 PM"
- },
- {
-  "id": "w-1205-1830-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 6:30 · Gabs pagó $1,200 → reservar 10 en Nol",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 6:31–6:51 PM (Juan's MacBook Pro): NUEVO Gabs 6:20 te transfirió $1,200 (concepto «nol», a tu cuenta STP *3706) «lo de todos los demás», 8 personas; le dijiste «Ahora reservo los 10» (6:24). Pendiente: hacer la reserva de 10 en Restaurante Nol (vie 18 dic 8:30 PM, anticipo $200 c/u). Mau y Juan: Juan preguntó si ya pagar el listón ($150) y quedó resuelto («Gracias 😊» 6:42). Veronica 6:34 foto + «Que onda» (sin contestar). Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-05-1830.md",
-  "ts": "6:34 PM"
- },
- {
-  "id": "w-1205-1726-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 5:26 · sin novedad accionable",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 5:27–5:39 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Juan (Mau y Juan, 5:28) cuenta que ya llegó gente al puesto de su amiga; Mary, Veronica y Mendicuti Enseñat Arjona: pláticas tuyas ya contestadas. Sigue Inbursa *9142 vencida y falta confirmar Nol con Gabs.",
-  "det": "wa-hourly-2026-12-05-1726.md",
-  "ts": "5:28 PM"
- },
- {
-  "id": "w-1205-1630-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 4:30 · menú degustación Nol / sin novedad accionable",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 4:31–4:43 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Nol mandó la foto del menú degustación (3:55); falta que Gabs diga cuántos y confirmar el vie 18 dic 8:30 PM. Erika, Mau y Juan y Veronica: pláticas tuyas ya contestadas (Veronica mandó otra foto a las 4:35). Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-05-1630.md",
-  "ts": "4:35 PM"
- },
- {
-  "id": "w-1205-1522-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 3:22 · Rappi pedido retrasado / menú Nol llegó",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 3:24–3:38 PM (Juan's MacBook Pro): nada urgente. NUEVO Rappi 3:23: tu pedido de Top Tortas (debía llegar 3:03) va retrasado. Restaurante Nol mandó el menú (PDF, 3:10) y se lo reenviaste a Gabs (3:11). Veronica: le contestaste (2:47). Sigue Inbursa *9142 vencida.",
-  "det": "wa-hourly-2026-12-05-1522.md",
-  "ts": "3:23 PM"
- },
- {
-  "id": "w-1205-1522-rappi",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Rappi",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 3:23 PM: Rappi avisa que tu pedido de Top Tortas (debía llegar 3:03 PM) va retrasado y se disculpa. Pendiente: revisar que llegue; si no, reclamar en la app.",
-  "det": "wa-hourly-2026-12-05-1522.md",
-  "ts": "3:23 PM"
- },
- {
-  "id": "w-1205-1429-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ronda 2:29 · sin novedad accionable",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 2:30–2:35 PM (Juan's MacBook Pro): sin pendientes nuevos. Mau y Juan: cuadro decidido (el del panda/osito, «Ok» 2:23). Gabs 2:29 «Ay no nene ntp / Duérmete ya» (informativo). Veronica: le contestaste 1:47 (los grandes / Amo). Sigue Inbursa ••9142 vencida.",
-  "det": "wa-hourly-2026-12-05-1429.md",
-  "ts": "2:35 PM"
- },
- {
-  "id": "w-1205-1325-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 1:25 · Mau y Juan cuadros / VA lunes / Veronica",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 1:25–1:45 PM (home's pro): NUEVO Mau y Juan 1:37 «¿Te gusta alguno de esos?» (3 cuadros). VA/Manufactura: agenda lunes 7 (Fernelly 9 am confirmado; Josué sin confirmar). Veronica: «¿Alex de guayabera o camisa?» sin contestar. Gabs atendido 12:38. Sigue Inbursa ••9142 vencida.",
-  "det": "wa-hourly-2026-12-05-1325.md",
-  "ts": "1:45 PM"
- },
- {
-  "id": "w-1205-1325-va-lunes",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manufactura VAC",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 12:36–12:40 PM: pendientes del lunes 7 — Fernelly con Armando 9 am (confirmado), Santiago taller, Josué sin confirmar (Ángeles), Jesús no disponible. Sala de juntas Herramax y nómina instaladores siguen sin respuesta.",
-  "det": "wa-hourly-2026-12-05-1325.md",
-  "ts": "12:40 PM"
- },
- {
-  "id": "w-1205-1228-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 12:28 · Inbursa *9142 vencida / Etelvina / Erika",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 12:29–12:34 PM (home's pro): IMPORTANTE. NUEVO Inbursa (12:19): no se ha reflejado el pago mínimo de la TDC ••9142 — límite jue 4 dic; mínimo $2,485.00, sin intereses $2,587.44. Amazon entregó el paquete de 3 artículos (12:26). March 11:37: lista #9 de restaurantes (informativa).",
-  "det": "wa-hourly-2026-12-05-1228.md",
-  "ts": "12:34 PM"
- },
- {
-  "id": "w-1205-1228-inbursa",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Asesor de tu crédito Inbursa",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 12:19 PM: Inbursa TDC ••9142 — pago mínimo NO reflejado; venció jue 4 dic. Paga hoy $2,587.44 (sin intereses) o al menos $2,485.00. Corte 14 dic.",
-  "det": "wa-hourly-2026-12-05-1228.md",
-  "ts": "12:19 PM"
- },
- {
-  "id": "w-1205-1228-etelvina",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Etelvina Donahi Gibert Muntuy",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 11:49 AM: te transfiere el lunes 7 dic los $400 (de ella y Os) de la reserva de Nol; canceló su tarjeta. Pendiente: confirmar que llegue el lunes.",
-  "det": "wa-hourly-2026-12-05-1228.md",
-  "ts": "11:49 AM"
- },
- {
-  "id": "w-1205-0907-tia-gaby-hoteles",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Tía Gaby Nuevo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 9:07–9:24 AM: te mandó 2 links de Bestday (hoteles) — «Mau mira estos hoteles no están tan caros, no sé si buenos». Ayer dijo «Yo creo Hyatt u Oasis». Pendiente: dale tu opinión / respóndele. Los links no se abrieron, así que aún no se ve qué hoteles ni fechas son.",
-  "det": "wa-hourly-2026-12-05-0924.md",
-  "ts": "9:24 AM"
- },
- {
-  "id": "w-1205-0829-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 8:29 AM · Veronica / anillos Paca / Nol",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 8:30–8:35 AM (home's pro): nada urgente. NUEVO: Match Veronica pregunta si vas a la ofi temprano (7:44); dejaron anillos en tu casa (Paca, 12:42 AM); Gabs te dice hoy cuántos menús degustación para Nol. Juan llegó bien a casa de Lucía (1:34 AM). March sin novedad.",
-  "det": "wa-hourly-2026-12-05-0829.md",
-  "ts": "8:35 AM"
- },
- {
-  "id": "w-1205-0829-veronica",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 7:44 AM: «Buenos días ☀️ / ¿Irás a la ofi temprano?». Pendiente: contestarle hoy.",
-  "det": "wa-hourly-2026-12-05-0829.md",
-  "ts": "7:44 AM"
- },
- {
-  "id": "w-1205-0829-anillos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Paca del Bienestar",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 12:42 AM: dejaron sus anillos 💍 en tu casa («Creo que dejé mis anillos en tu casa Mau»); dijiste «aquí los dejo». Pendiente: guardarlos y devolverlos.",
-  "det": "wa-hourly-2026-12-05-0829.md",
-  "ts": "12:42 AM"
- },
- {
-  "id": "w-1205-0829-gabs-nol",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Gabs / Restaurante Nol",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Actualizado 11:01 PM sáb: Nol contestó: menú degustación $1,300 por persona; anticipo a Avec Amour SA de CV, BBVA, CLABE 012 910 001 216 801 293 (cuenta 012 168 0129), comprobante a nolrestaurante.merida@gmail.com con tu nombre y fecha. Gabs ya tiene precio y menú (12:48 AM). Pendiente: depositar, mandar comprobante y confirmar la reserva de 10, vie 18 dic 8:30 PM.",
-  "det": "wa-hourly-2026-12-06-0826.md",
-  "ts": "11:01 PM"
- },
- {
-  "id": "w-1205-0829-posada",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Paca del Bienestar",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Vie 10:31 PM: propusiste posada e intercambio el 17 dic («¿Quién quiere entrar?»); esperar respuestas.",
-  "det": "wa-hourly-2026-12-05-0829.md",
-  "ts": "10:31 PM"
- },
- {
-  "id": "w-1205-0316-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 3:16 AM · lista sin abrir chats",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 5 dic 3:15–3:17 AM (Juan's MacBook, N64WLHQ0DV): nada urgente. Lista de accesibilidad, sin abrir chats ni re-marcar. Actividad nueva: tú en Mau y Juan «Yo mas» (1:52 AM), short a Match Veronica (12:34 AM), contacto a Rosali Mora (11:44 PM), sticker a Gabs (10:30 PM). Nol reaccionó ❤️ a tu «Gracias». Jose Sabido: llamada de voz perdida vie 4 9:45 PM. Luuna pidió calificar la atención (10:02 PM).",
-  "det": "wa-hourly-2026-12-05-0316.md",
-  "ts": "3:17 AM"
- },
- {
-  "id": "w-1205-0316-josesabido",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Jose Sabido",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO vie 4, 9:45 PM: llamada de voz perdida de Jose Sabido (visto en la lista, chat no abierto).",
-  "det": "wa-hourly-2026-12-05-0316.md",
-  "ts": "9:45 PM"
- },
- {
-  "id": "w-1205-0316-luuna",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Luuna",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO vie 4, 10:02 PM: Luuna pidió calificar la atención que recibiste (visto en la lista, chat no abierto).",
-  "det": "wa-hourly-2026-12-05-0316.md",
-  "ts": "10:02 PM"
- },
- {
-  "id": "w-1204-2126-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 9:26 · Restaurante Nol precio / reunión",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 9:26–9:34 PM (Juan's MacBook): nada urgente. NUEVO Restaurante Nol — menú degustación 6 tiempos $1,300/persona sin bebidas (9:04); falta decidir y confirmar la reserva del 18 dic. Reunión: llegó Rosali (9:03), Geraldine mandó foto de un perrito, Ricardo «Me la cuidan» (9:07), Jose Sabido «Me apuro» (9:11) y «Yendo» (9:27). Contador 40.",
-  "det": "wa-hourly-2026-12-04-2126.md",
-  "ts": "9:34 PM"
- },
- {
-  "id": "w-1204-2126-nol",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Restaurante Nol",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 9:04 PM: Nol contestó — el menú degustación es de 6 tiempos y cuesta $1,300 por persona, sin bebidas (la otra opción: consumo mínimo de 3 tiempos con anticipo de $200 por persona). Les dijiste «Gracias» y se lo reenviaste a Gabs (9:05). Falta decidir menú y confirmar la reserva del vie 18 dic, 8:30 PM, 10 personas (pagar el anticipo).",
-  "det": "wa-hourly-2026-12-04-2126.md",
-  "ts": "9:04 PM"
- },
- {
-  "id": "w-1204-2027-mauyjuan",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 8:34–8:46 PM: Vidrios Y Aluminios Circuito Mauricio Izzi mandó una foto y una nota de voz reenviada de 34 s («Escúchalo ahora y dime qué piensas»); le contestaste «Me late» + audio de 23 s (8:43). Último: «Ay no she» (8:46), sin leer. Sigue pendiente bajar el repelente de Juan de tu coche.",
-  "det": "wa-hourly-2026-12-04-2027.md",
-  "ts": "8:46 PM"
- },
- {
-  "id": "w-1204-2027-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 8:27 · Restaurante Nol / Mau y Juan / reunión",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 9:01 PM (Juan's MacBook): IMPORTANTE (nada urgente). NUEVO Restaurante Nol — preguntaste cuánto cuesta el menú (8:18), sin respuesta. Mau y Juan — «Ay no she» (8:46) tras tu «Me late» + audio; foto 8:34 y audio de 34 s sin ver aquí. Tía Gaby mandó un video de Facebook (7:50). Arely recoge mañana sus auriculares. Reunión: Jose Sabido llega ~9 tras el gym, Geraldine 9:30 con las velas, Saul en camino, Rosali ya está, Ricardo Allen no va. Cerrado: Rosali «¿hoy o mañana?», audio de Geraldine («ya quedó»).",
-  "det": "wa-hourly-2026-12-04-2027.md",
-  "ts": "9:01 PM"
- },
- {
-  "id": "w-1204-1930-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 7:30 · Rosali ¿hoy o mañana? / Geraldine audio",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 7:44 PM (Juan's MacBook): NUEVO Paca del Bienestar 6:52 — Rosali pregunta «¿Tons si hoy o mañana? 👀» sobre la reunión de hoy 8:30 PM; nadie le ha contestado. Geraldine mandó nota de voz de 2 s (6:47) sin oír. Tía Gaby te llamó 7:40 (contestada en tu teléfono). Siguen: llamada pendiente de Jose Sabido, bajar el repelente de Juan, nota de voz de Gabs (36 s). Corrección: el «no podré ir» de las 5:41 fue de Ruben Aldana.",
-  "det": "wa-hourly-2026-12-04-1930.md",
-  "ts": "7:44 PM"
- },
- {
-  "id": "w-1204-1826-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 6:26 · Jose Sabido / Gabs / repelente / ⚠️ mensaje solar",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 6:47 PM (home's pro; Juan's ocupada por otra tarea): NUEVO Jose Sabido (5:42–5:45) duda de la reunión («no sé si sea buena idea / tengo que contarte algo adicional») y quedó de llamarte. Juan (6:05) dejó las llaves de VDS y el repelente en tu coche — baja el repelente. Gabs: nota de voz de 36 s (6:32) sin oír. Paca no va a la reunión. Tía Gaby sugiere Hyatt u Oasis para Cancún. ⚠️ A las 6:33 salió a «Mau y Juan» un reporte solar (214%/287%) desde Juan's MacBook, de otra tarea del asistente.",
-  "det": "wa-hourly-2026-12-04-1826.md",
-  "ts": "6:47 PM"
- },
- {
-  "id": "w-1204-1826-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Geraldine / Veronica (Liverpool) / Eddie / Sweet home",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 6:26: Liverpool $7,820 → $6,256 con descuento; Veronica te transfirió $6,256 (6:14) y tú le pagaste a Geraldine $62.56 + $6,193.44 = $6,256 (6:29–6:34). Eddie «Oki» al comprobante de Actinver (5:32). Arely mete los tenis (6:33). VA: ventana de Fernelly el lunes a primera hora (operativo).",
-  "det": "wa-hourly-2026-12-04-1826.md",
-  "ts": "6:34 PM"
- },
- {
-  "id": "w-1204-1724-actinver",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Eddie Mendicuti / +52 999 217 1955 («Magaña», Actinver)",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 4:49–5:24 PM: le preguntaste a Eddie «le pasaré todo tu dinero a una cuenta a Diana, ¿verdad? El que tienes en Actinver» → Eddie: «Así es / Es devolución / Le pones» (4:51). Comprobante 5:17 PM: $515,042.48 de tu cuenta Actinver 25412628 a DIANA TERESA A C / 7381254, concepto «Devolución de dinero», folio 1674490831, rastreo 000064386851. Se lo mandaste a Eddie (5:17) y a Magaña (5:18); Magaña: «Gracias Mau! Buen fin de semana!» (5:24). Confirma que el dinero llegó.",
-  "det": "wa-hourly-2026-12-04-1724.md",
-  "ts": "5:24 PM"
- },
- {
-  "id": "w-1204-1724-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ronda 5:24 · Actinver hecho / Geraldine audio / Dario",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 5:30 PM (home's pro): Actinver — transferiste $515,042.48 a Diana (5:17), Eddie confirmó que es devolución. Geraldine: le preguntaste cuánto le debes (5:03) y te contestó con un audio de 4 s (5:06) — escúchalo. Dario: le preguntaste qué descuento le darás a su papá para la casa de Alpina (mandaste 2 fotos «Así queda en champagne pulido» + audio); está con la gente de Cuprum y lo checa al desocuparse. Ángeles: ya le dirá a Josué que su préstamo está autorizado (el dinero se solicita, ~2 semanas). Amazon: 1 paquete entregado 5:04 PM. Siguen: reunión 8:30 PM, Restaurante Nol, Arq. Calderón.",
-  "det": "wa-hourly-2026-12-04-1724.md",
-  "ts": "5:30 PM"
- },
- {
-  "id": "w-1204-1724-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ángeles / Veronica / Mau y Juan / Amazon",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 5:24: Ángeles le avisará a Josué que su préstamo está autorizado (5:22). Amazon México: paquete de 1 artículo entregado (5:04). Match Veronica: «recuérdame que te diga lo de Liverpool» → «Ok» (5:12). Mau y Juan: Juan en Brüken, ya fuiste (4:55).",
-  "det": "wa-hourly-2026-12-04-1724.md",
-  "ts": "5:22 PM"
- },
- {
-  "id": "w-1204-1628-reunion",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Geraldine / Saul Cervera / Paca del Bienestar",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 4:08–4:18 PM: reunión HOY 8:30 PM en tu casa con Geraldine (mensajes desde tu cuenta a Paca y Saul). Saul va (~8); Rosali «un ratito»; Jose Sabido no. Geraldine: le pediste que te lo lleve y te diga cuánto es → «Va, ya pregunto» (4:16) — falta que te diga el precio.",
-  "det": "wa-hourly-2026-12-04-1628.md",
-  "ts": "4:18 PM"
- },
- {
-  "id": "w-1204-1628-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 4:28 · Reunión 8:30 PM / Nol / Arq. Calderón / ⚠️ Actinver",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 4:32 PM (home's pro): IMPORTANTE. NUEVO reunión hoy 8:30 PM en tu casa con Geraldine (Saul ~8, Rosali un ratito); Geraldine te dirá cuánto es lo que le pediste. Siguen: Restaurante Nol (confirmar 18 dic, anticipo $200/persona), Arq. Calderón (números de su cotización), ⚠️ +52 999 217 1955 Actinver (NO transferir sin confirmar). Cerrado: vale de $700 de gasolina de Juan con Liz. VA: Freddy/Ángeles/Elda revisan material champagne para Berel (operativo).",
-  "det": "wa-hourly-2026-12-04-1628.md",
-  "ts": "4:30 PM"
- },
- {
-  "id": "w-1204-1628-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Liz Caja Chica / Freddy / Eduardo Campos",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 4:28: Liz Caja Chica — vale de $700 de gasolina de Juan sin comprobante (3:49). Freddy — sí hay existencia, solo recopilar en tiendas (3:42). Eduardo Campos — cierran con Cuprum hoy (3:45).",
-  "det": "wa-hourly-2026-12-04-1628.md",
-  "ts": "3:49 PM"
- },
- {
-  "id": "w-1204-1431-actinver",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "⚠️ +52 999 217 1955 («Magaña», Actinver)",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "⚠️ URGENTE posible fraude (1:54–2:31 PM): número NO guardado que dice ser Magaña de Actinver pide dar de alta «la cuenta de Diana» 7381254 y transferir «todo o en partes» por rebalanceos de las cuentas de tu papá. NO transfieras nada hasta confirmar por un teléfono conocido (Magaña guardado / Actinver oficial / tu papá).",
-  "det": "wa-hourly-2026-12-04-1526.md",
-  "ts": "2:31 PM"
- },
- {
-  "id": "w-1204-1524-nol",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Restaurante Nol",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "NUEVO 3:22–3:24 PM: sí hay espacio el vie 18 dic (10 personas, 8:30 PM). Grupos de más de 6: anticipo $200 por persona (~$2,000) y consumo de 3 tiempos por persona (entrada, plato, postre) o menú degustación. Confirma y pide datos para el anticipo.",
-  "det": "wa-hourly-2026-12-04-1526.md",
-  "ts": "3:24 PM"
- },
- {
-  "id": "w-1204-1312-calderon",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "NUEVO hoy 9:12 AM, O. Freddy Castillo: pide la medida de la puerta de las oficinas de Berel (cancelería Berel Cordemex). Pendiente: respóndele. — NUEVO 3:12 PM: el Arq. Calderón urge los números de su cotización (puerta louvre de bodega) «para decirle al cliente»; Ángeles dice que ya pasó la info desde el martes. Mándale los números hoy. También: Freddy pide que Armando rectifique la puerta corrediza al patio (riel); Ángeles preguntó «¿De dónde?».",
-  "det": "wa-hourly-2026-12-04-1526.md",
-  "ts": "3:13 PM"
- },
- {
-  "id": "w-1204-1526-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 3:26 · Restaurante Nol / Arq. Calderón (VA) / ⚠️ Actinver",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 3:39 PM (home's pro): IMPORTANTE. NUEVO Restaurante Nol (3:22–3:24): sí hay espacio el vie 18 dic para tus 10 personas; para grupos de más de 6 piden anticipo de $200 por persona (~$2,000) y consumo de 3 tiempos por persona (entrada, plato, postre) o menú degustación — confirma y pide datos del anticipo. NUEVO VA CIRCUITO 3:12: el Arq. Calderón urge los números de su cotización (puerta louvre de bodega) para decirle al cliente; Ángeles dice que ya pasó la info desde el martes — mándale los números. VA: Freddy pide que Armando rectifique la puerta corrediza al patio (riel); Ángeles preguntó «¿De dónde?». ⚠️ Sigue +52 999 217 1955 («Magaña», Actinver): NO transfieras a la cuenta 7381254 sin confirmar por un teléfono conocido. Siguen: foto al tapicero, lista del súper de Arely (sale ~6:40 PM), O.Mary antes de las 5.",
-  "det": "wa-hourly-2026-12-04-1526.md",
-  "ts": "3:24 PM"
- },
- {
-  "id": "w-1204-1526-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mau y Juan / Erika / Plinio / Geraldine",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 3:26: Mau y Juan — sí puede decirle Juan a Nabile que le cuente a Bibi lo de la terapia (3:07). Erika ya habló con Regina (se va a Mérida). Plinio: el iPhone nuevo sigue con entrega estimada 15–22 dic. Geraldine: ya llegaste. Eduardo Campos te avisará cuándo empiezan a hablar con los chicos (12 + los grandes). March sin nada nuevo desde 11:06.",
-  "det": "wa-hourly-2026-12-04-1526.md",
-  "ts": "3:20 PM"
- },
- {
-  "id": "w-1204-1426-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 2:26 · ⚠️ +52 999 217 1955 (Actinver) / Arely / Tapicero",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 2:37 PM (home's pro): IMPORTANTE. ⚠️ NUEVO +52 999 217 1955 (número no guardado, dice ser Magaña de Actinver, 1:54–2:31): pide que des de alta «la cuenta de Diana» 7381254 en tu app y transfieras «todo o en partes» por rebalanceos de las cuentas de tu papá; preguntaste «¿Transfiero todo a esa cuenta?» y dijo que sí. NO transfieras hasta confirmar por un teléfono conocido (Magaña guardado / Actinver oficial / tu papá): es el patrón típico de fraude. Arely ya mandó la foto del sillón con la pata rota (2:12) → mándasela al tapicero +52 999 230 6064. Arely: llegada 1:39, para 5 h sale ~6:40 PM; falta la lista del súper de mañana. Siguen: Rodrigo xlsx, Don Pedro, Roy Salas, Dario champagne, Yatziri, O.Mary antes de las 5.",
-  "det": "wa-hourly-2026-12-04-1426.md",
-  "ts": "2:31 PM"
- },
- {
-  "id": "w-1204-1426-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Nabile / Erika / Arely fotos",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 2:26: Nabile — la decoración se la pide a Miriam, «Ok» (2:19). Erika — ya tramitó la de débito de Plata, «Lo logré» (2:35). Arely ya mandó las fotos del sillón. Geraldine: vas para allá ~2:40 con un latte vainilla frío. March sin nada nuevo desde 11:06.",
-  "det": "wa-hourly-2026-12-04-1426.md",
-  "ts": "2:35 PM"
- },
- {
-  "id": "w-1204-1331-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 1:31 · Arely / Rodrigo Martínez / Roddolfo / Tapicero",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 1:51 PM (home's pro): IMPORTANTE. NUEVO Arely (Sweet home) llegó a la 1:39 PM y pidió que le abran; le recordaste las 5 horas (saldría ~6:40 PM). NUEVO Rodrigo Martínez 1:23: mandó «Faltantes Automatizaciones CORAH.xlsx» (más HER 2025 y HER 2026 de las 12:37) — revisa que traigan Herramax abr–jul y sep 2025 y CORAH dic 2024–ago 2025. NUEVO Roddolfo 1:23: te pasó el contacto de Don Pedro (carpintero con camioneta, igual y sí va a la casa). Tapicero +52 999 230 6064 espera la foto de la silla que baila (le dijiste «en un momento», 12:43); ya le pediste fotos a Arely. Dario (12:42) sí puede esperar ~2 meses el champagne mate: confírmale. +52 999 292 6344 (Roy Salas) contestó «Hola buen día». Siguen: Yatziri archivo, O.Mary antes de las 5, Mödi, Eddie/Elda, Ruben paneles.",
-  "det": "wa-hourly-2026-12-04-1331.md",
-  "ts": "1:51 PM"
- },
- {
-  "id": "w-1204-1331-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Erika / Nabile / Tia Gaby / Rodrigo",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 1:31: Erika — ya le contestaste lo de Banco Plata (12:41). Nabile — decoración de Navidad autorizada (~$3,000 con pino colapsable), ella «Si está bien» (1:47). Tia Gaby — lo del riego quedó en «para nada». Rodrigo ya mandó los archivos (solo falta revisarlos). March sin nada nuevo desde 11:06.",
-  "det": "wa-hourly-2026-12-04-1331.md",
-  "ts": "1:47 PM"
- },
- {
-  "id": "w-1204-1225-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 12:25 · Erika / Yatziri / Rodrigo / O.Mary / Mödi",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 12:42 PM (home's pro): IMPORTANTE. NUEVO Erika Lopez 12:12: la están llamando de Banco Plata y pregunta si es seguro atender y dar de alta su cuenta por ese medio; le dijiste «ahora reviso» — falta contestarle (ojo con fraude por llamada). NUEVO Yatziri (chat personal) 11:54: que le actualices el archivo. NUEVO Rodrigo Martínez: le pediste HOY las ventas totales que faltan (Herramax abr–jul y sep 2025; CORAH dic 2024–ago 2025); a las 12:37–12:40 mandó «Faltantes HER 2025.xlsx» + 2 mensajes — revisa que venga completo. O.Mary Perera: vas ~4 PM, ella se va a las 5. Mödi ya dio precio: ADAPTI $26,696 / DUNA $16,996 (12 MSI o 6% off transferencia) — decidir. Eddie: cobrarle el aluminio de su oficina en la tarde tras ver existencia con Elda. Ruben Aldana pregunta quién te puso los paneles. Tía Gaby mandó audio (20 s) sobre el riego.",
-  "det": "wa-hourly-2026-12-04-1225.md",
-  "ts": "12:42 PM"
- },
- {
-  "id": "w-1204-1225-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mödi / Mau y Juan / Paca / +52 999 570 4533",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 12:25: Mödi ya mandó precio (queda tu decisión). Juan ya mandó el correo a American Airlines pidiendo el reembolso a la Mastercard (MID→YUL 12 mar 2027, CREEYZ) — ahora toca esperar respuesta de AA. Paca: Geraldine contestó lo de la sala Adapti (audio). +52 999 570 4533 preguntaba por autos a crédito: le dijiste que no. March sin nada nuevo desde 11:06.",
-  "det": "wa-hourly-2026-12-04-1225.md",
-  "ts": "12:39 PM"
- },
- {
-  "id": "w-1204-1129-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 11:29 · March / VA CIRCUITO / O. Freddy Castillo / Veronica / Mödi",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 11:30 AM (home's pro): IMPORTANTE. NUEVO March 11:06: te superaron en eBay en el iPhone 18 Pro Max 512GB (art. 117549570400): va en $1,274 y tu máximo era $1,249; cierra dom 6 dic 3:29 PM. La orden anterior 14-15452-89613 ($1,531.68 a Laredo) sigue sin confirmación de entrega (riesgo de doble compra): ¿subes o la dejas pasar? VA CIRCUITO 11:16–11:32: Yatziri pide el comprobante del material que pagó Roly ayer; a Roly no se lo dieron, hay que pedirlo en Alumayab. O. Freddy Castillo 11:09: los herrajes a pagar en efectivo a Daniel son ~$4,000 (no los $1,500); lo de Herralum para pintar no ha llegado y el ingeniero ya está molesto — le pediste que te llame. Veronica: salir a las 12; boomerang hoy 3:30–3:40 PM. Mödi Sofá: esperas el precio de 6 piezas (no te recomiendan el modelo con conectores visibles). Danny Poot: Herralum 22% en factura (no 25%); mandó foto de una incapacidad IMSS (10:55) para la decisión de Manuel Cabralez.",
-  "det": "wa-hourly-2026-12-04-1129.md",
-  "ts": "11:41 AM"
- },
- {
-  "id": "w-1204-1129-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Fernando Ruiz / Surtido Herramax / Veronica / Mejora continua",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 11:29: Fernando Ruiz «Gracias» (pagaré 11/12). Surtido: Don Charlie no necesita material de Playa Centro por ahora (10:44). Veronica: ya quedaron para hoy (salir 12, cita 3:30). Mejora continua: Nabile ya reenvió su reporte (8:46).",
-  "det": "wa-hourly-2026-12-04-1129.md",
-  "ts": "11:27 AM"
- },
- {
-  "id": "w-1204-1031-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 10:31 · March / René / Mau y Juan / Gabs / O.Mary Perera / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 10:42 AM (home's pro; esperó a que terminara la rutina de Sweet home): IMPORTANTE. NUEVO March 9:46: lista de faltas Herramax (27 nov–3 dic) con 3 decisiones para nómina: 1) ¿descontar a Manuel Alejandro Cabralez mié 2 y jue 3 por no mandar receta IMSS?; 2) ¿confirmas advertencia de suspensión a Omar Herbe Muñoz (falta sin aviso lun 30)?; 3) Valentina Guevara vie 27 y sáb 28 (muelas) sin documento: ¿pedir receta o registrar ya? René 10:08: «ven a mi oficina, necesito que veas un reporte». Herramax Mejora continua 10:47: Don Charlie dice que Rodrigo de sistemas no le da prioridad ni fecha al reporte que pide. Juan (Mau y Juan 10:00): ¿le puede llevar a VDS la pintura azul del cuarto de visitas para pintar un muro? — sin respuesta. O.Mary Perera 10:11: «ya tengo una lista nueva de préstamos». Veronica 9:57: ¿cuándo es la venta nocturna de Liverpool? (le dijiste que hoy). Gold Mid (+52 999 430 2846, 10:15): escoge 4 cócteles del menú; Gabs prefiere cócteles de 4 a 7, cena 8:30 y sábado a las 9; va a pedir permiso al Airbnb. Restaurante Nol: pediste mesa para 10 el vie 18 dic 8:30 PM (9:59), sin respuesta. 12:00 darle a Arely lo del recordatorio (monto $800 o $600 para March).",
-  "det": "wa-hourly-2026-12-04-1031.md",
-  "ts": "11:06 AM"
- },
- {
-  "id": "w-1204-1031-cerrado",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Fernando Ruiz / Amanda / Sweet home / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Cerrado 10:31: el video de 35 s de Juan era el pagaré 11/12 de Fernando Ruiz López ($10,000) y ya se lo reenviaste a Fernando (9:51). Amanda contestó (10:21) tras tu recibo Plata de $1,752 (guía DHL pagada). Arely (Sweet home 10:43–10:44): ok a limpiar el cuarto de visitas; llega como a las 12 porque se le atrasó su lavado y no importa si sale tarde. VA CIRCUITO: Ángeles respondió con foto (10:36) a si ya está todo el material de la Sra. Carmina; 11:02 «Sí ya se pasó».",
-  "det": "wa-hourly-2026-12-04-1031.md",
-  "ts": "11:02 AM"
- },
- {
-  "id": "w-1204-0925-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ronda 9:25 · VA CIRCUITO / Mau y Juan / Manufactura VAC / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 4 dic 9:25 AM (home's pro): nada nuevo en WhatsApp desde las 9:17 (lo último: VA CIRCUITO 9:08). Ya no sale «Se pausó la sincronización»: la Mac volvió a sincronizar. AHORA 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; 12:00 darle a Arely lo del recordatorio — March espera que le confirmes el monto ($800 o $600). Sigue pendiente: video de 35 s de Juan en Mau y Juan (7:25); nómina de instaladores en Manufactura VAC sin respuesta; uniformes y pendientes de VA CIRCUITO de tu mensaje de 6:36. Amazon: 701-8702940-3635417 llega hoy; 701-7914023-6627466 el 8–9 dic.",
-  "det": "wa-hourly-2026-12-04-0925.md",
-  "ts": "9:31 AM"
- },
- {
-  "id": "w-1204-0725-juan-video",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Juan (Vidrios y Aluminios Circuito / Mauricio Izzi) 7:25 AM: video de 35 s mostrando un documento impreso con sellos y firma (parece oficial/notarial, Yucatán). Era el pagaré 11/12 de Fernando Ruiz López ($10,000); ya se lo reenviaste a Fernando a las 9:51. Cerrado.",
-  "det": "wa-hourly-2026-12-04-0832.md",
-  "ts": "7:25 AM"
- },
- {
-  "id": "w-1204-0908-granplaza-ok",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Gran Plaza (Arq. Miguel Calderón): Mostrador preguntó 8:21 si se terminó todo; Ángeles 8:29 «sí» y 9:08 reenvió foto de la entrada de cristal y un video de 9 s «De la plaza». Cerrado. Uniformes: Ángeles junta tallas (Yatziri 8:28, «36 o grande» 8:29); falta que autorices la lista.",
-  "det": "wa-hourly-2026-12-04-0832.md",
-  "ts": "9:08 AM"
- },
- {
-  "id": "w-1204-0846-mejora",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Herramax Mejora continua",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Nabile 8:46: «ya reenvié el reporte» (cerrado). René 8:43 prepara un reporte de transferencias: «ayer pasaron 27 veces». Falta el avance de las listas de Sami.",
-  "det": "wa-hourly-2026-12-04-0832.md",
-  "ts": "8:46 AM"
- },
- {
-  "id": "w-1203-2127-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / FAMILIA / Plinio Lavin / Gabs / +52 999 425 7180",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 9:27 PM (Juan's): IMPORTANTE. Sin novedad de trabajo (VA CIRCUITO 6:13, Manufactura 5:53). La cita con el Arq. en Gran Plaza era a las 9:30 PM: anota lo que haya quedado. Mañana vie 4 (March 8:01, sin cambios): 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; 12:00 darle a Arely lo del recordatorio — falta confirmarle a March el monto ($800 o $600). OJO: quedó un borrador SIN ENVIAR a +52 999 425 7180 (cotización de barra de cócteles, de otra rutina). NUEVO FAMILIA ~9:40: Andrea Nacho mandó idea de regalo (The Ordinary Clear Set) para el intercambio del 20 dic. Plinio Lavin te mandó un audio de 44 s (8:45) que aquí no se pudo escuchar. Cerrado: ya le contestaste a Veronica; Gabs ya tiene tu sugerencia de restaurante (Emplumado).",
-  "det": "wa-hourly-2026-12-03-2127.md",
-  "ts": "9:43 PM"
- },
- {
-  "id": "w-1203-2022-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / Match Veronica / Mau y Juan / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 8:23 PM (Juan's): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. NUEVO March 8:01 PM: mañana vie 4 a las 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; a las 12:00 darle a Arely lo del recordatorio — March pide confirmar el monto ($800 o $600). Veronica 8:19 «¿Cómo te fue con tía?» sin contestar. FAMILIA: intercambio dom 20 dic después de la comida. Juan reenvió el ticket ZARA $1,487. Sin novedad de trabajo (VA CIRCUITO 6:13, Manufactura 5:53).",
-  "det": "wa-hourly-2026-12-03-2022.md",
-  "ts": "8:23 PM"
- },
- {
-  "id": "w-1203-2001-march-viernes",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "March 8:01 PM: mañana vie 4 dic 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; 12:00 darle a Arely lo del recordatorio ($800–$600 según tu nota). Confirmarle a March el monto exacto.",
-  "det": "wa-hourly-2026-12-03-2022.md",
-  "ts": "8:01 PM"
- },
- {
-  "id": "w-1203-2019-vero-tia",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Veronica 8:19 PM: «¿Cómo te fue con tía?» — sin contestar (antes preguntó si conseguiste lo de Zara; le dijiste que sí).",
-  "det": "wa-hourly-2026-12-03-2022.md",
-  "ts": "8:19 PM"
- },
- {
-  "id": "w-1203-1926-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ahorro Areli / Erika / Carteras / Paca / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 7:27 PM (Juan's): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. Sin mensajes nuevos de trabajo desde las 6:43 (VA CIRCUITO y Manufactura VAC ya los leíste; no se sabe si los instaladores hicieron su nómina). Ahorro Areli: le contestaste «Okok» a Arely (6:47); falta lo del pago. Personal sin pendientes (Erika, Alex, Carteras, Paca). Siguen: rectificar cristales de Crio, uniformes, agenda vie 4, palos de golf, cancelería Cordemex, promedio de nómina a Ángeles, cotización Arq. Calderón, Freddy/Berel, Costco, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. March sin nada nuevo.",
-  "det": "wa-hourly-2026-12-03-1926.md",
-  "ts": "7:27 PM"
- },
- {
-  "id": "w-1203-1843-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manufactura VAC / Ahorro Areli / Saul Cervera / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 6:43 PM (home's pro; Juan's ocupada por la rutina solar): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. NUEVO Manufactura VAC (Ángeles 5:53): don Freddy se va a las 7 PM y ningún instalador ha ido a hacer su nómina. NUEVO VA CIRCUITO (Mostrador 6:10): ya se pueden rectificar los cristales de Crio, la obra del centrito (Ángeles «Ok gracias» 6:13). CAMBIÓ Ahorro Areli (6:40): Arely contestó que esta semana no podrá ahorrar (árbol de Navidad y regalo de su nieta). Personal: Saul Cervera sale del grupo de Rubén y te pasa la administración (6:10). Siguen: uniformes, agenda vie 4, palos de golf, cancelería Cordemex, promedio de nómina a Ángeles, cotización Arq. Calderón, Freddy/Berel, Costco, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. Amanda: ya le mandaste el recibo (5:42). March sin nada nuevo.",
-  "det": "wa-hourly-2026-12-03-1843.md",
-  "ts": "6:43 PM"
- },
- {
-  "id": "w-1203-1753-manuf-nomina",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ángeles 5:53: «Compañeros instaladores, don Freddy se va a las 7 pm y nadie ha venido a realizar su nómina». Los instaladores no han pasado a hacer su nómina.",
-  "det": "wa-hourly-2026-12-03-1843.md",
-  "ts": "5:53 PM"
- },
- {
-  "id": "w-1203-1810-crio-rectificar",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Mostrador 6:10: «Ya se puede rectificar los cristales de Crio, la obra del centrito». Ángeles: «Ok gracias» (6:13). Falta programar quién va a rectificar.",
-  "det": "wa-hourly-2026-12-03-1843.md",
-  "ts": "6:10 PM"
- },
- {
-  "id": "w-1203-1840-arely-noahorro",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Ahorro Areli",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Arely 6:40 contestó tu mensaje de las 2:09: «No podré ahorrar / Ando viendo mi arbolito / Y el regalo de mi nieta». Esta semana no ahorra; le contestaste «Okok» (6:47). Falta lo del pago.",
-  "det": "wa-hourly-2026-12-03-1926.md",
-  "ts": "6:40 PM"
- },
- {
-  "id": "w-1203-1731-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Alex Santiago / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 5:31 PM (home's pro): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. NUEVO VA CIRCUITO: Ángeles mandó la agenda de mañana vie 4 (4:38) y la lista de uniformes del taller con tallas (5:24) — falta que la revises/autorices. NUEVO Alex Santiago (5:04) te contestó sobre Arely. Nada cerrado. Siguen: palos de golf de Juan ($0), cancelería Cordemex ¿nueva o solo quitar?, promedio de nómina a Ángeles, cotización Arq. Calderón, Amanda DHL (~$1,003.59), Freddy/Berel, Costco mayonesa/shampoo, Ahorro Areli, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. March sin nada nuevo.",
-  "det": "wa-hourly-2026-12-03-1731.md",
-  "ts": "5:31 PM"
- },
- {
-  "id": "w-1203-1724-uniformes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ángeles 5:24 «Así la lista de los uniformes» — Uniformes Taller: Santiago M, Yael CH, Armando M, Roly M, Jesús G, José M, Josué M, Brayan XG, Jonathan M, Emmanuel XG (10: 1 CH, 6 M, 1 G, 2 XG). Revisar/autorizar el pedido.",
-  "det": "wa-hourly-2026-12-03-1731.md",
-  "ts": "5:24 PM"
- },
- {
-  "id": "w-1203-1638-agenda-vie4",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Agenda taller vie 4 dic (Ángeles 4:38 «Así hasta ahora»): Armando — Berel Motul 8:30–9:00 y Adrián Lira 11 AM aprox.; Jesús — Cumbres 3 PM y Seminario Mayor 8:30 a 9:00; Santiago y Josué — taller.",
-  "det": "wa-hourly-2026-12-03-1731.md",
-  "ts": "4:38 PM"
- },
- {
-  "id": "w-1203-1624-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Mau y Juan / Tia Gaby / Ángeles VAC / Vero / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 4:24 PM (home's pro): IMPORTANTE. NUEVO VA CIRCUITO 3:47: cita con el Arq. HOY 9:30 PM, Local 31 planta baja (la locataria abre). NUEVO Juan 3:42: «¿Sabe tu tía lo que cuestan los palos de golf?» — la tabla PING G440 de tía Gaby (3:41) trae todos los precios en $0; no le has contestado eso. NUEVO Taller 4:03: la cancelería desmontada de Berel Cordemex ya está en el taller; Mostrador pregunta si se hace nueva o solo se quitó. Cerrado: Ángeles — va al taller. Siguen: promedio de nómina a Ángeles (recordatorio 3 PM), cotización Arq. Calderón, Amanda DHL (~$1,003.59), Freddy/Berel, Costco mayonesa/shampoo, Ahorro Areli, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. March sin nada nuevo.",
-  "det": "wa-hourly-2026-12-03-1624.md",
-  "ts": "4:24 PM"
- },
- {
-  "id": "w-1203-1547-va-cita-930",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "HOY 9:30 PM cita con el Arq. en Gran Plaza, Local 31 planta baja: la locataria les abre y los espera (Mostrador lo reenvió 3:47; Taller enterado).",
-  "det": "wa-hourly-2026-12-03-1624.md",
-  "ts": "3:47 PM"
- },
- {
-  "id": "w-1203-1542-juan-golf",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan / Tia Gaby Nuevo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Juan 3:42: «¿Sabe tu tía lo que cuestan los palos de golf?». Tía Gaby mandó (3:41) la tabla «Juego de palos PING G440 para José Luis Muñoz G.» (madera 5, híbridos 3H/5H, hierros 6–9, PW/GW/SW, putter Scottsdale, bolsa Pioneer) con precios en $0. Falta cotizar/contestarle a Juan.",
-  "det": "wa-hourly-2026-12-03-1624.md",
-  "ts": "3:42 PM"
- },
- {
-  "id": "w-1203-1604-cordemex-taller",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Ángeles VAC",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Taller 4:03: «Se desmontó esta cancelería en Berel Cordemex, autoriza Mauricio Mendicuti» (croquis puerta residencial 3 m × 2.41 y fijos 3 m × 2.43); ya está en el taller (le dijiste a Ángeles «Taller»). Mostrador pregunta si se hace una nueva o solo se quitó — «hasta ahora solo quitar».",
-  "det": "wa-hourly-2026-12-03-1624.md",
-  "ts": "4:03 PM"
- },
- {
-  "id": "w-1203-1527-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Recordatorio / VA CIRCUITO / Ángeles VAC / Vero / Amanda / Freddy / Sweet home / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 3:27 PM (home's pro): IMPORTANTE. Recordatorio URGENTE de las 3:00: mandarle a Ángeles el promedio de la nómina (no se ve enviado). VA CIRCUITO 2:51: Mostrador reenvió lo que pide el Arq. Calderón para cotizar (puerta Louvre negra 2.4×1 m para la bodega, cristal fijo de la celosía, maniobra de la puerta de cristal, centraba). Cordemex: ya están quitando toda la cancelería (Ángeles 3:05). Siguen: pagarle a Amanda lo de DHL 5598595041 (~$1,003.59), reponerle a Freddy lo de Berel, Mayonesa y Shampoo en Costco, Ahorro Areli sin respuesta, llamar a O. Jorge Cauich, aguinaldos de March, la línea de tu papá.",
-  "det": "wa-hourly-2026-12-03-1527.md",
-  "ts": "3:27 PM"
- },
- {
-  "id": "w-1203-1500-angeles-nomina",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Angeles Vidrios y Aluminios Circuito",
-   "verificado": true,
-   "nota": "recordatorio"
-  },
-  "txt": "Recordatorio URGENTE 3:00 PM: mandarle a Ángeles el promedio de la nómina. En su chat no se ve enviado.",
-  "det": "wa-hourly-2026-12-03-1527.md",
-  "ts": "3:00 PM"
- },
- {
-  "id": "w-1203-1451-va-calderon",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 2:51: el Arq. Calderón pide cotizar 1 puerta igual a la del cuarto de servicio para la bodega (aluminio negro tipo Louvre, 2.4 m × 1 m), cristal fijo a hueso en 2 secciones para la celosía, la maniobra de la puerta de cristal (ir por ella e instalarla) y desinstalar/instalar la centraba existente. Nadie contestó.",
-  "det": "wa-hourly-2026-12-03-1527.md",
-  "ts": "2:51 PM"
- },
- {
-  "id": "w-1203-1505-cordemex",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica / Angeles VAC",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Cordemex: Vero pidió quitar TODA la cancelería (3:04); se lo pasaste a Ángeles y ya la están quitando (3:05). Cerrado.",
-  "det": "wa-hourly-2026-12-03-1527.md",
-  "ts": "3:05 PM"
- },
- {
-  "id": "w-1203-1432-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Amanda Paquetería / O. Freddy / Sweet home / Ahorro Areli / Mau y Juan / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 2:32 PM (home's pro): IMPORTANTE. Amanda mandó tus camisas y el accesorio del celular por DHL, guía 5598595041 (Nuevo Laredo → Campestre, 3 kg). Pagó $963.59 en efectivo + «de lo mío son 40»: págale y avísale lo del celular. Freddy 1:39: paga lo de Berel con el dinero de ayer y tú se lo repones. Arely 2:30: agrega Mayonesa y Shampoo a la lista de Costco. Ahorro Areli: falta que Arely conteste (2:09). Siguen: llamar a O. Jorge Cauich (1:01), aguinaldos de March (11:06), la línea de tu papá. Cerrado: comida con Tía Gaby en Bostons Gran Plaza; Vero ya recibió sus 3 cajas.",
-  "det": "wa-hourly-2026-12-03-1432.md",
-  "ts": "2:35 PM"
- },
- {
-  "id": "w-1203-1435-amanda-dhl",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Amanda Paqueteria Cruce Laredo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "📦 Amanda 2:34: envió por DHL Express tu paquete (ropa y accesorio para celular, 3 kg), guía 5598595041, de Nuevo Laredo a Calle 3A 244 Campestre. Pagó $963.59 en efectivo + $40 de ella. Págale y avísale lo del celular.",
-  "det": "wa-hourly-2026-12-03-1432.md",
-  "ts": "2:35 PM"
- },
- {
-  "id": "w-1203-1339-freddy-repon",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "O. Freddy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Freddy 1:39: paga lo de Berel en efectivo con el dinero de ayer y luego tú se lo repones («para adelantar»). Le dijiste que sí. Repónselo.",
-  "det": "wa-hourly-2026-12-03-1432.md",
-  "ts": "1:39 PM"
- },
- {
-  "id": "w-1203-1430-arely-costco",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Arely 2:30: a la lista de Costco le faltan Mayonesa y Shampoo. Agrégalos.",
-  "det": "wa-hourly-2026-12-03-1432.md",
-  "ts": "2:30 PM"
- },
- {
-  "id": "w-1203-1322-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "O. Jorge Cauich / Ángeles VAC / O. Freddy / Tía Gaby / VA CIRCUITO / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 1:22 PM (home's pro): IMPORTANTE. O. Jorge Cauich te devolvió la llamada a la 1:01 (perdida): le preguntaste si puedes facturar una renta a tu nombre, llámale. Alpina 2: falta pintura; entrar depende de la maquila; Ángeles va con Armando a rectificar vanos y luego con Freddy para mandar el material (12:59). Freddy 1:33: el pago de lo de Berel va en efectivo. Tía Gaby mandó 2 audios a la 1:10 (comida 2:30): avísale a Juan el lugar. Siguen: recordatorio de la línea de tu papá y la decisión de los aguinaldos de March (11:06). Cerrado: Ángeles fue a Cordemex con Freddy (12:47); Sra. Rossana sin cambios, instalación vie 11 y sáb 12 dic; Lilian en Copo; Emmanuel entra a Crio solo con su alta.",
-  "det": "wa-hourly-2026-12-03-1322.md",
-  "ts": "1:33 PM"
- },
- {
-  "id": "w-1203-1301-jorge-cauich",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "O. Jorge Cauich",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "O. Jorge Cauich: te llamó a la 1:01 PM (llamada perdida) después de que le preguntaste si puedes facturar una renta a tu nombre. Devuélvele la llamada.",
-  "det": "wa-hourly-2026-12-03-1322.md",
-  "ts": "1:01 PM"
- },
- {
-  "id": "w-1203-1259-alpina-maquila",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Angeles Vidrios y Aluminios Circuito",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Alpina 2: falta pintura (masilla lista). Entrar depende de la maquila; Ángeles va con Armando a rectificar vanos y luego con Freddy para que mande el material «lo antes posible» (12:59). Falta la fecha.",
-  "det": "wa-hourly-2026-12-03-1322.md",
-  "ts": "12:59 PM"
- },
- {
-  "id": "w-1203-1333-freddy-berel",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "O. Freddy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Freddy 1:33 PM: «El pago de lo de Berel va a ser en efectivo». Ten el efectivo listo.",
-  "det": "wa-hourly-2026-12-03-1322.md",
-  "ts": "1:33 PM"
- },
- {
-  "id": "w-1203-1228-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ángeles VAC / Vero / Tía Gaby / Mau y Juan / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 12:28 PM (home's pro): IMPORTANTE. Cancelería de Cordemex (Berel): ya se la pediste a Ángeles (12:08). Le dijiste «no pases, están pintando» (12:25), pero Vero avisó 12:31 «ya pueden entrar» y le preguntaste a Ángeles si ya puede ir (12:45); falta que diga qué día. Comida Tía Gaby 2:30: le preguntaste Taco 'Bout It o Bostons (12:30), sin respuesta; Juan «dónde tú digas». Recordatorio URGENTE: decirle a tu papá lo del cambio de compañía de su línea. March sigue esperando tu decisión sobre los aguinaldos corregidos (11:06). Cerrado: Eddie (vas a la cocina), David plomero terminó (confirma el pago), Joanka: San Antoni Cinta solucionado.",
-  "det": "wa-hourly-2026-12-03-1228.md",
-  "ts": "12:45 PM"
- },
- {
-  "id": "w-1203-1122-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Vero / March / David Plomero / Mau y Juan / VA CIRCUITO / Lizzeth RH",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 11:22 AM (home's pro): IMPORTANTE. Vero 11:08: «ve que quiten la cancelería de Cordemex y se resguarda» (dijiste «sip»): pídelo a VAC. March 11:06: copia corregida de aguinaldos lista (Armando Borges 5a3m, Henry Basto 2a6m; montos igual), sin enviar: ¿la manda a Lizzeth/Freddy o revisan criterio Pool/Sosa/Irving? David plomero 11:42: «Listo los pendientes» (Joanka le abrió): revisa y págale. Comida Tía Gaby 2:30: aún sin lugar (Bostons o Taco 'Bout It), Juan te ve allá. Sra. Rossana disponible desde las 12 (hoja de pago). Riel 3: Ángeles lo checa («Ok» 11:01). Lizzeth: Ivonne debe entregar portada de estado de cuenta (CLABE+cuenta). Eddie «ven a la cocina» (11:51). Cerrado: Nabile (ya vas), Erika.",
-  "det": "wa-hourly-2026-12-03-1122.md",
-  "ts": "11:54 AM"
- },
- {
-  "id": "w-1203-1142-david-listo",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "David Plomero-electrico 50 Mil",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "David el plomero 11:42: «Listo los pendientes» (Joanka sí le abrió). Revisa el trabajo y págale.",
-  "det": "wa-hourly-2026-12-03-1122.md",
-  "ts": "11:42 AM"
- },
- {
-  "id": "w-1203-1137-ivonne-clabe",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Lizzeth RH",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Lizzeth 11:37: Ivonne (Herramax) debe entregar la portada de su estado de cuenta con CLABE y número de cuenta para su alta. Avísale.",
-  "det": "wa-hourly-2026-12-03-1122.md",
-  "ts": "11:37 AM"
- },
- {
-  "id": "w-1203-1029-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / March / Tia Gaby / David Plomero / Manufactura VAC",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 10:29 AM (home's pro): IMPORTANTE. Ángeles (VA CIRCUITO 10:35–10:36) pregunta si hay 1.50 m de riel 3 blanco en la tienda: «Me confirman porfavor». March 9:46: aguinaldos 2026 de Freddy ($32,815, 7 personas) con antigüedades mal (Armando Borges, Henry Basto); dejó borrador para Lizzeth y Freddy sin enviar y espera tu OK. Comida con Tía Gaby hoy 2:30 PM: falta elegir lugar cerca de tu casa. David el plomero ya llegó («Aquí ando» 10:09) sin respuesta. Sra. Rossana no contesta a Mostrador (hoja de pago). Manufactura: «Se trabaja en ello» (10:20). Siguen: Nabile 11 AM, puertas escuela, paquetes Vero, Gabriel Canto, Daniel Poot, Tesla, Crio 8 dic.",
-  "det": "wa-hourly-2026-12-03-1029.md",
-  "ts": "10:36 AM"
- },
- {
-  "id": "w-1203-1035-va-riel3",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO — riel 3 blanco 1.50 m para Ángeles: Mostrador (10:38) le pidió que mande a checarlo porque no están don Enrique ni don Eddy; Ángeles «Ok 👍» (11:01). Solo confirmar.",
-  "det": "wa-hourly-2026-12-03-1122.md",
-  "ts": "11:01 AM"
- },
- {
-  "id": "w-1203-1021-tiagaby-comida",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Tia Gaby Nuevo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Comida con Tía Gaby hoy 2:30 PM: le preguntaste Taco 'Bout It o Bostons (12:30); ella mandó 2 audios a la 1:10 (no se pueden leer). Juan «dónde tú digas»: avísale el lugar.",
-  "det": "wa-hourly-2026-12-03-1322.md",
-  "ts": "1:10 PM"
- },
- {
-  "id": "w-1203-1032-va-rossana",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO — Sra. Rossana: queda como se presupuestó, sin cambios. Instalación viernes 11 y sábado 12 de diciembre (taller 1:19 PM).",
-  "det": "wa-hourly-2026-12-03-1122.md",
-  "ts": "10:57 AM"
- },
- {
-  "id": "w-1203-0923-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "David Plomero / Joanka / Nabile / VA CIRCUITO / Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 9:23 AM (home's pro): IMPORTANTE. Llévale las llaves a Joanka antes de las 10 (le dijiste «Ahora te las llevo» 9:11): David el plomero viene a las 10 por la cisterna sin agua/tinaco, todo en el techo, ya va «En camino» (9:17). Nabile: la visita del cliente cambió a las 11 AM («Claro ahí estaré»). VA CIRCUITO 9:29: Freddy reenvió de Judith (escuela) que hay que revisar la puerta de cristal de la Miss Yecelin (se arrastra, peligrosa) y la de la entrada al makers; Ángeles 9:34: «se checa al rato pero ya no es garantía» (cotizar). Gabriel Canto no ha contestado «¿Estás por aquí?» (9:09). Cerrado: Juan dio «Gracias» al reporte Herramax (8:47). Siguen: paquetes de Vero, Daniel Poot (Freddy), Tesla cerrado, Crio 8 dic. March sin nada nuevo.",
-  "det": "wa-hourly-2026-12-03-0923.md",
-  "ts": "9:34 AM"
- },
- {
-  "id": "w-1203-0911-joanka-llaves",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Joanka / David Plomero-electrico 50 Mil",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "David el plomero ya terminó: «Sip» (Joanka le abrió) y «Listo los pendientes» (11:42). Revisa y págale.",
-  "det": "wa-hourly-2026-12-03-1122.md",
-  "ts": "11:42 AM"
- },
- {
-  "id": "w-1203-0857-nabile-11am",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Nabile",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Nabile: la visita del cliente se cambió a hoy 11:00 AM; le dijiste «Claro ahí estaré» (8:59).",
-  "det": "wa-hourly-2026-12-03-0923.md",
-  "ts": "8:59 AM"
- },
- {
-  "id": "w-1203-0929-va-puertas-escuela",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 9:29 — Freddy reenvió correo de Judith: reportar puerta de cristal de la Miss Yecelin (planta baja secundaria; se arrastra, peligrosa; si no es garantía, cotizar nivelación) y la puerta de la entrada al makers; se puede revisar hoy si da tiempo. Ángeles 9:34: «Ok se checa al rato pero ya no es garantía».",
-  "det": "wa-hourly-2026-12-03-0923.md",
-  "ts": "9:34 AM"
- },
- {
-  "id": "w-1203-0828-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti / VA CIRCUITO / Banco Plata",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 3 dic 8:28 AM (home's pro): NUEVO Veronica 7:49 — captura de sus pedidos Amazon (Disney/Frozen) «Me los puedes llevar porfi» / 8:20 «o le dices a Arelly que lo cheque y paso al ratito»; le dijiste «Si» 8:24. VA CIRCUITO 8:17–8:33: Ángeles le presta camioneta a Yatziri; Emmanuel ya recibió uniformes (3 manga corta + 2 larga); Mostrador reenvía de Arq. Miguel Calderón el OK de Gran Plaza al permiso local 31 31 BIS (hoy; Gran Plaza 9:30 PM Armando). Banco Plata: código de acceso 11:00 PM de ayer (verifica que fuiste tú). Cerrado: Uber de Arely anoche. Siguen: Daniel Poot (Freddy), Tesla cerrado (Juan; tampoco contestó el reporte Herramax), Crio mar 8 dic 10 AM, FV Call Center, franela Arely, audio jorge lavador, alarma Sentra, Lic. José Luis 9 dic. March sin nada nuevo.",
-  "det": "wa-hourly-2026-12-03-0828.md",
-  "ts": "8:37 AM"
- },
- {
-  "id": "w-1203-0749-vero-paquetes",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PARECE CERRADO (2:09 PM le llevaste 3 cajas a su casa) — Veronica 7:49: «Me los puedes llevar porfi» (sus paquetes Amazon Disney/Frozen); 8:20: «O le dices a Arelly que lo cheque con calma y paso al ratito». Le dijiste «Si» (8:24): llévaselos o avisa a Arely.",
-  "det": "wa-hourly-2026-12-03-0828.md",
-  "ts": "8:24 AM"
- },
- {
-  "id": "w-1203-0823-va-granplaza",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 8:23 — Gran Plaza (Lic. Marco Antonio Hernández Corro) autorizó el permiso del local 31 31 BIS «cumpliendo con los protocolos al 100%» (reenviado del Arq. Miguel Calderón). Cuadra con Gran Plaza hoy 9:30 PM (Armando).",
-  "det": "wa-hourly-2026-12-03-0828.md",
-  "ts": "8:23 AM"
- },
- {
-  "id": "w-1202-2131-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Areli de Jesús campos cruz Help",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 2 dic 9:31 PM (Juan's): NUEVO Arely 9:30 PM — «Ya pida el uber», «Taqueria la avenida» y una llamada de voz perdida. Parece que te pide (o te avisa) lo del Uber en la Taquería La Avenida; devuélvele la llamada. Memes sin nada nuevo desde las 8:40 (ya leído desde el teléfono). Siguen: llamar a Daniel Poot (Freddy, herrajes en efectivo), Tesla bien cerrado (Juan 6:30), Crio mar 8 dic 10 AM, FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM; Joanka sin contestar (7:24).",
-  "det": "wa-hourly-2026-12-02-2131.md",
-  "ts": "9:37 PM"
- },
- {
-  "id": "w-1202-2130-arely-uber",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Areli de Jesús campos cruz Help",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "CERRADO — Uber de Arely (9:30 PM): le mandaste el viaje 9:36 («Llega en 12 min») y ella ya estaba afuera esperando.",
-  "det": "wa-hourly-2026-12-03-0828.md"
- },
- {
-  "id": "w-1202-2031-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Memes and Sht / O. Freddy Castillo / Paca del Bienestar",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 2 dic 8:31 PM (Juan's): nada accionable nuevo. Memes and Sht 7:44–8:40: 10 reels de IG de Vidrios Y Aluminios Circuito (Mauricio Izzi), puro meme, sin nada para ti. Freddy: a las 7:35 le contestaste «Sip» a lo de hablarle a Daniel Poot; ya te comprometiste, pero falta hacer la llamada. Paca: tu «Me mato» (7:35), social. Siguen: Tesla bien cerrado (Juan 6:30), llamar a Daniel Poot (herrajes en efectivo), Crio mar 8 dic 10 AM, FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM; Joanka no ha contestado lo del contacto de Arely (7:24).",
-  "det": "wa-hourly-2026-12-02-2031.md",
-  "ts": "8:40 PM"
- },
- {
-  "id": "w-1202-1926-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Paca del Bienestar / Joanka",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 2 dic 7:26 PM (Juan's): nada accionable nuevo. Paca del Bienestar 7:07–7:08: Ricardo Allen foto y «Quién decidió poner un Popeyes a 3 calles del Recado Azul... es diabólico» — social. Tú mandaste el contacto de Arely a Joanka (7:24), un reel a Vero (7:04), un sticker a Plinio (7:02) y una reacción en Memes. Siguen: Tesla bien cerrado (Juan 6:30), Freddy/Daniel Poot (herrajes en efectivo), Crio mar 8 dic 10 AM, FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM.",
-  "det": "wa-hourly-2026-12-02-1926.md",
-  "ts": "7:24 PM"
- },
- {
-  "id": "w-1202-1830-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan / VA CIRCUITO / Paca del Bienestar / Plinio Lavin",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 2 dic 6:30 PM (home's pro; Juan's ocupada por la lectura solar): NUEVO Mau y Juan 6:30 — Juan ya tiene el dinero de la renta ($13,600; le dijiste 6:15 que está en la cartera azul, no la negra) y te pide revisar que el Tesla quede bien cerrado. VA CIRCUITO 6:46: Mostrador solo «Gracias» a Ángeles (tallas mañana). Paca y Plinio: social, sin acción. Siguen: Freddy/Daniel Poot (herrajes en efectivo), Crio mar 8 dic 10 AM (curso, EPP, tallas, uniformes), FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM.",
-  "det": "wa-hourly-2026-12-02-1830.md",
-  "ts": "6:46 PM"
- },
- {
-  "id": "w-1202-1830-tesla",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "PENDIENTE — Juan 6:30 PM: «Ya tengo el dinero. Solo checa que sí esté bien cerrado el Tesla, porfa». Revisa en la app de Tesla que esté cerrado.",
-  "det": "wa-hourly-2026-12-02-1830.md",
-  "ts": "6:30 PM"
- },
- {
-  "id": "w-1202-1729-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "O. Freddy Castillo / Mau y Juan / VA CIRCUITO / Manufactura VAC / O. Gina",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 2 dic 5:29 PM (home's pro): NUEVO Freddy 5:45 — háblale a Daniel Poot para que los herrajes se paguen en efectivo sin factura (y ya pagó el aluminio a Elda). Mau y Juan 5:59 — Juan paga la renta a las 6:30 y pregunta «¿13600?» (contestaste «Sip»). VA CIRCUITO/Crio: Ángeles propone mar 8 dic 10 AM; Emmanuel calza 6.5; faltan uniformes de Emmanuel y Yael y las tallas de todos (Ángeles mañana). Mañana jue 3: Seminario 8:30 Jesús, Berel Motul 9:30 Armando, Cumbres 3 PM Jesús, Gran Plaza 9:30 PM Armando. Cerrado: Gina pasa los $800 de limpieza a Yatz/Lizet; Herramax Brüken «ya quedó». Siguen: FV Call Center (sucursal), franela para Areli, audio de jorge lavador, alarma Sentra.",
-  "det": "wa-hourly-2026-12-02-1729.md",
-  "ts": "6:04 PM"
- },
- {
-  "id": "w-1202-1745-freddy-poot",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "O. Freddy Castillo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Freddy 5:45 PM: «Por favor le puede hablar a Daniel Poot» para que los herrajes que pasó se paguen en efectivo sin factura, aprovechando que tiene el dinero. Le contestaste «Sip» a las 7:35 PM; falta que le hables a Daniel Poot.",
-  "det": "wa-hourly-2026-12-02-2031.md",
-  "ts": "7:35 PM"
- },
- {
-  "id": "w-1202-1721-va-crio-8dic",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO — Crio: Ángeles propone instalar el mar 8 dic 10 AM (antes de la auditoría del 10). Faltan: curso de seguridad (Santiago), EPP/tallas (Emmanuel 6.5) y uniformes de Emmanuel y Yael (Ángeles 5:01).",
-  "det": "wa-hourly-2026-12-02-1729.md",
-  "ts": "5:21 PM"
- },
- {
-  "id": "w-1202-1151-joseluis-9dic",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Lic. José Luis Muñoz Primo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Confirmado con el Lic. José Luis: miércoles 9 dic 7:30 PM — agendarlo.",
-  "det": "wa-hourly-2026-12-02-1222.md"
- },
- {
-  "id": "w-1202-1121-arely-abre",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "URGENTE — Sweet home 11:21 AM: Arely «M abre» — está en la puerta, ábrele.",
-  "det": "wa-hourly-2026-12-02-1122.md"
- },
- {
-  "id": "w-1202-1054-vero-carls",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Veronica 10:54: ¿vas a ver el local de Carl's Jr? «¿Te veo aquí? ¿O paso por ti?» — sin respuesta.",
-  "det": "wa-hourly-2026-12-02-1122.md"
- },
- {
-  "id": "w-1202-1100-papa-linea",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Recordatorio Mac (home's pro)",
-   "verificado": true,
-   "nota": "recordatorio"
-  },
-  "txt": "URGENTE — Recordatorio 11:00 AM: decirle a tu papá que su línea la tienes que cambiar de compañía.",
-  "det": "wa-hourly-2026-12-02-1122.md"
- },
- {
-  "id": "w-1202-1000-calidad-herramax",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Recordatorio Mac (home's pro)",
-   "verificado": true,
-   "nota": "recordatorio"
-  },
-  "txt": "URGENTE — Recordatorio 10:00 AM: Calidad, ir a Herramax a pararte ahí 1 hora.",
-  "det": "wa-hourly-2026-12-02-1022.md"
- },
- {
-  "id": "w-1202-1029-va-calderon",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 10:27–10:29: Arq. Miguel Calderón — traer puerta y ventana corrediza a COPO para instalar (ubicación y foto); Ángeles: «Es lo que hay que cotizar».",
-  "det": "wa-hourly-2026-12-02-1022.md"
- },
- {
-  "id": "w-1202-1040-cobertizo-areli",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Areli de Jesús campos cruz Help",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Cobertizo ML $6,139: el esposo de Areli lo arma por $1,200; avísale cuando lo compres.",
-  "det": "wa-hourly-2026-12-02-1022.md"
- },
- {
-  "id": "w-1202-0900-renta-alpina",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Recordatorio Mac (home's pro)",
-   "verificado": true,
-   "nota": "recordatorio"
-  },
-  "txt": "URGENTE — Recordatorio 9:00 AM: pagar renta de Alpina 29,889 / 22,295 / 7,594.",
-  "det": "wa-hourly-2026-12-02-0925.md"
- },
- {
-  "id": "w-1202-0837-va-motul",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "PENDIENTE — VA CIRCUITO 8:37 AM: Mostrador reenvía fotos + video de marco/puerta de aluminio dañado en Alpina sucursal Motul: «¿Cuándo lo podrían ir a checar?» — falta programar visita.",
-  "det": "wa-hourly-2026-12-02-0824.md"
- },
- {
-  "id": "w-1202-0714-paquete-terraza",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "+52 999 189 2761 / Mercado Libre",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "📦 Paquete Mercado Libre (Silla Portabebé Prinsel) entregado 7:04 AM; el repartidor lo dejó en la TERRAZA 7:14 AM (foto). Meterlo.",
-  "det": "wa-hourly-2026-12-02-0824.md"
- },
- {
-  "id": "w-1130-2026-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mau y Juan / Memes / Paca",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 8:26 PM (Juan's): nada urgente. Lo de Santa Fe ya se depositó (pagaré). Juan le escribe a Eldita para que pase mañana por la renta. Sigue esperando tu OK lo de March/VDS.",
-  "det": "wa-hourly-2026-11-30-2026.md",
-  "ts": "8:28 PM"
- },
- {
-  "id": "w-1130-1930-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ahorro Areli / Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 7:30 PM (Juan's): nada urgente nuevo. Arely acepta que le deposites $500 (7:15). Juan ya recibió (foto 6:29) y está en el club. Sigue esperando tu OK lo de March/VDS (prórroga de la proforma). El mensaje solar de las 6:47 en Mau y Juan salió con el texto repetido.",
-  "det": "wa-hourly-2026-11-30-1930.md",
-  "ts": "7:15 PM"
- },
- {
-  "id": "w-1130-1823-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / O. Freddy / Ahorro Areli / Fernando Ruiz",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 6:23 PM (Juan's): March (6:05) — la proforma VDS 4161/00 (€67,784.71) venció hoy; tiene listos textos para pedir prórroga a Giuseppe y que Juan confirme los 48 códigos, espera tu OK. Renta: Freddy mañana le habla a Simón Gaber. Fernando Ruiz mandó el comprobante de la renta (6:20). Arely transfiere $600 y mañana deja los $100.",
-  "det": "wa-hourly-2026-11-30-1823.md",
-  "ts": "6:24 PM"
- },
- {
-  "id": "w-1130-1723-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Erika / Nadya / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 5:23 PM (home's pro): URGE en VA CIRCUITO (5:13 PM) — Yatziri pide a Ángeles HOY la lista de material de doña Rossana para dejarlo pagado (mañana no va); Ángeles la está armando para cotizar en Alumayab. Erika (5:14): ya habló con Etel, quedaron en verla el miércoles 2 dic a las 10:00 AM. Nadya irá al banco mañana a las 9 AM (ya le contestaste 5:28). RappiCard de $7,233.03 ya quedó pagada (confirmación 4:39 PM). FAMILIA: lista de regalos de Amazon.",
-  "det": "wa-hourly-2026-11-30-1723.md",
-  "ts": "5:28 PM"
- },
- {
-  "id": "w-1130-1631-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "RappiCard / O. Freddy Castillo / Nadya / Herramax",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 4:31 PM (home's pro): RappiCard preguntaba si pagabas $7,233.03 hoy — YA PAGADA: RappiCard confirmó a las 4:39 PM el pago SPEI de $7,300.00 y en la hoja TC el saldo ya está en $0 (límite 28 dic). Tú le reenviaste el estado de cuenta a Freddy y a Nadya (4:40–4:42) porque el contador no ve la transferencia; falta que Nadya confirme. Herramax: Surtido resuelto (ya en la factura), Giovanni trabajando en el stock. Juan ya depositó el efectivo (cayeron 25).",
-  "det": "wa-hourly-2026-11-30-1631.md",
-  "ts": "4:42 PM"
- },
- {
-  "id": "w-1130-1526-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manufactura VAC / Liz Caja Chica",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 3:26 PM (home's pro): URGENTE VA, Freddy 2:57: el material de Nadya hay que pagarlo HOY (último día del mes); mandó la lista de barras (contramarco, chambrana, mosquitero, tubular para 15 travesaños, etc.). Doña Rossana: la clienta aún no confirma (Mostrador 2:37). Agenda mar 1-dic: Jesús Seminario Mayor; Santiago/Armando/Josué taller; Ángeles con Arq. Calderón 1 PM; Mano de los Ángeles 10 AM con Enrique. Liz: pasarle la hoja/fotos del pago de Juárez Medina (dijiste «La busco»).",
-  "det": "wa-hourly-2026-11-30-1526.md",
-  "ts": "3:26 PM"
- },
- {
-  "id": "w-1130-1428-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Liz Caja Chica / Plinio Lavin / O. Freddy Castillo",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 2:28 PM (home's pro): VA CIRCUITO, confirmado HOY 3:30–4 PM con Santiago; llevar recibo, pagan en efectivo (Mostrador 2:31). Freddy pidió sacar ya la relación de material de los gringos (ya pagaron; bayobe oscuro + cristal), Ángeles «Ok» 2:21. Cobranza noviembre: quedan 4 clientes pendientes (Liz 1:57); Plinio: Ana Yarell paga hoy, Sergio Iván no ha pagado, otros 2 pagaron en efectivo. Freddy: 15 barras no se cortan sin la medida del marco perimetral. Sigue: pagar $850 a Limber (pib).",
-  "det": "wa-hourly-2026-11-30-1428.md",
-  "ts": "2:31 PM"
- },
- {
-  "id": "w-1130-1331-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Limber/Corah / VA CIRCUITO / O. Freddy Castillo / Miriam Gestión Cobranza / Liz Caja Chica",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 30 nov 1:31–1:55 PM (home's pro): NUEVO Limber/Corah 1:04 PM: el pib son $850 sin espelón (900 con espelón) → pagarle $850. NUEVO VA CIRCUITO 1:22 PM: autorizaron el trabajo de Santiago; Ángeles puede ir HOY 3:30–4 PM con Santiago; la cotización de la Sra. Rossana aún no se define (quizá cambian 2 ventanas). Freddy 1:20: para respetar el Buen Fin tienen que pagar el 100%; falta que revises la cotización 893 de Nadya. CERRADO: Liz $2,000 transferidos 1:01 y recibidos; Miriam (Gestión Cobranza) mandó el comprobante PAGADO de $17,638.88 y la actualización a tu correo.",
-  "det": "wa-hourly-2026-11-30-1331.md",
-  "ts": "1:28 PM"
- },
- {
-  "id": "w-1130-0743-seguimiento",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Herramax Mejora continua / O. Freddy Castillo / Surtido tienda Herramax / Manufactura VAC / Herramax REDES / Ventas y promos HERRAMAX",
-   "verificado": true,
-   "nota": "seguimiento trabajo"
-  },
-  "txt": "Seguimiento de trabajo lun 30 nov 7:43 AM (home's pro, ChatStorage en vivo tras sincronizar WhatsApp; no se envió ningún mensaje). CERRADO / no repetir: Herramax Mejora continua — listas de Sami, el sáb 28 12:15 VENTAS HERRAMAX dijo que Sistemas lo tiene en curso (el reporte no está concluido). VA CIRCUITO — Biomédicos «se atiende» vie 27 10:30; Lizzeth pidió el número de Emmanuel a las 3:30 y Ángeles ya compartió el contacto a las 5:13; Doña Aida: el Mostrador el vie 27 10:30 dijo que ya tienen la información y sigue pendiente la cotización (no se repreguntó). Surtido tienda Herramax, Manufactura VAC, Herramax REDES y Ventas y promos HERRAMAX: sin pendientes abiertos que merezcan seguimiento (últimos msgs 28, 25, 13 y 13 nov). Abierto para ti: O. Freddy Castillo, sáb 28, descuento adicional de Rafael Morcillo (5% o 3.5%; el total con 20% es $2,608,990.73). Le dijiste que se lo comentabas a tu papá y le escribías; en el chat no hay decisión. No se le preguntó a Freddy.",
-  "det": "wa-seguimiento-trabajo-2026-11-30.md",
-  "ts": "7:43 AM"
- },
- {
-  "id": "w-1128-1130-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / Bubuland / Amazon México / Nabile",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 28 nov 11:30 AM (home's pro): March 10:44 dice que Daniel Poot mandó las faltas del 19 al 24 nov y falta que decidas lo de Valentina Guevara (4 días de reposo sin incapacidad del IMSS): ¿se registra como falta o se aplica otro criterio? CERRADO: Bubuland confirmó la cita de HOY a las 12:30 (David Hernández). Sigue el pago de Amazon del pedido 701-6099222-5885850. Sin acción: Nabile (ven el lunes en la comida) y Amazon (pedido nuevo 701-7610322-6483438 y un paquete entregado).",
-  "det": "wa-hourly-2026-11-28-1130.md",
-  "ts": "11:34 AM"
- },
- {
-  "id": "w-1128-1031-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / Amazon México / Bubuland / O. Freddy Castillo / Surtido tienda Herramax",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 28 nov 10:31 AM (home's pro): March 9:44 dice que la pijama Disney ($567.85, pedido 701-6099222-5885850) quedó en espera por el pago rechazado; actualiza la tarjeta en Amazon. Hoy llegan el pedido Frozen ($370.07) y los Pampers ZZZ. Bubuland HOY 12:00, sin confirmar. O. Freddy: descuento para Rafael Morcillo (pide 25%; el total con 20% es $2,608,990.73), lo estás platicando. Cerrado: Surtido Herramax (devolución talleres) y el otro pedido de Amazon ya pagado. Juan's MacBook volvió y WhatsApp ya se cerró ahí.",
-  "det": "wa-hourly-2026-11-28-1031.md",
-  "ts": "10:32 AM"
- },
- {
-  "id": "w-1128-0926-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Klar / Amazon México / Bubuland / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 28 nov 9:26 AM (home's pro): siguen el pago de Amazon rechazado (pedido 701-6099222-5885850) y la cita de HOY 12:00 en Bubuland, que no se ve confirmada. Nuevo: Klar 9:17 te pide completar la verificación de identidad en la app (Mi Cuenta › Límites, con INE o pasaporte) para activar el crédito. Sin acción: FAMILIA 8:43 (corazones de Mauricio Izzi).",
-  "det": "wa-hourly-2026-11-28-0926.md",
-  "ts": "9:17 AM"
- },
- {
-  "id": "w-1128-0826-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Amazon México / Bubuland / Mau y Juan / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 28 nov 8:26 AM (home's pro): IMPORTANTE. Amazon México 12:53 AM: el pago del pedido 701-6099222-5885850 NO fue autorizado; revisa o actualiza tu método de pago. HOY 12:00 es la cita en Bubuland con Vero (atienden hasta 12:30) y no se ve que se la hayas confirmado a Bubuland. Sigue: decirle a Juan dónde está tu control (ayer 8:26 PM). Juan's MacBook Pro sigue offline con WhatsApp abierto desde anoche; cárgala. Sin acción: FAMILIA (fotos de anoche, Mary 8:01 «Amo») y otros 2 pedidos de Amazon recibidos (llegan el 28 nov y el 2 dic).",
-  "det": "wa-hourly-2026-11-28-0826.md",
-  "ts": "12:53 AM"
- },
- {
-  "id": "w-1127-2126-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "FAMILIA / Paca del Bienestar / Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 27 nov 9:26 PM (Juan's): Juan's MacBook Pro se quedó sin batería a media ronda y WhatsApp quedó ABIERTO ahí (puede silenciar tu teléfono); conéctala al cargador. Sigue: decirle a Juan dónde está tu control (8:26) y confirmar Bubuland mañana 12:00. Sin acción: FAMILIA 8:40 (Manuel «Voy saliendo») y Paca del Bienestar 9:13 (link de Haemanthus).",
-  "det": "wa-hourly-2026-11-27-2126.md",
-  "ts": "9:13 PM"
- },
- {
-  "id": "w-1127-2024-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan / Paca del Bienestar / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 27 nov 8:24 PM (Juan's): Mau y Juan 8:26 PM, Juan pregunta «¿Dónde está tu control? Para que cierren» y te dejó una llamada perdida; dile dónde está. Sigue: confirmar a Bubuland la cita de mañana sáb 28 nov 12:00 y el depósito de 30 a Juan. Sin acción: Paca del Bienestar (8:12) y FAMILIA (7:39).",
-  "det": "wa-hourly-2026-11-27-2024.md",
-  "ts": "8:26 PM"
- },
- {
-  "id": "w-1127-1931-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Match Veronica / Bubuland / FAMILIA / Paca del Bienestar / Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 27 nov 7:31 PM (Juan's): IMPORTANTE. Vero aceptó ir a Bubuland MAÑANA sáb 28 nov (le dijiste «Creo que mañana» y contestó «Oki» a las 6:37); falta confirmarle a Bubuland la cita de las 12:00 (atienden 9:30 AM–12:30 PM). FAMILIA 7:32: Nacho avisa que van atrasados a la cena de las 8 PM. Paca del Bienestar 7:16: Jose Sabido invita al cine a ver Los Juegos del Hambre (opcional). Sigue pendiente el depósito de 30 a Juan.",
-  "det": "wa-hourly-2026-11-27-1931.md",
-  "ts": "7:32 PM"
- },
- {
-  "id": "w-1127-1822-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica / Bubuland / Carteras credimotors",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 27 nov 6:22 PM (Juan's): a las 5:49 le propusiste a Vero ir a Bubuland mañana a las 12:00 o el lunes, y no ha contestado. Bubuland sigue esperando que le confirmes la cita (desde las 5:17). Sigue pendiente el depósito de 30 a Juan. CERRADO: Carteras credimotors, la tarjeta de circulación que reenvió Gabriel Canto no es de nadie del grupo (6:03).",
-  "det": "wa-hourly-2026-11-27-1822.md",
-  "ts": "6:03 PM"
- },
- {
-  "id": "w-1127-1727-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Bubuland / Match Veronica / Mau y Juan / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 27 nov 5:27 PM (home's pro): IMPORTANTE. Bubuland te mandó los paquetes: Happy cuesta $18,000 hasta 89 personas y $19,600 de 90 a 120. Tienen libre el 12 y 13 de febrero y te ofrecen una cita para conocer el salón (lunes a sábado, 9:30 AM a 12:30 PM). Les dijiste «enseguida reporto y le digo» y contestaron «Claro» a las 5:17. Falta confirmarles la fecha. Vero (Match) preguntó «¿Cuándo vamos?» a las 5:20 y no le has contestado. En Mau y Juan le dijiste a Juan que «no tenían sistema» (4:33), así que el depósito de 30 sigue pendiente. CERRADO: Ángeles ya compartió el contacto de Emmanuel en VA CIRCUITO (5:13).",
-  "det": "wa-hourly-2026-11-27-1727.md",
-  "ts": "5:20 PM"
- },
- {
-  "id": "w-1127-1624-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan / FAMILIA / Plinio Lavin",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 27 nov 4:24 PM (home's pro): Mau y Juan 3:53–4:09, le ofreciste a Juan depositarle 30 a su Santander y contestó «Yes» (4:07). Falta el depósito. Mauricio Izzi pregunta «¿Para guardarlos? ¿Depositarlos?» (4:09). FAMILIA: la cena de hoy es a las 8:00 PM (Nacho «Gracias» 3:42). CERRADO: Plinio, el correo a Tesla USA ya se mandó.",
-  "det": "wa-hourly-2026-11-27-1624.md",
-  "ts": "4:09 PM"
- },
- {
-  "id": "w-1127-1531-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "FAMILIA / Match Veronica / Amanda Paquetería / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 27 nov 3:31 PM (home's pro): IMPORTANTE — FAMILIA 3:32, Tía Gaby Nuevo: la cena de hoy se recorre a las 8:00 PM, pide puntualidad. Vero 2:44–2:47 te mandó 4 tenis adidas Adizero Evo SL, «¿los ves bonitos?», sin respuesta. Amanda Paquetería Cruce Laredo: el iPhone de tu hermana no cruza hoy; está en Monterrey, lo envía el lunes y llegaría el martes 1 dic. VA CIRCUITO 3:30, Lizzzeth Tzel pide el número de Emmanuel. CERRADO: autorizaste la camioneta para que Don Enrique le enseñe a manejar a Emmanuel (Enrique «Ok» 2:56).",
-  "det": "wa-hourly-2026-11-27-1531.md",
-  "ts": "3:39 PM"
- },
- {
-  "id": "w-1126-1827-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Amazon México",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 26 nov 6:27 PM (home's pro): Amazon 5:58, pedido 701-9903275-1370602 recibido, entrega estimada 27 nov (otro pedido 702-4423873-1769014 llega el 30 nov). Había un borrador del mensaje solar («109 %… 303 %») pegado en el chat de Amazon: no se mandó y se borró. Sigue: promedio de la nómina a Ángeles.",
-  "det": "wa-hourly-2026-11-26-1827.md",
-  "ts": "5:58 PM"
- },
- {
-  "id": "w-1126-1728-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Dario",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 26 nov 5:28 PM (home's pro): VA CIRCUITO 4:46, Ángeles mandó la disponibilidad (ella no está; Josué y Jesús no vienen) y pide que Armando vaya con Elsy Ripoll a terminar de instalar y que le pregunten a la señora si ya se arregló lo de la corriente. Dario 5:30 «Oki» (control del garage). Sigue: promedio de la nómina a Ángeles. CERRADO: Mauricio Izzi (Mau y Juan) leído 5:17; René «Voy» 5:28.",
-  "det": "wa-hourly-2026-11-26-1728.md",
-  "ts": "5:30 PM"
- },
- {
-  "id": "w-1126-1630-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan / Diego Herramax / Tesla",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 26 nov 4:30 PM (home's pro): Mau y Juan 4:30–4:33, Mauricio Izzi «Listongo», «Puedes venir al estacionamiento» y «Romano?»: te espera en el estacionamiento. Diego Herramax 3:59 «No puedo salir de acá» (le preguntaste qué pasó y si quiere venir al taller). Sigue: promedio de la nómina a Ángeles (recordatorio 3 PM). CERRADO: Tesla contestó que el FSD le llega a cada quien variado, «debe estar llegando pronto».",
-  "det": "wa-hourly-2026-11-26-1630.md",
-  "ts": "4:33 PM"
- },
- {
-  "id": "w-1126-1125-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan / March / Surtido Herramax",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 26 nov 11:25 AM: Mau y Juan 11:31–11:32, Mauricio Izzi pregunta «¿nos vamos a cambiar a Mapfre todos?» y «¿nos van a respetar la antigüedad?» (le mandaste la cotización; lo de los boletos de Las Vegas: «Ahora te digo»). March 10:43: alerta de Buró de Crédito, consulta nueva de Banorte del 24 nov a tu nombre; si no la reconoces, contacta a Banorte al 81 8319 7200. CERRADO: no llevas a Vero a la Lincoln (tienes clientes gringos).",
-  "det": "wa-hourly-2026-11-26-1125.md",
-  "ts": "11:32 AM"
- },
- {
-  "id": "w-1126-1025-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ángeles / Carteras credimotors / Liz Caja Chica / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 26 nov 10:25 AM: Ángeles (1:1) 10:25 «¿estás ocupado?». Carteras credimotors 10:09, Gabriel Canto pide verificar si alguna factura de la relación de trámite de placas (26 nov) es tuya para devolverla. Liz Caja Chica 10:17: le dieron dos cheques a Mari para la caja de ahorro ($111,134 por saldar). March: ¿cancela Apple Family ($169, renueva mañana)? y token BBVA activado hoy 9:15 (si no fuiste tú, llama a Línea BBVA).",
-  "det": "wa-hourly-2026-11-26-1025.md",
-  "ts": "10:25 AM"
- },
- {
-  "id": "w-1126-0926-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Match Veronica / VA CIRCUITO / Nacho",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 26 nov 9:26 AM (home's pro): Vero 9:23 «¿me puedes llevar tú a la Lincoln?» sin respuesta. VA CIRCUITO 9:05, Ángeles pide decirle a don Enrique que vaya por la camioneta. Nacho 9:03 pasa hoy temprano (él o su mamá) por ellas y mañana las regresa: avisarle a Arely. Ojo: la lista de clientes abiertos se le mandó a Ángeles dos veces hoy (8:29 y 9:18 AM).",
-  "det": "wa-hourly-2026-11-26-0926.md",
-  "ts": "9:23 AM"
- },
- {
-  "id": "w-1126-0822-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan / VA CIRCUITO / Sweet home / Eddie",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 26 nov 8:22–8:35 AM (home's pro): sigue pendiente pasarle a Mauricio Izzi lo de los boletos de Las Vegas (desde ayer 7:33 PM). VA CIRCUITO 7:17 AM, Ángeles reenvía cambio de vidrio tintex 82 x 1.32 y ajuste de barandal («ya se pasó»); falta el informe de Josué para cotizar y cobrar a Doña Aida Ríos (Progreso). Siguen: cotización Biomédicos al cliente; compras de Arely (detergente ropa blanca, Fabuloso, fibra); Eddie «¿Qué te pareció?» (ayer 2:56 PM) sin respuesta. Agenda VAC hoy: Elsy Ripoll 9 AM – Armando; Sr. Josué 10 AM – Josué; Basterrechea; Taller; 10 AM cliente de Freddy; vence el pago No. 9 de March (Vazquez Borges). CERRADO: Vero preguntó el tiempo USA–Mérida y le contestaste «Un día».",
-  "det": "wa-hourly-2026-11-26-0822.md",
-  "ts": "8:35 AM"
- },
- {
-  "id": "w-1126-0717-va-aida-tintex",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "VA CIRCUITO 7:17 AM (Ángeles): ya se pasó la solicitud de cambio de vidrio tintex de 82 x 1.32 en ventana de proyección segundo nivel y ajuste de barandal (remaches vencidos). Además, a las 6:35 AM se mandó el pendiente de Doña Aida Ríos (Progreso): entonces faltaba el informe de Josué. Actualización lun 30 nov: el vie 27 10:30 el Mostrador ya tenía la información y sigue pendiente la cotización.",
-  "det": "wa-hourly-2026-11-26-0822.md",
-  "ts": "7:17 AM"
- },
- {
-  "id": "w-1125-1933-izzi-vegas",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Mauricio Izzi 7:33 PM: te pide que le des lo de los boletos del show de Las Vegas («para que no se me olvide»). 8:09: pregunta si le cuentan a Plinio el chisme de Raúl.",
-  "det": "wa-hourly-2026-11-25-2022.md",
-  "ts": "8:09 PM"
- },
- {
-  "id": "w-1125-1828-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan / Erika Lopez Gener / Amazon México / Plinio Lavin",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 25 nov 6:28–6:31 PM (home's pro; Juan's sin WhatsApp): Mauricio Izzi mandó un audio (0:07, no escuchado). Erika contestó «Ok» a tu «Te llamo ahora». Amazon: pedido 702-4423873-1769014 llega el 30 nov. Plinio ya llegó a tu casa.",
-  "det": "wa-hourly-2026-11-25-1828.md",
-  "ts": "6:31 PM"
- },
- {
-  "id": "w-1125-1710-arely-compras",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Arely 5:10 PM (Sweet home) hace falta: detergente para ropa blanca, Fabuloso y fibra para trastes. Estás en Costco.",
-  "det": "wa-hourly-2026-11-25-1724.md",
-  "ts": "5:10 PM"
- },
- {
-  "id": "w-1125-1710-va-biomedicos",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "VA CIRCUITO 5:10 PM: el Mostrador le mandó a Ángeles la cotización «Presu 18462 BIOMEDICOS.pdf». Falta que llegue al cliente.",
-  "det": "wa-hourly-2026-11-25-1724.md",
-  "ts": "5:10 PM"
- },
- {
-  "id": "w-1125-1724-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home / VA CIRCUITO / Surtido tienda Herramax / Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 25 nov 5:24–5:26 PM (home's pro): Arely pide detergente ropa blanca, Fabuloso y fibra. Cotización Biomédicos lista (PDF 5:10). CERRADO: Giovanni recibió todo el stock de piso de venta; ya estás con Juan en Costco.",
-  "det": "wa-hourly-2026-11-25-1724.md",
-  "ts": "5:26 PM"
- },
- {
-  "id": "w-1125-1631-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan / Sweet home / VA CIRCUITO / Manufactura VAC / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 25 nov 4:31–4:37 PM (home's pro): Juan ya está en Costco (trae $5,000 en efectivo; necesitan 3–4 mil); le dijiste que llegas cerca de las 5. Sweet home 4:32: le preguntaste a Arely qué hace falta, sin respuesta. VA: Ángeles dice que ya está todo en la camioneta roja (sello de hermeticidad, piezas 0.728, andamios, piedra roja, tapón). Sin acción: FAMILIA (Molly y Chispas), Giovanni va por el stock.",
-  "det": "wa-hourly-2026-11-25-1631.md",
-  "ts": "4:32 PM"
- },
- {
-  "id": "w-1125-1600-agenda-jue26",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Manufactura VAC / VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Agenda VAC jue 26 nov (foto 4:00 PM): Elsy Ripoll 9 AM – Armando; Sr. Josué 10 AM – Josué; Basterrechea – Emmanuel, Enrique, Jonatan, Ángeles; Taller – Santiago y Jesús.",
-  "det": "wa-hourly-2026-11-25-1631.md",
-  "ts": "4:00 PM"
- },
- {
-  "id": "w-1125-1632-arely-falta",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Sweet home 4:32 PM: le preguntaste a Arely «¿Qué hace falta?» / «???». Esperas su respuesta.",
-  "det": "wa-hourly-2026-11-25-1631.md",
-  "ts": "4:32 PM"
- },
- {
-  "id": "w-1124-1927-vero-cumple-alex",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Vero 7:27–7:28 PM, cumple de Alex: propone Poptime, Party club o Cielo mágico (Casa Wawa solo abre entre semana). Falta decidir el lugar.",
-  "det": "wa-hourly-2026-11-24-1925.md",
-  "ts": "7:28 PM"
- },
- {
-  "id": "w-1124-1925-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti / Memes and Sht / Sweet home",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 7:25–7:29 PM (home's pro; Juan's offline): Vero propone lugares para el cumple de Alex (Poptime, Party club, Cielo mágico). Sin acción: memes de Izzi, «Descansa» en Sweet home. Siguen: promedio de nómina a Ángeles, IMSS del Secre de Santiago, costo para doña Aida Ríos, audio de Danny Poot.",
-  "det": "wa-hourly-2026-11-24-1925.md",
-  "ts": "7:29 PM"
- },
- {
-  "id": "w-1124-1805-danny-audio",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "O. Danny Poot",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — O. Danny Poot 6:05 PM: nota de voz (1:02) en respuesta a tu pregunta de las 5:03 sobre el material que necesita Jesús (pedido el sábado). No se pudo escuchar; mañana antes del mediodía Samuel te manda la información que pediste.",
-  "det": "wa-hourly-2026-11-24-1827.md",
-  "ts": "6:05 PM"
- },
- {
-  "id": "w-1124-1827-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Sweet home / O. Danny Poot / O.Mary Perera",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 6:27–6:31 PM (home's pro; Juan's offline): Arely cerró y salió 6:12 PM (sin confirmar owalas). Danny Poot mandó audio sobre el material de Jesús. Don Fernando no aceptó el préstamo de 80. Siguen: promedio de nómina a Ángeles, IMSS del Secre de Santiago, costo para doña Aida Ríos.",
-  "det": "wa-hourly-2026-11-24-1827.md",
-  "ts": "6:31 PM"
- },
- {
-  "id": "w-1124-1730-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Carteras credimotors / VA CIRCUITO / Mau y Juan / O.Mary Perera",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 5:30–5:37 PM (home's pro): Carteras credimotors: Fátima pide a Vero la cuenta de las botellas (te tocan 20). VA: aún no hay lista de limpieza, Ángeles compra papel. O.Mary: préstamo de 80 confirmado. Siguen: promedio de nómina a Ángeles (3:00 PM), IMSS del Secre de Santiago y costo para doña Aida Ríos, cobro de Josué.",
-  "det": "wa-hourly-2026-11-24-1730.md",
-  "ts": "5:37 PM"
- },
- {
-  "id": "w-1124-1602-va-crio-imss",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — VA CIRCUITO 4:02–4:10 PM: para el Crío de mañana (Santiago 10:30 AM) piden botas, chaleco, casco y credencial de elector; el Secre de Santiago NO puede entrar porque no está dado de alta en el seguro social. Ángeles propone que vaya Emmanuel.",
-  "det": "wa-hourly-2026-11-24-1623.md",
-  "ts": "4:10 PM"
- },
- {
-  "id": "w-1124-1606-va-aida-rios",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Doña Aida Ríos (Progreso): el Mostrador el vie 27 nov 10:30 AM dijo que ya tienen la información y sigue pendiente la cotización. Confirmado en vivo lun 30 nov 7:43 AM, sin mensajes nuevos (no se repreguntó). Antes: el 24 nov el Mostrador dijo que quería saber cuánto es el trabajo en progreso.",
-  "det": "wa-seguimiento-trabajo-2026-11-30.md",
-  "ts": "7:43 AM"
- },
- {
-  "id": "w-1124-1623-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manufactura VAC / Ya no corremos ni leemos",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 4:23–4:34 PM (home's pro): VA: Secre de Santiago sin IMSS para el Crío de mañana (va Emmanuel) y doña Aida Ríos pregunta el costo del trabajo en progreso. Agenda mié 25: Seminario Jesús, Taller Armando, Crío 10:30 Santiago, Josué no disponible. Sigue: promedio de nómina a Ángeles (3:00 PM) y cobro de Josué.",
-  "det": "wa-hourly-2026-11-24-1623.md",
-  "ts": "4:34 PM"
- },
- {
-  "id": "w-1124-1329-gaby-ines",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Tia Gaby Nuevo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Tia Gaby 1:25–1:29 PM: te estuvo esperando y dejó «las 2» (INE) con Adier. Falta recogerlas.",
-  "det": "wa-hourly-2026-11-24-1331.md",
-  "ts": "1:29 PM"
- },
- {
-  "id": "w-1124-1331-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Tia Gaby / Sam Zamorano / Inbursa / Club privee / Mariana Hernandez",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 1:31–1:40 PM (home's pro): Tía Gaby dejó las 2 INE con Adier. CERRADO Sam: los cepillos quedaron en el hotel. Sin acción: promos de Inbursa y Mariana Hernandez, plática en Club privee. Sigue: cobro de Josué (VA CIRCUITO).",
-  "det": "wa-hourly-2026-11-24-1331.md",
-  "ts": "1:40 PM"
- },
- {
-  "id": "w-1124-1404-izzi-atascon",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Mau y Juan 2:04 PM: Mauricio Izzi te pide su combo del Atascón + 1 taquito. Falta pedirlo o contestarle.",
-  "det": "wa-hourly-2026-11-24-1431.md",
-  "ts": "2:04 PM"
- },
- {
-  "id": "w-1124-1401-emmanuel-ubic",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "+52 999 388 5571",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — +52 999 388 5571 (~Emmanuel Mosqueda, no es contacto) 2:01 PM: «Hola mau» y te mandó su ubicación sin decir para qué. Falta ver qué necesita.",
-  "det": "wa-hourly-2026-11-24-1431.md",
-  "ts": "2:01 PM"
- },
- {
-  "id": "w-1124-1431-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Mau y Juan / +52 999 388 5571 / Match Veronica / Palacio de Hierro",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 2:31–2:36 PM (home's pro): Izzi pide combo del Atascón; Emmanuel Mosqueda mandó ubicación; VA: bisagra terminada, el Mostrador revisa las otras reparaciones. Sigue: cobro de Josué.",
-  "det": "wa-hourly-2026-11-24-1431.md",
-  "ts": "2:36 PM"
- },
- {
-  "id": "w-1124-1500-angeles-nomina",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Angeles (recordatorio Mac)",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — Recordatorio URGENTE de hoy 3:00 PM: falta mandarle a Ángeles el promedio de la nómina.",
-  "det": "wa-hourly-2026-11-24-1522.md",
-  "ts": "3:00 PM"
- },
- {
-  "id": "w-1124-1522-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "René Herramax / Yani Ucan Nana / Memes and Sht / Total Play",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 3:22–3:26 PM (home's pro): René explicó que el AJUSTE A4532 es una entrada ficticia para facturar; Yani ya recogió lo de la oficina de Vero. Siguen: promedio de nómina a Ángeles, Atascón de Izzi, Emmanuel Mosqueda, cobro de Josué.",
-  "det": "wa-hourly-2026-11-24-1522.md",
-  "ts": "3:26 PM"
- },
- {
-  "id": "w-1124-1227-va-josue-seg",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — VA CIRCUITO 11:54–12:27 PM (saldo de Josué): Ángeles reenvió lo de Santiago: fueron dos puertas, una más en el baño de mujeres, «ya está listo»; las escuadras vencieron y se armó de nuevo. Ángeles está en obra y llamará al Mostrador; reenvió 2 audios (12:27). Falta cerrar el cobro.",
-  "det": "wa-hourly-2026-11-24-1226.md",
-  "ts": "12:27 PM"
- },
- {
-  "id": "w-1124-1226-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Mau y Juan / Mariana Hernandez Promotora",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 12:26–12:31 PM (home's pro): VA CIRCUITO aclara el caso de Josué (Santiago dice que ya quedó; falta el cobro). Sin acción: reel de Mauricio Izzi en Mau y Juan y la promo Buen Fin de Mariana Hernandez.",
-  "det": "wa-hourly-2026-11-24-1226.md",
-  "ts": "12:31 PM"
- },
- {
-  "id": "w-1124-1141-va-josue",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "PENDIENTE — VA CIRCUITO 11:27–11:41 AM: falta el pago del saldo del señor Josué; no paga porque dice que no terminaron el trabajo — solo cambiaron una bisagra. El Mostrador pregunta a Ángeles qué pasó y cuándo se va a cambiar la otra. Sin respuesta aún.",
-  "det": "wa-hourly-2026-11-24-1133.md",
-  "ts": "11:41 AM"
- },
- {
-  "id": "w-1124-1130-sam-cepillos",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Sam Zamorano",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Sam Zamorano: los 2 cepillos no estaban en su casa; CERRADO 12:01 PM: los dejaste en el hotel. También le confirmaste (1:12) que entraste sin querer a la cuenta de Google pszamoranofelix@gmail.com.",
-  "det": "wa-hourly-2026-11-24-1331.md",
-  "ts": "1:18 PM"
- },
- {
-  "id": "w-1124-1133-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Sam Zamorano / Sweet home / March / Liz Caja Chica",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 11:33–11:48 AM (home's pro): NUEVO VA CIRCUITO: Josué retiene su saldo hasta que cambien la otra bisagra. Sam: los cepillos no están. Arely llegó 11:32 (pidió que le abran). March: correa CASETiFY en tránsito (Laredo 27–28 nov). CERRADO Liz Caja Chica: sellos con factura OK ($115 de más), contestaste «Ya».",
-  "det": "wa-hourly-2026-11-24-1133.md",
-  "ts": "11:48 AM"
- },
- {
-  "id": "w-1124-1026-liz-sellos",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Liz Caja Chica 10:26 AM: sellos (Credimotors / Recibí cobranza) salieron con factura a Herramax. CERRADO 10:44–10:46: dijiste que no hay problema; $115 de más por la factura; contestaste «Ya».",
-  "det": "wa-hourly-2026-11-24-1133.md",
-  "ts": "10:46 AM"
- },
- {
-  "id": "w-1124-1002-march-iphone",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "March 10:02: iPhone 18 Pro Max 512GB (tsommers58, orden 14-15452-89613, $1,531.68) confirmado; llega a Laredo 25–30 nov; esperar guía de envío.",
-  "det": "wa-hourly-2026-11-24-1025.md",
-  "ts": "10:02 AM"
- },
- {
-  "id": "w-1124-0924-va-crio-cristal",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "VA CIRCUITO 9:23: Lizzeth Tzel avisa que Crio autorizó el cambio de cristal (presupuesto en foto); Ángeles lo agenda a las 12 PM. También: espejos 3 m × 137 confirmados y Jesús Gómez puede verlos en obra.",
-  "det": "wa-hourly-2026-11-24-0930.md",
-  "ts": "9:24 AM"
- },
- {
-  "id": "w-1124-0924-casatextil",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Casa Textil Arte Zapoteco",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Casa Textil Arte Zapoteco (+52 951 360 5107) respondió con mensaje automático 9:24 a tu «Hola buenos días»: falta decirles qué necesitas.",
-  "det": "wa-hourly-2026-11-24-0930.md",
-  "ts": "9:24 AM"
- },
- {
-  "id": "w-1124-0814-lizzeth-checador",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Lizzeth RH",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Lizzeth RH 8:14 AM: confirma que la info del checador de Herramax tienda (últimos 3 meses) la tiene Sistemas — hay que pedírsela a Rodrigo de sistemas.",
-  "det": "wa-hourly-2026-11-24-0825.md",
-  "ts": "8:14 AM"
- },
- {
-  "id": "w-1124-0825-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Lizzeth RH / Sushitos",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 24 nov 8:25–8:31 AM (home's pro): Lizzeth RH 8:14 confirma que la info del checador de Herramax tienda la tiene Sistemas (pedírsela a Rodrigo). March: descuentos por faltante de tela ($7,800) siguen por decidir en la junta de 9:00. Sin acción: Sushitos (broma de Juan Zamorano).",
-  "det": "wa-hourly-2026-11-24-0825.md",
-  "ts": "8:31 AM"
- },
- {
-  "id": "w-1123-2129-march-descuentos",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "March 9:07 PM: Daniel Poot propone descontar $1,300 por nómina a 6 personas por faltante de tela de auditoría (total $7,800): Prisma Sulub, Yazmin Cauich, «Graty Itza» (¿Grety Itza?), María José Oropeza, Nabil Mangas y Danny Poot; sin evidencia adjunta. Decide si apruebas o pides el detalle de la auditoría a Daniel/Fátima antes de la junta de mañana mar 24, 9:00 AM.",
-  "det": "wa-hourly-2026-11-23-2129.md",
-  "ts": "9:07 PM"
- },
- {
-  "id": "w-1123-1929-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ahorro Areli / Roddolfo / Banco Plata",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 7:29–7:40 PM (home's pro; Juan's offline): CERRADO transferencia de $1,000 a Arely (recibo 7:23, «Gracias» 7:26). Regalo de Carol (sáb 28): Roddolfo sugiere cosas de Disney o una muñeca de Disney. Sigue: agregar el otro número de Mauricio Izzi a Mau y Juan.",
-  "det": "wa-hourly-2026-11-23-1929.md",
-  "ts": "7:26 PM"
- },
- {
-  "id": "w-1123-1830-arely-1000",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Areli de Jesús campos cruz Help / Ahorro Areli",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Arely 6:44–6:47 PM te pidió transferirle $1,000 (le dijiste múltiplos de 500; contestó «1000» + 2 audios). En Ahorro Areli 6:43 PM: «No ahorre esta semana». CERRADO 7:23 PM: transferiste $1,000 (recibo en Ahorro Areli) y Arely dio las gracias 7:26.",
-  "det": "wa-hourly-2026-11-23-1830.md",
-  "ts": "6:47 PM"
- },
- {
-  "id": "w-1123-1830-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Areli Help / Ahorro Areli / Mau y Juan / Roddolfo / Xavi Tienda / Amazon",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 6:30–7:00 PM (home's pro; Juan's offline): NUEVO Arely pide $1,000 y no ahorró esta semana. Mau y Juan: Mauricio Izzi pide agregar su otro número al grupo (dijiste Ok). Roddolfo aún no contesta qué regalarle a Carol. CERRADO: INE de Xavi (Diego tenía las copias, Xavi «Ok» 5:41). Amazon 701-1404356-6026668 entregado 6:02.",
-  "det": "wa-hourly-2026-11-23-1830.md",
-  "ts": "6:48 PM"
- },
- {
-  "id": "w-1123-1723-xavi-ine",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Xavi Tienda",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Xavi Tienda 5:16 PM: doña Gabi le dijo que pase a buscar los INE. CERRADO 5:41 PM: Diego Empresa tenía las copias y Xavi las recogió («Ok»).",
-  "det": "wa-hourly-2026-11-23-1723.md",
-  "ts": "5:16 PM"
- },
- {
-  "id": "w-1123-1723-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Xavi Tienda / Lizzeth RH / Surtido tienda Herramax",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 5:23–5:30 PM (home's pro): NUEVO Xavi pasa por los INE de Tía Gaby. Lizzeth RH aún no contesta lo del checador de Herramax tienda (4:39 PM). Sin acción: Surtido Herramax (pedido piso de ventas, interno).",
-  "det": "wa-hourly-2026-11-23-1723.md",
-  "ts": "5:30 PM"
- },
- {
-  "id": "w-1123-1622-crio",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "VA CIRCUITO 3:44 PM: con Crio (Ing. Felipe Cruz) los trabajadores deben presentarse en caseta con identificación (se queda retenida mientras trabajan). Mañana 12 PM con Jesús.",
-  "det": "wa-hourly-2026-11-23-1622.md",
-  "ts": "3:44 PM"
- },
- {
-  "id": "w-1123-1622-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manufactura VAC / Mau y Juan / Rappi / Banco Plata",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 4:22–4:31 PM (home's pro): Manufactura VAC: agenda mar 24 (Bastorrachea–Freddy–Ángeles 10 AM; Jesús Gómez 10 AM–Josué; Luis González 10 AM–Enrique; Carolina 10 AM–Jesús; Crío 12 PM–Jesús; Julián I 10 AM–Santiago); Carmina Campos con Santiago 9 AM. VA CIRCUITO: espejos de Jesús Gómez 3 m × 1.37. Sin acción: Juan «Voy», Rappi cierre de caso, códigos Banco Plata.",
-  "det": "wa-hourly-2026-11-23-1622.md",
-  "ts": "4:31 PM"
- },
- {
-  "id": "w-1123-1525-amanda-pago",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Amanda Paqueteria Cruce Laredo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Amanda Paquetería 3:03–3:09 PM: su servicio son $185 aparte del DHL de los lentes ($2,471.65). Mandó su cuenta BBVA (Amanda Mellissa Treviño Sánchez). Falta transferirle y avisarle si pediste algo para tu hermana.",
-  "det": "wa-hourly-2026-11-23-1525.md",
-  "ts": "3:09 PM"
- },
- {
-  "id": "w-1123-1525-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Amanda Paquetería / VA CIRCUITO / Areli Help / Mau y Juan / Rappi",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 3:25–3:32 PM (home's pro): NUEVO Amanda Paquetería mandó su cuenta (DHL $2,471.65 + $185). VA CIRCUITO: Ángeles mandó la agenda de mar 24/mié 25 (Bastorrachea; Julián Izaguirre 10 AM; Sra. Carolina 10 AM; Crio García 12 PM; Josué 10 AM). Areli Help mandó el link de la silla portabebé Prinsel ($596.98 ML). Juan 3:17 «¿Qué haces?». Sin acción: Rappi (pedido tardío ya llegó), flyer de constelaciones.",
-  "det": "wa-hourly-2026-11-23-1525.md",
-  "ts": "3:32 PM"
- },
- {
-  "id": "w-1123-1426-sanalu",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "San Aluminiero",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "San Aluminiero 2:27 PM insiste con su préstamo (~3,000): «disculpa que te vuelva a molestar… me imagino quedará para mañana pero como te comenté sí me urge». El viernes le dijiste que sería la siguiente semana. Espera tu respuesta.",
-  "det": "wa-hourly-2026-11-23-1426.md",
-  "ts": "2:27 PM"
- },
- {
-  "id": "w-1123-1426-dhl",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Amanda Paqueteria Cruce Laredo",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Amanda Paquetería 2:40 PM mandó cotización DHL de los lentes «Le añadí seguro»: Express Domestic 12:00 $1,602.93 + combustible $306.48 + demand surcharge $15.23 + seguro $464.00 + empaque $83.00 = TOTAL $2,471.65 MXN (IVA incluido). Falta tu OK/pago.",
-  "det": "wa-hourly-2026-11-23-1426.md",
-  "ts": "2:40 PM"
- },
- {
-  "id": "w-1123-1426-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "San Aluminiero / Amanda Paquetería / VA CIRCUITO / REDES VA PRIVADO / Ya no corremos",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 2:26–2:44 PM (home's pro): NUEVO San Aluminiero insiste con su préstamo (le urge); Amanda Paquetería: DHL de los lentes $2,471.65 con seguro. VA CIRCUITO: doña Carolina mañana 10 AM, Jesús hoy en Cumbres, templados del Seminario se confirman hoy en la tarde; Yatziri pidió pendientes de mañana. Siguen: Tía Gaby copias de INE; CRIC 15409 mañana 12 PM. Sin acción: REDES VA PRIVADO (fotos del equipo), Ya no corremos (plática).",
-  "det": "wa-hourly-2026-11-23-1426.md",
-  "ts": "2:44 PM"
- },
- {
-  "id": "w-1123-1123-va-garantia",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Garantía PENDIENTE desde 6 nov: filtración de agua en cancel (Freddy 11:13); mover puerta terraza no es garantía. Detalle — VA CIRCUITO 11:12–11:13 AM (O. Freddy Castillo): reenvió foto de agua filtrándose por la base de un cancel corredizo hacia el piso de madera + audio 0:36 (no escuchado). «Angels, desde el 6 de noviembre están solicitando esta garantía»; «Recuérdale a Jesús igualmente la puerta de la terraza, moverla un poco también»; «Lo de la puerta NO es garantía, la filtración sí». Parece el caso de doña Carolina (Jesús va mar 24, 10 AM).",
-  "det": "wa-hourly-2026-11-23-1123.md",
-  "ts": "11:13 AM"
- },
- {
-  "id": "w-1123-1123-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / March / Freddy / Amanda Paquetería",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 11:23–11:25 AM (home's pro): NUEVO VA CIRCUITO: Freddy pide atender la garantía por filtración (pedida desde el 6 nov) y recordarle a Jesús mover la puerta de la terraza (eso no es garantía). Siguen: March espera respuesta sobre el pago No. 9 Vazquez Borges ($10,694.44, vence 26 nov); preguntar a clientes por su material en el taller (almacenamiento). Cerrado: Freddy 1:1 «Ya te lo envié» → «gracias»; Amanda Paquetería manda hoy lo de los lentes XREAL. Sweet home y Miriam ya leídos desde otro dispositivo.",
-  "det": "wa-hourly-2026-11-23-1123.md",
-  "ts": "11:25 AM"
- },
- {
-  "id": "w-1123-1030-march-pago9",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "March 10:02 AM: pago No. 9 de Vazquez Borges Jannina de Jesús ($10,694.44, vence jue 26 nov) aparece sin registrar en la tabla de Miram Cervantes (CORAH); pagos 1–8 sí (último 28-oct). March pregunta si ya entró por otro medio o si prepara seguimiento a Miram / la cliente.",
-  "det": "wa-hourly-2026-11-23-1030.md",
-  "ts": "10:02 AM"
- },
- {
-  "id": "w-1123-1030-va-almacen",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "VA CIRCUITO 10:15–10:20 AM (taller): álbum de 3 fotos de material de clientes acumulado y «que pregunten a estos clientes qué hacemos con su material que ya tiene tiempo aquí en el taller (vamos a cobrar almacenamiento)». Doña Carolina: Mostrador reenvió video 1:39 + audio 0:41 (10:29); Ángeles 10:33: «Mañana 10 am estaría Jesús» (mar 24).",
-  "det": "wa-hourly-2026-11-23-1030.md",
-  "ts": "10:33 AM"
- },
- {
-  "id": "w-1123-1030-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March / VA CIRCUITO / Sweet home / Miriam / Club privee",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 10:30–10:42 AM (home's pro): NUEVO March pide decidir seguimiento del pago No. 9 Vazquez Borges ($10,694.44, vence 26 nov). VA CIRCUITO: preguntar a clientes por su material guardado (se cobrará almacenamiento); doña Carolina mañana 10 AM con Jesús. Cerrado: Sweet home (Arely plancha y hielos hoy; ropa 2 veces por semana), Miriam «Sí» a mandarlo una vez al mes, Club privee social. Siguen: borrador de Ángeles (no verificado esta ronda), Herramax «???» 8:37 sin respuesta, Jose Sabido sin noticias.",
-  "det": "wa-hourly-2026-11-23-1030.md",
-  "ts": "10:42 AM"
- },
- {
-  "id": "w-1123-angeles-borrador",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Angeles Vidrios y Aluminios Circuito",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Borrador duplicado en el chat de Ángeles: «Buenos días Ángeles 👋 Clientes pendientes…» sigue en el cuadro de texto aunque la lista ya se envió a las 8:19 AM (Leído). Bórralo antes de darle Enter o le llega duplicada.",
-  "det": "Visto en las rondas de 8:28 y 9:22 AM (wa-hourly-2026-11-23-0922.md). Cerrado hoy: Surtido tienda Herramax, salida de bodega 2 (René 9:16, Luis Ojeda 9:18).",
-  "ts": "9:29 AM"
- },
- {
-  "id": "w-1123-0922-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Ángeles / Surtido tienda Herramax / Herramax Mejora continua",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 9:22–9:29 AM (home's pro): sigue el BORRADOR duplicado de clientes abiertos en el chat de Ángeles (la lista ya se envió 8:19) — borrarlo antes de darle Enter. Cerrado: Surtido tienda Herramax, salida de bodega 2 lista (René 9:16 «Armando quedaron las salidas», Luis Ojeda 9:18 «Sí»). Herramax Mejora continua: tu «???» de 8:37 sin respuesta. Siguen: Manufactura VAC pendientes de hoy, VA CIRCUITO (Josué Presu 13977, resellado doña Gaby 10:00, cuenta Sra. Carolina, vano Yuli Chuc, cotización Lilian Carrillo), Jose Sabido (papá esperando quirófano).",
-  "det": "wa-hourly-2026-11-23-0922.md",
-  "ts": "9:29 AM"
- },
- {
-  "id": "w-1123-0828-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manufactura VAC / Ángeles / Jose Sabido",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 8:28–8:34 AM (home's pro): VA CIRCUITO 7:58 Ángeles: bisagras y templado de Jesús Gómez ya en taller; visita Lilian Carrillo hecha. Ojo: borrador duplicado de clientes abiertos en el chat de Ángeles (ya se envió 8:19) — borrarlo. Jose Sabido 7:01: papá esperaba quirófano, sin noticias. Pendientes VA: Josué (Presu 13977), resellado doña Gaby 10:00, cuenta a Sra. Carolina, medidas de vano Yuli Chuc.",
-  "det": "wa-hourly-2026-11-23-0828.md",
-  "ts": "8:34 AM"
- },
- {
-  "id": "w-1123-0627-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Club privee / Jose Sabido / March / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 6:20–6:27 AM (home's pro LK2TXYMG7R; Juan's desconectada): Club privee, FAMILIA y March sin mensajes nuevos vs la ronda de las 5:44 AM. Jose Sabido: se abrió el 1:1; último mensaje sigue siendo el «Si» de ayer 9:38 PM, sin update de la cirugía. REDES VA PRIVADO sigue con 5 no leídos (no se abrió).",
-  "det": "wa-hourly-2026-11-23-0627.md",
-  "ts": "6:27 AM"
- },
- {
-  "id": "w-1123-0627-jose",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Jose Sabido",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Jose Sabido: se abrió el 1:1 a las 6:26 AM. No hay mensajes de hoy. El hilo termina en el «Si» de Mauricio de ayer 9:38 PM (antes, Jose preguntó «Ya terminastes? Pa chismear»). Su papá iba a quirófano hoy lun 23, 5:00–6:00 AM; a las 6:26 AM todavía no hay update.",
-  "det": "wa-hourly-2026-11-23-0627.md",
-  "ts": "6:26 AM"
- },
- {
-  "id": "w-1123-0544-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Club privee / Jose Sabido / March / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 23 nov 5:34–5:44 AM (home's pro LK2TXYMG7R; Juan's desconectada): NUEVO Club privee (8 no leídos) armó el menú del Thanksgiving del vie 27 — a Mau y Juan les tocan los macarrones; Tía Gaby confirmó a las 4:49 AM que es el viernes. Jose Sabido: último mensaje «Sí» de ayer, sin update esta mañana (su papá iba a quirófano 5–6 AM). March y FAMILIA sin mensajes nuevos desde anoche. REDES VA PRIVADO tenía 5 no leídos (no se abrió).",
-  "det": "wa-hourly-2026-11-23-0544.md",
-  "ts": "5:44 AM"
- },
- {
-  "id": "w-1123-0544-jose",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Jose Sabido",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Jose Sabido: a las 5:42 AM el 1:1 seguía con último mensaje «Sí» de ayer, sin badge ni update de esta mañana. Su papá iba a quirófano hoy lun 23, 5:00–6:00 AM.",
-  "det": "wa-hourly-2026-11-23-0544.md",
-  "ts": "5:42 AM"
- },
- {
-  "id": "w-1123-0544-club",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Club privee",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Club privee, dom 22 9:46–10:33 PM y lun 23 4:49 AM: Tía Gaby confirmó el menú del viernes 27 — Tía Gaby pavo y filete, Tía Maritony pierna, Tía JL pastel, Mau y Juan macarrones, Vero y Rodo puré de papa, Nacho 1 sandwichon, Mary ensalada, Tía Gaby panecitos. Roddolfo preguntó si era el viernes; Tía Gaby a las 4:49 AM dijo «Si». Se re-marcó como no leído.",
-  "det": "wa-hourly-2026-11-23-0544.md",
-  "ts": "4:49 AM"
- },
- {
-  "id": "w-1122-1839-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Jose Sabido / Ruben Aldana / March / FAMILIA",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 22 nov 6:27–6:39 PM (home's pro LK2TXYMG7R; primera lectura completa desde vie 20 9:45 PM): NUEVO Jose Sabido 6:32–6:33, su papá está en el hospital («está adentro, lo acompaño»; no saben si se queda hoy). Ruben Aldana te esperaba desde las 6:27 en un lugar (foto + «afuera si quieres entramos») después de tu «Ya voy» 6:19. March 11:26 AM: semana 22–28 nov (Microsoft 365 se renueva vie 27; Unani lun 23 dudosa; AquaTru mar 24; TC jue–sáb; Inbursa antes del 1 dic; Arely jue 26). FAMILIA: Tía Gaby «A perfecto!» 5:39, sin acción clara. Aviso no abierto: «Calidad urgente ir a Herramax… hoy 10:00 am» (ya pasó). XREAL: confirmar envío Laredo → Mérida.",
-  "det": "wa-hourly-2026-11-22-1839.md",
-  "ts": "6:39 PM"
- },
- {
-  "id": "w-1122-1839-jose",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Jose Sabido",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Jose Sabido, 6:32–6:33 PM: su papá está en el hospital («Esta ahi adentro, lo acompaño»; «No sabemos si se tiene que quedar hoy»; «Ni que show»). Tú le preguntaste a las 6:30 «Y tu mami?» y a las 6:19 «Cómo te fue?». Los tres mensajes se re-marcaron como no leídos.",
-  "det": "wa-hourly-2026-11-22-1839.md",
-  "ts": "6:33 PM"
- },
- {
-  "id": "w-1122-1839-ruben",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Ruben Aldana",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "Ruben Aldana, 6:27–6:28 PM: «Perfect bby ando aquí» + foto del lugar, y «Afuerita pero si tú deseas entramos». Tú le habías dicho «Ya voy» a las 6:19. El re-marcado como no leído pudo fallar (aviso de memoria del sistema).",
-  "det": "wa-hourly-2026-11-22-1839.md",
-  "ts": "6:28 PM"
- },
- {
-  "id": "w-1122-1839-march",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "March 11:26 AM, semana 22–28 nov: Microsoft 365 Family se renueva vie 27 ($169/mes; cancelar a más tardar el 26 si no lo quieres). Lun 23 12:00–14:00 Unani «dinámica» en calendario, dudosa (confirmar: las clases son los miércoles). Mar 24: cartas a Gabri y vence la autorización del vendedor para devolver el AquaTru. Mié 25 12:00–14:00 Unani con David Duarte. Jue 26 9:00: Telcel, Rappi, Scotia Juan, AMEX y Home Depot (vencen el 28). Vie 27: Walmart y Coche Kix Nr (29). Sáb 28: BBVA CASA (30). Recoger Súper Crédito Inbursa en Yucatán Mérida antes del 1 dic. Jue 26 14:00: pedirle a Arely ahorro, pago y foto (Ahorro Areli). Pedido XREAL: confirmar envío Laredo → Mérida. Re-marcado no leído.",
-  "det": "wa-hourly-2026-11-22-1839.md",
-  "ts": "11:26 AM"
- },
- {
-  "id": "w-1122-1839-familia",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "FAMILIA",
-   "verificado": true,
-   "nota": "chat"
-  },
-  "txt": "FAMILIA 5:39 PM: Tía Gaby Nuevo dijo «A perfecto!». Antes, Mary Llamadas mandó ejemplos de compras y aclaró (5:28) que son de Canadá y solo ilustran el tipo de cosa (tú preguntaste si estaban en Amazon Mx). Sin acción clara. Re-marcado no leído.",
-  "det": "wa-hourly-2026-11-22-1839.md",
-  "ts": "5:39 PM"
- },
- {
-  "id": "w-1120-2126-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / VA CIRCUITO / Totalplay Cobranza / Herramax Mejora continua / Amanda Paquetería",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 9:26–9:45 PM (Juan's; home's pro offline): NUEVO March: Netflix cupo extra sigue activo (USD 7.99/mes), decidir si cancelas o invitas a alguien; Liverpool $8,748 puede venir repartido $4,374 Amex ••6007 y $4,374 Visa ••1586, sin acción tuya salvo que el chequeo diga que falta. eBay: dos ofertas por el iPhone 18 Pro Max vencen sáb en la mañana. XREAL Aura MAÑANA sáb 21 2–6 PM Laredo TX con firma. VA CIRCUITO: doña Carolina mañana; Ángeles espera modelo de bisagra. Totalplay $1,469.82 vencía hoy. Herramax: queja Prisma pendiente.",
-  "det": "wa-hourly-2026-11-20-2126.md",
-  "ts": "9:45 PM"
- },
- {
-  "id": "w-1120-2028-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Amanda Paquetería / Paca del Bienestar",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 8:28–8:35 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. VA CIRCUITO: Ángeles pregunta qué modelo de bisagra se cotizó (foto de Mostrador), sin contestar; doña Carolina MAÑANA sáb 21 nov. Herramax: queja de cliente en Prisma pendiente. Amanda Paquetería: esperas costo para mandar el iPhone. Paca del Bienestar: el grupo va a casa de Mau (8:27 PM), nada que contestar. Cerrado: Saul Cervera (café). XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
-  "det": "wa-hourly-2026-11-20-2028.md",
-  "ts": "8:35 PM"
- },
- {
-  "id": "w-1120-1928-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Amanda Paquetería / Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 7:28–7:33 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. VA CIRCUITO: Ángeles pregunta qué modelo de bisagra se cotizó (foto de Mostrador), sin contestar; doña Carolina MAÑANA sáb 21 nov. Herramax Mejora continua: queja de cliente en Prisma pendiente. Amanda Paquetería: esperas costo para mandar el iPhone (le recordaste 7:20 PM). Cerrado: Mau y Juan, ya mandaste el número de José Sabido. Siguen: XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
-  "det": "wa-hourly-2026-11-20-1928.md",
-  "ts": "7:33 PM"
- },
- {
-  "id": "w-1120-1826-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Mau y Juan / Manufactura VAC",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 6:26–6:36 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. NUEVO VA CIRCUITO 6:29–6:30 PM: Ángeles pregunta qué modelo de bisagra se cotizó (foto de Mostrador) o si hay foto; sin contestar. Doña Carolina es MAÑANA sáb 21 nov (Yatziri confirmó). Herramax Mejora continua: queja de cliente en Prisma pendiente. Juan ya está en la casa (6:02 PM). Siguen: XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
-  "det": "wa-hourly-2026-11-20-1826.md",
-  "ts": "6:37 PM"
- },
- {
-  "id": "w-1120-1725-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Mau y Juan / Manufactura VAC",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 5:25–5:43 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. VA CIRCUITO: el trabajo de doña Carolina es MAÑANA sáb 21 nov (Ángeles 5:30 PM lo confirmó); Ángeles pidió dirección/ubicación del cliente (Mostrador la mandó 5:03). Manufactura VAC 5:11: foto 'Pendientes de mañana' (no se pudo leer). Herramax Mejora continua: queja de cliente en Prisma sigue pendiente. Mau y Juan: Juan en la casa a las 6 PM. Siguen: XREAL Aura sáb 21 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
-  "det": "wa-hourly-2026-11-20-1725.md",
-  "ts": "5:43 PM"
- },
- {
-  "id": "w-1120-1625-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / Herramax Mejora continua / Mau y Juan / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 4:25–4:37 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. Herramax Mejora continua: queja de cliente por atención en Prisma sigue pendiente. Mau y Juan: que Juan esté en la casa a las 6 PM. VA CIRCUITO: trabajo del Sr. Josué (2 puertas abatibles) queda para el lunes. San Aluminiero cerrado. Siguen: XREAL Aura sáb 21 2–6 PM (firma), expediente Profuturo vencido."
- },
- {
-  "id": "w-1120-1532-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "San Aluminiero / Herramax Mejora continua / Totalplay Cobranza / Mau y Juan / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 3:32–3:37 PM (Juan's; home's pro offline): NUEVO San Aluminiero 3:23 PM pregunta si ya checaste su pendiente (retiro de su caja de ahorro; espera desde el miércoles). Siguen: Herramax Mejora continua queja de cliente en Prisma (1:47); Totalplay HOY vence $1,469.82; Mau y Juan: Juan en la casa a las 6 PM y audio de las 12:20 sin escuchar; VA CIRCUITO sin respuesta a tus preguntas de las 7:41 AM; Amanda Paquetería espera costo del iPhone; XREAL Aura sáb 21 nov 2–6 PM; Profuturo expediente vencido.",
-  "det": "wa-hourly-2026-11-20-1532.md",
-  "ts": "3:38 PM"
- },
- {
-  "id": "w-1120-1431-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Herramax Mejora continua / Totalplay Cobranza / Sweet home / Mau y Juan / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 2:31–2:40 PM (Juan's; home's pro offline): NUEVO Herramax Mejora continua 1:47: Nabile dice que un cliente se quejó de mala atención en la sucursal Prisma (no le mostraron una bisagra hidráulica). Siguen: Totalplay HOY vence $1,469.82; Sweet home: Arely pidió que le abras (11:24); Mau y Juan: Juan en la casa a las 6 PM, audio de las 12:20 sin escuchar; Amanda Paquetería espera costo del iPhone; VA CIRCUITO: horario de Josué y hora del sábado ventana Yuli Chuc sin respuesta desde 7:41; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Profuturo expediente vencido.",
-  "det": "wa-hourly-2026-11-20-1431.md",
-  "ts": "2:40 PM"
- },
- {
-  "id": "w-1120-1324-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / Sweet home / Mau y Juan / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 1:24–1:40 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. Sweet home: Arely pidió que le abras (11:24). Mau y Juan: Juan en la casa a las 6 PM; audio suyo de las 12:20 sin escuchar. VA CIRCUITO: siguen sin contestar tus preguntas de las 7:41 (horario de Josué con don Julián Izaguirre; hora del sábado ventana Yuli Chuc). XREAL Aura llega sáb 21 nov 2–6 PM a Laredo TX con firma; Profuturo expediente vencido.",
-  "det": "wa-hourly-2026-11-20-1324.md",
-  "ts": "1:40 PM"
- },
- {
-  "id": "w-1120-1123-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Sweet home / Totalplay Cobranza / VA CIRCUITO / Amanda Paquetería",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 11:23 AM (Juan's; home's pro offline): NUEVO Sweet home 11:24 Arely pide que le abras (sin contestar). Totalplay HOY vence $1,469.82. VA CIRCUITO: sin respuesta a tus preguntas de las 7:41; Ángeles 11:26 pide ubicación. Amanda Paquetería: esperas costo de enviar el iPhone. Cerrado: Liz Caja Chica y Gabriel Canto (pagaré).",
-  "det": "Pendientes: abrirle a Arely; pagar Totalplay; Juan confirma hora 12–12:30 (saraguatos); March: Disney+ triple, Profuturo, Veronica cupo extra."
- },
- {
-  "id": "w-1120-1031-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / Fatima Mendicuti / Liz Caja Chica / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 10:31 AM (Juan's; home's pro offline): Totalplay Cobranza: HOY vence, saldo $1,469.82. Fatima Mendicuti (10:28) ya está en su lugar: puedes pasar con ella (lista cobranza Credimotors, ya le contestaste). Liz Caja Chica: dijiste 'no lo he recibido' (10:26), esperas algo de ella. VA CIRCUITO: sin respuesta a lo tuyo de las 7:41; Ángeles (10:28) pide que venga una camioneta por escaleras. March (10:01): tienes dos ofertas vivas en eBay. Siguen: Tía Gaby Amigo Secreto; Profuturo; XREAL Aura sáb 21 nov 2–6 PM; Manuel (Herramax); Mary Perera; Gabriel Canto.",
-  "det": "wa-hourly-2026-11-20-1031.md",
-  "ts": "10:39 AM"
- },
- {
-  "id": "w-1120-0922-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza / Carteras credimotors / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 20 nov 9:22 AM (Juan's; home's pro offline): NUEVO Totalplay Cobranza 8:55 AM: HOY vence el pago, saldo $1,469.82. Carteras credimotors 9:31: Match pasará el dato de cuánto se le debe a Vero. Siguen: VA CIRCUITO horario de hoy Josué con don Julián Izaguirre y hora del sábado ventana Yuli Chuc (sin respuesta desde 7:41); Tía Gaby Amigo Secreto; March Profuturo expediente vencido; XREAL Aura sáb 21 nov 2–6 PM Laredo TX; Manuel (Herramax); O.Mary Perera préstamos; Gabriel Canto llamada.",
-  "det": "wa-hourly-2026-11-20-0922.md",
-  "ts": "9:33 AM"
- },
- {
-  "id": "w-1119-2131-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Tia Gaby Nuevo / March / Manuel (Herramax)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 9:31–9:40 PM (Juan's; home's pro offline): NUEVO Tía Gaby 9:14 PM pregunta cómo ver quiénes ya están en el Amigo Secreto 22 (borrador propuesto, no enviado). NUEVO March 9:06 PM: Profuturo dice que tu expediente de identificación venció (app Profuturo Móvil > Trámites > Actualización de Expediente). Siguen: Manuel (Herramax) te esperaba en el taller; O.Mary Perera lista de préstamos; Gabriel Canto espera tu llamada; VA CIRCUITO horarios de mañana vie 20 y hora del sábado ventana Yuli Chuc; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno comisiones y Disney+ triple.",
-  "det": "wa-hourly-2026-11-19-2131.md",
-  "ts": "9:40 PM"
- },
- {
-  "id": "w-1119-2026-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manuel (Herramax) / Areli Help",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 8:26–8:32 PM (Juan's; home's pro offline): NUEVO VA CIRCUITO 8:04 PM, O. Freddy Castillo: mañana lo de don Julián Izaguirre es en su casa de Mérida, no en la de la playa (Tony va a estar en la casa de la playa); falta confirmar la hora. Siguen: Manuel (Herramax, +52 999 177 0388) te esperaba en el taller; O.Mary Perera lista de préstamos; Gabriel Canto Trabajo espera tu llamada; VA CIRCUITO hora del sábado ventana Yuli Chuc; Areli Help microondas y 2 latas de PIB; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno y Disney+ triple.",
-  "det": "wa-hourly-2026-11-19-2026.md",
-  "ts": "8:32 PM"
- },
- {
-  "id": "w-1119-1927-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Areli Help / Manuel (Herramax) / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 7:27–7:30 PM (Juan's; sin abrir chats): nada nuevo urgente desde las 6:31. Areli Help ya aparece leído. Siguen: Areli Help darle el microondas de la casa y 2 latas de PIB; Manuel (Herramax, +52 999 177 0388) te esperaba en el taller; O.Mary Perera lista de préstamos; Gabriel Canto Trabajo espera tu llamada; VA CIRCUITO hora del sábado ventana Yuli Chuc + horarios de mañana vie 20; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno y Disney+ triple.",
-  "det": "wa-hourly-2026-11-19-1927.md",
-  "ts": "7:30 PM"
- },
- {
-  "id": "w-1119-1831-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Areli Help / Manuel (Herramax) / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 6:31–6:50 PM (Juan's; chats abiertos y leídos): NUEVO Areli Help 6:36: dijo «Sii» al microondas de la casa (tú preguntaste 5:56) → darle el microondas; sus 2 audios 4:51 PM sin escuchar. Siguen: Manuel (Herramax, +52 999 177 0388) te esperaba en el taller desde 5:25 PM; O.Mary Perera lista de préstamos; Gabriel Canto Trabajo espera tu llamada; VA CIRCUITO hora del sábado ventana Yuli Chuc + horarios de mañana vie 20 + material Sra. Elsy Ripoll; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Areli 2 latas PIB; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno y Disney+ triple. Memes and Sht: nada que hacer.",
-  "det": "wa-hourly-2026-11-19-1831.md",
-  "ts": "6:50 PM"
- },
- {
-  "id": "w-1119-1626-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Manuel (chofer Herramax) / Surtido tienda Herramax / VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 4:26 PM (Juan's; pantalla se apagó ~4:40, ronda corta): Manuel, chofer de Herramax (+52 999 177 0388), leyó tu «¿Estás por aquí?» de 4:18 y no ha contestado; quiere pedirte un favor. Surtido tienda Herramax 3:52 PM: Don Charlie pide alguien para dar salida en bodega 2. VA CIRCUITO: hora del sábado para rectificar ventana de Yuli Chuc sigue sin respuesta. Arely salió 4:13 PM (llegó 11:35 AM). Siguen: XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Klar; Totalplay $1,469.82; Inbursa; Tesla; March visto bueno y Disney+ triple.",
-  "det": "wa-hourly-2026-11-19-1626.md",
-  "ts": "4:45 PM"
- },
- {
-  "id": "w-1119-1430-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / March / Jorge Barredo",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 2:30 PM (Juan's; solo lista visible, no se abrió ningún chat): nada nuevo desde la 1:26 (contador 38). Siguen: VA CIRCUITO material de la Sra. Elsy Ripoll (ya no tiene caso que vayas); March: XREAL Aura llegan sáb 21 nov 2–6 PM con firma en Laredo, TX (a nombre de Amanda Tevino); Jorge Barredo factura camioneta blanca; Klar activar crédito; Liz Caja Chica pagarés HOY jue 19; Totalplay $1,469.82; Inbursa tarjeta nueva; Tesla mensaje en app; March visto bueno «aprobar l…» y Disney+ triple.",
-  "det": "wa-hourly-2026-11-19-1430.md",
-  "ts": "2:32 PM"
- },
- {
-  "id": "w-1119-1326-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / March / Jorge Barredo",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 1:26 PM (Juan's; solo lista visible, no se abrió ningún chat): nada nuevo urgente desde las 12:24 (contador 38). Siguen: VA CIRCUITO material de la Sra. Elsy Ripoll (dicen que ya no tiene caso que vayas); March: XREAL Aura llegan sáb 21 nov 2–6 PM con firma en Laredo, TX (a nombre de Amanda Tevino); Jorge Barredo factura camioneta blanca; Klar activar crédito; Liz Caja Chica pagarés HOY jue 19; Totalplay $1,469.82; Inbursa tarjeta nueva; Tesla mensaje en app; March visto bueno «aprobar l…» y Disney+ triple; O.Mary Perera $44,590. Cerrado: Alvaro Rosas «Nada gracias».",
-  "det": "wa-hourly-2026-11-19-1326.md",
-  "ts": "1:28 PM"
- },
- {
-  "id": "w-1119-1224-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Alvaro Rosas / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 12:24 PM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO VA CIRCUITO 11:39 (8 sin leer) Ángeles: «Por eso estoy comentando que ya no tiene caso que vaya» (sigue lo del material de la Sra. Elsy Ripoll). NUEVO Alvaro Rosas 12:08 (1 sin leer): «No». March 11:25 (4 sin leer): XREAL Aura llegan sáb 21 nov 2–6 PM con firma, entrega en Laredo, TX a nombre de Amanda Tevino. Siguen: Jorge Barredo factura camioneta blanca; Klar activar crédito; Liz Caja Chica pagarés HOY jue 19; Totalplay $1,469.82; Inbursa tarjeta nueva; Tesla mensaje en app; Manufactura VAC «Pendientes de mañana»; March visto bueno «aprobar l…» y cobro triple Disney+; O.Mary Perera $44,590. Contador 39.",
-  "det": "wa-hourly-2026-11-19-1224.md",
-  "ts": "12:26 PM"
- },
- {
-  "id": "w-1119-1124-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Jorge Barredo / Klar",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 11:24 AM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO VA CIRCUITO 11:16 (1 sin leer) Yatziri Citlaly: «Buen día no han pasado el material de la Señora Elsy Ripoll». NUEVO Jorge Barredo 10:38: «Disculpa Jorgito sabes qué pasó con la factura de la camioneta blanca?» (sin respuesta visible). Klar 11:02: recordatorio otra vez, faltan pasos para activar el crédito. Siguen: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Liz Caja Chica: recoger pagarés HOY jue 19; Memes and Sht (reenvío Circuito, 2); Tesla mensaje en app; Totalplay $1,469.82; Inbursa tarjeta nueva; O.Mary Perera $44,590; Areli Help 2 latas de PIB; FACEBOOK VA cotización celosía Saul Cervera. Contador 39.",
-  "det": "wa-hourly-2026-11-19-1124.md",
-  "ts": "11:25 AM"
- },
- {
-  "id": "w-1119-1030-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "REDES VA PRIVADO / March / Liz Caja Chica",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 10:30 AM (Juan's; solo lista visible, no se abrió ningún chat): nada urgente nuevo. REDES VA PRIVADO 10:30 Ruben Aldana «Muchas gracias» (solo agradecimiento). Surtido tienda Herramax: Don Charlie 9:35 dice que jaladera y sellapolvo ya están en piso de venta (cerrado). Siguen: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Liz Caja Chica: recoger pagarés HOY jue 19; Memes and Sht (reenvío Circuito, 2); Tesla mensaje en app; Totalplay $1,469.82; Klar; Inbursa tarjeta nueva; O.Mary Perera $44,590; Areli Help 2 latas de PIB; FACEBOOK VA cotización celosía Saul Cervera.",
-  "det": "wa-hourly-2026-11-19-1030.md",
-  "ts": "10:32 AM"
- },
- {
-  "id": "w-1119-0930-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / Liz Caja Chica / Memes and Sht",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 9:30 AM (Juan's; solo lista visible, no se abrió ningún chat): nada nuevo desde las 8:29 (contador 40, bajó de 42). Siguen sin leer: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Memes and Sht (reenvío Circuito, 2); Tesla mensaje en app (1); San Aluminiero, Surtido tienda Herramax, Manufactura VAC y VA CIRCUITO marcados no leídos. Liz Caja Chica: recoger pagarés HOY jue 19; Totalplay $1,469.82; Klar; Inbursa tarjeta nueva; O.Mary Perera $44,590; Areli Help 2 latas de PIB; FACEBOOK VA cotización celosía Saul Cervera.",
-  "det": "wa-hourly-2026-11-19-0930.md",
-  "ts": "9:30 AM"
- },
- {
-  "id": "w-1119-0829-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Hades & Mauricio / March",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 19 nov 8:29 AM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO Hades & Mauricio 3:38 AM (2 sin leer) «Hades: 105» (sin contexto). Siguen: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Liz Caja Chica: recoger pagarés HOY jue 19; Memes and Sht (reenvío Circuito); Tesla mensaje en app; Surtido tienda Herramax camioneta jaladeras/sellapolvos; VA CIRCUITO «No hay trabajo»; Manufactura VAC pendientes; Areli Help 2 latas de PIB; Totalplay $1,469.82; Klar; Inbursa; O.Mary Perera $44,590.",
-  "det": "wa-hourly-2026-11-19-0829.md",
-  "ts": "8:31 AM"
- },
- {
-  "id": "w-1118-2125-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March / Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 18 nov 9:25 PM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO March 9:05 PM (3 sin leer) «Necesito tu visto bueno para: aprobar l…» — pide tu aprobación de algo (texto cortado). NUEVO Mau y Juan 8:49 PM: reenvío de Vidrios y Aluminios Circuito «Estamos e…». Siguen: Areli Help llamada perdida (6:45 PM), Surtido tienda Herramax camioneta jaladeras/sellapolvos (3:34), Lizzeth RH retención caja de ahorros (4:00), VA CIRCUITO «No hay trabajo» (4:36), Manufactura VAC «Pendientes de mañana» (4:38), Tesla mensaje en app (5:05), March Disney+ triple, Liz Caja Chica pagarés jue 19, Totalplay $1,469.82, Klar, Inbursa, O.Mary Perera $44,590.",
-  "det": "wa-hourly-2026-11-18-2125.md",
-  "ts": "9:26 PM"
- },
- {
-  "id": "w-1118-2027-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 18 nov 8:27 PM (Juan's; solo lista visible, no se abrió ningún chat): nada urgente nuevo. Nuevo sin leer: Memes and Sht 2 (7:35, link compartido de Vidrios y Aluminios Circuito). Siguen: Areli Help llamada perdida (6:45 PM) y 2 latas de PIB, Surtido tienda Herramax camioneta jaladeras/sellapolvos (3:34), Lizzeth RH retención caja de ahorros (4:00), VA CIRCUITO «No hay trabajo» (4:36), Manufactura VAC «Pendientes de mañana» (4:38), Tesla mensaje en app (5:05), March Disney+ triple, Liz Caja Chica pagarés jue 19, Totalplay $1,469.82, Klar, Inbursa, O.Mary Perera $44,590.",
-  "det": "wa-hourly-2026-11-18-2027.md",
-  "ts": "8:29 PM"
- },
- {
-  "id": "w-1118-1927-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Areli de Jesús campos cruz Help",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Ronda mié 19:27 (Juan's; sin abrir chats nuevos): NUEVO Areli Help 6:45 PM llamada de voz perdida de Areli (devolver si hace falta; sigue lo de las 2 latas de PIB desde 1:36 PM). Plinio Lavin ya leído (atendido). Siguen: Surtido tienda Herramax camioneta jaladeras/sellapolvos (3:34), Lizzeth RH retención caja de ahorros (4:00), VA CIRCUITO «No hay trabajo» (4:36), Manufactura VAC «Pendientes de mañana» (4:38), Tesla mensaje en app (5:05), March Disney+ triple, Liz Caja Chica pagarés jue 19, Totalplay $1,469.82, Klar, Inbursa, O.Mary Perera $44,590.",
-  "det": "wa-hourly-2026-11-18-1927.md",
-  "ts": "7:33 PM"
- },
- {
-  "id": "w-1118-1823-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Plinio Lavin / VA CIRCUITO / Manufactura VAC",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 18 nov 6:23 PM (Juan's; home's pro offline): Plinio Lavin (2 SIN LEER 6:23) «Ya llegueeeee» y «Open sesamoooooo» — ya llegó y quiere que le abran. VA CIRCUITO 4:36 (SIN LEER) Ángeles: «No hay trabajo». Manufactura VAC 4:38 (SIN LEER): «Pendientes de mañana» del mostrador (contenido no visto). Tesla 5:05 (SIN LEER): mensaje nuevo en la app. Mau y Juan 6:05: «Súper» (sin pendiente). Siguen: Surtido tienda Herramax camioneta por jaladeras y sellapolvos (Carlos 3:34), Lizzeth RH última retención caja de ahorros (4:00), March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito, Inbursa recoger tarjeta.",
-  "det": "wa-hourly-2026-11-18-1823.md",
-  "ts": "6:28 PM"
- },
- {
-  "id": "w-1118-1726-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO / Manufactura VAC / Tesla",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 18 nov 5:26 PM (Juan's; home's pro offline; sin abrir chats, solo vista previa): VA CIRCUITO 4:36 (3 SIN LEER) Ángeles: «No hay trabajo» — ver si es respuesta a los pendientes de mañana que pidió Yatziri. Manufactura VAC 4:38 (SIN LEER): el mostrador de Vidrios y Aluminios Circuito mandó «Pendientes de mañana» (contenido no visto). Tesla 5:05 (SIN LEER): aviso de mensaje nuevo en la app (posible lo de Conectividad premium). San Aluminiero 5:24: «Ok gracias». Siguen: Surtido tienda Herramax camioneta por jaladeras y sellapolvos (Carlos 3:34), Lizzeth RH última retención caja de ahorros (4:00), March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito, Inbursa recoger tarjeta.",
-  "det": "wa-hourly-2026-11-18-1726.md",
-  "ts": "5:40 PM"
- },
- {
-  "id": "w-1118-1623-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Surtido tienda Herramax",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ronda mié 18 nov 4:23 PM (Juan's; home's pro offline; sin abrir chats): Surtido tienda Herramax 3:34 (SIN LEER) Carlos pide mandar una camioneta por jaladeras y sellapolvos. San Aluminiero 4:15 (SIN LEER): «de aquí al sábado no se podría» (sin contexto completo). Lizzeth RH 4:00 pregunta cuándo es la última retención de la caja de ahorros. Siguen: Yatziri pide tus pendientes de mañana (VA CIRCUITO), March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito, Inbursa recoger tarjeta.",
-  "det": "wa-hourly-2026-11-18-1623.md",
-  "ts": "4:27 PM"
- },
- {
-  "id": "w-1118-1426-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ronda mié 18 nov 2:26 PM (Juan's; home's pro offline; sin abrir chats): VA CIRCUITO 2:00 (4 sin leer) Ángeles pide que don Enrique lleve la camioneta hoy en el horario que indicó (no se ve en la vista previa; hoy no le da tiempo de ir). O.Mary Perera 1:29: sigue esperando que le avises cuando esté en su lugar para llevarle $44,590. Nuevos sin leer: March 2:04 (foco BERCOL llega hoy), Amazon México 2:21 (paquete entregado). Siguen: March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito.",
-  "det": "wa-hourly-2026-11-18-1426.md",
-  "ts": "2:27 PM"
- },
- {
-  "id": "w-1118-1329-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "O.Mary Perera",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Ronda mié 18 nov 1:29 PM (Juan's; home's pro offline; sin abrir chats): O.Mary Perera: llevarle $44,590 (rentas oct + nov) ~2 PM cuando ella confirme que está en su lugar. VA CIRCUITO 1:20 (3 sin leer): «Mándan esto de la Changan». Siguen: March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito tarjeta física.",
-  "det": "wa-hourly-2026-11-18-1329.md",
-  "ts": "1:31 PM"
- },
- {
-  "id": "w-1118-1222-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 18 nov 12:25 PM (Juan's; home's pro offline; sin abrir chats): sin urgentes nuevos. Nuevo: Klar (11:28) pide finalizar la activación de tu crédito en la app para enviar la tarjeta física; O.Mary Perera (12:24) dice «ya tengo el dinero jeje». Siguen: March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, VA CIRCUITO.",
-  "det": "wa-hourly-2026-11-18-1222.md",
-  "ts": "12:25 PM"
- },
- {
-  "id": "w-1118-1122-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Ronda mié 18 nov 11:22 AM (Juan's; home's pro offline): NUEVO March 11:25 (sin leer): «Hoy se cobró Disney+ tres veces…» — posible cobro triple de Disney+; revisa tarjeta/cuenta (en correo solo aparece un cargo de $2,839 a las 3:48 AM). VA CIRCUITO 10:46 Ángeles: agenda en proceso, camioneta la recogen más tarde, Lilian Carrillo el viernes, horarios después. Liz 11:16 va a llevar la renta.",
-  "det": "Pendientes: Disney+ triple · pagarés jue 19 · Totalplay $1,469.82 · VA CIRCUITO (Changan, herrajes Elsy Ripoll, agenda/Lilian Carrillo) · Manufactura VAC · FACEBOOK VA celosía Saul Cervera",
-  "ts": "11:22 AM"
- },
- {
-  "id": "w-1118-1022-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Ronda mié 18 nov 10:22 AM (Juan's; home's pro offline): Liz Caja Chica pide recoger los pagarés el JUEVES 19 nov (no el 20) para que Irving los lleve el 20 temprano; en su chat hay un borrador de nota de voz de 3:26 sin enviar. Totalplay $1,469.82 sigue sin leer.",
-  "det": "Pendientes: pagarés jue 19 · borrador voz Liz · Totalplay · VA CIRCUITO (Changan, herrajes Elsy Ripoll, agenda Lilian Carrillo) · Manufactura VAC · FACEBOOK VA celosía Saul Cervera"
- },
- {
-  "id": "w-1118-0922-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Totalplay Cobranza",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 18 nov 9:22 AM (Juan's; home's pro offline; pantalla bloqueada, lectura por accesibilidad): NUEVO Totalplay Cobranza 8:53 AM avisa que se acerca la fecha límite de pago de la factura de $1,469.82 (sigue sin leer). Liz Caja Chica CERRADO: las comisiones no salen del resguardo de la renta y mandó «Cobranzas Actualizadas» 8:50; pagarés el 19 nov. Siguen: VA CIRCUITO (Changan, herrajes Elsy Ripoll, agenda/Lilian Carrillo), Manufactura VAC, FACEBOOK VA celosía Saul Cervera, Sweet home disfraz de gato.",
-  "det": "wa-hourly-2026-11-18-0922.md",
-  "ts": "9:22 AM"
- },
- {
-  "id": "w-1118-0830-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Ronda mié 18 nov 8:30 AM (Juan's; home's pro offline; no se abrió ningún chat nuevo): Liz Caja Chica 8:27 AM te recordó que tiene $15,889 de resguardo de renta no fiscal por si de ahí salen las comisiones de $11,500; espera tu respuesta (pagarés el 19 nov). VA CIRCUITO 7:48 AM Freddy: lo de Luis Álvarez ya está listo y ya pagó (cerrado). Paca: social, sin acción. Siguen: camioneta Changan, herrajes de doña Elsy Ripoll, agenda/doña Lilian Carrillo, Manufactura VAC foto de pendientes, March Beats/Liverpool 0890202712, FACEBOOK VA cotización Saul Cervera, disfraz de gato Sweet home.",
-  "det": "wa-hourly-2026-11-18-0830.md",
-  "ts": "8:46 AM"
- },
- {
-  "id": "w-1117-2128-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 9:28–9:37 PM (Juan's; home's pro offline): nada urgente nuevo. March (8:56 PM): los Beats Powerbeats Fit salen entregados hoy 12:10 (UPS/eBay), revisa si los dejaron; XREAL Aura #MG58783 en camino, guía UPS 1Z6V540V4299402955 sin fecha estimada. Paca del Bienestar: Rosali propone no ir a Xmatkuil el jueves y solo al jazz el viernes; Jose Sabido no puede ir jueves ni viernes. Siguen abiertos: VA CIRCUITO herrajes/material de doña Elsy Ripoll; Changan (camioneta) sin confirmación de recogida; Surtido tienda Herramax (llamada de atención a Luis Ojeda); carta de entrega y saldo de Luis Alvarez; horarios de la agenda de mañana; FACEBOOK VA cotización celosía Saul Cervera; Manufactura VAC «Pendientes de mañana»; Sweet home Arely sin contestar lo del disfraz; Open ••9516 vencía hoy ($2,527); mandarle a Angeles el promedio de la nómina; doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, Plinio Lavin mié 18, Klar.",
-  "det": "wa-hourly-2026-11-17-2128.md",
-  "ts": "9:37 PM"
- },
- {
-  "id": "w-1117-2028-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 8:28–8:31 PM (Juan's; home's pro offline): nada urgente nuevo. Siguen abiertos: VA CIRCUITO herrajes/material de doña Elsy Ripoll; Changan (camioneta, límite 5:30 PM) sin confirmación de recogida; Surtido tienda Herramax 5:33 PM llamada de atención a Luis Ojeda; carta de entrega y saldo de Luis Alvarez; horarios de la agenda de mañana; FACEBOOK VA cotización celosía Saul Cervera; Manufactura VAC «Pendientes de mañana»; Sweet home Arely sin contestar lo del disfraz de gato; Open ••9516 vence hoy ($2,527); mandarle a Angeles el promedio de la nómina; doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18, Klar. Erika Lopez Gener: charla personal, sin pendiente.",
-  "det": "wa-hourly-2026-11-17-2028.md",
-  "ts": "8:31 PM"
- },
- {
-  "id": "w-1117-1922-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 7:22–7:23 PM (Juan's; home's pro offline; no se abrió ningún chat): sin actividad nueva desde las 6:29 PM (contador 34). Siguen abiertos: VA CIRCUITO herrajes/material de doña Elsy Ripoll (Mostrador 4:47; Angeles 4:55 dice que no se pidió y solo faltan herrajes); Changan (camioneta, límite 5:30 PM) sin confirmación de recogida; Surtido tienda Herramax 5:33 PM llamada de atención a Luis Ojeda; carta de entrega y saldo de Luis Alvarez (2:24 PM); horarios de la agenda de mañana (2:56 PM); FACEBOOK VA cotización celosía Saul Cervera; Manufactura VAC «Pendientes de mañana»; Sweet home Arely sin contestar lo del disfraz de gato; Open ••9516 vence hoy ($2,527); recordatorio 3 PM mandar a Angeles el promedio de la nómina. Siguen de antes: eBay/UPS, doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18 ~6:20 PM, préstamo a Jesús Aluminiero, Klar. Banco Plata es OTP (no se abrió)."
- },
- {
-  "id": "w-1117-1730-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 5:30–5:37 PM (Juan's; home's pro offline): VA CIRCUITO: Mostrador (4:47) dice pendiente el material de doña Elsy Ripoll; Angeles (4:55): «No se pidió nada, aquí tengo el material, solo herrajes» → falta aclarar quién pide los herrajes. Changan: la camioneta se debía recoger HOY antes de 5:30 PM y ya pasó la hora, sin confirmación en el chat. Surtido tienda Herramax 5:33 PM: llamada de atención a Luis Ojeda por afectar material de almacenes de piso de venta y Bruken. Herramax Mejora continua: pasaste la junta a la siguiente semana (5:10 PM). Siguen: carta de entrega y saldo de Luis Alvarez (2:24 PM), horarios de la agenda de mañana (2:56 PM), FACEBOOK VA cotización celosía Saul Cervera, Manufactura VAC «Pendientes de mañana», Sweet home (Arely no contestó lo del disfraz; ya salió 4:26 PM), Open ••9516 vence hoy $2,527, mandarle a Angeles el promedio de la nómina, doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18 ~6:20 PM, préstamo Jesús Aluminiero, Klar, paquete eBay/UPS.",
-  "det": "wa-hourly-2026-11-17-1729.md",
-  "ts": "5:37 PM"
- },
- {
-  "id": "w-1117-1629-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 4:29–4:34 PM (Juan's; home's pro offline): siguen urgentes en VA CIRCUITO: recoger la camioneta en Changan HOY antes de las 5:30 PM (aviso 3:13 PM) y la carta de entrega y saldo del cliente Luis Alvarez (Angeles, 2:24 PM); falta confirmar horarios de la agenda de mañana (2:56 PM). FACEBOOK VA: cotización de celosía con cristal transparente para Saul Cervera (desde ayer). Manufactura VAC: imagen «Pendientes de mañana» (3:20 PM). Sweet home: Arely salió a las 4:26 PM y no contestó lo del disfraz de gato (2:13 PM). ZaMen 4:25 PM Pabs: «Ya se va Arely». Open ••9516 vence hoy ($2,527). Recordatorio 3:00 PM: mandarle a Angeles el promedio de la nómina. Siguen: doña Lilian Carrillo (borrador sin enviar), Herramax Mejora continua (René «Puedo hoy»), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18 ~6:20 PM, préstamo Jesús Aluminiero, Klar, paquete eBay/UPS. Banco Plata 6 sin abrir (códigos OTP).",
-  "det": "wa-hourly-2026-11-17-1629.md",
-  "ts": "4:34 PM"
- },
- {
-  "id": "w-1117-1525-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 3:25–3:41 PM (Juan's; home's pro offline): NUEVO VA CIRCUITO: recoger la camioneta en Changan HOY antes de las 5:30 PM (aviso 3:13 PM); Angeles 2:56 PM mandó la agenda de mañana (lo que no tiene horario está por confirmar); carta de entrega y saldo del cliente Luis Alvarez (2:24 PM). FACEBOOK VA 3:13 PM: Presu 18427 Claudia Canto (PDF, sin abrir); Saul Cervera sigue esperando cotización de celosía (cristal transparente). Manufactura VAC 3:20 PM: imagen «Pendientes de mañana» (no cargó). Recordatorio 3:00 PM: mandarle a Angeles el promedio de la nómina. Open ••9516 vence hoy. Siguen: visita doña Lilian Carrillo (hay BORRADOR sin enviar en VA CIRCUITO), Sr. Luis Sosa saldo, Herramax Mejora continua (René «Puedo hoy»), March 1 chamarra, Plinio Lavin mié 18 ~6:20 PM, Klar. Cerrado: comisiones octubre de O. Freddy (ya contestaste). Pantalla de Juan's se bloqueó ~3:40 PM.",
-  "det": "wa-hourly-2026-11-17-1525.md",
-  "ts": "3:41 PM"
- },
- {
-  "id": "w-1117-1428-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 2:28–2:48 PM (Juan's; home's pro offline; PARCIAL: la pantalla se bloqueó ~2:40 y no se pudo seguir): NUEVO VA CIRCUITO 2:24 PM Angeles: «Les encargo la carta de entrega del cliente Luis Alvarez y su saldo» (pendiente de oficina/Mostrador). Cerrado: obra de don Jesús Gómez; Angeles dice que mié 18 y jue 19 trabajan ahí de 11 AM a 5 o 6 PM. March (2:04 PM): paquete eBay/UPS hoy (ya entregado 12:10 PM). Gabriela Castillo: nada que hacer. Sin responder: Sweet home, Arely, disfraz de gato (2:13 PM). Borrador sin enviar en VA CIRCUITO. Pantalla de Juan's bloqueada: las próximas rondas no podrán leer WhatsApp hasta desbloquear.",
-  "det": "Archivo wa-hourly-2026-11-17-1428.md"
- },
- {
-  "id": "w-1117-1323-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 1:23–1:44 PM (Juan's; home's pro offline; no se abrió ningún chat): NUEVO VA CIRCUITO 1:41 PM: «Angeles buenas tardes en cuanto puedas me compartes tus pendientes de mañana» (esperando a Angeles). Sigue abierto: Mostrador 12:03 PM, don Jesús Gómez pregunta cuándo terminan la obra, nadie ha dado fecha. No leídos: Surtido tienda Herramax 3 (Carlos Madariaga ofrece apoyo), ZaMen 3, Herramax Mejora continua 1, Sweet home 3, Reparto de tienda 6. Borrador sin enviar en VA CIRCUITO.",
-  "det": "Archivo wa-hourly-2026-11-17-1323.md"
- },
- {
-  "id": "w-1117-1229-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 12:29–12:34 PM (Juan's; home's pro offline): NUEVO VA CIRCUITO 12:03 PM, Mostrador: don Jesús Gómez sigue preguntando cuándo terminan la obra (falta bastante) y piden confirmar para dar respuesta al cliente; nadie ha contestado. March 1 sin leer (Open ••9516 vence hoy $2,527; la hoja TC ya la marca en $0). Banco Plata 5 (OTP). Cerrado: camioneta Changan ya pagada (Freddy 8:47); Arely ya entró (11:08). VA CIRCUITO sigue con BORRADOR sin enviar. Siguen: visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa saldo; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Manufactura VAC foto pendientes; disfraz de gato a Yatsi jue 19; Klar; Ahorro Areli.",
-  "det": "wa-hourly-2026-11-17-1229.md",
-  "ts": "12:35 PM"
- },
- {
-  "id": "w-1117-1129-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 11:29–11:33 AM (Juan's; home's pro offline; solo primeros 10 chats por accesibilidad, no se abrió ninguno): no leídos visibles Banco Plata 5 (OTP, solo en el teléfono) y March 1 (11:25: Open ••9516 vence hoy $2,527; la hoja TC ya la marca en $0, confirma si ya pagaste). Contador Chats 29 (a las 10:22 eran 27). Cerrado: Sam avisó «ya le abrimos a Areli» (11:08). VA CIRCUITO sigue con BORRADOR sin enviar: mándalo o bórralo. Siguen: VA CIRCUITO visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Klar activar crédito; Ahorro Areli foto libreta.",
-  "det": "wa-hourly-2026-11-17-1129.md",
-  "ts": "11:35 AM"
- },
- {
-  "id": "w-1117-1022-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 10:22–10:25 AM (Juan's; home's pro offline; solo primeros 10 chats, no se abrió ninguno): sin urgentes nuevos; ningún chat visible con globo de no leído (Plata y Paca ya leídos en otro dispositivo); contador Chats 27 (a las 9:23 eran 30), el resto de la lista no se vio. VA CIRCUITO sigue con BORRADOR sin enviar («Buen día. Pendientes sueltos…»): mándalo o bórralo. Siguen: VA CIRCUITO visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Klar activar crédito; Ahorro Areli foto libreta; Pagos: Open hoy.",
-  "det": "wa-hourly-2026-11-17-1022.md",
-  "ts": "10:25 AM"
- },
- {
-  "id": "w-1117-0923-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 17 nov 9:23–9:31 AM (Juan's; home's pro offline; solo primeros 10 chats por accesibilidad, no se abrió ninguno): no leídos visibles Plata 1 (aviso de pago, cuadra con Plata 20 nov), Paca del Bienestar 2 (sticker de Jose Sabido), Banco Plata 3 (OTP, informativo). Dock 30 no leídos. VA CIRCUITO tiene un BORRADOR sin enviar («Buen día. Pendientes sueltos…» 9:00 a.m.): mándalo o bórralo. Siguen: VA CIRCUITO visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Klar activar crédito; Ahorro Areli foto libreta.",
-  "det": "wa-hourly-2026-11-17-0923.md",
-  "ts": "9:31 AM"
- },
- {
-  "id": "w-1117-0827-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda NO leída"
-  },
-  "txt": "Ronda mar 17 nov 8:27–8:33 AM (Juan's; home's pro offline): NO se pudo leer WhatsApp — macOS bloqueó a Grok Bot («prevented from modifying apps»). El Dock marca 29 no leídos (anoche 28): hay ≥1 mensaje nuevo sin ver. Siguen abiertos: VA CIRCUITO visita a doña Lilian Carrillo (ayer 3:35 PM); FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; don Jesús Gómez hoy; Herramax calidad; March 1 chamarra; Klar; Ahorro Areli; Open hoy. Hace falta permitir a Grok Bot en Privacidad y seguridad (Automatización/Gestión de apps) en Juan's o prender home's pro.",
-  "det": "wa-hourly-2026-11-17-0827.md",
-  "ts": "8:33 AM"
- },
- {
-  "id": "w-1116-2127-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 9:27–9:31 PM (Juan's; home's pro no se intentó; lectura solo por captura de la lista, no se abrió ningún chat): sin urgentes nuevos; contador Chats 28 igual. Tú ya mandaste recibo_17.11.2026.pdf a Ahorro Areli (8:30 PM). Siguen: VA CIRCUITO agendar visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; ir a Herramax (calidad urgente); Klar; Manufactura VAC (foto de pendientes); Pagos: Mifel y Totalplay hoy, Open mar 17.",
-  "det": "wa-hourly-2026-11-16-2127.md",
-  "ts": "9:27 PM"
- },
- {
-  "id": "w-1116-2127-march",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "pendiente (solo vista previa)"
-  },
-  "txt": "March 8:56 PM: «Solo queda 1 chamarra, la del pedido 0…» (texto cortado; solo vista previa). Revisa si hay que confirmar o recoger.",
-  "det": "wa-hourly-2026-11-16-2127.md",
-  "ts": "8:56 PM"
- },
- {
-  "id": "w-1116-2023-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 8:23–8:30 PM (Juan's; home's pro offline; no se abrió ningún chat): sin mensajes entrantes nuevos desde la ronda de las 7:22 PM; contador Chats 28 igual; lo último fue tu sticker a Plinio Lavin (6:27 PM). Siguen: VA CIRCUITO agendar visita a doña Lilian Carrillo (3:35 PM); FACEBOOK VA cotización celosía a Saul Cervera (3:36 PM); Sr. Luis Sosa paga saldo cuando el albañil repare; don Jesús Gómez mar 17; Memorae promos Herramax (5:06 PM); Manufactura VAC foto de pendientes; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; Klar; Ahorro Areli; pagos Mifel y Totalplay hoy, Open mar 17.",
-  "det": "wa-hourly-2026-11-16-2023.md",
-  "ts": "8:26 PM"
- },
- {
-  "id": "w-1116-1922-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 7:22–7:30 PM (Juan's; home's pro offline; pantalla bloqueada pero se leyó por accesibilidad): sin mensajes entrantes nuevos desde las 6:30 PM; Mau y Juan ya lo contestaste (7:21 PM «Estamos yendo a H&M»). Cerrado: llevar al niño (Roddolfo, 6:09 PM en camino). Nuevo/informativo: Plinio Lavin quedó el mié 18 nov ~6:20 PM. Siguen: VA CIRCUITO agendar visita a doña Lilian Carrillo (puertas cuarto de máquinas, 3:35 PM); FACEBOOK VA cotización celosía a Saul Cervera (3:36 PM); Sr. Luis Sosa no paga saldo hasta que el albañil repare por fuera; don Jesús Gómez mar 17; Memorae promos Herramax (5:06 PM); Manufactura VAC foto de pendientes; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; Klar; Ahorro Areli; pagos Mifel y Totalplay hoy, Open mar 17. Contador 28. Tesla 5:05 PM solo vista previa.",
-  "det": "wa-hourly-2026-11-16-1922.md",
-  "ts": "7:22 PM"
- },
- {
-  "id": "w-1116-1922-plinio",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Plinio Lavin",
-   "verificado": true,
-   "nota": "informativo"
-  },
-  "txt": "Plinio Lavin 6:26 PM: quedaron de verse el mié 18 nov como a las 6:20 PM («SUPER POSIBLE»). Informativo.",
-  "det": "wa-hourly-2026-11-16-1922.md",
-  "ts": "6:27 PM"
- },
- {
-  "id": "w-1116-1631-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 4:31–4:40 PM (Juan's; home's pro offline): atendiste desde el teléfono Mau y Juan, Paca del Bienestar y Match Veronica. Liverpool (bot) cerró la conversación. Siguen: Klar, Ahorro Areli, Manufactura VAC (foto de pendientes), préstamo Jesús Aluminiero (lo ve Ángeles), disfraz de gato para Yatsi el jue 19, borrar borradores en Sweet home y en Angeles Vidrios.",
-  "det": "wa-hourly-2026-11-16-1631.md",
-  "ts": "4:31 PM"
- },
- {
-  "id": "w-1116-1631-lilian",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "VA CIRCUITO 3:35 PM: doña Lilian Carrillo pide que vayan a ver cómo sujetar las puertas de aluminio del cuarto de máquinas (mandó fotos). Hay que agendar la visita.",
-  "det": "wa-hourly-2026-11-16-1631.md",
-  "ts": "3:35 PM"
- },
- {
-  "id": "w-1116-1631-saul",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "FACEBOOK VA",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "FACEBOOK VA 3:16–3:36 PM: Saul Cervera (de Rubén) pide cotizar un detalle de celosía de aluminio con cristal transparente. Falta la cotización.",
-  "det": "wa-hourly-2026-11-16-1631.md",
-  "ts": "3:36 PM"
- },
- {
-  "id": "w-1116-1631-sosa",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "VA CIRCUITO 1:10 PM: Sr. Luis Sosa dice que no paga el saldo hasta que el albañil repare por fuera. Sigue pendiente.",
-  "det": "wa-hourly-2026-11-16-1631.md",
-  "ts": "1:10 PM"
- },
- {
-  "id": "w-1116-1424-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda parcial"
-  },
-  "txt": "Ronda lun 16 nov 2:24–2:43 PM (Juan's; home's pro offline; PARCIAL: la pantalla se bloqueó ~2:40): March (2:04 PM) dice que la promo Black Friday de XREAL NO baja la Aura (sigue $1,099 USD hasta diciembre) — con eso se contesta lo pendiente de la Aura. VA CIRCUITO (1:10 PM, 3 sin leer): Ángeles reenvió un video de 24 s que no se alcanzó a ver (vista previa «Sr luis sosa. Quedó que el alb…»). Liverpool era el bot y cerró la conversación. Sin leer antes de abrir: The Home Depot México 2. Llegaron 2 mensajes a Mau y Juan (2:32–2:33) sin leer.",
-  "det": "wa-hourly-2026-11-16-1424.md",
-  "ts": "2:43 PM"
- },
- {
-  "id": "w-1116-1424-va-video",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "VA CIRCUITO 1:10 PM: Ángeles reenvió un video de 24 s (3 mensajes sin leer, texto completo no visto; vista previa «Sr luis sosa. Quedó que el alb…»). Revísalo.",
-  "det": "wa-hourly-2026-11-16-1424.md",
-  "ts": "1:10 PM"
- },
- {
-  "id": "w-1116-1223-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 12:23–12:35 PM (Juan's; home's pro offline): Paca del Bienestar (12:32): el plan del jueves en la tarde no les queda a Ruben y compañía; proponen vernos después del viernes para café o cena. Manufactura VAC (12:15): llegó la agenda de mañana mar 17 (Omar Lara 10 am; Murillo 10 am; Luis A. 3 pm; Alberto Solís 2:30–3 pm; Taller Jesús). VA CIRCUITO: Ángeles ya contestó «Inalámbrica» sobre la obra de Omar Lara. Siguen: Mary Llamadas, March (feriado/pagos mañana), Erika, Klar, Moniman, XREAL Aura, Ahorro Areli, decirle a tu papá lo de su línea.",
-  "det": "wa-hourly-2026-11-16-1223.md",
-  "ts": "12:33 PM"
- },
- {
-  "id": "w-1116-1223-paca",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Paca del Bienestar",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "Paca del Bienestar 12:32 PM: el plan del jueves en la tarde no les queda a Ruben y compañía (su semana más pesada); proponen vernos después del viernes para café o cena. Contesta si te late otra fecha.",
-  "det": "wa-hourly-2026-11-16-1223.md",
-  "ts": "12:32 PM"
- },
- {
-  "id": "w-1116-1132-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 11:32–11:40 AM (Juan's; home's pro offline): Mary Llamadas (11:27) espera que le contestes cómo verificar que una empresa de turismo es legítima. March (11:25): hoy no hay FIX por feriado (DOF $18.5525; para dólares de hoy se usa $18.6188); Mifel y Totalplay (y la Tesla vencida ayer) se pueden pagar mañana mar 17 por la app sin recargos; mañana vence TC Open. VA CIRCUITO: va Josué a las 12 con la Sra. Lía; Ángeles lleva la factura de brocas FAB'S. Siguen: Erika (te marca por el tip), Manufactura VAC sin respuesta, Klar, Moniman, XREAL Aura (March), Ahorro Areli, decirle a tu papá lo de su línea.",
-  "det": "wa-hourly-2026-11-16-1132.md",
-  "ts": "11:32 AM"
- },
- {
-  "id": "w-1116-1132-mary",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mary Llamadas",
-   "verificado": true,
-   "nota": "1:1 · pendiente"
-  },
-  "txt": "Mary Llamadas 11:27 AM: pregunta cómo confirmar que una empresa de turismo es legítima y no estafa (su mamá quiere que investigues más). Te espera.",
-  "det": "wa-hourly-2026-11-16-1132.md",
-  "ts": "11:27 AM"
- },
- {
-  "id": "w-1116-1132-march-feriado",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "March",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "March 11:25 AM: por el feriado bancario Mifel, Totalplay y la Tesla se pueden pagar mañana mar 17 sin recargos (también vence TC Open mañana).",
-  "det": "wa-hourly-2026-11-16-1132.md",
-  "ts": "11:25 AM"
- },
- {
-  "id": "w-1116-1023-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 10:23–10:35 AM (Juan's; home's pro offline): Erika Lopez Gener contestó 10:14 «Te marco» a tu «llámame cuando puedas» (9:57): está por llamarte por lo del tip. VA CIRCUITO: Alberto Solís no puede hoy, se reprograma para mañana 2:30–3:00 pm (lo lleva Ángeles; subió foto de la agenda de mañana 10:30). Siguen: hoy pagar Mifel y Totalplay, mañana TC Open; Manufactura VAC sin respuesta a lo preguntado 9:25; Klar; Moniman; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Ahorro Areli.",
-  "det": "wa-hourly-2026-11-16-1023.md",
-  "ts": "10:23 AM"
- },
- {
-  "id": "w-1116-1023-erika-llamada",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Erika Lopez Gener",
-   "verificado": true,
-   "nota": "1:1 · pendiente"
-  },
-  "txt": "Erika Lopez Gener 10:14 AM: contestó «Te marco» a tu «Amiga que bueno, llámame cuando puedas» (9:57). Contesta su llamada para lo del tip.",
-  "det": "wa-hourly-2026-11-16-1023.md",
-  "ts": "10:14 AM"
- },
- {
-  "id": "w-1116-1023-va-solis",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "informativo"
-  },
-  "txt": "VA CIRCUITO (10:22–10:30): Alberto Solís no puede hoy; quedó para mañana de 2:30 a 3:00 pm (Ángeles lo atiende y subió la foto de la agenda de mañana). Falta confirmar quién fue hoy a la ventanita de Chuburná.",
-  "det": "wa-hourly-2026-11-16-1023.md",
-  "ts": "10:30 AM"
- },
- {
-  "id": "w-1116-0924-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 9:24–9:41 AM (Juan's; home's pro offline): sin urgentes nuevos. Klar (8:56) insiste otra vez: completa la activación del crédito en la app. Manufactura VAC: a las 9:25 se mandó la pregunta de pendientes de hoy (foto del sábado) y nadie ha contestado. Siguen: hoy pagar Mifel y Totalplay, mañana TC Open; quién va hoy a la ventanita de VA CIRCUITO en Chuburná; Erika (tip); March espera sobre XREAL Aura; don Jesús Gómez mañana (VA CIRCUITO).",
-  "det": "wa-hourly-2026-11-16-0924.md",
-  "ts": "9:40 AM"
- },
- {
-  "id": "w-1116-0924-klar",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Klar",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "Klar 8:56 AM: tu proceso de activación de crédito sigue pendiente; entra a la app de Klar (el envío de la tarjeta física requiere completarlo).",
-  "det": "wa-hourly-2026-11-16-0924.md",
-  "ts": "8:56 AM"
- },
- {
-  "id": "w-1116-0832-erika-tip",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Erika Lopez Gener",
-   "verificado": true,
-   "nota": "1:1 · pendiente"
-  },
-  "txt": "Erika Lopez Gener 8:03 AM: contestó a tu mensaje de anoche (9:54–9:55 PM, «te quería pedir un tip»): «Hola Mau, me dormí súper temprano». Está esperando que le hagas la pregunta del tip.",
-  "det": "wa-hourly-2026-11-16-0832.md",
-  "ts": "8:03 AM"
- },
- {
-  "id": "w-1116-0832-miriam-bibiana",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Miriam Gestión Cobranza",
-   "verificado": true,
-   "nota": "1:1 · ya pagado"
-  },
-  "txt": "Miriam Gestión Cobranza 8:00 AM: comprobante Santander 16/11/2026 7:24 AM por $1,500.00 a la cuenta de Bibiana Jazmín Baas Pérez («Pago comisión Sra. Bibiana»). Informativo: la comisión ya quedó pagada.",
-  "det": "wa-hourly-2026-11-16-0832.md",
-  "ts": "8:00 AM"
- },
- {
-  "id": "w-1116-0832-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 16 nov 8:32–8:41 AM (Juan's; home's pro offline): NUEVO Erika Lopez Gener 8:03 AM contestó «Hola Mau, me dormí súper temprano» a tu mensaje de anoche del tip; espera que le hagas la pregunta. Miriam Gestión Cobranza 8:00 AM mandó el comprobante Santander 7:24 AM por $1,500 a Bibiana Jazmín Baas Pérez («Pago comisión Sra. Bibiana»): ya quedó pagada. INVEX fue publicidad. Siguen: hoy Mifel y Totalplay; mañana TC Open; VA CIRCUITO ventanita Chuburná hoy; Moniman sorteo del intercambio (le contestaste anoche con un sticker); impermeabilización con la tía; March XREAL Aura; Manufactura VAC foto de pendientes de lunes; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; don Jesús Gómez mar 17; Klar y Ahorro Areli. Contador 31.",
-  "det": "wa-hourly-2026-11-16-0832.md",
-  "ts": "8:41 AM"
- },
- {
-  "id": "w-1115-2130-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Paca del Bienestar",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 9:30–9:37 PM (Juan's): sin urgentes nuevos. Lo nuevo fue Paca del Bienestar (10 mensajes sociales sobre la Feria de Xmatkuil, sin acción; re-marcado no leído). Tú ya contestaste en Mau y Juan (9:32) y a Moniman (9:34). Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli; REDES VA PRIVADO disfraz de gato a Yatsi jue 19. Contador 30.",
-  "det": "wa-hourly-2026-11-15-2130.md",
-  "ts": "9:37 PM"
- },
- {
-  "id": "w-1115-2000-moniman",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Moniman",
-   "verificado": true,
-   "nota": "pendiente"
-  },
-  "txt": "Moniman (8:00–8:01 PM): pregunta cómo o cuándo se sortea el nombre del intercambio, porque nunca ha usado esa app (mandó un sticker). Espera tu respuesta: dile cuándo/cómo será el sorteo y explícale la app.",
-  "det": "wa-hourly-2026-11-15-2028.md",
-  "ts": "8:00 PM"
- },
- {
-  "id": "w-1115-2028-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Moniman",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 8:28–8:30 PM (Juan's): NUEVO Moniman (8:00–8:01 PM) pregunta cómo o cuándo se va a sortear el nombre del intercambio, porque nunca ha usado esa app, y mandó un sticker; espera tu respuesta (contéstale cuándo/cómo será el sorteo y explícale la app). Mau y Juan sigue no leído (último mensaje es el solar). Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; (social) Izzi «¿Estás en Detox social?». Contador 30.",
-  "det": "wa-hourly-2026-11-15-2028.md",
-  "ts": "8:30 PM"
- },
- {
-  "id": "w-1115-1929-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 7:29–7:31 PM (Juan's): sin actividad nueva desde las 6:30; no se abrió nada. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli; REDES VA PRIVADO disfraz de gato a Yatsi jue 19. Contador 30.",
-  "det": "wa-hourly-2026-11-15-1929.md",
-  "ts": "7:30 PM"
- },
- {
-  "id": "w-1115-1832-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 6:32–6:36 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue Mau y Juan: Izzi preguntó «Estás bien?» y «Estás en Detox social?» (6:04); ya le contestaste lo anterior, social y sin acción obligada. ZaMen ya lo leíste. Siguen: pagar TC Open y Tesla Santander, impermeabilización con la tía, VA CIRCUITO ventanita Chuburná."
- },
- {
-  "id": "w-1115-1722-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "ZaMen",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 5:22–5:29 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue ZaMen: Sam escribió «vamos al kayak» (4:46), social y sin acción. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
-  "det": "wa-hourly-2026-11-15-1722.md",
-  "ts": "5:29 PM"
- },
- {
-  "id": "w-1115-1629-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "ZaMen",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 4:29–4:32 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue ZaMen: plática social, ya salieron y nadie necesita nada. Paca del Bienestar ya lo leíste tú. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
-  "det": "wa-hourly-2026-11-15-1629.md",
-  "ts": "4:31 PM"
- },
- {
-  "id": "w-1115-1528-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 3:28–3:30 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue Paca del Bienestar (stickers, social, sin acción). Match Veronica ya lo leíste tú («Ya voy», 2:46) y se cerró. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
-  "det": "wa-hourly-2026-11-15-1528.md",
-  "ts": "3:30 PM"
- },
- {
-  "id": "w-1115-1423-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 2:23–2:27 PM (Juan's; home's pro offline): Match Veronica te pregunta «Llevo a Yani ? O mejor no» (2:24) para la fiesta; es social y sigue sin respuesta tuya. ZaMen ya lo leíste tú. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
-  "det": "wa-hourly-2026-11-15-1423.md",
-  "ts": "2:27 PM"
- },
- {
-  "id": "w-1115-1331-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 1:31–1:35 PM (Juan's; home's pro offline): sin urgentes nuevos. Match Veronica (plática de planes/fiesta, sin acción) y ZaMen (maletas ya contestado: «no gracias»; stickers). Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 31."
- },
- {
-  "id": "w-1115-1230-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "ZaMen",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 12:30–12:37 PM (Juan's; home's pro offline): NUEVO en ZaMen, Mauricio Izzi (Vidrios Y Aluminios Circuito) pregunta «Necesitan algo de sus maletas?» (12:35; antes «Estamos en la casa» 12:34); nadie ha contestado. Tilapios Merida es plática social. Siguen: hoy pagar TC Open y Tesla Santander; impermeabilización con la tía; VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March espera respuesta); foto pendientes Manufactura VAC; Saul disfraz de gato jue 19; don Jesús Gómez mar 17; Klar activar crédito; Ahorro Areli; borradores sin enviar en Sweet home y Angeles Vidrios.",
-  "det": "wa-hourly-2026-11-15-1230.md",
-  "ts": "12:37 PM"
- },
- {
-  "id": "w-1115-1131-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 11:31–11:36 AM (Juan's; home's pro offline): sin urgentes nuevos. Match Veronica (plática, «Si claro» 11:26), Paca del Bienestar y Tilapios Merida son pláticas sociales, sin acción. Siguen: hoy pagar TC Open y Tesla Santander; impermeabilización con la tía; VA CIRCUITO ventanita Chuburná lunes (lo ve Ángeles); XREAL Aura (March); Sweet home: borrador repetido; Manufactura VAC foto pendientes lunes; Klar/Ahorro Areli."
- },
- {
-  "id": "w-1115-1025-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 10:25–10:47 AM (Juan's; home's pro offline): NUEVO Match Veronica Mendicuti te pregunta «le respondo algo?» (10:32) sobre ir a lo de abuelito / movimiento en Montecristo; te espera. Paca del Bienestar es plática social. Siguen: hoy pagar TC Open y Tesla Santander; impermeabilización con la tía (10:00); VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March); foto pendientes Manufactura VAC; Saul disfraz de gato jue 19; don Jesús Gómez mar 17; Klar activar crédito; borradores sin enviar en Sweet home y Angeles Vidrios.",
-  "det": "wa-hourly-2026-11-15-1025.md",
-  "ts": "10:47 AM"
- },
- {
-  "id": "w-1115-0928-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 9:28–9:31 AM (Juan's): sin urgentes ni no leídos nuevos (contador 33 sin cambio); solo actividad tuya (Match Veronica 8:55). Siguen: hoy pagar TC Open y Tesla Santander; 10:00 decirle a la tía lo de la impermeabilización; VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March espera respuesta); foto pendientes Manufactura VAC; Saul disfraz de gato jue 19; don Jesús Gómez mar 17; Klar activar crédito; borrador sin enviar en Sweet home.",
-  "det": "wa-hourly-2026-11-15-0928.md",
-  "ts": "9:29 AM"
- },
- {
-  "id": "w-1115-0831-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 15 nov 8:31–8:36 AM (Juan's): sin urgentes nuevos de personas (contador 33 sin cambio). March (resumen semanal 7:07): hoy pagar TC Open (vence mar 17) y Tesla Santander vence hoy; 10:00 decirle a la tía lo de la impermeabilización; vuelo Puebla sáb 21 es de Pablo y Samantha (check-in mié 18 11:37); mié 18 TC Plata y clase Unani; pendiente recoger Súper Crédito Inbursa. Siguen: VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March espera respuesta); foto pendientes Manufactura VAC; borrador sin enviar en Sweet home.",
-  "det": "wa-hourly-2026-11-15-0831.md",
-  "ts": "8:36 AM"
- },
- {
-  "id": "w-1114-2022-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 8:22–8:24 PM (Juan's): sin urgentes ni no leídos nuevos (contador 35→33, leíste desde otro dispositivo). Siguen: VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» en Manufactura VAC; préstamo a Jesús Aluminiero con Ángeles; Saul disfraz de gato jue 19; don Jesús Gómez martes 17; Klar activar crédito; borrador sin enviar en Sweet home.",
-  "det": "wa-hourly-2026-11-14-2022.md",
-  "ts": "8:24 PM"
- },
- {
-  "id": "w-1114-1831-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 6:31–6:33 PM (Juan's; home's pro offline): sin urgentes nuevos. Solo Memes and Sht (meme de Instagram, sin acción) y Paca del Bienestar (plática de Mario Kart/Ocarina, sin acción). Siguen: borrador repetido del recordatorio en Sweet home (se puede borrar); Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC; VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-14-1831.md",
-  "ts": "6:33 PM"
- },
- {
-  "id": "w-1114-1726-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 5:26–5:31 PM (Juan's; home's pro offline): sin urgentes nuevos. Solo Paca del Bienestar (plática casual, sin acción). Siguen: borrador repetido del recordatorio en Sweet home (se puede borrar); Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC; VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-14-1726.md",
-  "ts": "5:31 PM"
- },
- {
-  "id": "w-1114-1631-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 4:31–4:34 PM (Juan's; home's pro offline): sin urgentes nuevos. Sweet home 4:25 PM: Arely avisó «Cierre ya m voy» (hoy no se ve en el grupo su aviso de llegada; solo el cierre). Siguen: borrador repetido del recordatorio de las 2:06 en el cuadro de Sweet home (ya se envió; se puede borrar); Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC (1:57); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Plinio por tu gripe; Jose Sabido «Todo biem y tu?»; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-14-1631.md",
-  "ts": "4:34 PM"
- },
- {
-  "id": "w-1114-1523-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 3:23–3:27 PM (Juan's; home's pro offline): sin urgentes nuevos; solo tu link de Instagram en ZaMen (2:52 PM). Siguen: Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC (1:57); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Plinio por tu gripe; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17. Aviso: hay un borrador sin enviar en Sweet home («Hola Arely, recordatorio de las 2:…») — decide si se manda o se borra.",
-  "det": "wa-hourly-2026-11-14-1523.md",
-  "ts": "3:27 PM"
- },
- {
-  "id": "w-1114-1422-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 2:22–2:31 PM (Juan's; home's pro offline): sin urgentes nuevos. ZaMen 2:10 PM: Sam te pregunta «@Mendicuti ya llegaste?» (sin respuesta tuya). Manufactura VAC 1:57 PM: Mostrador mandó foto «Pendientes para el lunes» (foto no visible desde aquí; revísala). Jose Sabido: «Todo biem y tu?» (opcional). Siguen: VA CIRCUITO quién va el lunes a la ventanita en Chuburná (lo ve Ángeles); préstamo de 15 a Jesús Aluminiero con Ángeles; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Plinio por tu gripe; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-14-1422.md",
-  "ts": "2:31 PM"
- },
- {
-  "id": "w-1114-1324-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 1:24–1:33 PM (Juan's; home's pro offline): sin urgentes nuevos. VA CIRCUITO 1:15: Ángeles mandó la agenda del lunes 16 (Santiago: Alberto Solís 12 pm · Jesús: taller · Armando: Elsy Ripoll 8:30 · Josué: Luis Sosa 10 am) y Mostrador pregunta quién va el lunes a rectificar una ventanita en Chuburná (lo resuelve Ángeles). Plinio Lavin te preguntó por tu gripe (12:24). Siguen: préstamo de 15 a Jesús Aluminiero con Ángeles; Saul disfraz de gato para Yatsi el jue 19; don Jesús Gómez martes 17; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-14-1324.md",
-  "ts": "1:32 PM"
- },
- {
-  "id": "w-1114-1222-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 12:22–12:29 PM (Juan's; home's pro offline): sin urgentes nuevos. Jesús Aluminiero pidió un préstamo de 15 (11:39); le dijiste que lo vea con Ángeles y aceptó (11:49), queda en manos de Ángeles. Siguen: Saul (REDES VA PRIVADO) disfraz de gato para Yatsi el jue 19; VA CIRCUITO don Jesús Gómez martes 17 y agenda; Klar completar activación del crédito; Ahorro Areli (cuánto se le paga + foto de libreta); Herramax calidad 1 h; Erika te espera la llamada; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-14-1222.md",
-  "ts": "12:30 PM"
- },
- {
-  "id": "w-1114-1027-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 10:27–10:39 AM (Juan's; home's pro sin WhatsApp abierto): sin urgentes nuevos. REDES VA PRIVADO 10:17: Saul pide prestado tu disfraz de gato para que Yatsi grabe un video «el siguiente jueves» (19 nov); dijiste «Si claro» → tenlo listo. VA CIRCUITO 9:36: Ángeles — don Jesús Gómez (Xcanatún) iría el martes 17, el vidrio de Luis Sosa ya está, la agenda se está trabajando (confirma día/hora). FACEBOOK VA: promos fuera del Buen Fin siguen igual (Freddy «Si»). Siguen: Klar (activar crédito para la tarjeta física), Club privee (comida/encuesta), Ahorro Areli (cuánto se le paga y foto; tú «Ok» 10:05), Sweet home (lista del súper), Mau y Juan (restaurante, pieza del préstamo). Hoy 10:00 AM Herramax a pararte 1 h por calidad.",
-  "det": "Archivo ronda 10:27 (contador final 31)"
- },
- {
-  "id": "w-1114-0925-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 9:25–9:36 AM (Juan's; home's pro sin WhatsApp abierto): sin urgentes nuevos. Hoy 10:00 AM Herramax a pararte 1 h por calidad; comida con Tía Gaby (Club privee) y Alan García 1:30 PM. Klar 8:57 AM: completa la activación del crédito en la app para que te envíen la tarjeta física (aviso repetido desde 11 nov). Mau y Juan: Izzi 9:20 «Buenos días», te recoge en la Forester. Sweet home: sigue sin verse la lista del súper. Ahorro Areli: falta cuánto se le paga y foto de libreta.",
-  "det": "wa-hourly-2026-11-14-0925.md",
-  "ts": "9:36 AM"
- },
- {
-  "id": "w-1114-0822-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 14 nov 8:22–8:45 AM (Juan's; home's pro sin WhatsApp abierto): sin urgentes nuevos. Hoy 10:00 AM Herramax a pararte 1 h por calidad; comida con Tía Gaby (Club privee, ya no marcado: verifica si ya respondiste) y Alan García 1:30 PM. Mau y Juan: Izzi 7:50 AM «Te amo Mai lob», te recoge en la Forester. Sweet home: Arely salió vie 5:09 PM; sigue sin verse la lista del súper. Ahorro Areli: falta cuánto se le paga y foto de libreta. Jose Sabido: solo charla (minoxidil)."
- },
- {
-  "id": "w-1113-2129-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 9:29–9:33 PM (Juan's): sin mensajes entrantes nuevos desde 7:28 PM (contador 35). Siguen: Club privee — Tía Gaby te invita a comer mañana sáb 14 + encuesta «Qué quieren comer» (falta confirmar y votar); Ahorro Areli — Arely «No voy a ahorrar esta semana», falta cuánto se le paga y la foto de la libreta; Sweet home — lista del súper sin verse. Abiertos: confirmar con Izzi lo de mañana, restaurante que preguntó Izzi, Erika Lopez (llamarle), Herramax parada 1 h por calidad, papá cambio de línea, 7 fotos cancel baño Ángeles, promociones 15% a las chavas, pagos Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17."
- },
- {
-  "id": "w-1113-2025-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 8:25–8:28 PM (Juan's): sin mensajes entrantes nuevos desde 7:28 PM. Siguen: Club privee — Tía Gaby te invita a comer mañana sáb 14 + encuesta «Qué quieren comer» (falta confirmar y votar); Ahorro Areli — Arely «No voy a ahorrar esta semana», falta cuánto se le paga y la foto de la libreta; Sweet home — lista del súper sin verse. Abiertos: confirmar con Izzi lo de mañana, restaurante que preguntó Izzi, Erika Lopez (llamarle), Herramax parada 1 h por calidad, papá cambio de línea, 7 fotos cancel baño Ángeles, promociones 15% a las chavas, pagos Tesla dom 15 / Mifel y Totalplay lun 16 / Open mar 17, promedio de nómina a Ángeles, archivos fin de mes Rodrigo Martínez.",
-  "det": "wa-hourly-2026-11-13-2025.md",
-  "ts": "8:28 PM"
- },
- {
-  "id": "w-1113-1924-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 7:24–7:28 PM (Juan's): Club privee — Tía Gaby te invita a comer mañana sáb 14 y hizo encuesta «Qué quieren comer» (Arrachera 1 voto); falta confirmar y votar. Ahorro Areli — Arely 7:26 PM: «No voy a ahorrar esta semana»; sigue faltando cuánto se le paga y la foto de la libreta. Sweet home: lista del súper sin verse (Arely salió 5:09 PM). Abiertos: confirmar con Izzi lo de mañana, restaurante que preguntó Izzi, Erika Lopez (llamarle), Herramax parada 1 h por calidad, papá cambio de línea, 7 fotos cancel baño Ángeles, promociones 15% a las chavas, pagos Tesla dom 15 / Mifel y Totalplay lun 16 / Open mar 17, promedio de nómina a Ángeles, archivos fin de mes Rodrigo Martínez.",
-  "det": "wa-hourly-2026-11-13-1924.md",
-  "ts": "7:28 PM"
- },
- {
-  "id": "w-1113-1825-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 6:25–6:35 PM (Juan's; home's pro bloqueada): sin novedades urgentes. Plinio Lavin: plática personal, sin acción. Mau y Juan: sin mensajes nuevos de Izzi desde 5:26. Abiertos: Sweet home — lista del súper del sábado sin verse (Arely salió 5:09 PM); confirmar con Izzi lo de mañana; nombre del restaurante; pieza del préstamo; Erika Lopez (llamarle); decirle a tu papá lo de su línea; ir a Herramax 1 hora por calidad; 7 fotos de cancel de baño (VA CIRCUITO); promos Herramax 15% a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-13-1825.md",
-  "ts": "6:35 PM"
- },
- {
-  "id": "w-1113-1729-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 5:29–5:38 PM (Juan's; home's pro bloqueada): Sweet home — Arely cerró y salió 5:09 PM (~1 h 20 min antes de lo habitual) sin verse la lista del súper del sábado pedida a las 2:11 PM. Mau y Juan — Izzi ofrece recogerte mañana en la Forester en la entrada del pueblo (hoyos profundos); ya le diste gracias 5:32. Erika Lopez Gener te dijo «Márcame» (5:37). Abiertos: nombre del restaurante que preguntó Izzi; pieza que falta del préstamo; Plinio Lavin plan de hoy; decirle a tu papá lo de su línea; ir a Herramax 1 hora por calidad; 7 fotos de cancel de baño (VA CIRCUITO); promos Herramax 15% a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-13-1729.md",
-  "ts": "5:38 PM"
- },
- {
-  "id": "w-1113-1628-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 4:28–4:35 PM (Juan's; home's pro offline): Mau y Juan — Mauricio Izzi pregunta «¿Te acuerdas cómo se llama el restaurante a donde fuimos?» (4:28), espera tu respuesta. VA CIRCUITO / Manufactura VAC: la agenda del sáb 14 suma Alan García 1:30–2:00 PM con Armando (Ángeles, 4:16); tintex de 10 sí hay en bodega. Abiertos: pieza que falta del préstamo con Izzi; Plinio Lavin pregunta cómo te sientes (2:46 PM); decirle a tu papá lo de su línea; ir a Herramax 1 hora por calidad; 7 fotos de cancel de baño (VA CIRCUITO); promos Herramax 15% (13–17 nov) a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-13-1628.md",
-  "ts": "4:35 PM"
- },
- {
-  "id": "w-1113-1525-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 3:25–3:35 PM (Juan's; home's pro con pantalla bloqueada): VA CIRCUITO cerró la agenda del sáb 14 (Luis Álvarez 10 AM con Emmanuel, Jonathan y Enrique; Elsy Ripoll 11:30 con Armando); lo del tintex/camioneta lo resuelven Freddy y Ángeles. Herramax REDES: Arianne pregunta a Nabile por un ejemplo y una imagen de la ventosa. Paca del Bienestar cerrado; DiDi Card promo. Abiertos: Plinio Lavin pregunta cómo te sientes y si sigue lo de hoy (2:46 PM); Mau y Juan: pieza que falta del préstamo con Mauricio Izzi; decirle a tu papá lo de su línea (recordatorio 11:00); ir a Herramax 1 hora por calidad (10:00); 7 fotos de cancel de baño (VA CIRCUITO 11:18); promos Herramax 15% (13–17 nov) a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-13-1525.md",
-  "ts": "3:35 PM"
- },
- {
-  "id": "w-1113-1326-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 1:26–1:35 PM (Juan's; home's pro inalcanzable): VA CIRCUITO — Yatziri pide a Ángeles sus pendientes de mañana (1:22). Paca del Bienestar: Jose Sabido busca donador de sangre para su papá (1:12). Klar sigue pidiendo activar el crédito. Abiertos: decirle a tu papá lo de su línea (recordatorio 11:00), 7 fotos de cancel de baño de Ángeles (VA CIRCUITO 11:18), promociones Herramax 15% (13–17 nov) a las chavas, Gema comida la próxima semana, Erika $1,485 Banorte, Ahorro Areli (Arely debe decir cuánto ahorra y cuánto se le paga). Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
-  "det": "wa-hourly-2026-11-13-1326.md",
-  "ts": "1:35 PM"
- },
- {
-  "id": "w-1113-1229-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 12:29–12:38 PM (terminó en Juan's; home's pro inalcanzable): sin no leídos nuevos. ZaMen: Pabs «Ya llegó Arely, le abrimos» (11:34), lo de Sweet home quedó cerrado. Mau y Juan: dos videos de Juan (11:56, 12:04 abriendo caja FedEx), sin acción. Siguen abiertos: decirle a tu papá lo de su línea (recordatorio 11:00), 7 fotos de cancel de baño de Ángeles en VA CIRCUITO (11:18), promociones Herramax 15% a las chavas, Erika $1,485 Banorte, Ahorro Areli.",
-  "det": "wa-hourly-2026-11-13-1229.md",
-  "ts": "12:37 PM"
- },
- {
-  "id": "w-1113-1127-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 11:27–11:36 AM (Juan's): Sweet home — Arely (11:32) «M abre»; a las 10:52 esperaba que pasara la lluvia, parece que ya llegó y pide que le abran; VA CIRCUITO — Ángeles mandó 7 fotos de un cancel de baño (11:18) sin texto; recordatorio 11:00: decirle a tu papá que su línea la tienes que cambiar de compañía; Herramax REDES — Nabile mandó fotos/videos de la activación Buen Fin; Mau y Juan — Juan «Super» a lo de Sisal.",
-  "det": "leído 11:27–11:36"
- },
- {
-  "id": "w-1113-1024-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 10:24–10:37 AM (Juan's; home's pro bloqueada/inalcanzable): VA CIRCUITO — Freddy (9:40) pregunta quién se queda con Morgan, tiene cristales para cortar; Herramax REDES — 15% en toda la tienda del 13 al 17 nov, nadie avisó; Mejora continua — ventiladores amarillos para evento de doña Fátima; Jenny Cen mandó tabla por sucursal; Match ruta de tortas 11:00 AM; calidad Herramax 10:00 (recordatorio).",
-  "det": "leído 10:24–10:37"
- },
- {
-  "id": "w-1113-0928-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 9:28–9:40 AM (Juan's; home's pro bloqueada): NUEVO Mau y Juan (8:43) — dale los controles a Yoanka; VA CIRCUITO — Santiago no llegó con el cliente del señor Luis ni contesta, Ángeles va con Emmanuel (9:31) y Freddy pregunta qué hizo Santiago esta semana; Memorae (9:00) — pasar todas las promociones a las chavas; Match Verónica respondió para las 11.",
-  "det": "wa-hourly-2026-11-13-0928.md"
- },
- {
-  "id": "w-1113-0830-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda vie 13 nov 8:30–8:40 AM (Juan's; home's pro inalcanzable): NUEVO Gema depositó el interés de noviembre a STP (5:49 AM, monto no visible; comida la próxima semana); Luis Alberto: casa de Sisal lista desde ayer (puedes llegar antes); March: pagos Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17; Tesla app mensaje nuevo.",
-  "det": "wa-hourly-2026-11-13-0830.md"
- },
- {
-  "id": "w-1113-0801-gema",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Gema Celeste Gonzalez Sal",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Gema 8:01–8:03 AM: te depositó el interés de noviembre (SPEI a STP, op. 13 nov 5:49 AM; monto no visible). Confirma que llegó; «nos debemos la comida», la próxima semana se ponen de acuerdo.",
-  "det": "wa-hourly-2026-11-13-0830.md"
- },
- {
-  "id": "w-1113-0759-sisal",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Luis Alberto rosado fortuny",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Luis Alberto 7:59 AM: la casa de Sisal (Baak'el Nah) la prepararon desde ayer y ya está lista por si quieres llegar antes (check-in 3 PM, check-out antes de 11 AM). Avísale a qué hora llegas.",
-  "det": "wa-hourly-2026-11-13-0830.md"
- },
- {
-  "id": "w-1112-2127-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 9:27–9:33 PM (Juan's): sin novedades accionables (solo Paca del Bienestar social y encuesta LBP Academy). Ahorro Areli: Arely mandó foto de libreta (6:43 PM) pero sigue sin decir cuánto ahorra ni cuánto se le paga. Erika Lopez te dijo «Si márcame» (8:45 PM). Match Verónica: mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Abiertos: Xavi Tienda, O. Gina automatizaciones, VA Circuito Changan/cristal, devolución CEDIS Giovanni, promedio de nómina a Ángeles, Rodrigo Martínez archivos fin de mes, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-2127.md",
-  "ts": "9:33 PM"
- },
- {
-  "id": "w-1112-2029-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 8:29–8:33 PM (Juan's): sin novedades accionables. Ahorro Areli: Arely mandó foto de libreta (6:43 PM) pero sigue sin decir cuánto ahorra ni cuánto se le paga. Sweet home: Arely «Cierre ya sali» 7:04 PM. Erika Lopez «Como sigues?» sin responder. Match Verónica: mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Abiertos: Xavi Tienda, O. Gina automatizaciones, VA Circuito Changan/cristal, devolución CEDIS Giovanni, promedio de nómina a Ángeles, Rodrigo Martínez archivos fin de mes, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-2029.md",
-  "ts": "8:33 PM"
- },
- {
-  "id": "w-1112-1928-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 7:28–7:36 PM (Juan's): Arely mandó la FOTO de la libreta de Ahorro Areli (6:43 PM: 17, 24, 31 oct y 7 nov $500 c/u + renglón cortado «… noviembre 500») pero NO dijo cuánto ahorra ni cuánto se le paga hoy. Sweet home: Arely avisó «Cierre ya sali» 7:04 PM. Erika Lopez pregunta «Como sigues?» (6:59, sin responder). Match Verónica: mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Abiertos: Xavi Tienda en tu casa, O. Gina automatizaciones, VA Circuito camioneta Changan/cristal Luis Sosa, devolución CEDIS Giovanni, promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-1928.md",
-  "ts": "7:36 PM"
- },
- {
-  "id": "w-1112-1824-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 6:24–6:32 PM (Juan's): Match Verónica Mendicuti recuerda mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Ventas y promos HERRAMAX y Paca del Bienestar solo informativos. Abiertos: Xavi Tienda en tu casa, O. Gina automatizaciones, VA Circuito camioneta Changan/cristal Luis Sosa, devolución CEDIS Giovanni, promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-1824.md",
-  "ts": "6:32 PM"
- },
- {
-  "id": "w-1112-1729-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 5:29–5:45 PM (Juan's; home's pro inalcanzable al inicio): Giovanni Herramax pasa mañana el bono de tickets a Miriam (cerrado). Xavi Tienda sigue en tu casa desde 3:19 PM. O. Gina reaccionó 👍 a una foto (5:10): confirma si ya quedaron las automatizaciones. Herramax REDES: Nabile pide aclarar promos nov/dic. Mañana vie 13 nov: activación Buen Fin Herramax 9–12. Abiertos: promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-1729.md",
-  "ts": "5:45 PM"
- },
- {
-  "id": "w-1112-1628-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 4:28–4:37 PM (Juan's; home's pro se bloqueó e quedó inalcanzable): VA CIRCUITO — Ángeles (4:30) pregunta qué se sabe de la camioneta Changan y (4:34) si don Enrique puede ir por el cristal de Luis Sosa. Xavi Tienda sigue en tu casa desde 3:19 PM. Abiertos: O. Gina automatizaciones, devolución CEDIS/bono tickets (Giovanni), promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz. Mañana vie 13 nov: activación Buen Fin Herramax 9–12.",
-  "det": "Álbum de 2 fotos en VA CIRCUITO no se pudo ver. wa-hourly-2026-11-12-1628.md",
-  "ts": "4:37 PM"
- },
- {
-  "id": "w-1112-1527-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 3:27–3:40 PM (Juan's; home's pro con pantalla bloqueada): Xavi Tienda ya está en tu casa desde 3:19 PM esperando (cosas de Navidad); abrirle/avisar a Ruben Aldana. Herramax REDES flyer publicado; Match Verónica cerrado. Abiertos: O. Gina automatizaciones, Giovanni (devolución CEDIS, ya llegó a tu correo), promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-1527.md",
-  "ts": "3:40 PM"
- },
- {
-  "id": "w-1112-1433-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 2:33–2:47 PM (Juan's; home's pro inalcanzable): O. Gina ya terminó las comisiones (2:32) y vuelve a pedir «¿mandarme hoy las automatizaciones?» (2:44, tercera vez hoy). Herramax: activación Buen Fin mañana vie 13 nov 9 AM–12 PM (flyer aprobado). ZaMen: playa mañana ~12–1. Xavi Tienda contestó «Ok» a ir a las 3 (Ruben Aldana debe abrirles). Abiertos: Giovanni (devolución CEDIS + bono tickets Miriam), promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-1433.md",
-  "ts": "2:48 PM"
- },
- {
-  "id": "w-1112-1332-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 1:32–1:45 PM (Juan's; home's pro AX vacío y luego inalcanzable): O. Gina pide la automatización (1:03, insistió 1:20 «Hoy paso las comisiones»); Giovanni Herramax mandó la devolución CEDIS a tu correo y recordó el bono de tickets con Miriam para vendedoras. Abiertos: promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos de fin de mes de Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, Ruben Aldana (avisar cuando lleguen Xavi y Areli ~3 PM).",
-  "det": "Cerrado: junta Mejora continua suspendida (René 12:35). wa-hourly-2026-11-12-1332.md",
-  "ts": "1:44 PM"
- },
- {
-  "id": "w-1112-1226-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 12:26–12:45 PM (Juan's; home's pro con AX vacío): Ruben Aldana abrirá a Xavi y Areli ~3 PM — avísale cuando lleguen. Siguen pendientes: promedio de nómina a Ángeles, IA de citas de Vidrios y Aluminios Circuito, archivos de fin de mes de Rodrigo Martínez, fecha de instalación Xcanatún (VA CIRCUITO), Erika Lopez $1,485 Banorte.",
-  "det": "Cerrados: René llaves VDS; Ruben publicará activación Buen Fin. Sweet home: Arely 11:36 «M abres».",
-  "ts": "12:44 PM"
- },
- {
-  "id": "w-1112-1126-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 11:26–11:36 AM (Juan's; home's pro otra vez captura negra): VA CIRCUITO operativo (cristal Luis Sosa listo en Vidrio Bisel; visita doctor después de 2 hasta 5:30). Herramax: activación Buen Fin vie 13 nov 9–12 con tómbola; Nabile pide publicarla en la página (Herramax REDES). Openbank/Mariana: promos. Abiertos: promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos de fin de mes de Rodrigo, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio nota de voz.",
-  "det": "wa-hourly-2026-11-12-1126.md"
- },
- {
-  "id": "w-1112-1029-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 10:29–10:36 AM (Juan's; home's pro dio pantalla negra e inalcanzable): René Herramax: junta suspendida, viene a tu lugar («Voy» 10:29). VA CIRCUITO: pedido urgente regadera Dr. Rafael Domínguez (QR de acceso; operativo entre Ángeles y Mostrador). Jo Alcocer: promo Buen Fin (publicidad). Abiertos: mandar a Ángeles promedio de nómina, revisar IA de citas VA Circuito Mostrador, archivos de fin de mes Rodrigo Martínez, Herramax REDES (Buen Fin), instalación VA CIRCUITO Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
-  "det": "wa-hourly-2026-11-12-1029.md"
- },
- {
-  "id": "w-1112-0931-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 9:31–9:38 AM (Juan's; home's pro sin accesibilidad): nuevo no urgente: CONTEO TIENDA devolución Carlos Madariaga, VA CIRCUITO camioneta mañana (Ángeles dijo que sí), Herramax REDES Nabile pide promos Buen Fin (Saul mandó video). Gabriel Canto 9:35 nuevo sin abrir. Abiertos: avisar HOY a René Herramax si hay junta o se pospone, promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes de Rodrigo Martínez, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte, Plinio nota de voz.",
-  "det": "wa-hourly-2026-11-12-0931.md"
- },
- {
-  "id": "w-1112-0827-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda jue 12 nov 8:27–8:36 AM (Juan's; home's pro se cayó a media ronda): nada nuevo accionable. Abiertos: avisar HOY a René Herramax si hay junta o se pospone (y confirmar hora Mejora continua), mandar a Ángeles el promedio de nómina, revisar IA de citas VA Circuito Mostrador, archivos de fin de mes de Rodrigo Martínez, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte, Plinio nota de voz.",
-  "det": "wa-hourly-2026-11-12-0827.md"
- },
- {
-  "id": "w-1111-2130-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 9:30–9:33 PM (Juan's): nada nuevo accionable. Solo Luis Alberto rosado fortuny (guía Baak'el Nah Sisal 7:12 AM; tú «Mil gracias» 8:59 PM). Pendientes: avisar mañana a René Herramax si hay junta; mandar a Ángeles promedio de nómina (recordatorio macOS); revisar IA de citas VA Circuito; Rodrigo Martínez archivos de fin de mes.",
-  "det": "wa-hourly-2026-11-11-2130.md"
- },
- {
-  "id": "w-1111-2030-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 8:30–8:33 PM (Juan's): nada nuevo accionable. Ya contestaste a René Herramax (junta por definir, «mañana te digo» → avisarle mañana si hay junta jueves) y a Erika (docs Plata, nota de voz). CONTEO TIENDA: conteo acabado, solo capturando.",
-  "det": "wa-hourly-2026-11-11-2030.md"
- },
- {
-  "id": "w-1111-1930-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 7:30–7:34 PM (Juan's): nada nuevo accionable. Mercado Libre 6:59: colchón entregado (cerrado). Tilapios Merida 7:30: Erika mandó pago $200 Soka Gakkai y vuelos Viva GDL→MID 4–9 ene (contestaste «Omg»). Siguen abiertos: René Herramax 3:59 (¿estás o de viaje?), mandarle a Ángeles el promedio de nómina, confirmar hora junta Mejora continua jue 12, revisar IA de citas Circuito Mostrador, archivos fin de mes de Rodrigo, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte (sin confirmar), Plinio nota de voz.",
-  "det": "wa-hourly-2026-11-11-1930.md"
- },
- {
-  "id": "w-1111-1826-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 6:26–6:43 PM (home's pro colgado → Juan's): NUEVO Mercado Libre 6:23 PM: tu Pack de Colchón llega HOY antes de las 7:10 PM a Calle 3-A 244, Campestre; clave NATURAL (solo en persona al repartidor). Siguen abiertos: René Herramax 3:59 (¿estás o de viaje?), mandarle a Ángeles el promedio de nómina, confirmar hora junta Mejora continua jue 12, revisar IA de citas Circuito Mostrador, archivos fin de mes de Rodrigo, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte (sin confirmar), Plinio nota de voz.",
-  "det": "wa-hourly-2026-11-11-1826.md"
- },
- {
-  "id": "w-1111-1823-mercadolibre",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mercado Libre",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Mercado Libre 6:23 PM: el colchón llega HOY antes de las 7:10 PM (Calle 3-A 244, Campestre). Clave para recibir: NATURAL.",
-  "det": "wa-hourly-2026-11-11-1826.md"
- },
- {
-  "id": "w-1111-1729-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 5:29–5:41 PM: nada nuevo accionable (solo reel en Memes and Sht 4:43). René Herramax 3:59 sigue sin respuesta.",
-  "det": "wa-hourly-2026-11-11-1729.md"
- },
- {
-  "id": "w-1111-1625-rene",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "René Herramax",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "René Herramax 3:59 PM: «¿Estás por aquí o estás de viaje? Para ver unos pendientes de piso de venta.» Espera tu respuesta.",
-  "det": "wa-hourly-2026-11-11-1625.md"
- },
- {
-  "id": "w-1111-1625-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 4:25–4:44 PM (home's pro): NUEVO René Herramax 3:59 (¿estás o de viaje? pendientes de piso de venta). Arely cerró en Sweet home 4:17 PM («ya salí»). Surtido tienda Herramax cerrado (stock entregado, devolución hecha). Mejora continua: René pide a Nabil la lista del Buen Fin (no es para ti); sigue pendiente confirmar hora de la junta del jue 12. Abiertos: Mandarle a Ángeles el promedio de la nómina (recordatorio 3 PM), Mostrador IA citas (lo checo), Rodrigo (archivos fin de mes), Herramax REDES (tu lista 7:55), Xcanatún don Jesús, Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
-  "det": "wa-hourly-2026-11-11-1625.md"
- },
- {
-  "id": "w-1111-1527-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 3:27–3:35 PM (home's pro): solo VA CIRCUITO nuevo (imagen de Ángeles 3:01, cuadrilla Bastonachea 10 AM); nada para ti. Arely 2:57 cerrado.",
-  "det": "wa-hourly-2026-11-11-1527.md"
- },
- {
-  "id": "w-1111-1429-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 2:29–2:40 PM (home's pro): Vidrios y Aluminios Circuito Mostrador pide revisar que la IA agende citas desde las 9 AM (Ángeles agenda a las 10); ya contestaste «lo checo» 1:56. Nada más para ti. Abiertos: Rodrigo (archivos fin de mes), Herramax REDES (tu lista de 7:55), Xcanatún don Jesús, Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
-  "det": "wa-hourly-2026-11-11-1429.md"
- },
- {
-  "id": "w-1111-1324-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 1:24–1:28 PM (home's pro): nada para ti. VA CIRCUITO: don Luis Álvarez (calle 75 x 46 y 48, Temozón Norte) pide levantamiento de ventana/mosquiteros/bisagras; Ángeles lo agendó jueves 12 nov 4 PM; garantía Sra. Concepción Reyes agendada 9 AM. Abiertos: Rodrigo (archivos fin de mes), Herramax REDES (tu lista de 7:55 sin respuesta), Xcanatún don Jesús, Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
-  "det": "wa-hourly-2026-11-11-1324.md"
- },
- {
-  "id": "w-1111-1227-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 12:27–12:36 PM (home's pro + Juan's MacBook): nada urgente nuevo. Herramax REDES: Nabile aprobó el diseño Buen Fin (cerradura abatible $201.50; solo perfil 1\" y 3\", blanco y negro); nada para ti, pero tu lista de pendientes de las 7:55 AM sigue sin respuesta. Gabriel Canto Trabajo: ya le contestaste «gracias» 11:42 (cerrado). Abiertos: Rodrigo (archivos fin de mes), VA CIRCUITO (Xcanatún), Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
-  "det": "wa-hourly-2026-11-11-1227.md"
- },
- {
-  "id": "w-1111-1227-redes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herramax REDES",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Herramax REDES 12:28: tu lista de pendientes de las 7:55 AM (marcas/modelos para diciembre, artículos prioritarios, automatizaciones) aún sin respuesta de Nabile.",
-  "det": "wa-hourly-2026-11-11-1227.md"
- },
- {
-  "id": "w-1111-1126-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 11:26–11:35 AM (home's pro): NUEVO Gabriel Canto Trabajo 10:59 «¿Puedes hablar?» sin respuesta tuya (antes te mandó fotos de césped y gravilla de don Alvarito). Cerrados: pago de la Dra. Michelle (Virginia Hospitalia) y depósito Hospitalia en Mau y Juan. Rodrigo sin novedad: archivos de fin de mes siguen sin llegar.",
-  "det": "wa-hourly-2026-11-11-1126.md"
- },
- {
-  "id": "w-1111-1029-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 10:29–10:40 AM (home's pro): nada urgente nuevo. Rodrigo Martínez sigue sin mandar los archivos de fin de mes (le escribiste «ME URGE» 10:27; 10:36 contestó que está ocupado, sin hora). Lizzeth RH 10:24: correo de comisiones extras Herramax tienda; espera los resultados de Rodrigo.",
-  "det": "wa-hourly-2026-11-11-1029.md"
- },
- {
-  "id": "w-1111-1029-rodrigo",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Rodrigo Martínez",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Rodrigo Martínez 10:36 AM: sigue sin mandar los archivos/reportes de fin de mes (pedidos ayer 10:01; urgidos hoy 10:27); dice que anda con carta porte, Buen Fin y apertura de tiendas, sin dar hora. Bloquea también las comisiones para Lizzeth RH.",
-  "det": "wa-hourly-2026-11-11-1029.md"
- },
- {
-  "id": "w-1111-1029-lizzeth",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Lizzeth RH",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Lizzeth RH 10:24: te mandó por correo las comisiones extras de Herramax tienda; le dijiste que Rodrigo no te ha pasado los resultados; 10:31 «Oki». Queda en espera de Rodrigo.",
-  "det": "wa-hourly-2026-11-11-1029.md"
- },
- {
-  "id": "w-1111-0925-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mié 11 nov 9:25–9:36 AM (Juan's MacBook): nada urgente nuevo. VA CIRCUITO 8:50 Ángeles acusó «Ok» al comprobante de gasolina (Xcanatún sigue sin fecha). Klar 9:26 aviso de entrega (solo vista previa). Siguen abiertos: Xcanatún don Jesús, Erika Lopez Gener ($1,485 Banorte), O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), borrador de nota de voz en Angeles Vidrios.",
-  "det": "wa-hourly-2026-11-11-0925.md"
- },
- {
-  "id": "w-1110-2124-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 9:24–9:35 PM (Juan's MacBook): Erika Lopez Gener 9:13 PM te mandó la cuenta Banorte para los $1,485 (DHL $685.39 + $800): falta que hagas la transferencia. Plinio Lavin dejó nota de voz 0:28 (9:23); Mau y Juan y Limpieza Energética sin nada accionable. Sigue abierto O. Freddy Castillo (cámaras del taller).",
-  "det": "wa-hourly-2026-11-10-2124.md"
- },
- {
-  "id": "w-1110-2124-erika-banorte",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Erika Lopez Gener",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Erika Lopez Gener 9:13 PM: mandó la cuenta Banorte (a nombre de Erika Laura Lopez Gener; datos en el chat) para que le pagues $1,485 (DHL $685.39 + $800). Falta transferir.",
-  "det": "wa-hourly-2026-11-10-2124.md"
- },
- {
-  "id": "w-1110-2124-plinio-voz",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Plinio Lavin",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Plinio Lavin 9:23 PM: nota de voz de 0:28 (sin escuchar).",
-  "det": "wa-hourly-2026-11-10-2124.md"
- },
- {
-  "id": "w-1110-2023-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 8:23–8:30 PM (Juan's MacBook): nuevo solo Match Verónica 8:21 (plática personal, nada accionable). Siguen abiertos Erika Lopez Gener (pagar $1,485; ya preguntaste la cuenta 7:46 PM, falta su respuesta) y O. Freddy Castillo (revisar cámaras del taller).",
-  "det": "wa-hourly-2026-11-10-2023.md"
- },
- {
-  "id": "w-1110-1931-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 7:31–7:43 PM (Juan's MacBook): nada nuevo importante. Mendicuti Enseñat Arjona (Global Entry/AmCham), Paca del Bienestar y Memes: nada accionable. Siguen abiertos Erika Lopez Gener ($1,485), O. Freddy Castillo (cámaras/contratación), Match Verónica 3:12 (a qué hora cierra el Atascón).",
-  "det": "wa-hourly-2026-11-10-1931.md"
- },
- {
-  "id": "w-1110-1824-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 6:24–6:29 PM (home's pro): nada nuevo urgente. Nuevos: RappiCard 6:21 (promo), Mendicuti Enseñat Arjona 6:02 (Global Entry, nada para ti), CONTEO TIENDA 5:56 (portón, cerrado). Siguen abiertos O. Freddy Castillo (cámaras/contratación), Erika Lopez Gener ($1,485), VA CIRCUITO, Rodrigo (archivos fin de mes), DHL Fashion Nova.",
-  "det": "wa-hourly-2026-11-10-1824.md"
- },
- {
-  "id": "w-1110-1727-ronda",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 5:27–5:44 PM (Juan's MacBook; home's pro tenía Chrome al frente): NUEVO O. Freddy Castillo 5:00 PM (queja por contratación nueva en taller sin trabajo; Jhonatan sentado; revisa cámaras). Mañana mié 11 Lilian Carrillo 2:00 PM con Santiago (cerrado). Erika $1,485, VA CIRCUITO (Xcanatún; factura Movicenter/Armadora) y Rodrigo (archivos fin de mes) siguen abiertos.",
-  "det": "wa-hourly-2026-11-10-1727.md"
- },
- {
-  "id": "w-1110-1727-freddy",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "O. Freddy Castillo",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "O. Freddy Castillo 5:00 PM: se queja de que contrataron a uno más para el taller aunque no hay trabajo (con trabajo apenas sale la nómina) y dice que Jhonatan pasa casi todo el tiempo sentado; te pide revisar las cámaras.",
-  "det": "wa-hourly-2026-11-10-1727.md"
- },
- {
-  "id": "w-1110-1727-areli-help",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Areli de Jesús campos cruz Help",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Areli Help 4:44 PM: foto que no cargó, busca a alguien que venda algo como lo de la foto (no urgente).",
-  "det": "wa-hourly-2026-11-10-1727.md"
- },
- {
-  "id": "w-1110-1630-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 4:30–4:34 PM (home's pro): NUEVO Erika Lopez Gener 3:52 PM (foto guía y ticket DHL $685.39; escribe «$685 + 800 = $1,485.00», parece cobro a ti) y Memes and Sht 3:44 (reel, nada pendiente). VA CIRCUITO (Xcanatún, teléfono Movicenter/Armadora) y Rodrigo (archivos fin de mes) sin cambios.",
-  "det": "wa-hourly-2026-11-10-1630.md"
- },
- {
-  "id": "w-1110-1630-erika",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Erika Lopez Gener",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Erika Lopez Gener 3:52 PM: mandó la guía DHL (MX-GDL → MID, 1.2 kg) y el ticket DHL (total $685.39, ella pagó $700 efectivo) y escribió «$685 + 800 = $1,485.00». Parece que te cobra $1,485 (DHL $685 + $800): confirma con ella y págale.",
-  "det": "wa-hourly-2026-11-10-1630.md"
- },
- {
-  "id": "w-1110-1531-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 3:31–3:38 PM (home's pro): nuevo Match Verónica 3:12 PM (pregunta a qué hora cierra el Atascón; sin urgencia) y Mau y Juan 2:33 PM (Juan tiene las llaves del balcón del cuarto de visitas). VA CIRCUITO (Xcanatún, teléfono Movicenter/Armadora) y Rodrigo (archivos fin de mes) sin cambios.",
-  "det": "wa-hourly-2026-11-10-1531.md"
- },
- {
-  "id": "w-1110-1531-match-vero",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Match Verónica 3:12 PM: «¿sabes a qué hora cierra el Atascón?» (pregunta para ti; antes 1:58 PM colchón de Telchac).",
-  "det": "wa-hourly-2026-11-10-1531.md"
- },
- {
-  "id": "w-1110-1428-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 2:28–2:36 PM (home's pro): solo nuevo Match Verónica 1:58 PM (colchón de Telchac: ella te compra uno y se quedan con ese; sin urgencia). VA CIRCUITO (Xcanatún, teléfono Movicenter/Armadora) y Rodrigo (archivos fin de mes) sin cambios.",
-  "det": "wa-hourly-2026-11-10-1428.md"
- },
- {
-  "id": "w-1110-1323-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 1:23–1:30 PM (home's pro): VA CIRCUITO 1:06 Ángeles confirma más tarde la fecha de instalación en Xcanatún y manda los pendientes de mañana al llegar al taller; Rodrigo sigue sin mandar los archivos de fin de mes; DHL Fashion Nova se entrega hoy con firma.",
-  "det": "wa-hourly-2026-11-10-1323.md"
- },
- {
-  "id": "w-1110-1323-va-pendientes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 12:59 PM: Mostrador pide a Ángeles sus pendientes de mañana; ella los manda al llegar al taller. Xcanatún: Ángeles confirma la fecha más tarde.",
-  "det": "wa-hourly-2026-11-10-1323.md"
- },
- {
-  "id": "w-1110-1232-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 12:32–12:40 PM (home's pro): NUEVO VA CIRCUITO: don Jesús (vía Mostrador 12:20) pregunta cuándo instalan en Xcanatún; factura Movicenter a nombre de Armadora: Ángeles pide mandar el teléfono de la hoja (11:52). Lizzzeth: pago multiservicios ya hecho. Rodrigo (12:16): hoy manda los archivos de fin de mes.",
-  "det": "wa-hourly-2026-11-10-1232.md"
- },
- {
-  "id": "w-1110-1232-va-xcanatun",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 12:20 PM: Mostrador pregunta de parte de don Jesús cuándo van a instalar en Xcanatún (sin respuesta aún).",
-  "det": "wa-hourly-2026-11-10-1232.md"
- },
- {
-  "id": "w-1110-1232-va-movicenter",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 11:52 AM: la factura Movicenter va a nombre de Armadora; Ángeles pide enviar el número de teléfono escrito en la hoja para validar y pedir la factura.",
-  "det": "wa-hourly-2026-11-10-1232.md"
- },
- {
-  "id": "w-1110-1126-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 11:26–11:35 AM (home's pro): NUEVO DHL Fashion Nova 2992664076 se entrega HOY y requiere firma; Nabile (REDES) cerradura $201.50 c/u, el resto lo pasa mañana; Freddy: VA CIRCUITO 2o nivel ya está, Puerto espera ~10 días; Giovanni (Mejora continua) cobrará a vendedoras los metros dañados. Re-marcados DHL y Mejora continua.",
-  "det": "wa-hourly-2026-11-10-1126.md"
- },
- {
-  "id": "w-1110-1126-mejora",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herramax Mejora continua",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Giovanni 10:44: los metros de película dañados se cobrarán a las vendedoras por no cuidar el material (foto rollo 27); Danny Poot «Ok enterado». Sigue pendiente confirmar hora de la junta del jueves 12.",
-  "det": "wa-hourly-2026-11-10-1126.md"
- },
- {
-  "id": "w-1110-1026-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 10:26–10:41 AM (home's pro): NUEVO Rodrigo Martínez 10:01 te pide los archivos de fin de mes; VA CIRCUITO: Presu 1B401 Lilian Carrillo se agenda mañana (Mostrador confirma horario y quién va). Sin re-marcados.",
-  "det": "wa-hourly-2026-11-10-1026.md"
- },
- {
-  "id": "w-1110-1026-rodrigo",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Rodrigo Martínez",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Rodrigo Martínez 10:01 AM: «compañero me puedes mandar los archivos de fin de mes pf» (solo vista previa). Ojo: los reportes de octubre de Rodrigo no estaban en Drive (10:07).",
-  "det": "wa-hourly-2026-11-10-1026.md"
- },
- {
-  "id": "w-1110-1026-va-lilian",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Presu 1B401 Lilian Carrillo: Ángeles (10:18) «sería mañana»; Mostrador (10:19) confirma horario y quién va más tarde. Sigue pendiente tu hoja del 1er nivel (210–213) para Freddy y Puerto.",
-  "det": "wa-hourly-2026-11-10-1026.md"
- },
- {
-  "id": "w-1110-0925-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda mar 10 nov 9:25–9:42 AM (home's pro): nada urgente nuevo. VA CIRCUITO: Freddy (9:16) pidió mandar a buscar la camioneta roja; Ángeles (9:19) dice que va Santiago por ella y con doña Aida a las 10 am (horario tapa lisa resuelto). Sigue abierto VA CIRCUITO: hoja 1er nivel cancelerías 210–213 para Freddy. Memes and Sht: reels (personal). Pendientes de grupos sin enviado verificado: VA CIRCUITO, Manufactura VAC, Herramax REDES.",
-  "det": "wa-hourly-2026-11-10-0925.md"
- },
- {
-  "id": "w-1109-2129-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 9:29–9:36 PM (home's pro): nada nuevo urgente. Nuevo personal: Club privee Tía Gaby 9:29 liga de Facebook. Sigue abierto VA CIRCUITO (hoja 1er nivel cancelerías 210–213 para Freddy; horario Sra. Aida Ríos tapa lisa). Sweet home: Areli «Cierre» 6:20 sin abrir; Mau y Juan: tarjeta Scotiabank 5074 de Juan; Mejora continua: hora junta jue 12; Giovanni: falta decirle 1er/2do/3er lugar tickets vendedoras.",
-  "det": "wa-hourly-2026-11-09-2129.md"
- },
- {
-  "id": "w-1109-2030-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 8:30–8:37 PM (home's pro): nada nuevo urgente. Nuevo personal: Match Veronica Mendicuti 8:32 «Siguiente traje de Santa» + foto Carter's (sin pregunta). Sigue abierto VA CIRCUITO (hoja 1er nivel cancelerías 210–213 para Freddy; horario Sra. Aida Ríos tapa lisa). Sweet home: Areli «Cierre» 6:20 sin abrir; Plata 6:22 código (no se abre); Mau y Juan: tarjeta Scotiabank 5074 de Juan; Mejora continua: hora junta jue 12; Giovanni Herramax: falta decirle 1er/2do/3er lugar tickets vendedoras (bono vie 13).",
-  "det": "wa-hourly-2026-11-09-2030.md"
- },
- {
-  "id": "w-1109-2030-match-vero",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Match Veronica Mendicuti 8:32 PM: «Siguiente traje de Santa» + foto de traje Carter's para bebé; quizá espera tu opinión (re-marcado no leído).",
-  "det": "wa-hourly-2026-11-09-2030.md"
- },
- {
-  "id": "w-1109-2030-gio-tickets",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Giovanni Herramax",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Giovanni (2:32 PM) pide saber quién quedó 1er/2do/3er lugar en tickets de vendedoras; el bono de tickets se adelanta al vie 13 con la nómina (ya contestado 2:29).",
-  "det": "wa-hourly-2026-11-09-2030.md"
- },
- {
-  "id": "w-1109-1926-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 7:26–7:36 PM (home's pro): nada nuevo urgente. ZaMen (vuelo PC27FC): Pabs no necesita maleta documentada; tortillas y carne seca en cabina; granola 1 kg OK (Izzi 7:25 «Con eso está súper bien»). Sigue abierto VA CIRCUITO: hoja 1er nivel cancelerías 210–213 para Freddy y horario con Sra. Aida Ríos (tapa lisa). Sweet home: Areli «Cierre» 6:20 sin abrir; Mau y Juan: tarjeta Scotiabank 5074 de Juan; Mejora continua: hora de la junta jue 12 pendiente.",
-  "det": "wa-hourly-2026-11-09-1926.md"
- },
- {
-  "id": "w-1109-1839-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda parcial lun 6:31–6:42 PM (lista solamente; Mauricio usaba WhatsApp en vivo): nada nuevo accionable. Sigue abierto ZaMen (avisar a Izzi si documentan maleta PC27FC) y VA CIRCUITO (hoja 210–213 para Freddy; horario Sra. Aida Ríos tapa lisa). Sweet home: Areli «Cierre» 6:20 (sin abrir); Mejora continua: hora de la junta jue 12 pendiente. Ya enviaste recibo_10.11.2026.pdf a Ahorro Areli/Areli Help (6:22).",
-  "det": "wa-hourly-2026-11-09-1839.md"
- },
- {
-  "id": "w-1109-1726-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 5:26–5:33 PM (home's pro): nada nuevo accionable. Sigue abierto ZaMen: Izzi (3:06) pide avisar si documentan maleta PC27FC; tortillas en cabina ya cerrado (4:43). VA CIRCUITO: Freddy sin hoja 1er nivel (cancelerías 210–213) y horario con Sra. Aida Ríos para tapa lisa.",
-  "det": "wa-hourly-2026-11-09-1726.md"
- },
- {
-  "id": "w-1109-1628-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 4:28–4:31 PM (home's pro): nada nuevo accionable en trabajo. ZaMen: Pabs pregunta (3:54) si las tortillas van en cabina (ya leído, sin respuesta); sigue abierto avisar a Izzi si documentan maleta. Erika foto personal 3:58 re-marcada no leída.",
-  "det": "wa-hourly-2026-11-09-1628.md"
- },
- {
-  "id": "w-1109-1527-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 3:27–3:35 PM (home's pro): NUEVO VA CIRCUITO detalle tapa lisa Sra. Aida Ríos sin horario; agenda mar 10 en Manufactura VAC; ZaMen pide avisar si documentan maleta; Freddy hoja 210–213 sigue sin respuesta.",
-  "det": "wa-hourly-2026-11-09-1527.md"
- },
- {
-  "id": "w-1109-1527-va-aida",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ángeles 2:42 PM: quedó pendiente un detalle de la tapa lisa con la señora Aida Ríos (no se le dio a Santiago al instalar). Sin horario aún; Ángeles avisa cuando lo coordine (Santiago asignado mañana).",
-  "det": "wa-hourly-2026-11-09-1527.md"
- },
- {
-  "id": "w-1109-1527-agenda-mar10",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Mostrador 2:56 PM subió agenda de MAÑANA mar 10: R. Bastarrachea 10 am (Jesús, Armando, Enrique, Jonathan); Dr. Rafael 11 am (Jesús); Carmen C. 10 am (Josué); Sara G. 11:00–11:30 (Josué); Aida Ríos (Santiago, sin hora); pasar por un recibo.",
-  "det": "wa-hourly-2026-11-09-1527.md"
- },
- {
-  "id": "w-1109-1527-zamen-maleta",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "ZaMen",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "ZaMen 3:06 PM: Mauricio Izzi pide avisar lo antes posible si quieren documentar una maleta (vuelo PC27FC).",
-  "det": "wa-hourly-2026-11-09-1527.md"
- },
- {
-  "id": "w-1109-1427-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 2:27–2:36 PM (home's pro): VA CIRCUITO, Freddy (2:17) no encuentra la hoja del 1er nivel; faltan cancelerías 210–213; Ángeles solo tiene planta baja. Material de Ángeles ya pagado (Yatziri 2:19).",
-  "det": "wa-hourly-2026-11-09-1427.md"
- },
- {
-  "id": "w-1109-1427-va-hoja",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Freddy Castillo 2:17 PM: no encuentra la hoja del 1er nivel; le faltan cancelerías 210, 211, 212 y 213 (pasillo sin baño). Ángeles solo tiene planta baja. Falta ubicar esa hoja. Ángeles debe pasar a Yatziri sus pendientes de mañana.",
-  "det": "wa-hourly-2026-11-09-1427.md"
- },
- {
-  "id": "w-1109-1341-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 1:25–1:41 PM (home's pro LK2TXYMG7R): nada urgente nuevo desde 12:26. FACEBOOK VA: código de Facebook ya compartido a Saul (1:26, cerrado). Ángeles Circuito contestó «Voy» a tu «llámame» (12:33). Mau y Juan: pediste a Juan ver el grupo de Rosali (12:41), sin respuesta. Taller LIMPIEZA ENERGÉTICA 11/11 11:11 AM (ya en recordatorios). Sin leer: Liz Caja Chica 11:47, Mejora continua 11:27, Memes. Unread 30.",
-  "det": "wa-hourly-2026-11-09-1325.md"
- },
- {
-  "id": "w-1109-1226-cristal-rafael",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Cristal templado Dr. Rafael CONFIRMADO para MAÑANA mar 10 nov 11:00 AM (Freddy 11:34; Ángeles «Ok»). Freddy 11:52: la maquila del Arq. Adrián Lira ya está lista (entregar/avisar).",
-  "det": "wa-hourly-2026-11-09-1226.md"
- },
- {
-  "id": "w-1109-1341-mauyjuan",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Mau y Juan: Bibi viene mañana (Juan habla con Fátima Vargas); pediste a Juan ir a la casa de San Antonio Cinta y ver el grupo de Rosali (12:41, sin respuesta). Sigue: confirmar que se pasó la Scotiabank ••••5074 al consultorio (9:13).",
-  "det": "wa-hourly-2026-11-09-1226.md / 1325.md"
- },
- {
-  "id": "w-1109-1341-liz-cajachica",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Liz Caja Chica",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Liz Caja Chica 11:47: «Va, estamos pendientes de ello» (sin leer).",
-  "det": "wa-hourly-2026-11-09-1325.md"
- },
- {
-  "id": "w-1109-1226-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 12:26–12:40 PM (home's pro): VA CIRCUITO 7 nuevos (cristal mañana 11 AM, maquila Arq. Lira lista, pregunta de pago de material 12:04); Mau y Juan (sopa resuelta 11:51); Lizzeth RH 12:25 («¿ya lo contratamos?»). Unread 28.",
-  "det": "wa-hourly-2026-11-09-1226.md"
- },
- {
-  "id": "w-1109-0931-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 9:23–9:31 AM (Juan's N64WLHQ0DV; home's pro sin WA): NUEVO Mau y Juan 9:13 — Juan mandó Scotiabank ••••5074 a nombre de Juan Zamorano Felix para el depósito del consultorio (falta pasársela). Giovanni Herramax 9:14 vuelve a pedir el stock. Sigue nota de voz 19 s de jorge lavador 7:33 sin oír. Recordatorio pantalla: Calidad urgente Herramax 1 h HOY 10:00. Unread 29→30. Pendientes #1–#11 sin cerrar.",
-  "det": "wa-hourly-2026-11-09-0922.md"
- },
- {
-  "id": "w-1109-0931-scotia-juan",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true
-  },
-  "txt": "Mau y Juan 9:13 AM: Juan mandó tarjeta Scotiabank terminación 5074 (Juan Zamorano Felix) para el depósito que pidió el consultorio — falta pasarle ese número.",
-  "det": "wa-hourly-2026-11-09-0922.md"
- },
- {
-  "id": "w-1109-0931-gio-stock",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Giovanni Herramax",
-   "verificado": true
-  },
-  "txt": "Giovanni 9:14 AM: «Me mandas el stock porfa» (re-pedido; sáb 10:02 + Mau «sip» 10:23 — sigue pendiente).",
-  "det": "wa-hourly-2026-11-09-0922.md"
- },
- {
-  "id": "w-1109-0828-ronda",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda lun 8:28–8:37 AM (Juan's N64WLHQ0DV): jorge lavador nota de voz 19 s 7:33 sin escuchar; recordatorio Calidad urgente Herramax 10:00. Pendientes de tienda: máquina extra para Emi en Alumayab → Inge Daniel «ok» 8:23 (cerrado). Unread 28.",
-  "det": "wa-hourly-2026-11-09-0828.md"
- },
- {
-  "id": "w-1109-0828-jorge-audio",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "jorge nuevo lavador Ultimo",
-   "verificado": true
-  },
-  "txt": "jorge lavador: nota de voz 19 s hoy 7:33 AM — no se puede oír desde aquí; escúchala.",
-  "det": "wa-hourly-2026-11-09-0828.md"
- },
- {
-  "id": "w-1108-1630-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 4:30–4:33 PM (Juan's N64WLHQ0DV): nada accionable. Única novedad: Memes and Sht 3:41 PM con un link de IG que mandaste tú. Unread 28 / Groups 9. Pendientes sin cambios.",
-  "det": "wa-hourly-2026-11-08-1630.md"
- },
- {
-  "id": "w-1108-1422-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 2:30–2:38 PM (Juan's N64WLHQ0DV): nada urgente ni laboral nuevo. Solo charla social en Paca del Bienestar (Ruben y Jose, 1:28–1:37 PM; nadie te escribe a ti; re-marcado no leído). Memes and Sht y Amazon México (pedido 701-4044046-5691469 llega hoy) siguen marcados no leídos. Unread 28 / Groups 9. Pendientes sin cambios.",
-  "det": "wa-hourly-2026-11-08-1422.md"
- },
- {
-  "id": "w-1108-1322-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 1:23–1:25 PM (Juan's N64WLHQ0DV): sin actividad nueva desde las 12:35. Memes and Sht (11:13) y Amazon México (pedido 701-4044046-5691469 llega hoy) siguen marcados no leídos; Mau y Juan leído. Unread 27 / Grupos 8. Pendientes sin cambio.",
-  "det": "wa-hourly-2026-11-08-1322.md"
- },
- {
-  "id": "w-1108-1222-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 12:31–12:35 PM (Juan's N64WLHQ0DV): nada nuevo ni accionable. Mau y Juan ya lo leíste (último «Están en la cocina» 11:36); Memes and Sht (11:13) y Amazon México (10:06, pedido 701-4044046-5691469 llega hoy) siguen marcados no leídos. Unread 27 / Grupos 8.",
-  "det": "wa-hourly-2026-11-08-1222.md"
- },
- {
-  "id": "w-1108-1022-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 10:25–10:31 AM (Juan's N64WLHQ0DV): nada urgente/accionable. Lo nuevo: 3 avisos Amazon México (pedido 701-4044046-5691469 llega HOY). Memes and Sht y Match Veronica ya los leyó Mauricio. Mau y Juan: resumen solar de las 10:15. Unread 26. Pendientes #1–#9 sin cambio; #10 gotas de Erika para Juan. Archivados y CORAH no se tocaron.",
-  "det": "wa-hourly-2026-11-08-1022.md"
- },
- {
-  "id": "w-1108-1022-amazon",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Amazon México",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Amazon México (3 no leídos, se re-marcó no leído): aviso de entrega vie 7 (otro pedido); «Tu pedido 701-4044046-5691469 … entrega estimada 8 de noviembre»; y hoy 10:06 «¡Buenas noticias! El pago de tu pedido…». Informativo — sal Morton $220 debe llegar HOY.",
-  "det": "wa-hourly-2026-11-08-1022.md"
- },
- {
-  "id": "w-1108-0923-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda dom 8:23–8:29 AM (Juan's N64WLHQ0DV): nada urgente/accionable. Coordinas en vivo con Vero el desayuno (9:03–9:24). Memes and Sht = reels (re-marcado no leído). Unread 30→29. Pendientes #1–#9 sin cambio; #10 gotas de Erika para Juan (ya le diste ❤️ al sticker). Archivados y CORAH no se tocaron.",
-  "det": "wa-hourly-2026-11-08-0923.md"
- },
- {
-  "id": "w-1108-0822-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda anterior dom 8:23–8:30 AM (Juan's N64WLHQ0DV): nada urgente. Desayuno con Vero/Juan en vivo; Tilapios gotas #10. Unread 30→31.",
-  "det": "wa-hourly-2026-11-08-0822.md"
- },
- {
-  "id": "w-1108-0822-gotas",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Tilapios Merida",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Tilapios 8:24 AM: le pediste a Erika otras gotas para Juan (casa y trabajo); Erika contestó con sticker 8:25 y le diste ❤️ — pendiente que las mande (sin cambio 10:25).",
-  "det": "wa-hourly-2026-11-08-0923.md"
- },
- {
-  "id": "w-1108-0822-vero-desayuno",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Vero 8:26–9:24 AM: coordinas en vivo el desayuno (chocolatines, roles de canela, croissant de jamón y queso; nota de voz ~9:24 no escuchada). Lo atiendes tú; nada pendiente para el tablero.",
-  "det": "wa-hourly-2026-11-08-0923.md"
- },
- {
-  "id": "w-1108-0822-mauyjuan",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Mau y Juan",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Mau y Juan: invitaste a Juan a desayunar (7:55–7:56); a las 8:47 le mandaste una foto (enviada ✓, Juan no la había visto a las 9:24). Personal.",
-  "det": "wa-hourly-2026-11-08-0923.md"
- },
- {
-  "id": "w-1107-2123-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 9:23–9:25 PM (Juan's N64WLHQ0DV): nada nuevo desde 20:30 (último Tilapios Merida 20:04 Erika «Pinche frío»; Match Veronica álbum 20:03). Unread 31 (Match Veronica se había marcado leído al activar la app; se re-marcó no leído y se cerró el chat). Pendientes #1–#9 sin cambio. FAMILIA/Manuel sigue CERRADO. Archivados y Tiendas CORAH no se tocaron.",
-  "det": "wa-hourly-2026-11-07-2123.md"
- },
- {
-  "id": "w-1107-2030-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 8:31–8:43 PM (Juan's N64WLHQ0DV): Unread 33→31. Sin novedad laboral nueva vs 19:23. Nuevos: Tilapios Merida (Izzi «Jajaja» 19:57 al chiste del abrigo Ludovico + Erika «Pinche frío» 20:04; personal) y Match Veronica Mendicuti (álbum 20:03 de 2 fotos y 2 videos de niños/familia; videos solo miniaturas; personal). FAMILIA y El Palacio de Hierro ya no estaban no leídos (se leyeron en otro dispositivo); pendiente FAMILIA/Manuel sigue CERRADO. Re-marcados Tilapios y Match Veronica. Pendientes #2–#10 sin cambio.",
-  "det": "wa-hourly-2026-11-07-2030.md"
- },
- {
-  "id": "w-1107-2030-tilapios",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Tilapios Merida",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Tilapios Merida: Izzi 19:57 «Jajaja» (respuesta al comentario de Erika del abrigo de Ludovico Peluche) y Erika 20:04 «Pinche frío». Personal/clima; sin pendiente.",
-  "det": "wa-hourly-2026-11-07-2030.md"
- },
- {
-  "id": "w-1107-2030-vero",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Match Veronica Mendicuti 20:03: álbum familiar de 2 fotos y 2 videos de niños (miniaturas: Veronica con un niño; video 0:12 de dos niños en la calle; niña en área de juego; video 0:10 interior). Videos no se reprodujeron. Personal; sin pendiente laboral.",
-  "det": "wa-hourly-2026-11-07-2030.md"
- },
- {
-  "id": "w-1107-1923-ronda",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "(varios)",
-   "verificado": true,
-   "nota": "ronda"
-  },
-  "txt": "Ronda sáb 7:23–7:36 PM (Juan's N64WLHQ0DV): Unread 33. Sin novedad laboral nueva vs 18:31. Nuevos: FAMILIA (Tía Gaby 18:37 listó festejos; Manuel 18:43 «Todo aclarado!!!» — pendiente de contestar a Manuel CERRADO), Tilapios Merida (Erika 19:04 comentario del abrigo Ludovico Peluche, personal) y El Palacio de Hierro (promo tarjeta triples puntos 6–16 nov, comercial). Re-marcados Tilapios, Palacio de Hierro y FAMILIA. «Mau y Juan» no se re-marcó (ya estaba leído).",
-  "det": "wa-hourly-2026-11-07-1923.md"
- },
- {
-  "id": "w-1107-1923-familia-festejos",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "FAMILIA",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "FAMILIA: Tía Gaby (18:37) listó los festejos — 27 nov Thanksgiving; 13 dic desayuno familiar López y Enseñat; 20 dic posada con intercambio de regalos; 24 dic cena de Navidad. Todos invitados. Manuel (18:43): «Ah, gracias!!! Todo aclarado!!!» (cerró su duda del 20 dic vs 24–25).",
-  "det": "wa-hourly-2026-11-07-1923.md"
- },
- {
-  "id": "w-1107-1231-manuf-lunes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Manufactura VAC 12:03: 2 fotos «Pendientes para el lunes» (imágenes no abiertas; 2 sin leer) — revisarlas y dar seguimiento el lunes 9",
-  "det": "wa-hourly-2026-11-07-1231.md"
- },
- {
-  "id": "w-1107-1231-va-pendientes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA CIRCUITO 11:41–11:57: pidieron a Ángeles «tus pendientes del lunes»; taller mandó imagen. Camioneta: «Entra a Servicio» → «Oki gracias» (resuelto)",
-  "det": "wa-hourly-2026-11-07-1231.md"
- },
- {
-  "id": "w-1107-1126-gina",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "O. Gina",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "O. Gina 10:57–11:03: abanicos (7; Mau explicó focos); pide plan para Antonio Cinta (sin respuesta explícita aún); casa tentativamente lista la próxima semana. Mau estuvo en la plática en vivo.",
-  "det": "wa-hourly-2026-11-07-1126.md"
- },
- {
-  "id": "w-1107-1025-mejora-junta",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herramax Mejora continua",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Mejora continua: los 5 confirmaron junta JUEVES 12 nov (09:48–10:14); falta que Mau confirme la hora (sin cambio 12:31; 6 sin leer)",
-  "det": "wa-hourly-2026-11-07-1126.md"
- },
- {
-  "id": "w-1107-1025-gio-stock",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Giovanni Herramax",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Giovanni 10:02: pide el stock de esta semana — Mau contestó «sip» 10:23; falta mandarlo (sin cambio 12:31)",
-  "det": "wa-hourly-2026-11-07-1126.md"
- },
- {
-  "id": "w-1107-0825-manuf-material",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "Manufactura VAC",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ángeles ~8:18 AM: «se solicita el material para pagarlo» (trae imagen/lista adjunta, no abierta) — pagar/confirmar lista",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1107-0825-cristal",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Freddy ~7:40 AM: el Dr. Rafael no puede hoy; entre semana sí — avisar para agendar el cambio de cristal templado (Ángeles 8:12 «correcto se agenda»)",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1106-2128-material-pago",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ángeles vie ~16:03: «paso la lista de material para que se pague» — sin «ya pagué» explícito de esa lista (tapa 2\" ya llegó 8:22 y mosquitero ya pagado 8:11)",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1106-2128-danny",
-  "urg": "rojo",
-  "whatsapp": {
-   "chat": "O. Danny Poot",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Danny iba a pasar ayer sáb 7 por cobro/ajuste de telas (vie ~14:35 «mañana»); sin mensaje nuevo en la ronda dom 10:25 AM",
-  "det": "wa-hourly-2026-11-08-0923.md"
- },
- {
-  "id": "w-1106-2128-puerto",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ángeles vie ~15:38: Puerto pendiente — ya pasaron los días que pedía el cliente para los detalles del depto; sin update",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1107-0825-material2-ok",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ángeles ~8:22 AM: la tapa lisa 2\" ya está en el taller (cierra la falta de material 2\")",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1107-0825-mosquitero",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Ana María ~8:11 AM: material del mosquitero cajón YA PAGADO",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1107-0825-surtido-ok",
-  "urg": "verde",
-  "whatsapp": {
-   "chat": "Surtido tienda Herramax",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "Luis Ojeda ~6:58 AM «Si ya quedó»: transferencia Armando/Carlos cerrada",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1106-2128-redes",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Herramax REDES",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "REDES: Nabile marcas/imperdibles/Buen Fin/automatizaciones; recordatorio 6:52 AM sin respuesta",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1106-2128-limber",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Limber/Corah",
-   "verificado": true,
-   "nota": "1:1"
-  },
-  "txt": "Limber firma tras «voy en 5» — confirma si quedó; sin update",
-  "det": "wa-hourly-2026-11-07-0825.md"
- },
- {
-  "id": "w-1106-2128-va-varios",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "VA CIRCUITO",
-   "verificado": true,
-   "nota": "grupo"
-  },
-  "txt": "VA vigentes: bancarios puerta pivote (Juan Jiménez/Nicolás); Cumbres (Jesús, confirmar terminado); Jovita/Josué recibo; plaza; Miriam cobranza efectivo",
-  "det": "wa-hourly-2026-11-07-0825.md"
- }
+ "id": "w-1229-1918-mary-salida",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mary Llamadas",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 9:13–9:18 PM",
+ "txt": "Mary dijo que ya habló con Manuel; cuando le preguntaste qué pasó, respondió «Mañana después de la comida voy a ir». No indicó a dónde irá.",
+ "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1913-march-rutina-sueno",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 9:13 PM",
+ "txt": "March recordó la rutina de esta noche: apagar pantallas a las 9:15 PM, acostarse a las 9:45 PM y dormir a las 10:00 PM.",
+ "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida)",
+ "hasta": "2026-12-29T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1814-herramax-nabile-cena",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Herramax Mejora continua",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 6:14 PM",
+ "txt": "Nabile preguntó «Donde es?» después de tu aviso sobre la cena de hoy. No hay respuesta en ese chat; pudo resolverse por otra vía.",
+ "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida)",
+ "hasta": "2026-12-29T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1731-dany-motores",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Dany Dany Pot",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 5:23–5:37 PM",
+ "txt": "Dany avisó de una venta sin factura de motores («te lo llevo») y preguntó si te lo lleva o pasas por él. A las 5:37 PM le respondiste «Dame un momento / Si no a las 6». Falta confirmar que recibiste el efectivo de la venta.",
+ "det": "wa-hourly-2026-12-29-2025.md (terminó 8:40 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1641-giovanni-incidencia",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Giovanni Herramax",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 4:37–4:41 PM",
+ "txt": "Giovanni envió foto de una empleada frente a la computadora de mostrador de Herramax con una pantalla de juego o dibujo: «No se si un juego o este asiendo su tarea de la escuela pero así desaprovechar su tiempo envés de contar remache o tornillos» (4:37 PM). Reaccionaste con 😕 (4:39 PM) y Giovanni preguntó a las 4:41 PM: «Le comento a Daniel». Sigue sin respuesta.",
+ "det": "wa-hourly-2026-12-29-1726.md (terminó 5:37 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1628-mejora-junta-6pm",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Herramax Mejora continua",
+  "verificado": true,
+  "nota": "nombre exacto según Chief; Giovanni avisó por privado"
+ },
+ "dia": "hoy mar 29 dic · 4:28–4:35 PM",
+ "txt": "Junta de Herramax Mejora continua hoy a las 6:00 PM. Preguntaste «Nos vemos a las 6 vdd?»; Nabile respondió «hola / 🔜» (4:35 PM). Giovanni avisó por privado que Samuel faltará porque pidió permiso (4:32 PM). A las 4:41 PM Don Charlie Dominguez avisó que por una urgencia pidió permiso a Daniel y tampoco podrá asistir.",
+ "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
+ "hasta": "2026-12-29T19:00:00-06:00"
+},
+{
+ "id": "w-1229-1621-dario-pizarron",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Dario Alumayab",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 4:21–4:24 PM",
+ "txt": "Le reenviaste a Darío la lista del material para el pizarrón de la sala de juntas nueva, para ver si hay material raspado rescatable. Respondió «Oki / Lo reviso y te digo» (4:22 PM). Sigues esperando su respuesta.",
+ "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1629-herrajes-carmen",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herrajes Administración",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 4:29 PM",
+ "txt": "Sobre el pedido de Ciudad del Carmen, Stocks CORAH respondió: «Solo este quedó pendiente / Ya contacte a Simion probablemente mañana temprano yo les pase respuesta». Se espera respuesta mañana miércoles 30 temprano.",
+ "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1443-march-cruce-nominas",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 2:43 PM",
+ "txt": "March espera tu decisión sobre el cruce de nóminas de hoy («¿Pido que corrijan estos puntos o las dejas así?»): Herramax tienda 21–27 dic (neto $27,309.85) paga semana completa sin reflejar incidencias; en Alumineros 28 dic–3 ene ($47,812.22), Irving y Brayan traen 7 días en $0 y Ana María sigue en $0 por incapacidad.",
+ "det": "wa-hourly-2026-12-29-1530.md (terminó 3:37 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1456-surtido-herramax-piso",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Surtido tienda Herramax",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 3:55 PM",
+ "txt": "A las 3:55 PM Primo Mario Ek preguntó a Armando si ya acabó las dos hojas de piso de venta que le faltaban desde la mañana. Sigue sin respuesta de Armando ni de Alfredo.",
+ "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1400-va-armando-recibo",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 2:00 PM",
+ "txt": "Ángeles y VAC confirmaron visita para Armando mañana mié 30 dic a la 1:00 PM (ubicación zona Calle 64 / Calle 87) para pasar por un recibo.",
+ "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)"
+},
+{
+ "id": "w-1229-1322-fredy-firma-alumayab",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 1:22 PM",
+ "txt": "Fredy envió foto de la cotización impresa de Alumayab; queda pendiente recabar la firma de tu tía para darle salida (sigue sin confirmar si aplica el mismo descuento a las 3 puertas adicionales).",
+ "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
+ "prio": true
+},
+{
+ "id": "w-1229-1318-rappicard-aviso2",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "RappiCard",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 1:18 PM",
+ "txt": "Segundo aviso del día: recuerda pagar antes de la fecha límite (mañana mié 30 dic; mínimo $963 hoy) para evitar intereses adicionales y comisión por pago tardío de hasta $400 + IVA.",
+ "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
+ "prio": true
+},
+{
+ "id": "w-1229-1307-fredy-descuento-puertas",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 1:07 PM",
+ "txt": "Fredy Castillo ya tiene la cotización del aluminio de las 3 puertas adicionales y pregunta si aplica el mismo descuento. Sigue sin respuesta; la cotización no apareció adjunta.",
+ "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
+ "prio": true
+},
+{
+ "id": "w-1229-1233-rappicard-minimo",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "RappiCard",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 12:33 PM",
+ "txt": "RappiCard pidió pagar desde la app al menos $963 hoy martes 29 dic; según RappiCard, la fecha límite es mañana miércoles 30 dic. Sigue sin confirmación en WhatsApp.",
+ "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00",
+ "prio": true
+},
+{
+ "id": "w-1229-1101-mary-monto",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mary Llamadas",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 11:01 AM",
+ "txt": "Esperas desde las 11:01 AM que Mary diga cuánto le debes para transferirle.",
+ "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)"
+},
+{
+ "id": "w-1229-1111-maria-perera",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Maria Perera",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 11:11 AM",
+ "txt": "Maria Perera pidió revisar los préstamos y que le lleves la renta de diciembre si la tienes. Respondiste «sip»; no hay día ni hora acordados.",
+ "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"
+},
+{
+ "id": "w-1229-1144-mau-juan-llamada",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 11:44 AM",
+ "txt": "Propusiste una llamada; a las 11:44 AM avisaron que te marcarían al terminar un corte en el taller de maquila. A las 12:01 PM propusiste reunirse en equipos de 3, sin fecha. La llamada y la reunión siguen sin confirmar. Pendiente: retomar el tema de Andrea Luna; a las 12:06–12:08 PM la otra persona no pudo ver su estado y dijiste «a ver esperame».",
+ "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
+ "prio": true
+},
+{
+ "id": "w-1229-1159-match-sears",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 11:59 AM",
+ "txt": "Quieres que Gabriel vea algo del número de la empresa, aparentemente una oferta de seguros; no hay confirmación de que lo haya revisado. A las 12:43 PM Match escribió «Vamos» y pidió que, si vas a su lugar, no hables porque Jenny está grabando. El plan de Sears sigue sin hora.",
+ "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
+ "hasta": "2026-12-29T23:59:00-06:00"
+},
+{
+ "id": "w-1229-1108-klar-activacion",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Klar",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 11:08 AM",
+ "txt": "Klar pide completar en la app los pasos pendientes de activación del crédito para que envíen la tarjeta física.",
+ "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"
+},
+{
+ "id": "w-1229-1039-angeles-perfil-corah",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Angeles Vidrios y Aluminios Circuito",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 10:39 AM",
+ "txt": "Ángeles mandó la lista de materiales del pizarrón para CORAH (sala nueva atrás de RH). No tienen cristal de 1.00 × 2.15; sería prácticamente una hoja completa de 1.20 × 2.60. Falta conseguir el material.",
+ "det": "wa-hourly-2026-12-29-1025.md",
+ "fijo": true
+},
+{
+ "id": "w-1229-0945-fredy-12000-puc",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 9:45 AM",
+ "txt": "Fredy pidió a las 9:45 AM $12,000 en efectivo para pagar el material de Fernando Puc; respondiste «Enseguida». Sigue sin confirmación la entrega del dinero a Fredy (VA CIRCUITO, 10:37 AM: a Fernando Puc le falta la pasta y debería quedar entre el miércoles 30 y el jueves 31). Pendiente desde la 1:07 PM: Fredy pregunta si aplica el mismo descuento al aluminio de las 3 puertas adicionales; espera tu respuesta.",
+ "det": "wa-hourly-2026-12-29-1025.md",
+ "fijo": true
+},
+{
+ "id": "w-1229-1037-va-pasta-puc",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 10:37 AM",
+ "txt": "Ángeles informó que a Fernando Puc le falta la pasta y debería quedar entre mañana miércoles 30 y el jueves 31.",
+ "det": "wa-hourly-2026-12-29-1025.md",
+ "hasta": "2026-12-31T23:59:00-06:00",
+ "fijo": true
+},
+{
+ "id": "w-1229-0815-march-pagos-29",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 8:15 AM",
+ "txt": "Urgente: siguen sin confirmación los pagos de hoy mar 29 dic: Walmart, Coche Kix y Rappi, mínimo $963. Mañana miércoles 30 vence BBVA Casa. March también sigue esperando desde las 9:28 AM tu respuesta si conviertes hoy en Wise, a 1 USD = 19.8644 MXN.",
+ "det": "wa-hourly-2026-12-29-1025.md",
+ "hasta": "2026-12-30T23:59:00-06:00",
+ "fijo": true
+},
+{
+ "id": "w-1229-1009-plata-codigos",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Banco Plata",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 10:09 AM",
+ "txt": "Banco Plata avisó de un código de un solo uso hoy a las 10:09 AM y de otros dos ayer lunes 28 a las 5:19 PM. Los códigos solo se ven en el dispositivo principal; confirma que reconoces estas solicitudes.",
+ "det": "wa-hourly-2026-12-29-1025.md",
+ "fijo": true
+},
+{
+ "id": "w-1229-1000-calidad-herramax",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Recordatorio de macOS",
+  "verificado": false,
+  "nota": "nombre probable según Chief"
+ },
+ "dia": "hoy mar 29 dic · 10:00 AM",
+ "txt": "Pendiente: Recordatorio de macOS visible en pantalla: «Calidad urgente ir a Herramax a pararme ahí 1 hora», hoy mar 29 dic 10:00 AM.",
+ "det": "wa-hourly-2026-12-29-1025.md",
+ "hasta": "2026-12-29T23:59:00-06:00",
+ "fijo": true
+},
+{
+ "id": "w-1229-0950-liz-pagares",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 9:50–9:51 AM",
+ "txt": "Liz iba a entregar hoy el dinero del taller junto con los pagarés de enero 2027; preguntó el concepto a las 9:50 AM y no se ve una respuesta directa. Le dijiste a las 9:51 AM que le pasabas su pago en un momento; no se ve confirmación.",
+ "det": "wa-hourly-2026-12-29-1025.md"
+},
+{
+ "id": "w-1229-1006-fatima-cartera",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Fatima Mendicuti",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 10:06 AM",
+ "txt": "Fatima dijo que tiene una cartera de $280 mil menos el 2. Le preguntaste «te llevo 28?»; sigue sin respuesta.",
+ "det": "wa-hourly-2026-12-29-1025.md"
+},
+{
+ "id": "w-1229-0944-herrajes-pedidos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herrajes Administración",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mar 29 dic · 9:44–9:54 AM",
+ "txt": "Falta respuesta sobre los pedidos de Valladolid, Tizimín y Ciudad del Carmen. Primo Mario Ek preguntó a las 9:44 AM; Stocks CORAH respondió que seguían sin respuesta.",
+ "det": "wa-hourly-2026-12-29-1025.md"
+},
+{
+ "id": "w-1229-0834-atascon-tacos",
+ "whatsapp": {
+  "chat": "El Atascon",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy mar 29 dic · 8:29–8:34 AM",
+ "txt": "El Atascon espera respuesta: a las 8:29 AM pediste 3 tacos y dijiste «ahora voy». A las 8:34 AM preguntaron «Será para comer acá» y «?». En la ronda de las 8:28 AM no hay respuesta tuya.",
+ "det": "wa-hourly-2026-12-29-0828.md",
+ "urg": "rojo"
+},
+{
+ "id": "w-1229-0826-angeles-avance1",
+ "whatsapp": {
+  "chat": "Angeles Vidrios y Aluminios Circuito",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy mar 29 dic · 8:26 AM",
+ "txt": "Desde tu cuenta se envió a Ángeles la lista de 16 clientes pendientes para que actualice su estado en Avance1 (10 en proceso, 3 pendientes, 3 en pausa). En la ronda de las 8:28 AM Ángeles todavía no había contestado.",
+ "det": "wa-hourly-2026-12-29-0828.md",
+ "urg": "amarillo"
+},
+{
+ "id": "w-1228-1715-viaje-sf-cena",
+ "whatsapp": {
+  "chat": "Viaje a San Francisco",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "ayer lun 28 dic · 7:29–7:40 PM",
+ "txt": "Viaje a San Francisco: la cena del 31 dic ya quedó definida (7:29–7:40 PM). Serán 6 personas y Diana pide no llevar nada; ella encargó jamón con Schirp y hará espagueti, arrachera de Costco y una ensalada. De botana habrá jamón serrano. A ustedes les toca llevar el postre. Todavía falta la hora.",
+ "det": "wa-hourly-2026-12-28-2024.md",
+ "urg": "amarillo",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1228-1714-va-enrique-cumbres",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 5:14 PM",
+ "txt": "VA CIRCUITO: don Enrique va hoy martes 29 con el cochito a Cumbres ~10 AM. En la lista se ve «Fredy: Ok» (5:14 PM), parece confirmado.",
+ "det": "wa-hourly-2026-12-28-1823.md",
+ "hasta": "2026-12-29T12:00:00-06:00"
+},
+{
+ "id": "w-1228-1559-veronica-cfe",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 3:59 PM",
+ "txt": "Resuelto: Match Veronica Mendicuti te pidió un recibo de CFE de casa de abuelito y ya se lo mandaste hoy mar 29 dic a las 9:43–9:45 AM.",
+ "pendiente": false,
+ "det": "wa-hourly-2026-12-28-1622.md"
+},
+{
+ "id": "w-1228-1613-lizzeth-nomina-rene",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Lizzeth RH",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 4:00–4:13 PM",
+ "txt": "Le pediste a Lizzeth RH los datos de nómina de René Mejía (cuánto recibe de nómina y bonos). Contestó «Listo» a las 4:13 PM. A las 4:14 PM llegó el correo «Herramax bodega» con el Excel: Mejía Campos Widelbardo Rene, sueldo semanal $3,612, no tiene bono.",
+ "det": "wa-hourly-2026-12-28-1622.md"
+},
+{
+ "id": "w-1228-1233-liz-escrituras",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 12:32–12:33 PM",
+ "txt": "Liz Caja Chica avisó que ya está informada con las escrituras y rentas, mandó foto de que las puso en orden y ya captura el control, y pregunta: «Solo tengo 2 de Cancún, ¿esas igual las resguardo?». Espera tu respuesta.",
+ "det": "wa-hourly-2026-12-28-1228.md"
+},
+{
+ "id": "w-1228-1151-va-circuito-pizarron",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 11:51 AM",
+ "txt": "Ángeles avisó trabajo autorizado por Alexander Tejero: pizarrón 2.15 × 1.00 m, sala nueva, aluminio bronce, marco semilujo («Ya es para hacer»).",
+ "det": "wa-hourly-2026-12-28-1228.md"
+},
+{
+ "id": "w-1228-1158-mau-juan-coche",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 11:58 AM–12:01 PM",
+ "txt": "Juan ya escribió por su coche; le dijeron que van a checar y le avisan más tarde. Esperan respuesta del taller/agencia.",
+ "det": "wa-hourly-2026-12-28-1228.md"
+},
+{
+ "id": "w-1228-1125-fatima-manzanilla",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Fatima Vargas",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 11:25 AM",
+ "txt": "Le preguntaste a Fatima Vargas por Ana María Manzanilla. A las 11:23 AM dijo que supuestamente ya tiene su documentación de dos años de incapacidad temporal, pero aún no la manda, y a las 11:25 AM quedó en avisarte («Claro»). Esperas a Fatima.",
+ "det": "wa-hourly-2026-12-28-1129.md"
+},
+{
+ "id": "w-1228-1107-herrajes-argentum",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herrajes Administración",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 11:07 AM",
+ "txt": "Primo Mario Ek reenvió una foto (11:04–11:07 AM): Argentum Palenque regresa una cerradura defectuosa del envío pasado. No hay correo con la indicación de si se trae el material, y pide a Stocks CORAH y a Moises Serrano que lo validen. No va dirigido a ti.",
+ "det": "wa-hourly-2026-12-28-1129.md"
+},
+{
+ "id": "w-1228-1102-urgencias-soudal",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Urgencias herramax",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "ayer lun 28 dic · 11:02 AM",
+ "txt": "Yasmin Herramax avisó a las 11:02 AM que ya no hay sellador Soudal blanco y que lo venden seguido; pide que lo soliciten. Moises Serrano contestó «Enterado» a las 11:09 AM.",
+ "det": "wa-hourly-2026-12-28-1129.md"
+},
+{
+ "id": "w-1227-1422-saul-plan",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Saul Cervera Merca",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "lun 28 dic · avisa su plan",
+ "txt": "Saul Cervera Merca quedó en decirte ayer lunes 28 dic su plan; decide a más tardar el martes 29. El domingo 27, entre 1:30 y 2:10 PM, estaba esperando a que regrese «la mujer de Campeche»; su papá quiere ir a Telchac.",
+ "det": "wa-hourly-2026-12-27-1723.md"
+},
+{
+ "id": "w-1227-1323-marigabys-after",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Geraldine Gracia",
+  "verificado": false,
+  "nota": "La ronda 13:23 dice que invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido (12:29–12:30 PM); no indica si fue un solo chat o chats separados."
+ },
+ "dia": "jue 31 dic · invitación dom 27 12:29–12:30 PM",
+ "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. El domingo 27, entre 12:29 y 12:30 PM, invitaste a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben contestó que su hermana ya compró boletos para un evento familiar de Año Nuevo y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado. No se mencionó la hora.",
+ "det": "wa-hourly-2026-12-27-1723.md",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1227-0828-march-pagos-lun28",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "ayer lun 28 dic · 9:13 AM",
+ "txt": "9:13 AM: March aclara que ayer lunes 28 vencen Rappi, Scotia Juan, Home Depot y Telcel; AMEX es antes del 31 (mínimo $8,750) y BBVA Casa vence el 30. Pregunta: «¿Ya quedaron pagadas las cuatro de hoy o te junto los montos?» Hoy martes 29 vencen Walmart y Coche Kix.",
+ "det": "wa-hourly-2026-12-27-0828.md"
+},
+{
+ "id": "w-1228-0814-march-cargos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "ayer lun 28 dic · 8:14 AM",
+ "txt": "March pide verificar los cargos del dom 27 dic: Scotia Priority Pass $921.09, Google $20 y PASE Tlalpan $159. También avisa que entró un depósito Banamex de $7,525.",
+ "det": "wa-hourly-2026-12-28-0822.md"
+},
+{
+ "id": "w-1227-0828-march-hsbc-pase-plata",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Dom 27 dic · 8:14 AM",
+ "txt": "8:14 AM: March pregunta si fuiste tú el sáb 26. Cambios de seguridad en HSBC (10:24–11:07), tag PASE activado con cargos Scotia de $5 y $102, y Banco Plata abrió Ahorro Fijo 9% a 30 días.",
+ "det": "wa-hourly-2026-12-27-0828.md"
+},
+{
+ "id": "w-1226-1749-credimotors-posada",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Carteras credimotors",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "Dom 27 dic · 6:47 AM",
+ "txt": "Gabriel Canto contestó el dom 27 a las 6:47 AM: «Estoy llegando a Cancún, en la tarde llego a Mérida como a las 6 pm y definimos». Lo de la posada se definía ayer como a las 6 PM. El sáb 26 a las 5:49 PM preguntaste «Que onda? / Que día es la posada? / A quien le decimos?».",
+ "det": "wa-hourly-2026-12-27-0828.md"
+},
+{
+ "id": "w-1226-1720-club-privee-videos",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Club privee",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "Sáb 26 dic · 5:20 PM",
+ "txt": "5:20 PM: Match Veronica Mendicuti envió dos videos familiares (20 s sin texto y 29 s con «Nos equivocamos de año / Era esperar 1 mas 🥹❤️»). No piden acción concreta; si quieres, verlos y contestar en el grupo.",
+ "det": "wa-hourly-2026-12-26-1724.md"
+},
+{
+ "id": "w-1226-1542-pase-codigo",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "PASE Notifica",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Sáb 26 dic · 3:42 PM",
+ "txt": "3:42 PM: PASE Notifica avisó que recibiste un código de acceso de un solo uso, visible solo en el dispositivo principal. El código no se ve en la Mac. Si no pediste ese código, conviene revisarlo en el teléfono.",
+ "det": "wa-hourly-2026-12-26-1524.md"
+},
+{
+ "id": "w-1226-1456-mau-juan-personal",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Sáb 26 dic · 2:56–3:14 PM",
+ "txt": "2:56–3:14 PM: mensajes personales («Te amo», «Necesitas ayuda con algo?», «Te amo mucho, perdóname 💞», «Jijii» y un sticker a las 3:14 PM). No hay respuesta tuya posterior a las 2:34 PM y no hay un pedido concreto de trabajo.",
+ "det": "wa-hourly-2026-12-26-1524.md"
+},
+{
+ "id": "w-1226-1426-fredy-marcas",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Sáb 26 dic · 2:26–2:27 PM",
+ "txt": "2:26 PM: Fredy Castillo pidió «Apenas puedas me marcas por favor». Respondiste a las 2:27 PM «te llamo en 2». No hay confirmación en el chat de que la llamada ya ocurrió.",
+ "det": "wa-hourly-2026-12-26-1430.md"
+},
+{
+ "id": "w-1226-1152-ana-paola-alaciado",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ana Paola",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Sáb 26 dic · 11:46–11:52 AM",
+ "txt": "11:46–11:52 AM: Ana Paola comentó que con el tratamiento previo el alaciado Brazilian funcionará mejor y que deben pasar mínimo 30 días. Propusiste el 14 de enero y ella confirmó («Sip»). Queda pendiente escribirse para definir la hora.",
+ "det": "wa-hourly-2026-12-26-1235.md"
+},
+{
+ "id": "w-1226-1233-va-pendientes-abiertos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "Sáb 26 dic · 11:55 AM–12:33 PM",
+ "txt": "11:55 AM: Ángeles cerró los pendientes 1, 2, 7, 8, 10, 12 y 14 del recordatorio del sáb 26. 12:33 PM: VAC marcó el 4 como listo. Siguen abiertos 3, 5, 6, 9, 11, 13 y 15 (entre ellos la cotización prioritaria de Facebook, la ventana de la Sra. Suemi Ávalos, los cristales del sistema Chetumal y el reilete prestado).",
+ "det": "wa-hourly-2026-12-26-1235.md"
+},
+{
+ "id": "w-1226-1056-mary-costco",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mary Llamadas",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Sáb 26 dic · 10:38–10:56 AM",
+ "txt": "10:38–10:56 AM: Mary Llamadas confirmó («Chiiii») ir a Costco el lunes 28 dic (falta definir hora); comentó que ayer estuvo en casa todo el día aburrida y hoy se escapan a Izamal.",
+ "det": "wa-hourly-2026-12-26-1133.md"
+},
+{
+ "id": "w-1226-1005-sweethome-areli-perros",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "ayer sáb 26 dic · 10:05–10:07 AM",
+ "txt": "10:05 AM: Areli avisó que se quedó dormida en Huhí y tomaría el día de hoy de sus vacaciones porque ya es tarde para ir. Le contestaste (10:05–10:07 AM) que necesitas que vaya para que coman los perros, porque ayer no comieron y regresan hasta la madrugada del lunes. A las 11:33 AM tus mensajes siguen con una sola palomita (✓), sin respuesta: falta confirmar si va hoy o coordinar a alguien más para darles de comer.",
+ "det": "wa-hourly-2026-12-26-1133.md"
+},
+{
+ "id": "w-1226-0920-jesus-camioneta",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Jesús Aluminiero",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Sáb 26 dic · 4:49 PM",
+ "txt": "4:49 PM: ya respondiste al aviso de la operación de Jesús («Bendito», «Muchas gracias», «Les deseamos lo mejor de Vidrios y Aluminios Circuito»; reaccionaron 🙏). Sigue pendiente definir lo de la camioneta de la empresa (9:20 AM), que está en casa de su mamá: si alguien pasa por ella o se queda resguardada ahí.",
+ "det": "wa-hourly-2026-12-26-1724.md"
+},
+{
+ "id": "w-1226-0814-march-telmex-withings",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "Sáb 26 dic · 8:14 AM",
+ "txt": "8:14 AM: March pide confirmar si fuiste tú el viernes 25 dic: el pago Telmex de $349 a las 2:31 PM con tu Scotia ••••1586, y el código de inicio de sesión de Withings a las 2:36 PM.",
+ "det": "wa-hourly-2026-12-26-0835.md"
+},
+{
+ "id": "w-1225-1441-tio-rafa-clinica",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mendicuti Enseñat Arjona",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "anteayer vie 25 dic · 2:41 PM",
+ "txt": "2:41 PM: Eddie Manuel Mendicuti avisó que a tu tío Rafa lo operaron en el IMSS por una hernia, se complicó con una fuerte infección y lo ingresaron el mié 23 dic en la Clínica Pensiones, Cuarto 115. Pide avisar a tu tío Willie y a tu tía Gabi por si no lo saben.",
+ "det": "wa-hourly-2026-12-25-1529.md"
+},
+{
+ "id": "w-1225-0902-march-tarjetas-lunes28",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "anteayer vie 25 dic · 9:02 AM",
+ "txt": "9:02 AM: March avisó que el lunes 28 dic, al regresar de CDMX, vencen 5 tarjetas (Telcel, Rappi, Scotia Juan, AMEX y Home Depot) y que llegas a Mérida ese día a las 00:20. Los recordatorios salen el sábado 26 a las 9:00 AM. Pregunta si te junta los montos hoy o los pagas mañana con los recordatorios.",
+ "det": "wa-hourly-2026-12-25-0930.md"
+},
+{
+ "id": "w-1225-0814-march-spin-oxxo",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "anteayer vie 25 dic · 8:14 AM",
+ "txt": "8:14 AM: March avisó un incidente de seguridad de Spin by OXXO con exposición de algunos datos personales; Spin dice que está bajo control. No compartir códigos si te contactan.",
+ "det": "wa-hourly-2026-12-25-0830.md"
+},
+{
+ "id": "w-1225-0814-march-hsbc-5670",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "anteayer vie 25 dic · 8:14 AM",
+ "txt": "8:14 AM: March avisó que la tarjeta HSBC terminación 5670 se acerca a su límite de crédito (sin fecha ni monto en el correo). Conviene revisar saldo y límite en la app de HSBC.",
+ "det": "wa-hourly-2026-12-25-0830.md"
+},
+{
+ "id": "w-1225-0814-march-cargos-24dic",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "anteayer vie 25 dic · 8:14 AM",
+ "txt": "8:14 AM: March pidió verificar los cargos del jueves 24 dic: Scotiabank H&M $398 y 7-Eleven $342; VivaAerobus $238.88; Nintendo $49.99 USD.",
+ "det": "wa-hourly-2026-12-25-0830.md"
+},
+{
+ "id": "w-1224-1535-sweethome-modem",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "jue 24 dic · 2:46–2:58 PM",
+ "txt": "2:47 PM: Areli mandó fotos de los módems Totalplay/Infinitum; el de Totalplay aparece con luz roja encendida. A las 2:54 PM avisó «Cierre» / «Ya sali». Sigue vigente en la ronda de las 7:34 PM. La consulta a Alarmas Kanan quedó cerrada a las 6:37 PM: la alarma tiene comunicador SIM y batería de respaldo.",
+ "det": "wa-hourly-2026-12-24-1535.md; sigue en wa-hourly-2026-12-24-1832.md"
+},
+{
+ "id": "w-1224-1628-veronica-movistar",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 4:06–6:32 PM",
+ "txt": "4:06 PM: Verónica te pidió checar el saldo de Movistar y a las 4:13 PM dijo que ya tiene como 3 días que no jala. Le dijiste «Espera» a las 4:14 PM. A las 4:20–4:21 PM escribiste a Movistar México «No tengo internet»; a las 4:22 PM respondieron probar modo avión y reiniciar el equipo, y si sigue, Atención a Clientes. A las 5:44 PM volviste a escribir a Movistar «No tengo internet»; a las 5:51 PM pidieron comunicarte con Atención a Clientes por la falla técnica. A las 6:09 PM le dijiste a Verónica «Olvídalo / Que no tienen sistema :/». La línea sigue sin internet: falta levantar el reporte con Atención a Clientes cuando tengan sistema. A las 6:32 PM Verónica mandó 3 fotos nuevas.",
+ "det": "wa-hourly-2026-12-24-1628.md; actualización wa-hourly-2026-12-24-1832.md"
+},
+{
+ "id": "w-1224-1628-veronica-regalo-kixoi",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 4:28 PM",
+ "txt": "4:28 PM: Verónica preguntó «Oye que le regalarías a kixoi? Un perfume ?» y espera tu respuesta.",
+ "det": "wa-hourly-2026-12-24-1628.md"
+},
+{
+ "id": "w-1224-1535-march-erika-enero",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 2:39 PM",
+ "txt": "2:39 PM: March dice que la visita de Erika en enero llega a Mérida el lunes 4 a las 11:53 AM en Viva desde Guadalajara y regresa el sábado 9, y pregunta si la agrega al calendario con recordatorio el 3. Ojo: esa visita ya se movió y quedó confirmada del domingo 10 al viernes 15 de enero (VivaAerobus MJ4L3X). Conviene verificar la fecha antes de responderle a March.",
+ "det": "wa-hourly-2026-12-24-1535.md"
+},
+{
+ "id": "w-1224-1305-geraldine-confirmar",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Geraldine Gracia",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 12:53–1:05 PM",
+ "txt": "Le preguntaste a Geraldine si en enero querrá ir con Erika (del 10 al 15). Contestó que al parecer pedirá vacaciones y estará en Campeche, y a la 1:05 PM dijo «Dame chance y te confirmo en un ratito» (reaccionaste con 👍). Espera la confirmación de Geraldine.",
+ "det": "wa-hourly-2026-12-24-1334.md; sigue en wa-hourly-2026-12-24-1429.md"
+},
+{
+ "id": "w-1224-1445-manufactura-sabado26",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "jue 24 dic · 1:44–1:45 PM",
+ "txt": "Yatziri Citlaly compartió fotos de la agenda: el viernes 25 no se labora. Pendientes del sábado 26: Manuel Castro 10:00 AM – Santiago; Ing. Judith – Emmanuel; Taller – Armando y Jesús. Josué no aparece asignado el sábado, y del jueves 24 sigue sin definirse en el grupo la asignación de Josué y Santiago.",
+ "det": "wa-hourly-2026-12-24-1429.md"
+},
+{
+ "id": "w-1224-1132-fredy-papa-pague",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 11:32 AM",
+ "txt": "11:32 AM: Fredy Castillo te escribió «Habla con tu papá, para que ya pague» (seguimiento del caso con don Rafael Morcillo / obra principal y extras). A las 12:02 PM le contestaste «Sip» y dejaste el chat marcado como no leído, como recordatorio de hablar con tu papá.",
+ "det": "wa-hourly-2026-12-24-1138.md"
+},
+{
+ "id": "w-1224-1121-nacho-dzitya",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Nacho",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 11:14–11:21 AM",
+ "txt": "Nacho espera respuesta tuya para coordinar en Dzityá después de tu regreso el domingo 27 dic. Dijo «Es por dzitya» y «Por eso me gustaría llevarla. Para que ella me diga si ella ve...», y mandó 2 notas de voz (0:30 y 0:05) que la ronda no pudo escuchar. Fecha y hora exactas pendientes.",
+ "det": "wa-hourly-2026-12-24-1138.md"
+},
+{
+ "id": "w-1224-1106-klar-activar-credito",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Klar",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 11:06 AM",
+ "txt": "11:06 AM: Klar avisa que, para continuar con el envío de tu tarjeta física, debes completar la activación de tu crédito y revisar los requisitos pendientes en la app de Klar.",
+ "det": "wa-hourly-2026-12-24-1138.md"
+},
+{
+ "id": "w-1224-0931-erika-marcame",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Erika Lopez Gener",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 9:04–9:31 AM",
+ "txt": "A las 9:04 AM le escribiste a Erika: «Oye amiga te puedo llamar?». A las 9:31 AM ella contestó «Si márcame» (por el tema de la posible doble visita del 4 al 9 de enero). Después, entre 10:10 y 10:12 AM, acordaron mover su visita del domingo 10 al viernes 15 de enero de 2027. Los vuelos quedaron confirmados entre 10:46 y 10:48 AM: VivaAerobus MJ4L3X, llegada el domingo 10 de enero a las 10:54 PM y regreso el viernes 15 a las 5:35 PM.",
+ "det": "wa-hourly-2026-12-24-0934.md; actualización wa-hourly-2026-12-24-1138.md"
+},
+{
+ "id": "w-1224-0925-fredy-morcillo-factura",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 8:55–9:25 AM",
+ "txt": "8:55 AM: Fredy reenvió lo que dijo don Rafael Morcillo: «Si envíala y te la pago, sobre la obra principal dile que lo veré con su papá, que con el hice el trato». Comentaste que los 700 los tiene tu papá en su cajón y que hay que ver todos los extras (8:58–8:59 AM). 9:25 AM: Fredy respondió «Si lo que se hizo ahorita voy a enviar la factura». Queda revisar los extras y confirmar el pago de don Rafael.",
+ "det": "wa-hourly-2026-12-24-0934.md"
+},
+{
+ "id": "w-1224-0834-mau-juan-doble-visita",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 8:19–8:44 AM",
+ "txt": "Posible doble visita: Erika Lopez Gener viene a Mérida del lunes 4 al sábado 9 de enero de 2027, y Beto y María también vendrían en esas fechas. A las 8:34 AM le preguntaste a Juan: «¿Crees poderle decir a Beto? O le decimos a Erika?». A las 8:44 AM Juan contestó «No shee 😱». Después, a las 9:04 AM, le escribiste a Erika «Oye amiga te puedo llamar?» y ella contestó a las 9:31 AM «Si márcame». Después, entre 10:10 y 10:12 AM, acordaste con Erika mover su visita del domingo 10 al viernes 15 de enero de 2027.",
+ "det": "wa-hourly-2026-12-24-0934.md; actualización wa-hourly-2026-12-24-1028.md"
+},
+{
+ "id": "w-1224-0815-march-santander-transferencia",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 8:15 AM",
+ "txt": "8:15 AM: March avisa que el jueves 24 a las 8:06 AM salió una transferencia de $135,739.66 de tu cuenta Santander terminación 4598 a la terminación 3706 en STP. Pregunta: «¿Fuiste tú, sí o no?».",
+ "det": "wa-hourly-2026-12-24-0823.md"
+},
+{
+ "id": "w-1224-0815-march-seguridad-streaming",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 8:15 AM",
+ "txt": "8:15 AM: March avisa que el mié 23 dic hubo inicios de sesión en Hulu, Disney+, Paramount+ y HBO Max, además de Peacock. Confirmar si fuiste tú.",
+ "det": "wa-hourly-2026-12-24-0823.md"
+},
+{
+ "id": "w-1224-0815-march-cargos-verificar",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "jue 24 dic · 8:15 AM",
+ "txt": "8:15 AM: March pide verificar Scotiabank Farmacias del Ahorro $4,850, OXXO $262 y Supercenter $298, y la transferencia Scotia de $3,300 a la terminación 8664.",
+ "det": "wa-hourly-2026-12-24-0823.md"
+},
+{
+ "id": "w-1223-2040-march-peacock",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 8:40 PM",
+ "txt": "8:40 PM: March avisó una alerta de seguridad de tu cuenta Peacock: el mié 23 dic registró accesos nuevos a las 5:32 PM desde un iPhone en Washington y a las 6:07 PM desde un Android en Wilmington, EE. UU. Pregunta si fuiste tú con VPN o si no los reconoces. Si no fuiste tú, conviene cambiar la contraseña y cerrar sesiones.",
+ "det": "wa-hourly-2026-12-23-2125.md"
+},
+{
+ "id": "w-1223-1613-plata-codigos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Banco Plata",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 4:13–4:27 PM",
+ "txt": "4:13, 4:17, 4:20 y 4:27 PM: Banco Plata mandó 4 avisos de código de acceso de un solo uso por WhatsApp (los códigos no se muestran). Si no los pediste tú, revisa la seguridad de tu cuenta de Banco Plata.",
+ "det": "wa-hourly-2026-12-23-1627.md"
+},
+{
+ "id": "w-1223-1632-sweethome-salida",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mié 23 dic · 4:32 PM",
+ "txt": "4:32 PM: Areli avisó «Cierre ya sali» (había llegado a las 11:06 AM). Revisar que la puerta/chapa haya quedado cerrada si corresponde.",
+ "det": "wa-hourly-2026-12-23-1627.md"
+},
+{
+ "id": "w-1223-1440-march-nomina-alumineros",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 2:40 PM",
+ "txt": "2:40 PM: March avisa que Freddy mandó la nómina de alumineros de la semana 21–27 dic por validar: total $43,922.75, cuadra línea por línea y Armando ya no trae comidas sumadas. Ojo: Brayan va con 7 días en $0 y Ana María en $0 por incapacidad. March pregunta si así va o si le pregunta a Freddy por esos dos.",
+ "det": "wa-hourly-2026-12-23-1530.md"
+},
+{
+ "id": "w-1223-1320-plinio-audio",
+ "hasta": "2026-12-23T13:50:00-06:00",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Plinio Lavin",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 1:20 PM",
+ "txt": "1:20 PM: le mandaste a Plinio Lavin una nota de voz de 0:07 y él respondió con una nota de voz de 0:06 que sigue sin escuchar (el audio no se puede reproducir en la ronda de solo lectura).",
+ "det": "wa-hourly-2026-12-23-1324.md"
+},
+{
+ "id": "w-1223-1027-club-privee-schirp",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Club privee",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mié 23 dic · 10:27–10:32 AM",
+ "txt": "10:27 AM: Mary Llamadas compartió la foto del menú Schirp — Navidad 2026 (carnes frías, pavo y pollo, paquetes navideños, complementos) y preguntó «Alguien necesita algo de schirpe». 10:32 AM: tu tía Gaby preguntó «Qué tal la ensalada navideña 2 kilos?». Pendiente: avisar si quieres pedir algo de Schirp para la cena de Navidad.",
+ "det": "wa-hourly-2026-12-23-1029.md"
+},
+{
+ "id": "w-1223-0814-march-mercado-hoy",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 8:14 AM",
+ "txt": "8:14 AM: March recordó que el miércoles 23 vence la tarjeta Mercado, sin confirmación de pago todavía. Plata ya trae nuevo estado de cuenta por $3,730.35, con fecha límite 22 de enero.",
+ "det": "wa-hourly-2026-12-23-0831.md"
+},
+{
+ "id": "w-1223-0814-march-cargos-verificar",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 8:14 AM",
+ "txt": "8:14 AM: March pidió verificar cargos bancarios nuevos: Scotiabank reporta MINISO $599.70 y Substack $265; Amex autorizó ayer una compra mayor a 250 UDIS (el correo no especifica el monto).",
+ "det": "wa-hourly-2026-12-23-0831.md"
+},
+{
+ "id": "w-1223-0825-armando-plan-pagos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Armando Borges Aluminiero",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 7:13–8:25 AM",
+ "txt": "8:24 AM: le propusiste a Armando pagar la pintura Berel/Alpina ($2,839.00) en ~$265 semanales por tres meses. 8:25 AM: Armando respondió «Me parece bien asi / 3 meses». A las 8:41 AM le contestaste «perfecto». Pendiente: confirmar el esquema con RH y esperar que Verónica Mendicuti confirme si Davis o alguien de Dondé le entrega los productos a Armando (se lo pediste a las 8:21 AM, aún sin respuesta).",
+ "det": "wa-hourly-2026-12-23-0831.md"
+},
+{
+ "id": "w-1223-0814-march-vac-anio-nuevo",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mié 23 dic · 8:14 AM",
+ "txt": "8:14 AM: March avisó que Google pide confirmar el horario de VAC para Año Nuevo. (Alumayab abrió el jue 24 de 8:00 AM a 2:00 PM y el vie 25 es inhábil.)",
+ "det": "wa-hourly-2026-12-23-0831.md"
+},
+{
+ "id": "w-1222-1628-mauyjuan-starbucks",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 4:27–4:28 PM",
+ "txt": "4:27 PM: enviaste una foto a Juan; respondió «Aaanjalas» y «Ya voy», y a las 4:28 PM preguntó «Fueron directo a Starbucks?». Pendiente: responderle a Juan.",
+ "det": "wa-hourly-2026-12-22-1630.md"
+},
+{
+ "id": "w-1222-1611-tia-gaby-cargador",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Tia Gaby Nuevo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 4:11–7:03 PM",
+ "txt": "4:11 PM: le preguntaste a tu tía Gaby «Te dieron tu cargador?» y contestó «Jeje todavía». 7:03 PM: le diste seguimiento («Pfff / Avísame si te acomoda jejeje»), ya leído por ella y sin respuesta nueva. Sigue pendiente también el cobro de los $9,000 del iPhone (se esperaba para mié 23 al entregarlo a Vero; la ronda de hoy 8:41 AM lo sigue marcando abierto).",
+ "det": "wa-hourly-2026-12-22-1930.md"
+},
+{
+ "id": "w-1222-1539-armando-cotizacion",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Armando Borges Aluminiero",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 3:29 PM–7:03 PM",
+ "txt": "4:56–5:02 PM: Armando envió la foto de una cotización nueva Berel/Alpina por $2,839.00 y escribió «Se perdió la Cotización anterior, me hicieron una nueva». 6:38–7:03 PM: le contestaste («perdon / me quede sin inttternet y estaba en la calle / Que fue?»). El mié 23 a las 8:25 AM Armando aceptó el plan que le propusiste: «Me parece bien asi / 3 meses» (~$265 semanal por 3 meses); sigue pendiente confirmarlo con RH y la entrega de los productos. Sigue pendiente también su tercer tema personal.",
+ "det": "wa-hourly-2026-12-22-1930.md"
+},
+{
+ "id": "w-1222-1435-fredy-prestamo-angeles",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 2:35 PM",
+ "txt": "2:35 PM: Fredy Castillo pidió autorización para que, de la venta del aluminio, Ángeles le preste $2,000; el sábado 26 dic, cuando Don Simón Gaber le pague, se los repone. Le contestaste «Gracias» citando su mensaje. Pendiente: confirmar si quedó autorizado y dar seguimiento a la reposición el sábado 26.",
+ "det": "wa-hourly-2026-12-22-1525.md"
+},
+{
+ "id": "w-1222-1445-santander-deposito",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Roberto Cruz Gutiérrez Santander Select",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 2:43–2:45 PM",
+ "txt": "2:45 PM: Roberto (Santander Select) confirmó que ya recibieron los documentos y solo están en espera del depósito; le indicaron que desde anteayer lunes 21 dic no demora más de 5 días hábiles. Seguimiento: vigilar que caiga el depósito.",
+ "det": "wa-hourly-2026-12-22-1525.md"
+},
+{
+ "id": "w-1222-1508-va-judith-mosquitera",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mar 22 dic · 3:08–3:09 PM",
+ "txt": "3:08 PM: Fredy Castillo preguntó a Ángeles cuándo se instala la puerta mosquitera de Judith. 3:09 PM: Ángeles respondió que apenas hoy trajeron el material y que le avisa en cuanto esté lista. En el mismo grupo siguen sin respuesta el material del trabajo autorizado de Fernando Puc y quién atiende la visita en Progreso con el Sr. Rodrigo. Agenda de miércoles 23 (Ángeles a Yatziri): Jesús → L. Mendizabal, Armando → al piña, Santiago → Crío a las 10:00 AM.",
+ "det": "wa-hourly-2026-12-22-1525.md"
+},
+{
+ "id": "w-1222-1308-va-fernando-puc-material",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mar 22 dic · 1:08 PM",
+ "txt": "1:08 PM: VAC subió la imagen del presupuesto de Fernando Puc (cel. 9999005665, cancelería de aluminio bronce oscuro: ventanas de proyección Eurovent Classic S-35, mosquiteros, puertas abatibles línea estándar y puerta mosquitero corredizo oculta a paredes laterales) y escribió «Autorizaron este trabajo que midió jesús por favor para que soliciten su material». Pendiente: solicitar el material del trabajo autorizado.",
+ "det": "wa-hourly-2026-12-22-1325.md"
+},
+{
+ "id": "w-1222-1251-va-visita-progreso",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mar 22 dic · 12:51–1:17 PM",
+ "txt": "12:51–1:17 PM: VAC pidió a Ángeles pasar a ver una visita en Progreso («Angeles podrías passar a verr está visita ? Es en progreso») y compartió la ubicación, atrás del malecón, con el Señor Rodrigo: hay gente a partir de las 8:00 AM y hay que avisarle una hora antes para que esté presente. Sin respuesta aún en el grupo. Sigue abierta la cotización prioritaria del cliente de Facebook.",
+ "det": "wa-hourly-2026-12-22-1325.md"
+},
+{
+ "id": "w-1222-1230-manufactura-nomina",
+ "hasta": "2026-12-23T14:40:00-06:00",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mar 22 dic · 12:30 PM",
+ "txt": "12:30 PM: Fredy Castillo escribió «Por favor que me envíen lo que tienen de nómina, mañana por la mañana la envío». A las 9:43 AM Freddy Castillo envió por correo a Lizeth (con copia a ti) «NOMINA» con el archivo NOM 1226 ALUMINEROS.xlsx: la nómina de esta semana ya salió. La ronda de WhatsApp de 9:24 AM todavía lo marcaba abierto en el grupo.",
+ "det": "wa-hourly-2026-12-22-1228.md"
+},
+{
+ "id": "w-1222-1137-sweethome-abre",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mar 22 dic · 11:37 AM",
+ "txt": "11:37 AM: Arely escribió «Buen dia m abre». Sin respuesta visible en el grupo hasta las 12:30 PM; confirmar que ya le abrieron.",
+ "det": "wa-hourly-2026-12-22-1228.md"
+},
+{
+ "id": "w-1222-1136-mauyjuan-audio",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 11:36 AM",
+ "txt": "11:36 AM: Juan mandó un mensaje de voz de 0:57 sin escuchar (no se reproduce en la ronda de solo lectura). Siguen sin respuesta tuya sus mensajes de las 11:15 AM («Todo bien chicuela? / Cómo está tu pancita?»), de la influenza (9:35–9:36 AM) y del aviso «Malware Blocked: ChatGPT» (8:06 AM).",
+ "det": "wa-hourly-2026-12-22-1228.md"
+},
+{
+ "id": "w-1222-0941-va-cotizacion-facebook-datos",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "mar 22 dic · 9:41, 10:28 y 11:41 AM",
+ "txt": "9:41 AM: VAC respondió a Ángeles que le falta información para cotizar la solicitud del cliente de Facebook: «la de tres hojas dice que considerar herrajes, pero ¿qué herrajes necesitamos considerar? ¿Qué color son? ¿Qué línea es o son puros templados?». 10:28 AM insistió: «O pueden venir a explicarlo, los resaques ¿sí son del sistema Chetumal? ¿Va a ir oculta a pared? No se entiende muy bien la cotización». Pendiente: aclarar herrajes, color, línea, resaques y si va oculta a pared (sigue la cotización pedida ayer 3:57 PM). 11:41 AM: Ángeles respondió «Una disculpa ando fuera del taller»; VAC sigue esperando las especificaciones faltantes (herrajes de la de 3 hojas, color, línea o templados, resaques del sistema Chetumal, si va oculta a pared) para poder cotizar.",
+ "det": "wa-hourly-2026-12-22-1228.md + wa-hourly-2026-12-22-1030.md"
+},
+{
+ "id": "w-1222-0930-armando-llamada",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Armando Borges Aluminiero",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 9:28–9:34 AM",
+ "txt": "9:30 AM: sobre su «tercer tema» (personal, directo contigo), le ofreciste a Armando «Con mucho gusto si quieres te llamo en un ratito». Antes Armando preguntó «No se pueden los 3mil?» y respondiste «No :/»; a las 9:34 AM dijo «Pues el si consideraba eso pero si no se puede pues ni modo». Actualización 10:47 AM: le escribiste «Si quieres primero mándame por mensaje de que va :)»; ya no está pendiente que le llames, ahora se espera su respuesta.",
+ "det": "wa-hourly-2026-12-22-0931.md"
+},
+{
+ "id": "w-1222-0859-farmacias-foundayz",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Farmacias Del Ahorro / Farmacias Guadalajara",
+  "verificado": true,
+  "nota": "chats de empresa"
+ },
+ "dia": "mar 22 dic · 8:59–9:00 AM",
+ "txt": "8:59–9:00 AM: preguntaste por Foundayz 14.5 mg (caja con 30 tabletas) en las sucursales de Av. Palmira en Cuernavaca (o cercanas). Los bots de ambas farmacias solo respondieron con su menú automático, sin decir si hay existencia. Pendiente: elegir opción o consultar por otra vía si aún buscas existencia.",
+ "det": "wa-hourly-2026-12-22-0931.md"
+},
+{
+ "id": "w-1221-2040-march-telcel-amazon",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "lun 21 dic · 8:40 PM",
+ "txt": "8:40 PM: March avisó que el pedido Telcel de Amazon no se pudo cobrar el 15 y el martes 22 hacia el mediodía se cancela si no se paga. Pregunta si lo pagas o lo dejas cancelar.",
+ "det": "wa-hourly-2026-12-22-0828.md"
+},
+{
+ "id": "w-1222-0814-march-seguridad",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 8:14 AM",
+ "txt": "8:14 AM: March reportó avisos de seguridad: Netflix registró un dispositivo nuevo hoy a las 2:33, 3:06 y 3:23 AM, y Whoop un inicio de sesión a las 2:51 AM. Pregunta si fuiste tú en CDMX o si hay que revisarlo.",
+ "det": "wa-hourly-2026-12-22-0828.md"
+},
+{
+ "id": "w-1222-0814-march-pagos-hoy",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 8:14 AM",
+ "txt": "8:14 AM: March recordó que el martes 22 vencen Plata Crédito (mínimo $3,330.35, confirmar en la app) y Santander J. Mercado vence el miércoles 23.",
+ "det": "wa-hourly-2026-12-22-0828.md"
+},
+{
+ "id": "w-1222-0806-juan-malware",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 8:06 AM",
+ "txt": "8:06 AM: Juan mandó foto de su Mac con el aviso de macOS «Malware Blocked: \"ChatGPT\" was not opened because it contains malware» y escribió «Siempre me sale eso». Después, a las 9:35–9:36 AM, preguntó por la influenza («No estaremos contagiados nosotros?»), y a las 11:15 AM «Todo bien chicuela?» y «Cómo está tu pancita?»; siguen sin respuesta tuya.",
+ "det": "wa-hourly-2026-12-22-0828.md"
+},
+{
+ "id": "w-1222-0814-march-carlos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "mar 22 dic · 8:14 AM",
+ "txt": "8:14 AM: March resumió que Carlos pidió bisagra, plásticos para la Sra. Sharon Anahí y codo SA409, y reportó un faltante en bodega de ventas.",
+ "det": "wa-hourly-2026-12-22-0828.md"
+},
+{
+ "id": "w-1221-1752-inbursa-tarjeta-sucursal",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Inbursa",
+  "verificado": true,
+  "nota": "cuenta de empresa"
+ },
+ "dia": "lun 21 dic · 5:52 PM",
+ "txt": "5:52 PM: Inbursa avisó que tu nueva Tarjeta Súper Crédito Inbursa te está esperando en la sucursal Yucatán Mérida (repite el aviso del 14 dic). Pendiente: recogerla en sucursal si quieres activarla.",
+ "det": "wa-hourly-2026-12-21-1827.md"
+},
+{
+ "id": "w-1221-1557-va-cotizacion-facebook",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "lun 21 dic · 3:57 PM",
+ "txt": "3:57 PM: Ángeles mandó la foto de un croquis a mano con medidas y pidió cotizar lo antes posible para el cliente que fue a ver, que le comentó que vio la publicación en Facebook: instalación con suministro de herrajes y silicón de fachada, corrediza Chetumal (2 hojas) con herrajes y vidrio existente, y puerta italiana completa con herrajes y vidrio (claros 100 × 239.3, 310 × 239.5 y 114.5 × 233.5). Pendiente la cotización.",
+ "det": "wa-hourly-2026-12-21-1630.md"
+},
+{
+ "id": "w-1221-1525-va-nayeli-puc",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "lun 21 dic · 2:35–3:10 PM",
+ "txt": "2:35 PM: VAC mandó el Presupuesto #18521 de la Sra. Nayeli (Col. Jesús Carranza, $3,604.67: desinstalar y reinstalar la corrediza para cambiar carretillas línea 3\") y preguntó si había alguien disponible hoy. Ángeles confirmó hoy de 4:30 a 5:00 PM; Yatziri pidió que pasen por un recibo y VAC pidió que el aluminiero revise si el mosquitero se repara o se hace nuevo. 2:47 PM: el Sr. Fernando Puc reportó que ya le instalaron la ventana pero faltó el mosquitero; Ángeles respondió «Lo checo y te aviso». Sigue sin actualización lo de Proyectos Agrícolas.",
+ "det": "wa-hourly-2026-12-21-1525.md"
+},
+{
+ "id": "w-1221-1348-va-proyectos-agricolas",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "lun 21 dic · 12:31–1:32 PM",
+ "txt": "12:31 PM: VAC avisó que hoy en la tarde vienen a buscar las ventanas de Proyectos Agrícolas y pidió armarlas y devolver los cristales sobrantes. 12:37 PM: Ángeles respondió que no están terminadas y que Santiago no se presentó a trabajar hoy. 1:06 PM: Fredy Castillo reportó que faltó un tubular de 2×1 bronce oscuro de 2.03 mts. 1:24 PM: VAC pidió a Ángeles sus pendientes de mañana. 1:32 PM: Ángeles confirmó que ese tubular faltante es para Proyectos Agrícolas («Ya se para agrícola») y respondió «Ok» a enviar sus pendientes de mañana.",
+ "det": "wa-hourly-2026-12-21-1330.md"
+},
+{
+ "id": "w-1221-1222-primo-testamento",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Lic. José Luis Muñoz Primo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "lun 21 dic · 12:22–12:23 PM",
+ "txt": "12:22–12:23 PM: el Lic. José Luis Muñoz Primo respondió tu consulta sobre el testamento: preguntó si es sencillo o muy complejo y cotizó $3,500 MXN si es sencillo y entre $5,000 y $6,500 MXN si es complejo. Falta responderle.",
+ "det": "wa-hourly-2026-12-21-1230.md"
+},
+{
+ "id": "w-1221-1103-va-circuito-mosquitero",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "lun 21 dic · 10:59–11:13 AM",
+ "txt": "11:03 AM: la Ing. Judith preguntó con urgencia «¿para cuándo instalan el mosquitero? Sí me urge porque sí se me están metiendo muchas moscas»; aún sin respuesta en el grupo. 10:59–11:00 AM: la Sra. Suemi Ávalos pidió otra ventana igual (aluminio bronce con transparente, mosquitero fijo, base 89.5 × alto 119). 11:04–11:13 AM: Ángeles preguntó si ya se pagó el zoclo hérculite de Crío; VAC respondió que se pasó a pago el sábado, pero aún no le mandan el comprobante.",
+ "det": "wa-hourly-2026-12-21-1135.md"
+},
+{
+ "id": "w-1221-1002-urgencias-conectores-esquineros",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Urgencias herramax",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "lun 21 dic · 10:02 AM",
+ "txt": "10:02–10:04 AM: Nabile pidió a Moisés Serrano solicitar stock de 20 piezas del Conector Esquinero Rectangular 3 Ac Inox Satín Escuadra (agotado; reponer exhibición y tener inventario). Moisés preguntó la cantidad y Nabile confirmó 20. Seguimiento operativo entre ellos.",
+ "det": "wa-hourly-2026-12-21-1042.md"
+},
+{
+ "id": "w-1221-0917-va-circuito-respuesta",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "lun 21 dic · 9:17 AM",
+ "txt": "9:17 AM: el taller de Vidrios y Aluminios Circuito respondió al resumen de pendientes de la mañana: 1) Lic. Mendizábal se programa para el miércoles 23; 2) don Freddy atendió la queja (Sra. Aida Barrera); 5) instalación pendiente por lluvia, 6) vidrios de Alpina (6 mm), 7) felpa S-80, 9) material del Sr. Manuel Castro y 11) comprobante de la compra de Jesús: finalizados. Siguen sin respuesta los puntos 3, 4, 8, 10 y 12 (presupuesto Gustavo García, plástico José Brito, cotización doña Lilian, costo adicional Fernando Pug, andamios).",
+ "det": "lectura directa solo lectura de la base local de WhatsApp (home's pro, serie LK2TXYMG7R), lun 21 dic 9:23 AM"
+},
+{
+ "id": "w-1221-0918-va-circuito-jonathan",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "lun 21 dic · 9:18 AM",
+ "txt": "9:18 AM: el taller avisó «Va Jonathan por papel sanitario y detergente en polvo, porfa se lo facilitan». Coordinación interna del equipo.",
+ "det": "lectura directa solo lectura de la base local de WhatsApp (home's pro, serie LK2TXYMG7R), lun 21 dic 9:23 AM"
+},
+{
+ "id": "w-1221-0836-urgencias-herramax-tapas",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Urgencias herramax",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "lun 21 dic · 8:36 AM",
+ "txt": "8:36 AM: Moisés Serrano avisó que las 4 tapas de 1 1/2 negras (1380009NE, pagadas desde el 30 nov) no las maneja Vitec y ningún proveedor las maneja en esa medida. Falta definir una alternativa o solución con el cliente/equipo. 8:37 AM: Moisés agregó que los demás pedidos están a la espera de llegar hoy o en el transcurso de la semana.",
+ "det": "wa-hourly-2026-12-21-0835.md + lectura directa solo lectura de la base local de WhatsApp (home's pro, serie LK2TXYMG7R), lun 21 dic 9:23 AM"
+},
+{
+ "id": "w-1221-0814-march-pagos-verificar",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "lun 21 dic · 8:14 AM",
+ "txt": "8:14 AM: March recordó los pagos (Scotiabank vence el lun 21; Plata, mínimo corregido $3,330.35, y Santander J vencen el mar 22; Mercado el 23) y pidió verificar cargos y accesos: Scotiabank $78 y $359, PayPal Uber $93.75 y Disney $18.22 USD, acceso Whoop y suscripción Ultrahuman Max.",
+ "det": "wa-hourly-2026-12-21-0835.md"
+},
+{
+ "id": "w-1221-0759-tia-gaby-iphone",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Tia Gaby Nuevo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "lun 21 dic · 7:59 AM–2:10 PM",
+ "txt": "7:59 AM: le escribiste a tu tía Gaby «Se me olvidó decirte ayer de los 9 mil del iPhone». 2:10 PM: respondió que lo tiene súper pendiente, que se los dará a Vero con su corte, que anda atrasada y que te avisa el mar 22 o el mié 23. Seguimiento cuando avise.",
+ "det": "wa-hourly-2026-12-21-0835.md"
+},
+{
+ "id": "w-1220-2126-plinio-trofeos",
+ "hasta": "2026-12-20T22:30:00-06:00",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Eduardo Conde Plinioo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "ayer dom 20 dic · 9:15 PM",
+ "txt": "9:15 PM: Eduardo Conde Plinioo avisó que estaba terminando de cenar para pasar hoy por tus 2 trofeos y preguntó si estarías en tu casa; le respondiste «Si / Gracias nn» (9:22 PM). Queda esperar a que pase esta noche, antes del viaje de mañana.",
+ "det": "wa-hourly-2026-12-20-2126.md"
+},
+{
+ "id": "w-1220-0645-reservandonos-casa-wawa",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Reservándonos",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "ayer dom 20 dic",
+ "txt": "6:45 AM: recordatorio para confirmar asistencia («Asistiré» o «Cancelar») a la reserva de hoy domingo 20 dic a las 9:00 AM, 12 personas, a nombre de Veronica Mendicuti, en Casa Wawa Mérida.",
+ "det": "wa-hourly-2026-12-20-0835.md",
+ "hasta": "2026-12-20T12:00:00-06:00"
+},
+{
+ "id": "w-1220-0824-athletedata-checkins",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Athletedata",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "ayer dom 20 dic",
+ "txt": "8:24 AM: Athletedata avisó que tus check-ins diarios están en pausa por ahora y que puedes responder en ese chat cuando quieras retomarlos.",
+ "det": "wa-hourly-2026-12-20-0835.md"
+},
+{
+ "id": "w-1219-1807-gabs-total-super",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Gabs",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "sáb 19 dic",
+ "txt": "6:07 PM: tras la captura del pedido de súper que le mandaste a las 5:55 PM (subtotal visible $1,558.00), Gabs pregunta «Ok cuanto fue nn / Porfa». Pendiente: pasarle el total.",
+ "det": "wa-hourly-2026-12-19-1840.md"
+},
+{
+ "id": "w-1219-1733-mauyjuan-elliot",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "sáb 19 dic",
+ "txt": "5:33 PM: Juan preguntó «Como que Elliot tiene Parkinson... No?» y está pendiente que le contestes (a las 6:38 PM solo salió el reporte solar automático).",
+ "det": "wa-hourly-2026-12-19-1840.md"
+},
+{
+ "id": "w-1219-1819-rappi-retrasado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Rappi",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "sáb 19 dic",
+ "txt": "6:19 PM: Rappi avisó que tu pedido en Chedraui, Mérida Norte (estimado 5:58 PM) estaba retrasado. Cerrado: Hotmail recibió «Tu pedido de Chedraui, Merida Norte - 253_Super fue entregado» a las 6:48 PM.",
+ "det": "wa-hourly-2026-12-19-1840.md",
+ "hasta": "2026-12-19T18:49:00-06:00"
+},
+{
+ "id": "w-1219-1623-sweethome-faltantes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "sáb 19 dic",
+ "txt": "3:55–3:56 PM: Areli mandó foto de libreta con faltantes de casa (huevo, tortillas, pan) y avisó «Cierre ya sali»; le respondiste «Gracias» (3:57 PM).",
+ "det": "wa-hourly-2026-12-19-1623.md"
+},
+{
+ "id": "w-1219-1454-miriam-comisiones",
+ "hasta": "2026-12-21T07:45:00-06:00",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Miriam Gestión Cobranza",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "sáb 19 dic",
+ "txt": "2:54 PM: le avisaste a Miriam «Disculpa se me olvidaron las comisiones de Juan / Jeje / Fueron 4 mil». Entregado, aún sin respuesta de ella; probable seguimiento el lunes.",
+ "det": "wa-hourly-2026-12-19-1526.md"
+},
+{
+ "id": "w-1219-1203-plata-pago",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Banco Plata",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "ayer dom 20 dic",
+ "txt": "11:04 AM: Banco Plata recuerda que quedan 2 días para cuidar tu historial crediticio: si el pago de $3,330.35 no se aplica antes del 22 de diciembre, el atraso puede reflejarse en tu historial. Para no generar intereses: $5,331.66. (Ayer sáb 19, 12:03 PM, el mismo aviso decía que faltaban 3 días.)",
+ "det": "wa-hourly-2026-12-20-1128.md"
+},
+{
+ "id": "w-1219-0803-klar-activar",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Klar",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "sáb 19 dic",
+ "txt": "Sáb 19, 8:03 AM: faltaban pasos en la app de Klar para activar el crédito y el envío de la tarjeta física. Hoy dom 20, 9:03 AM: Klar recordó que antes de continuar con el envío de tu tarjeta física debe concluir la activación de tu crédito en la app.",
+ "det": "wa-hourly-2026-12-19-1332.md"
+},
+{
+ "id": "w-1219-0854-urgencias-herramax-tapas",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Urgencias herramax",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "dia": "sáb 19 dic",
+ "txt": "8:48–8:54 AM: Moisés Serrano confirmó 12 pzas de 1332000sa para el lunes 21 o martes 22 y busca en Vitec las 4 tapas de 1 1/2 color negro. Dar seguimiento.",
+ "det": "wa-hourly-2026-12-19-1332.md"
+},
+{
+ "id": "w-1219-0814-angeles-alpina",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Angeles Vidrios y Aluminios Circuito",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "Vie 18 dic, 3:45 PM: sin respuesta en el chat directo sobre el acceso a la obra de Alpina para que Armando instalara el sábado 19 (en Manufactura VAC aparece Alpina-Armando también el lunes 21 a las 10:00).",
+ "det": "wa-hourly-2026-12-19-1332.md"
+},
+{
+ "id": "w-1218-1328-rene-costco",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "René Herramax",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "1:28 PM: René mandó foto del ticket de Costco de hoy (9:14 AM) por $1,655.00 pagado en efectivo («Lo de las haburguesas»). Pendiente revisar, confirmar o reembolsar."
+},
+{
+ "id": "w-1218-1254-stori-mauyjuan",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "12:44–12:54 PM: tu inversión de Stori ($14,735, ganancia esperada $389.38) vencía el sáb 19 dic; el vie 18 era el último día para cambiar la reinversión automática. Juan contestó «Yo no tengo stori… Vélo»: revísalo en tu app."
+},
+{
+ "id": "w-1218-1212-casa-wawa",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Reservándonos",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "12:12 PM: reserva confirmada en Casa Wawa Mérida para el dom 20 dic, 9:00 AM, 12 personas, a nombre de Veronica Mendicuti (Plaza Mangus Local 16). Validar por tu viaje a CDMX."
+},
+{
+ "id": "w-1218-1217-vac-presupuesto-gineres",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "12:15–12:17 PM: Ángeles pidió presupuesto para el Sr. Gustavo García Ginerés (1.22 × 60, 2\" blanco, transparente, mosquitero fijo con ángulo). Pendiente elaborarlo."
+},
+{
+ "id": "w-1218-1102-giovanni-stock",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Giovanni Herramax",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "10:53–11:02 AM: Giovanni espera que le envíes el stock para esta semana (le confirmaste «Sip» a las 11:00 AM)."
+},
+{
+ "id": "w-1218-1103-erika-susanita",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Erika López Gener",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "11:03 AM: Erika te pidió que le marques («Márcame / Aquí ando / De Susanita»). Pendiente devolverle la llamada si aún no han hablado."
+},
+{
+ "id": "w-1218-1115-eduardo-trofeo",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Eduardo Conde Plinioo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "10:39–11:15 AM: confirmar con Eduardo el texto del segundo trofeo («Al supermercado héroe» o fue el autocorrector) antes del sáb 19 dic."
+},
+{
+ "id": "w-1218-0845-totalplay",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "8:45 AM: Totalplay mandó la factura por $1,469.82. Pendiente revisar/pagar."
+},
+{
+ "id": "w-1218-1153-sweethome-sabanas",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "dia": "vie 18 dic",
+ "txt": "11:53 AM: Areli avisó que iba en camino con lluvia fuerte. Confirmar cuando llegue lo de las sábanas limpias del cuarto de visita."
+},
+{
+ "id": "w-1212-1731-eduardo-conde",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Eduardo Conde Plinioo",
+  "verificado": true,
+  "nota": "chat 1:1"
+ },
+ "txt": "5:31 PM: Eduardo Conde mandó «Olí», «Mira» y un video (parece un trofeo de los premios de las categorías). Espera tu respuesta tras tu «Te puedo pagar en efectivo?» de 2:15 PM.",
+ "det": "wa-hourly-2026-12-12-1729.md",
+ "dia": "sáb 12 dic"
+},
+{
+ "id": "w-1212-1448-alexander-tejeiro",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Alexander Tejeiro",
+  "verificado": true,
+  "nota": "chat 1:1; ya lo leíste"
+ },
+ "txt": "2:48 PM: Alexander Tejeiro solo escribió «Mau»; ya lo leíste desde tu teléfono. Falta ver qué quiere.",
+ "det": "wa-hourly-2026-12-12-1625.md (ronda 4:25 PM)",
+ "cuando": "sáb 12 dic 2:48 PM",
+ "ts": "2:48 PM"
+},
+{
+ "id": "w-1212-1223-hertz",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan (Hertz Cuernavaca)",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "11:49 AM: tu otra cuenta reenvió «reserva Hertz Cuernavaca» con el PDF «Hertz CVA 2026.pdf» (2 páginas). No se abrió el PDF, así que no se ven fechas; parece renta de coche en Cuernavaca, quizá para el viaje a CDMX del 20 dic (sin confirmar). Revisa el PDF.",
+ "det": "wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)",
+ "cuando": "sáb 12 dic 11:49 AM",
+ "ts": "11:49 AM"
+},
+{
+ "id": "w-1212-1027-cancun-hotel",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "toptravelmexico Lozardo",
+  "verificado": true,
+  "nota": "chat 1:1"
+ },
+ "txt": "11:51 AM: toptravelmexico ya mandó precios para 8 adultos y un menor en 4 habitaciones: Crown Paradise $65,140 (menor gratis), Hilton Cancún $79,833, Wyndham $81,724, Planet Hollywood $96,992, Fiesta Americana Condesa $99,873. Le pediste que sea en Cancún; espera que elijas hotel (19–22 feb 2027).",
+ "det": "wa-hourly-2026-12-12-1223.md (ronda 12:23 PM)",
+ "cuando": "sáb 12 dic 11:51 AM",
+ "ts": "11:51 AM"
+},
+{
+ "id": "w-1211-1725-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 5:25 PM · Rodrigo / VAC puerta Bastarrachea / Areli sueldo",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda 5:25 PM (home's pro): VAC: Ángeles (4:36 PM) responde «Sería el lunes por favor», o sea que la revisión de la puerta del despacho Bastarrachea quedaría el lunes 14 dic (lo lleva el equipo). Rodrigo preguntó si necesitas Herramax noviembre y las automatizaciones del grupo; le contestaste «Si pf» (5:01 PM): falta que te mande el archivo. Areli: ibas en camino a la casa para su sueldo (5:08 PM). Siguen abiertos: cotización de trofeos de Eduardo Conde, Match Veronica (papeles de la cobranza), Lizzeth RH (comisiones Herramax / consolidado de Rodrigo), confirmar con Paca del Bienestar y avisar a la doctora de la renta del consultorio. No se pudo ver: fotos y la mayoría de los 18 mensajes del grupo Viaje a San Francisco.",
+ "det": "wa-hourly-2026-12-11-1725.md (ronda 5:25 PM)",
+ "cuando": "vie 11 dic 5:25 PM",
+ "ts": "5:25 PM"
+},
+{
+ "id": "w-1211-1130-prestamo-2500",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "+52 999 388 5571",
+  "verificado": true,
+  "nota": "chat 1:1; no abierto (solo vista previa)"
+ },
+ "txt": "~11:3x AM: el +52 999 388 5571 te pide un préstamo de $2,500 («Hola Mau buenos días, oye una preguntota…»). Solo se vio la vista previa; sigue no leído. Tú decides.",
+ "det": "wa-hourly-2026-12-11-1125.md (ronda 11:25 AM)",
+ "cuando": "vie 11 dic ~11:30 AM",
+ "ts": "11:3x AM"
+},
+{
+ "id": "w-1211-0751-juan-renta",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "7:51 AM: Juan dice que anoche cayó el pago de la renta del consultorio y que le avises a la doctora que ya está en firme en su cuenta. Juan espera.",
+ "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
+ "cuando": "vie 11 dic 7:51 AM",
+ "ts": "7:51 AM"
+},
+{
+ "id": "w-1211-0651-plinio-audio",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Plinio Lavin",
+  "verificado": true,
+  "nota": "chat 1:1"
+ },
+ "txt": "6:51 AM: Plinio te mandó un audio de 46 s y la tarjeta de contacto de «Eduardo Conde» (respuesta a tu pregunta de anoche sobre cómo funciona Conde). Falta escuchar el audio.",
+ "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
+ "cuando": "vie 11 dic 6:51 AM",
+ "ts": "6:51 AM"
+},
+{
+ "id": "w-1211-0621-tesla-app",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Tesla",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "6:21 AM: hay un mensaje nuevo de Tesla; WhatsApp no muestra el contenido, hay que verlo en la app de Tesla.",
+ "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
+ "cuando": "vie 11 dic 6:21 AM",
+ "ts": "6:21 AM"
+},
+{
+ "id": "w-1211-0742-paca-posada",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Paca del Bienestar",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "7:22–7:42 AM: Saul propone para la posada/intercambio que los invitados extra no cuenten para regalos y que cada quien lleve postre, botana, refresco o entrada; espera opiniones.",
+ "det": "wa-hourly-2026-12-11-0823.md (ronda 8:23 AM)",
+ "cuando": "vie 11 dic 7:42 AM",
+ "ts": "7:42 AM"
+},
+{
+ "id": "w-1210-2130-festival-alex",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mendicuti Enseñat Arjona",
+  "verificado": true,
+  "nota": "grupo; re-marcado como no leído"
+ },
+ "txt": "NUEVO 7:22 PM: mañana vie 11 dic es el festival «El Taller de Santa» de Alex: empieza 4:30 PM, llegar desde las 4:00 PM. Rodolfo estará abajo con los boletos.",
+ "det": "wa-hourly-2026-12-10-2130.md",
+ "ts": "7:22 PM"
+},
+{
+ "id": "w-1210-1723-sweet-erika",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "NUEVO 5:23 PM: le dijiste a Areli (4:55) «todavía no quites lo del cuarto de Erika, regresa el lunes»; ella contestó que ya lo quitó. Tú decides si lo vuelve a poner antes del lunes. También pediste programar lavar sábanas la próxima semana.",
+ "det": "wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)",
+ "cuando": "jue 10 dic 5:23 PM",
+ "ts": "5:23 PM"
+},
+{
+ "id": "w-1210-1848-vac-pendientes-manana",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo; re-marcado como no leído"
+ },
+ "txt": "NUEVO 6:48 PM: VAC mandó la foto «Pendientes para mañana» (no se pudo ver qué dice). Sigue sin confirmarse la nómina de los instaladores.",
+ "det": "wa-hourly-2026-12-10-1844.md (ronda 6:44 PM)",
+ "cuando": "jue 10 dic 6:48 PM",
+ "ts": "6:48 PM"
+},
+{
+ "id": "w-1210-1524-lizzeth-comisiones",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Lizzeth RH",
+  "verificado": true,
+  "nota": "chat; re-marcado como no leído"
+ },
+ "txt": "NUEVO 3:24 PM: Lizzeth (RH) pregunta si este mes aplican las comisiones extras para Herramax tienda. Espera tu respuesta.",
+ "det": "wa-hourly-2026-12-10-1524.md (ronda 3:24 PM)",
+ "cuando": "jue 10 dic 3:24 PM",
+ "ts": "3:24 PM"
+},
+{
+ "id": "w-1210-1531-vac-aida-barrera",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo; quedó leído"
+ },
+ "txt": "4:07 PM: VAC pregunta cuándo rectificar una ventana y cuándo instalan las 2 ventanas de la Sra. Aida Barrera. Ángeles propuso ir mañana 10 AM por ese trabajo y mandó foto de la agenda (no se pudo ver). Fredy reclamó 2:51 PM que la instalación de Carmina no estaba considerada.",
+ "det": "wa-hourly-2026-12-10-1631.md (ronda 4:31 PM, lectura parcial)",
+ "cuando": "jue 10 dic 4:07 PM",
+ "ts": "4:07 PM"
+},
+{
+ "id": "w-1210-1438-maujuan-arely",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "grupo; re-marcado como no leído"
+ },
+ "txt": "NUEVO 2:38 PM: Juan te dijo que no le han dicho a Arely que no le entregue nada a nadie si ustedes no se lo dicen primero, y no sabe si ya le platicaste lo de la carpeta de la casa de Vero. Espera tu respuesta.",
+ "det": "wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)",
+ "cuando": "jue 10 dic 2:38 PM",
+ "ts": "2:38 PM"
+},
+{
+ "id": "w-1210-1443-jose-sabido",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Jose Sabido",
+  "verificado": true,
+  "nota": "chat 1:1; re-marcado como no leído"
+ },
+ "txt": "NUEVO 3:24 PM: para el café tú propusiste a las 6 y Jose propone a las 7 (va a consulta y luego al gimnasio); te mandó nota de voz de 12 s (3:24, sin escuchar). Falta confirmarle.",
+ "det": "wa-hourly-2026-12-10-1524.md (ronda 3:24 PM)",
+ "cuando": "jue 10 dic 3:24 PM",
+ "ts": "3:24 PM"
+},
+{
+ "id": "w-1210-1436-mary-noche",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mary Llamadas",
+  "verificado": true,
+  "nota": "chat; re-marcado como no leído"
+ },
+ "txt": "NUEVO 2:36 PM: le preguntaste qué hacer en la noche y Mary contestó «Ver a Alex si puede Vero» y «Y taquitos». Falta que le respondas.",
+ "det": "wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)",
+ "cuando": "jue 10 dic 2:36 PM",
+ "ts": "2:36 PM"
+},
+{
+ "id": "w-1210-1258-reparto-tornillos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Reparto de tienda",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "12:58 PM: a la pieza de Mari le faltan tornillos (Rolando Ek). 2:07 PM: faltó una jaladera en el pedido de Juan Ramón y un monopunto en el de Hernán Peón. Contestaste a los choferes 2:26 PM; falta que alguien revise el material antes de salir.",
+ "det": "wa-hourly-2026-12-10-1429.md (ronda 2:29 PM)",
+ "cuando": "jue 10 dic 2:26 PM",
+ "ts": "2:26 PM"
+},
+{
+ "id": "w-1210-1154-armando-pintura",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Armando Borges Aluminiero",
+  "verificado": true,
+  "nota": "chat directo; sin leer al empezar la ronda 12:30"
+ },
+ "txt": "NUEVO 11:54 AM: Armando Borges (aluminiero) preguntó si la pintura que necesite se le puede descontar vía nómina; le dijiste «Claro que sí, ahora te digo cómo funciona». Te falta explicarle cómo funciona.",
+ "det": "wa-hourly-2026-12-10-1230.md (ronda 12:30 PM)",
+ "cuando": "jue 10 dic 11:54 AM",
+ "ts": "11:54 AM"
+},
+{
+ "id": "w-1210-1117-va-lista-abiertos",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo; Ángeles respondió la lista de las 10:48"
+ },
+ "txt": "NUEVO 11:17 AM: Ángeles marcó realizados el 1, 2, 5, 6 y 7 de tu lista. Siguen ABIERTOS el 3, 4, 8, 9 y 10: la hora de doña Yuli para el sábado, la fecha del mantenimiento que preguntó VAC, la cotización del Arq. Calderón, la cotización de Biomédicos y las puertas de la escuela.",
+ "det": "wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)",
+ "cuando": "jue 10 dic 11:17 AM",
+ "ts": "11:17 AM"
+},
+{
+ "id": "w-1210-1118-manufactura-nomina",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo; re-marcado como no leído"
+ },
+ "txt": "NUEVO 11:18 AM: Ángeles respondió «1 realizado» (agenda de hoy). Falta el punto 2: confirmar la nómina de los instaladores (lo preguntaste a las 11:00 AM).",
+ "det": "wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)",
+ "cuando": "jue 10 dic 11:18 AM",
+ "ts": "11:18 AM"
+},
+{
+ "id": "w-1210-1105-limbert-carta",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Limbert",
+  "verificado": false,
+  "nota": "nombre exacto del chat no confirmado en la ronda 11:23"
+ },
+ "txt": "11:05 AM: Limbert te pidió que pases a la oficina a firmar una carta; le contestaste 11:17 «sip voy en un momento». Te toca ir.",
+ "det": "wa-hourly-2026-12-10-1123.md (ronda 11:23 AM)",
+ "cuando": "jue 10 dic 11:05 AM",
+ "ts": "11:05 AM"
+},
+{
+ "id": "w-1210-0928-vac-carta-entrega",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat grupo; re-marcado como no leído"
+ },
+ "txt": "NUEVO 9:28 AM: Ángeles pidió la carta de entrega de Proyectos Agrícolas (entrega hoy). VAC ya le reenvió la dirección a las 9:27: Calle 7 #189 x 24 y 26, García Ginerés. Sigue la queja de calidad (películas con polvo, aluminio rayado/sucio).",
+ "det": "wa-hourly-2026-12-10-0925.md",
+ "cuando": "jue 10 dic 9:28 AM"
+},
+{
+ "id": "w-1209-1746-va-calidad-peliculas",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat; re-marcado como no leído"
+ },
+ "txt": "NUEVO 5:46–5:58 PM: Ángeles reporta queja de calidad en la entrega de mañana: las películas instaladas tienen partículas de polvo, rayaron el aluminio y quedaron sucios aluminio y vidrio. Fredy: el cristal está sucio de un lado u otro; solo la puerta de aluminio se subió a los burritos, las ventanas se pegaron a la pared. Ángeles: «solo es comentario, se entrega mañana». Falta repaso/limpieza antes de entregar.",
+ "det": "wa-hourly-2026-12-09-1827.md (ronda 6:27 PM)",
+ "ts": "5:58 PM"
+},
+{
+ "id": "w-1209-1738-va-mantenimiento",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo; re-marcado como no leído"
+ },
+ "txt": "NUEVO 4:38 PM: VAC mandó una foto y preguntó «¿Cuándo podrían hacer este mantenimiento?» (cliente pide fecha). Nadie ha contestado. Además Ángeles 4:32 PM le presta la camioneta a Lizzzeth mañana después de que Santiago entregue en Proyectos Agrícolas.",
+ "det": "wa-hourly-2026-12-09-1722.md (ronda 5:23–5:28 PM)",
+ "ts": "4:38 PM"
+},
+{
+ "id": "w-1209-1721-dany-taller",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Dany Dany Pot",
+  "verificado": true,
+  "nota": "chat directo"
+ },
+ "txt": "Dany quedó en pasar a tu taller; le preguntaste 5:21 PM «¿vienes?» y aún no responde.",
+ "det": "wa-hourly-2026-12-09-1722.md (ronda 5:23–5:28 PM)",
+ "ts": "5:21 PM"
+},
+{
+ "id": "w-1209-1431-va-agenda-jue10",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo; agenda también en Manufactura VAC 2:30 PM"
+ },
+ "txt": "Agenda de mañana jue 10 dic (foto de Ángeles/Yatziri «Pendientes de mañana», VA CIRCUITO 2:22 PM y Manufactura VAC 2:30 PM): Jesús, Seminario Mayor 8:30–9:00 AM; Santiago, Proyectos Agrícolas 10:00 AM; Armando, Adrián Uc 8:30 AM–?; Ángeles, Seminario Mayor 10:30 AM (con Fredy).",
+ "det": "wa-hourly-2026-12-09-1431.md (ronda 2:31–2:37 PM)",
+ "ts": "2:22 PM"
+},
+{
+ "id": "w-1209-1233-fredy-direccion",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "chat directo"
+ },
+ "txt": "NUEVO 12:33 PM: Fredy: «La dirección de dónde van a ver lo de la mesa de cristal templado de tu prima». Espera que le mandes la dirección de tu prima Marisol Luna.",
+ "det": "wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)",
+ "ts": "12:33 PM"
+},
+{
+ "id": "w-1209-1221-va-seminario",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 12:04–12:21 PM: visita al Seminario Mayor mañana jue 10 dic ~10–10:30 AM con Fredy, por confirmar con la ing. Judith. Ángeles (12:21 PM): «Lo checo con ella sin problema».",
+ "det": "wa-hourly-2026-12-09-1226.md (ronda 12:26–12:38 PM)",
+ "ts": "12:21 PM"
+},
+{
+ "id": "w-1209-1144-va-peliculas",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 11:44 AM: le pediste a Ángeles coordinar con Santiago la entrega de las películas de las ventanas de proyectos agrícolas para mañana jue 10 dic antes de las 4:00 PM (García Gineres; la dirección exacta se manda cuando la tengas). Pediste que confirme si la entrega de mañana es posible; espera respuesta de Ángeles/equipo.",
+ "det": "wa-hourly-2026-12-09-1124.md (ronda 11:24 AM, lectura 11:25–11:48)",
+ "ts": "11:44 AM"
+},
+{
+ "id": "w-1209-1644-va-marisol",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Escritorio de cristal de tu prima Marisol Luna (ayer mar 8 dic 4:44 PM): pediste respuesta hoy; la ronda de las 11:24 AM no vio respuesta.",
+ "det": "wa-hourly-2026-12-09-1124.md (ronda 11:24 AM)",
+ "ts": "ayer 4:44 PM"
+},
+{
+ "id": "w-1209-1005-fredy-ahorro",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 10:05 AM: Fredy: «me urge que le digan si alguien va a ahorrar; necesito entregarlo hoy antes de las 2 PM». Nadie ha contestado: decide o avisa antes de las 2:00 PM.",
+ "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
+ "ts": "10:05 AM"
+},
+{
+ "id": "w-1209-march-scrypted",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": false,
+  "nota": "chat no encontrado tras revincular"
+ },
+ "txt": "Siguen abiertos con March: la prueba de Scrypted termina hoy 8:33 PM y falta tu OK a la nómina de la semana 50.",
+ "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
+ "ts": "10:55 AM"
+},
+{
+ "id": "w-1209-liz-cajachica",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Pendiente verte hoy con Liz (caja chica).",
+ "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
+ "ts": "10:55 AM"
+},
+{
+ "id": "w-1209-cutae-hydrafacial",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Cutae Central",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Cutae Spa: falta decidir si aceptas o no las 2 Hydrafacial Plus.",
+ "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
+ "ts": "10:37 AM"
+},
+{
+ "id": "w-1209-1001-mesa-prima",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Emmanuel va con don Enrique 12:30–1:00 PM a ver la mesa de cristal de tu prima; espera el resultado. Rossana: instalación vie 11 y sáb 12.",
+ "det": "wa-hourly-2026-12-09-catchup.md (ronda 10:30–10:55 AM)",
+ "ts": "10:01 AM"
+},
+{
+ "id": "w-1207-1618-rodrigo",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Rodrigo Martinez Martínez",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 4:18 PM: Rodrigo dice que tu gente de Herramax no le entiende y que «están duro y dale con un reporte de algo para ti». Aclárale qué reporte necesitas.",
+ "det": "wa-hourly-2026-12-07-1630.md",
+ "ts": "4:18 PM"
+},
+{
+ "id": "w-1207-1529-amanda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Amanda Paqueteria Cruce Laredo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 3:29 PM: Amanda mandó el recibo DHL del envío del teléfono (≈ $1,094.55 MXN) y por su servicio te cobra 80 USD. Págale.",
+ "det": "wa-hourly-2026-12-07-1529.md",
+ "ts": "3:29 PM"
+},
+{
+ "id": "w-1207-1501-biomedicos",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 3:01 PM: Ángeles avisa que la cotización de Biomédicos no se ha pasado (la visita fue hace 2 semanas) y pregunta si hay dudas. Falta mandarla o responder.",
+ "det": "wa-hourly-2026-12-07-1529.md",
+ "ts": "3:01 PM"
+},
+{
+ "id": "w-1207-1357-liz",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 1:57 PM: Liz te pide apoyo con «estos dos pendientes» y manda foto de un documento de pagos: «Ya está pagando diciembre y no he reportado noviembre». Revísalo con ella.",
+ "det": "wa-hourly-2026-12-07-1427.md",
+ "ts": "1:57 PM"
+},
+{
+ "id": "w-1207-1311-liz",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 1:11 PM: Liz pregunta si le puede dejar a Ángeles el dinero (renta y tu comisión) y mandó foto (1:21). Ya le confirmaste que abone 30 mil a Mari. Contéstale.",
+ "det": "wa-hourly-2026-12-07-1322.md",
+ "ts": "1:11 PM"
+},
+{
+ "id": "w-1207-1306-juan",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 1:06 PM: Juan pregunta «¿en la casa o VIPS?» para verse a las 2:30. Contéstale.",
+ "det": "wa-hourly-2026-12-07-1322.md",
+ "ts": "1:06 PM"
+},
+{
+ "id": "w-1207-1322-eddie",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Eddie Manuel Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "1:22 PM: Eddie ya le pagó a tu tía Fátima (champagne pulido). Puedes avisarle a Freddy.",
+ "det": "wa-hourly-2026-12-07-1322.md",
+ "ts": "1:22 PM"
+},
+{
+ "id": "w-1207-1107-redes",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "REDES VA PRIVADO ",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 11:07 AM: Ruben Aldana te avisa que el martes pasado mandaron a tu correo la factura de VA para aprobación de pago. Revísala y apruébala.",
+ "det": "wa-hourly-2026-12-07-1125.md",
+ "ts": "11:07 AM"
+},
+{
+ "id": "w-1207-1041-herrajes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herrajes obras especiales",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 10:41 AM: Hector Martinez Alumayab reenvió correo de bodega Herramax: muchos productos básicos sin existencia y un artículo no disponible; pide a Moises Serrano «dale una checada». Revisa existencias.",
+ "det": "wa-hourly-2026-12-07-1125.md",
+ "ts": "10:41 AM"
+},
+{
+ "id": "w-1207-1012-hector",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Hector Front Desk Corah",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 10:12 AM: la puerta corrediza de la sala de juntas de Herramax se salió de su riel (la bajaron de la guía). Le dijiste «lo checamos enseguida» (10:17): manda a alguien a revisarla.",
+ "det": "wa-hourly-2026-12-07-1025.md",
+ "ts": "10:18 AM"
+},
+{
+ "id": "w-1207-1023-giovanni",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Giovanni Herramax",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 10:23 AM: Giovanni pide el stock para esta semana; le dijiste «sip». Falta mandárselo.",
+ "det": "wa-hourly-2026-12-07-1025.md",
+ "ts": "10:24 AM"
+},
+{
+ "id": "w-1207-0932-freddy",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "O. Freddy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 9:32 AM: Freddy, sobre su cotización de riel en champagne pulido (foto de ayer, 3:41 PM): «Buenos días Mau. ¿El dinero ya lo tiene tu tía? Para decirle a Elda que lo surta, por favor». Respóndele.",
+ "det": "wa-hourly-2026-12-07-0928.md",
+ "ts": "9:32 AM"
+},
+{
+ "id": "w-1207-0928-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 9:28 AM · O. Freddy: ¿tu tía ya tiene el dinero del champagne pulido?",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 7 dic 9:29–9:40 AM (home's pro): NUEVO O. Freddy Castillo (9:32 AM), sobre su cotización de riel en champagne pulido: «¿el dinero ya lo tiene tu tía? Para decirle a Elda que lo surta». Respóndele. VA CIRCUITO: coordinación interna (camioneta y ayuda para Enrique), nada para ti. SIGUE: Mau y Juan, a qué son los $304 de Mauricio Izzi; Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; Amanda cruza hoy el paquete; Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-07-0928.md",
+ "ts": "9:32 AM"
+},
+{
+ "id": "w-1206-1531-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 3:31 PM · subasta eBay cerró sin respuesta / BBVA cheque $40,000",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 3:32–3:44 PM (Juan's MacBook Pro): la subasta eBay 117549570400 CERRÓ a las 3:29 PM sin que le contestaras a March y March no ha dicho cómo terminó: revisa en eBay si la ganaste (máximo $1,324). SIGUE: llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00) por el cheque de caja de $40,000 (nada nuevo de March). Nol sigue sin contestar (tu «Pax» de 1:25 con palomitas grises; escribiste 9, la reserva era 8:30 PM). NUEVO: Amanda Paquetería (3:30–3:31) contestó tu «???»: el paquete (USPS entregado en Laredo el 5 dic) debe estar en el buzón, no ha podido cruzar; mañana a mediodía cruza y te lo envía mañana mismo. Club privee: plática social. Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1531.md",
+ "ts": "3:31 PM"
+},
+{
+ "id": "w-1206-1631-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 4:31 PM · Nol: ¿a la carta o degustación? (avisar antes del mar 15)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 4:32–4:39 PM (Juan's MacBook Pro): NUEVO Restaurante Nol (4:03–4:08) preguntó si será menú a la carta o degustación; la degustación tiene que ser para la mesa completa y el límite para avisarles es 3 días antes (reserva vie 18 dic → a más tardar mar 15 dic). Revisar hora 9 vs 8:30 PM. SIGUE: revisar en eBay si ganaste la subasta 117549570400 (cerró 3:29 PM; March no dijo el resultado) y llamar a Línea BBVA (hoy hasta 22:00) por el cheque de caja de $40,000. Amanda: cruza mañana con el paquete. Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1631.md",
+ "ts": "4:31 PM"
+},
+{
+ "id": "w-1206-1729-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 5:29 PM · sin urgencias nuevas",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 5:30–5:37 PM (Juan's MacBook Pro): nada nuevo urgente. Jose Sabido: estabas platicando en vivo con él por notas de voz (no se escucharon). Ricardo Allen te mandó la sala Henredon Corvin de Costco a $29,999 (hasta el 27 dic). SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1729.md",
+ "ts": "5:29 PM"
+},
+{
+ "id": "w-1206-1828-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 6:28 PM · sin novedades",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 6:32–6:37 PM (Juan's MacBook Pro): no hay no leídos nuevos. Jose Sabido, Nol, Club privee y Banco Plata ya los leíste tú. SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1828.md",
+ "ts": "6:28 PM"
+},
+{
+ "id": "w-1206-1924-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 7:24 PM · sin novedades importantes",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 7:25–7:37 PM (Juan's MacBook Pro): solo cosas sociales. Saul y Jose Sabido (te esperan en H&M / Gandhi), stickers en Club privee y Mauricio Izzi en Memes and Sht. SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1924.md",
+ "ts": "7:24 PM"
+},
+{
+ "id": "w-1206-2028-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 8:28 PM · sin novedades",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 8:29–8:32 PM (Juan's MacBook Pro): solo llegó publicidad de NaturalSlim (magnesio). SIGUE: Nol, elegir carta o degustación antes del mar 15 dic; eBay, resultado de la subasta 117549570400; BBVA, cheque de caja de $40,000 (hoy hasta las 22:00); Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-2028.md",
+ "ts": "8:28 PM"
+},
+{
+ "id": "w-1206-1430-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 2:30 PM · eBay sin decidir (cierra 3:29) / BBVA cheque $40,000",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 2:31–2:43 PM (Juan's MacBook Pro): SIGUE SIN RESPUESTA la subasta eBay 117549570400 ($1,299, máximo $1,324) que cierra HOY 3:29 PM; March espera si sube la máxima o la deja pasar. SIGUE: llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00) por el cheque de caja de $40,000. Nol todavía no confirma la reserva del vie 18 (ojo: escribiste 9, la reserva era 8:30 PM). NUEVO: Amazon recibió el pedido 701-4751207-6037864 (2 artículos, llega 7–11 dic); Veronica mandó una foto. Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1430.md",
+ "ts": "2:40 PM"
+},
+{
+ "id": "w-1206-1327-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 1:27 PM · eBay sin decidir (cierra 3:29) / BBVA cheque $40,000",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 1:28–1:33 PM (Juan's MacBook Pro): SIGUE SIN RESPUESTA la subasta eBay 117549570400 ($1,299, máximo $1,324) que cierra HOY 3:29 PM; March espera si sube la máxima o la deja pasar. SIGUE: llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00) por el cheque de caja de $40,000. NUEVO: mandaste a Nol el comprobante de Plata (1:24) y «viernes 18 a las 9, 10 pax»; Nol aún no confirma (ojo: la reserva era 8:30 PM). Club privee: Tía Gaby pregunta si alguien va a almorzar. Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1327.md",
+ "ts": "1:28 PM"
+},
+{
+ "id": "w-1206-1227-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 12:27 PM · March: BBVA cheque $40,000 / eBay sin decidir",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 12:28–12:35 PM (Juan's MacBook Pro): NUEVO March 11:37: BBVA dio procedente la aclaración de $40,000 (folio 0000018024095) pero no pudo depositar por el tope mensual; hay que llamar a Línea BBVA (55 5226 2663 / 800 226 2663, hoy hasta 22:00), sacar folio nuevo y recoger cheque de caja con INE. SIGUE SIN RESPUESTA: subasta eBay 117549570400 ($1,299, máximo $1,324) cierra HOY 3:29 PM; March espera si sube la máxima o la deja pasar. Geraldine (12:07) contestó «Si loba» + audio de 7 s a lo de los 350 pesos. Amado García preguntó por tu Subaru (ya contestaste Forester). Siguen Nol (anticipo y reserva de 10) e Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1227.md",
+ "ts": "12:07 PM"
+},
+{
+ "id": "w-1206-1128-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 11:28 AM · March: ¿subir la máxima del iPhone?",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 11:29–11:34 AM (Juan's MacBook Pro): NUEVO March 11:07: venció la oferta a j0eblues; solo queda la subasta 117549570400 ($1,299, máximo $1,324, cierra 3:29 PM). March pregunta si sube la máxima o la deja pasar. Paca del Bienestar y Jose Sabido: plática social (cruda/gripa). Siguen Nol (anticipo y reserva de 10) e Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1128.md",
+ "ts": "11:27 AM"
+},
+{
+ "id": "w-1206-1026-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 10:26 AM · March: decidir iPhone eBay",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 10:27–10:32 AM (Juan's MacBook Pro): NUEVO March 9:47: reembolso de la orden 14-15452-89613 ($1,531.68); vas ganando la subasta 117549570400 ($1,299, cierra 3:29 PM) y la oferta de $1,350 a j0eblues vencía 10:21 AM: elegir una sola vía. Saúl Cervera: ya platicaron (10:00–10:05). Le escribiste a Geraldine «quiero empezar a hacer lo de los 350 pesos… quiero tu bendición» (9:52) y no contesta. Siguen Nol (anticipo y reserva de 10) e Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-1026.md",
+ "ts": "10:13 AM"
+},
+{
+ "id": "w-1206-0926-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 9:26 AM · sin novedad accionable",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 9:27–9:29 AM (Juan's MacBook Pro): nada nuevo urgente. Juan ya aterrizó (8:43). Siguen: depositar anticipo y confirmar la reserva de 10 en Nol, contestar a Saúl Cervera y Geraldine, e Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-0926.md",
+ "ts": "8:43 AM"
+},
+{
+ "id": "w-1206-0826-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 8:26 AM · Nol mandó cuenta y precio / Saúl pregunta",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 6 dic 8:27–8:35 AM (Juan's MacBook Pro): NUEVO Restaurante Nol (11:01 PM sáb): $1,300 por persona y datos del anticipo (BBVA, Avec Amour SA de CV, CLABE 012 910 001 216 801 293; comprobante a nolrestaurante.merida@gmail.com). Falta depositar y confirmar la reserva de 10. Saul Cervera pregunta «¿qué pasó?» (5:47) tras tu «¿Te puedo llamar?»; Geraldine se durmió (7:41). Juan ya va en el avión (6:36). Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-06-0826.md",
+ "ts": "7:41 AM"
+},
+{
+ "id": "w-1205-2129-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 9:29 · sin novedad accionable",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 9:29–9:32 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Ricardo Allen Rosali (9:12–9:24) y Mendicuti Enseñat Arjona (9:17): pláticas ya atendidas por ti. Nol sigue sin contestar la cuenta y el precio (7:43). Siguen reservar 10 en Nol e Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-05-2129.md",
+ "ts": "9:24 PM"
+},
+{
+ "id": "w-1205-2027-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 8:27 · sin novedad accionable",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 8:28–8:34 PM (Juan's MacBook Pro): nada nuevo urgente. Nol: le preguntaste la cuenta del depósito y el precio (7:43) y no contesta. Erika (aniversario) ya contestado. Veronica ya puede hablar («Ya», 7:45). Siguen reservar 10 en Nol e Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-05-2027.md",
+ "ts": "8:27 PM"
+},
+{
+ "id": "w-1205-1922-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 7:22 · sin novedad accionable",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 7:23–7:34 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Veronica: ya le contestaste (7:08–7:09) y quedó en avisarte cuándo puede hablar. Amanda Paquetería Laredo: le preguntaste «¿qué pasó?» (7:09) sobre el iPhone y no contesta. Tilapios (turrón) y Mendicuti Enseñat Arjona: pláticas sociales. Siguen reservar 10 en Nol e Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-05-1922.md",
+ "ts": "7:22 PM"
+},
+{
+ "id": "w-1205-1830-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 6:30 · Gabs pagó $1,200 → reservar 10 en Nol",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 6:31–6:51 PM (Juan's MacBook Pro): NUEVO Gabs 6:20 te transfirió $1,200 (concepto «nol», a tu cuenta STP *3706) «lo de todos los demás», 8 personas; le dijiste «Ahora reservo los 10» (6:24). Pendiente: hacer la reserva de 10 en Restaurante Nol (vie 18 dic 8:30 PM, anticipo $200 c/u). Mau y Juan: Juan preguntó si ya pagar el listón ($150) y quedó resuelto («Gracias 😊» 6:42). Veronica 6:34 foto + «Que onda» (sin contestar). Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-05-1830.md",
+ "ts": "6:34 PM"
+},
+{
+ "id": "w-1205-1726-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 5:26 · sin novedad accionable",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 5:27–5:39 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Juan (Mau y Juan, 5:28) cuenta que ya llegó gente al puesto de su amiga; Mary, Veronica y Mendicuti Enseñat Arjona: pláticas tuyas ya contestadas. Sigue Inbursa *9142 vencida y falta confirmar Nol con Gabs.",
+ "det": "wa-hourly-2026-12-05-1726.md",
+ "ts": "5:28 PM"
+},
+{
+ "id": "w-1205-1630-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 4:30 · menú degustación Nol / sin novedad accionable",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 4:31–4:43 PM (Juan's MacBook Pro): nada nuevo urgente ni accionable. Nol mandó la foto del menú degustación (3:55); falta que Gabs diga cuántos y confirmar el vie 18 dic 8:30 PM. Erika, Mau y Juan y Veronica: pláticas tuyas ya contestadas (Veronica mandó otra foto a las 4:35). Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-05-1630.md",
+ "ts": "4:35 PM"
+},
+{
+ "id": "w-1205-1522-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 3:22 · Rappi pedido retrasado / menú Nol llegó",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 3:24–3:38 PM (Juan's MacBook Pro): nada urgente. NUEVO Rappi 3:23: tu pedido de Top Tortas (debía llegar 3:03) va retrasado. Restaurante Nol mandó el menú (PDF, 3:10) y se lo reenviaste a Gabs (3:11). Veronica: le contestaste (2:47). Sigue Inbursa *9142 vencida.",
+ "det": "wa-hourly-2026-12-05-1522.md",
+ "ts": "3:23 PM"
+},
+{
+ "id": "w-1205-1522-rappi",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Rappi",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 3:23 PM: Rappi avisa que tu pedido de Top Tortas (debía llegar 3:03 PM) va retrasado y se disculpa. Pendiente: revisar que llegue; si no, reclamar en la app.",
+ "det": "wa-hourly-2026-12-05-1522.md",
+ "ts": "3:23 PM"
+},
+{
+ "id": "w-1205-1429-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ronda 2:29 · sin novedad accionable",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 2:30–2:35 PM (Juan's MacBook Pro): sin pendientes nuevos. Mau y Juan: cuadro decidido (el del panda/osito, «Ok» 2:23). Gabs 2:29 «Ay no nene ntp / Duérmete ya» (informativo). Veronica: le contestaste 1:47 (los grandes / Amo). Sigue Inbursa ••9142 vencida.",
+ "det": "wa-hourly-2026-12-05-1429.md",
+ "ts": "2:35 PM"
+},
+{
+ "id": "w-1205-1325-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 1:25 · Mau y Juan cuadros / VA lunes / Veronica",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 1:25–1:45 PM (home's pro): NUEVO Mau y Juan 1:37 «¿Te gusta alguno de esos?» (3 cuadros). VA/Manufactura: agenda lunes 7 (Fernelly 9 am confirmado; Josué sin confirmar). Veronica: «¿Alex de guayabera o camisa?» sin contestar. Gabs atendido 12:38. Sigue Inbursa ••9142 vencida.",
+ "det": "wa-hourly-2026-12-05-1325.md",
+ "ts": "1:45 PM"
+},
+{
+ "id": "w-1205-1325-va-lunes",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manufactura VAC",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 12:36–12:40 PM: pendientes del lunes 7 — Fernelly con Armando 9 am (confirmado), Santiago taller, Josué sin confirmar (Ángeles), Jesús no disponible. Sala de juntas Herramax y nómina instaladores siguen sin respuesta.",
+ "det": "wa-hourly-2026-12-05-1325.md",
+ "ts": "12:40 PM"
+},
+{
+ "id": "w-1205-1228-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 12:28 · Inbursa *9142 vencida / Etelvina / Erika",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 12:29–12:34 PM (home's pro): IMPORTANTE. NUEVO Inbursa (12:19): no se ha reflejado el pago mínimo de la TDC ••9142 — límite jue 4 dic; mínimo $2,485.00, sin intereses $2,587.44. Amazon entregó el paquete de 3 artículos (12:26). March 11:37: lista #9 de restaurantes (informativa).",
+ "det": "wa-hourly-2026-12-05-1228.md",
+ "ts": "12:34 PM"
+},
+{
+ "id": "w-1205-1228-inbursa",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Asesor de tu crédito Inbursa",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 12:19 PM: Inbursa TDC ••9142 — pago mínimo NO reflejado; venció jue 4 dic. Paga hoy $2,587.44 (sin intereses) o al menos $2,485.00. Corte 14 dic.",
+ "det": "wa-hourly-2026-12-05-1228.md",
+ "ts": "12:19 PM"
+},
+{
+ "id": "w-1205-1228-etelvina",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Etelvina Donahi Gibert Muntuy",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 11:49 AM: te transfiere el lunes 7 dic los $400 (de ella y Os) de la reserva de Nol; canceló su tarjeta. Pendiente: confirmar que llegue el lunes.",
+ "det": "wa-hourly-2026-12-05-1228.md",
+ "ts": "11:49 AM"
+},
+{
+ "id": "w-1205-0907-tia-gaby-hoteles",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Tía Gaby Nuevo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 9:07–9:24 AM: te mandó 2 links de Bestday (hoteles) — «Mau mira estos hoteles no están tan caros, no sé si buenos». Ayer dijo «Yo creo Hyatt u Oasis». Pendiente: dale tu opinión / respóndele. Los links no se abrieron, así que aún no se ve qué hoteles ni fechas son.",
+ "det": "wa-hourly-2026-12-05-0924.md",
+ "ts": "9:24 AM"
+},
+{
+ "id": "w-1205-0829-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 8:29 AM · Veronica / anillos Paca / Nol",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 8:30–8:35 AM (home's pro): nada urgente. NUEVO: Match Veronica pregunta si vas a la ofi temprano (7:44); dejaron anillos en tu casa (Paca, 12:42 AM); Gabs te dice hoy cuántos menús degustación para Nol. Juan llegó bien a casa de Lucía (1:34 AM). March sin novedad.",
+ "det": "wa-hourly-2026-12-05-0829.md",
+ "ts": "8:35 AM"
+},
+{
+ "id": "w-1205-0829-veronica",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 7:44 AM: «Buenos días ☀️ / ¿Irás a la ofi temprano?». Pendiente: contestarle hoy.",
+ "det": "wa-hourly-2026-12-05-0829.md",
+ "ts": "7:44 AM"
+},
+{
+ "id": "w-1205-0829-anillos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Paca del Bienestar",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 12:42 AM: dejaron sus anillos 💍 en tu casa («Creo que dejé mis anillos en tu casa Mau»); dijiste «aquí los dejo». Pendiente: guardarlos y devolverlos.",
+ "det": "wa-hourly-2026-12-05-0829.md",
+ "ts": "12:42 AM"
+},
+{
+ "id": "w-1205-0829-gabs-nol",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Gabs / Restaurante Nol",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Actualizado 11:01 PM sáb: Nol contestó: menú degustación $1,300 por persona; anticipo a Avec Amour SA de CV, BBVA, CLABE 012 910 001 216 801 293 (cuenta 012 168 0129), comprobante a nolrestaurante.merida@gmail.com con tu nombre y fecha. Gabs ya tiene precio y menú (12:48 AM). Pendiente: depositar, mandar comprobante y confirmar la reserva de 10, vie 18 dic 8:30 PM.",
+ "det": "wa-hourly-2026-12-06-0826.md",
+ "ts": "11:01 PM"
+},
+{
+ "id": "w-1205-0829-posada",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Paca del Bienestar",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Vie 10:31 PM: propusiste posada e intercambio el 17 dic («¿Quién quiere entrar?»); esperar respuestas.",
+ "det": "wa-hourly-2026-12-05-0829.md",
+ "ts": "10:31 PM"
+},
+{
+ "id": "w-1205-0316-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 3:16 AM · lista sin abrir chats",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 5 dic 3:15–3:17 AM (Juan's MacBook, N64WLHQ0DV): nada urgente. Lista de accesibilidad, sin abrir chats ni re-marcar. Actividad nueva: tú en Mau y Juan «Yo mas» (1:52 AM), short a Match Veronica (12:34 AM), contacto a Rosali Mora (11:44 PM), sticker a Gabs (10:30 PM). Nol reaccionó ❤️ a tu «Gracias». Jose Sabido: llamada de voz perdida vie 4 9:45 PM. Luuna pidió calificar la atención (10:02 PM).",
+ "det": "wa-hourly-2026-12-05-0316.md",
+ "ts": "3:17 AM"
+},
+{
+ "id": "w-1205-0316-josesabido",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Jose Sabido",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO vie 4, 9:45 PM: llamada de voz perdida de Jose Sabido (visto en la lista, chat no abierto).",
+ "det": "wa-hourly-2026-12-05-0316.md",
+ "ts": "9:45 PM"
+},
+{
+ "id": "w-1205-0316-luuna",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Luuna",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO vie 4, 10:02 PM: Luuna pidió calificar la atención que recibiste (visto en la lista, chat no abierto).",
+ "det": "wa-hourly-2026-12-05-0316.md",
+ "ts": "10:02 PM"
+},
+{
+ "id": "w-1204-2126-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 9:26 · Restaurante Nol precio / reunión",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 9:26–9:34 PM (Juan's MacBook): nada urgente. NUEVO Restaurante Nol — menú degustación 6 tiempos $1,300/persona sin bebidas (9:04); falta decidir y confirmar la reserva del 18 dic. Reunión: llegó Rosali (9:03), Geraldine mandó foto de un perrito, Ricardo «Me la cuidan» (9:07), Jose Sabido «Me apuro» (9:11) y «Yendo» (9:27). Contador 40.",
+ "det": "wa-hourly-2026-12-04-2126.md",
+ "ts": "9:34 PM"
+},
+{
+ "id": "w-1204-2126-nol",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Restaurante Nol",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 9:04 PM: Nol contestó — el menú degustación es de 6 tiempos y cuesta $1,300 por persona, sin bebidas (la otra opción: consumo mínimo de 3 tiempos con anticipo de $200 por persona). Les dijiste «Gracias» y se lo reenviaste a Gabs (9:05). Falta decidir menú y confirmar la reserva del vie 18 dic, 8:30 PM, 10 personas (pagar el anticipo).",
+ "det": "wa-hourly-2026-12-04-2126.md",
+ "ts": "9:04 PM"
+},
+{
+ "id": "w-1204-2027-mauyjuan",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 8:34–8:46 PM: Vidrios Y Aluminios Circuito Mauricio Izzi mandó una foto y una nota de voz reenviada de 34 s («Escúchalo ahora y dime qué piensas»); le contestaste «Me late» + audio de 23 s (8:43). Último: «Ay no she» (8:46), sin leer. Sigue pendiente bajar el repelente de Juan de tu coche.",
+ "det": "wa-hourly-2026-12-04-2027.md",
+ "ts": "8:46 PM"
+},
+{
+ "id": "w-1204-2027-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 8:27 · Restaurante Nol / Mau y Juan / reunión",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 9:01 PM (Juan's MacBook): IMPORTANTE (nada urgente). NUEVO Restaurante Nol — preguntaste cuánto cuesta el menú (8:18), sin respuesta. Mau y Juan — «Ay no she» (8:46) tras tu «Me late» + audio; foto 8:34 y audio de 34 s sin ver aquí. Tía Gaby mandó un video de Facebook (7:50). Arely recoge mañana sus auriculares. Reunión: Jose Sabido llega ~9 tras el gym, Geraldine 9:30 con las velas, Saul en camino, Rosali ya está, Ricardo Allen no va. Cerrado: Rosali «¿hoy o mañana?», audio de Geraldine («ya quedó»).",
+ "det": "wa-hourly-2026-12-04-2027.md",
+ "ts": "9:01 PM"
+},
+{
+ "id": "w-1204-1930-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 7:30 · Rosali ¿hoy o mañana? / Geraldine audio",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 7:44 PM (Juan's MacBook): NUEVO Paca del Bienestar 6:52 — Rosali pregunta «¿Tons si hoy o mañana? 👀» sobre la reunión de hoy 8:30 PM; nadie le ha contestado. Geraldine mandó nota de voz de 2 s (6:47) sin oír. Tía Gaby te llamó 7:40 (contestada en tu teléfono). Siguen: llamada pendiente de Jose Sabido, bajar el repelente de Juan, nota de voz de Gabs (36 s). Corrección: el «no podré ir» de las 5:41 fue de Ruben Aldana.",
+ "det": "wa-hourly-2026-12-04-1930.md",
+ "ts": "7:44 PM"
+},
+{
+ "id": "w-1204-1826-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 6:26 · Jose Sabido / Gabs / repelente / ⚠️ mensaje solar",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 6:47 PM (home's pro; Juan's ocupada por otra tarea): NUEVO Jose Sabido (5:42–5:45) duda de la reunión («no sé si sea buena idea / tengo que contarte algo adicional») y quedó de llamarte. Juan (6:05) dejó las llaves de VDS y el repelente en tu coche — baja el repelente. Gabs: nota de voz de 36 s (6:32) sin oír. Paca no va a la reunión. Tía Gaby sugiere Hyatt u Oasis para Cancún. ⚠️ A las 6:33 salió a «Mau y Juan» un reporte solar (214%/287%) desde Juan's MacBook, de otra tarea del asistente.",
+ "det": "wa-hourly-2026-12-04-1826.md",
+ "ts": "6:47 PM"
+},
+{
+ "id": "w-1204-1826-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Geraldine / Veronica (Liverpool) / Eddie / Sweet home",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 6:26: Liverpool $7,820 → $6,256 con descuento; Veronica te transfirió $6,256 (6:14) y tú le pagaste a Geraldine $62.56 + $6,193.44 = $6,256 (6:29–6:34). Eddie «Oki» al comprobante de Actinver (5:32). Arely mete los tenis (6:33). VA: ventana de Fernelly el lunes a primera hora (operativo).",
+ "det": "wa-hourly-2026-12-04-1826.md",
+ "ts": "6:34 PM"
+},
+{
+ "id": "w-1204-1724-actinver",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Eddie Mendicuti / +52 999 217 1955 («Magaña», Actinver)",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 4:49–5:24 PM: le preguntaste a Eddie «le pasaré todo tu dinero a una cuenta a Diana, ¿verdad? El que tienes en Actinver» → Eddie: «Así es / Es devolución / Le pones» (4:51). Comprobante 5:17 PM: $515,042.48 de tu cuenta Actinver 25412628 a DIANA TERESA A C / 7381254, concepto «Devolución de dinero», folio 1674490831, rastreo 000064386851. Se lo mandaste a Eddie (5:17) y a Magaña (5:18); Magaña: «Gracias Mau! Buen fin de semana!» (5:24). Confirma que el dinero llegó.",
+ "det": "wa-hourly-2026-12-04-1724.md",
+ "ts": "5:24 PM"
+},
+{
+ "id": "w-1204-1724-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ronda 5:24 · Actinver hecho / Geraldine audio / Dario",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 5:30 PM (home's pro): Actinver — transferiste $515,042.48 a Diana (5:17), Eddie confirmó que es devolución. Geraldine: le preguntaste cuánto le debes (5:03) y te contestó con un audio de 4 s (5:06) — escúchalo. Dario: le preguntaste qué descuento le darás a su papá para la casa de Alpina (mandaste 2 fotos «Así queda en champagne pulido» + audio); está con la gente de Cuprum y lo checa al desocuparse. Ángeles: ya le dirá a Josué que su préstamo está autorizado (el dinero se solicita, ~2 semanas). Amazon: 1 paquete entregado 5:04 PM. Siguen: reunión 8:30 PM, Restaurante Nol, Arq. Calderón.",
+ "det": "wa-hourly-2026-12-04-1724.md",
+ "ts": "5:30 PM"
+},
+{
+ "id": "w-1204-1724-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ángeles / Veronica / Mau y Juan / Amazon",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 5:24: Ángeles le avisará a Josué que su préstamo está autorizado (5:22). Amazon México: paquete de 1 artículo entregado (5:04). Match Veronica: «recuérdame que te diga lo de Liverpool» → «Ok» (5:12). Mau y Juan: Juan en Brüken, ya fuiste (4:55).",
+ "det": "wa-hourly-2026-12-04-1724.md",
+ "ts": "5:22 PM"
+},
+{
+ "id": "w-1204-1628-reunion",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Geraldine / Saul Cervera / Paca del Bienestar",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 4:08–4:18 PM: reunión HOY 8:30 PM en tu casa con Geraldine (mensajes desde tu cuenta a Paca y Saul). Saul va (~8); Rosali «un ratito»; Jose Sabido no. Geraldine: le pediste que te lo lleve y te diga cuánto es → «Va, ya pregunto» (4:16) — falta que te diga el precio.",
+ "det": "wa-hourly-2026-12-04-1628.md",
+ "ts": "4:18 PM"
+},
+{
+ "id": "w-1204-1628-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 4:28 · Reunión 8:30 PM / Nol / Arq. Calderón / ⚠️ Actinver",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 4:32 PM (home's pro): IMPORTANTE. NUEVO reunión hoy 8:30 PM en tu casa con Geraldine (Saul ~8, Rosali un ratito); Geraldine te dirá cuánto es lo que le pediste. Siguen: Restaurante Nol (confirmar 18 dic, anticipo $200/persona), Arq. Calderón (números de su cotización), ⚠️ +52 999 217 1955 Actinver (NO transferir sin confirmar). Cerrado: vale de $700 de gasolina de Juan con Liz. VA: Freddy/Ángeles/Elda revisan material champagne para Berel (operativo).",
+ "det": "wa-hourly-2026-12-04-1628.md",
+ "ts": "4:30 PM"
+},
+{
+ "id": "w-1204-1628-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Liz Caja Chica / Freddy / Eduardo Campos",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 4:28: Liz Caja Chica — vale de $700 de gasolina de Juan sin comprobante (3:49). Freddy — sí hay existencia, solo recopilar en tiendas (3:42). Eduardo Campos — cierran con Cuprum hoy (3:45).",
+ "det": "wa-hourly-2026-12-04-1628.md",
+ "ts": "3:49 PM"
+},
+{
+ "id": "w-1204-1431-actinver",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "⚠️ +52 999 217 1955 («Magaña», Actinver)",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "⚠️ URGENTE posible fraude (1:54–2:31 PM): número NO guardado que dice ser Magaña de Actinver pide dar de alta «la cuenta de Diana» 7381254 y transferir «todo o en partes» por rebalanceos de las cuentas de tu papá. NO transfieras nada hasta confirmar por un teléfono conocido (Magaña guardado / Actinver oficial / tu papá).",
+ "det": "wa-hourly-2026-12-04-1526.md",
+ "ts": "2:31 PM"
+},
+{
+ "id": "w-1204-1524-nol",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Restaurante Nol",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "NUEVO 3:22–3:24 PM: sí hay espacio el vie 18 dic (10 personas, 8:30 PM). Grupos de más de 6: anticipo $200 por persona (~$2,000) y consumo de 3 tiempos por persona (entrada, plato, postre) o menú degustación. Confirma y pide datos para el anticipo.",
+ "det": "wa-hourly-2026-12-04-1526.md",
+ "ts": "3:24 PM"
+},
+{
+ "id": "w-1204-1312-calderon",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "NUEVO hoy 9:12 AM, O. Freddy Castillo: pide la medida de la puerta de las oficinas de Berel (cancelería Berel Cordemex). Pendiente: respóndele. — NUEVO 3:12 PM: el Arq. Calderón urge los números de su cotización (puerta louvre de bodega) «para decirle al cliente»; Ángeles dice que ya pasó la info desde el martes. Mándale los números hoy. También: Freddy pide que Armando rectifique la puerta corrediza al patio (riel); Ángeles preguntó «¿De dónde?».",
+ "det": "wa-hourly-2026-12-04-1526.md",
+ "ts": "3:13 PM"
+},
+{
+ "id": "w-1204-1526-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 3:26 · Restaurante Nol / Arq. Calderón (VA) / ⚠️ Actinver",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 3:39 PM (home's pro): IMPORTANTE. NUEVO Restaurante Nol (3:22–3:24): sí hay espacio el vie 18 dic para tus 10 personas; para grupos de más de 6 piden anticipo de $200 por persona (~$2,000) y consumo de 3 tiempos por persona (entrada, plato, postre) o menú degustación — confirma y pide datos del anticipo. NUEVO VA CIRCUITO 3:12: el Arq. Calderón urge los números de su cotización (puerta louvre de bodega) para decirle al cliente; Ángeles dice que ya pasó la info desde el martes — mándale los números. VA: Freddy pide que Armando rectifique la puerta corrediza al patio (riel); Ángeles preguntó «¿De dónde?». ⚠️ Sigue +52 999 217 1955 («Magaña», Actinver): NO transfieras a la cuenta 7381254 sin confirmar por un teléfono conocido. Siguen: foto al tapicero, lista del súper de Arely (sale ~6:40 PM), O.Mary antes de las 5.",
+ "det": "wa-hourly-2026-12-04-1526.md",
+ "ts": "3:24 PM"
+},
+{
+ "id": "w-1204-1526-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mau y Juan / Erika / Plinio / Geraldine",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 3:26: Mau y Juan — sí puede decirle Juan a Nabile que le cuente a Bibi lo de la terapia (3:07). Erika ya habló con Regina (se va a Mérida). Plinio: el iPhone nuevo sigue con entrega estimada 15–22 dic. Geraldine: ya llegaste. Eduardo Campos te avisará cuándo empiezan a hablar con los chicos (12 + los grandes). March sin nada nuevo desde 11:06.",
+ "det": "wa-hourly-2026-12-04-1526.md",
+ "ts": "3:20 PM"
+},
+{
+ "id": "w-1204-1426-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 2:26 · ⚠️ +52 999 217 1955 (Actinver) / Arely / Tapicero",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 2:37 PM (home's pro): IMPORTANTE. ⚠️ NUEVO +52 999 217 1955 (número no guardado, dice ser Magaña de Actinver, 1:54–2:31): pide que des de alta «la cuenta de Diana» 7381254 en tu app y transfieras «todo o en partes» por rebalanceos de las cuentas de tu papá; preguntaste «¿Transfiero todo a esa cuenta?» y dijo que sí. NO transfieras hasta confirmar por un teléfono conocido (Magaña guardado / Actinver oficial / tu papá): es el patrón típico de fraude. Arely ya mandó la foto del sillón con la pata rota (2:12) → mándasela al tapicero +52 999 230 6064. Arely: llegada 1:39, para 5 h sale ~6:40 PM; falta la lista del súper de mañana. Siguen: Rodrigo xlsx, Don Pedro, Roy Salas, Dario champagne, Yatziri, O.Mary antes de las 5.",
+ "det": "wa-hourly-2026-12-04-1426.md",
+ "ts": "2:31 PM"
+},
+{
+ "id": "w-1204-1426-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Nabile / Erika / Arely fotos",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 2:26: Nabile — la decoración se la pide a Miriam, «Ok» (2:19). Erika — ya tramitó la de débito de Plata, «Lo logré» (2:35). Arely ya mandó las fotos del sillón. Geraldine: vas para allá ~2:40 con un latte vainilla frío. March sin nada nuevo desde 11:06.",
+ "det": "wa-hourly-2026-12-04-1426.md",
+ "ts": "2:35 PM"
+},
+{
+ "id": "w-1204-1331-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 1:31 · Arely / Rodrigo Martínez / Roddolfo / Tapicero",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 1:51 PM (home's pro): IMPORTANTE. NUEVO Arely (Sweet home) llegó a la 1:39 PM y pidió que le abran; le recordaste las 5 horas (saldría ~6:40 PM). NUEVO Rodrigo Martínez 1:23: mandó «Faltantes Automatizaciones CORAH.xlsx» (más HER 2025 y HER 2026 de las 12:37) — revisa que traigan Herramax abr–jul y sep 2025 y CORAH dic 2024–ago 2025. NUEVO Roddolfo 1:23: te pasó el contacto de Don Pedro (carpintero con camioneta, igual y sí va a la casa). Tapicero +52 999 230 6064 espera la foto de la silla que baila (le dijiste «en un momento», 12:43); ya le pediste fotos a Arely. Dario (12:42) sí puede esperar ~2 meses el champagne mate: confírmale. +52 999 292 6344 (Roy Salas) contestó «Hola buen día». Siguen: Yatziri archivo, O.Mary antes de las 5, Mödi, Eddie/Elda, Ruben paneles.",
+ "det": "wa-hourly-2026-12-04-1331.md",
+ "ts": "1:51 PM"
+},
+{
+ "id": "w-1204-1331-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Erika / Nabile / Tia Gaby / Rodrigo",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 1:31: Erika — ya le contestaste lo de Banco Plata (12:41). Nabile — decoración de Navidad autorizada (~$3,000 con pino colapsable), ella «Si está bien» (1:47). Tia Gaby — lo del riego quedó en «para nada». Rodrigo ya mandó los archivos (solo falta revisarlos). March sin nada nuevo desde 11:06.",
+ "det": "wa-hourly-2026-12-04-1331.md",
+ "ts": "1:47 PM"
+},
+{
+ "id": "w-1204-1225-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 12:25 · Erika / Yatziri / Rodrigo / O.Mary / Mödi",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 12:42 PM (home's pro): IMPORTANTE. NUEVO Erika Lopez 12:12: la están llamando de Banco Plata y pregunta si es seguro atender y dar de alta su cuenta por ese medio; le dijiste «ahora reviso» — falta contestarle (ojo con fraude por llamada). NUEVO Yatziri (chat personal) 11:54: que le actualices el archivo. NUEVO Rodrigo Martínez: le pediste HOY las ventas totales que faltan (Herramax abr–jul y sep 2025; CORAH dic 2024–ago 2025); a las 12:37–12:40 mandó «Faltantes HER 2025.xlsx» + 2 mensajes — revisa que venga completo. O.Mary Perera: vas ~4 PM, ella se va a las 5. Mödi ya dio precio: ADAPTI $26,696 / DUNA $16,996 (12 MSI o 6% off transferencia) — decidir. Eddie: cobrarle el aluminio de su oficina en la tarde tras ver existencia con Elda. Ruben Aldana pregunta quién te puso los paneles. Tía Gaby mandó audio (20 s) sobre el riego.",
+ "det": "wa-hourly-2026-12-04-1225.md",
+ "ts": "12:42 PM"
+},
+{
+ "id": "w-1204-1225-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mödi / Mau y Juan / Paca / +52 999 570 4533",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 12:25: Mödi ya mandó precio (queda tu decisión). Juan ya mandó el correo a American Airlines pidiendo el reembolso a la Mastercard (MID→YUL 12 mar 2027, CREEYZ) — ahora toca esperar respuesta de AA. Paca: Geraldine contestó lo de la sala Adapti (audio). +52 999 570 4533 preguntaba por autos a crédito: le dijiste que no. March sin nada nuevo desde 11:06.",
+ "det": "wa-hourly-2026-12-04-1225.md",
+ "ts": "12:39 PM"
+},
+{
+ "id": "w-1204-1129-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 11:29 · March / VA CIRCUITO / O. Freddy Castillo / Veronica / Mödi",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 11:30 AM (home's pro): IMPORTANTE. NUEVO March 11:06: te superaron en eBay en el iPhone 18 Pro Max 512GB (art. 117549570400): va en $1,274 y tu máximo era $1,249; cierra dom 6 dic 3:29 PM. La orden anterior 14-15452-89613 ($1,531.68 a Laredo) sigue sin confirmación de entrega (riesgo de doble compra): ¿subes o la dejas pasar? VA CIRCUITO 11:16–11:32: Yatziri pide el comprobante del material que pagó Roly ayer; a Roly no se lo dieron, hay que pedirlo en Alumayab. O. Freddy Castillo 11:09: los herrajes a pagar en efectivo a Daniel son ~$4,000 (no los $1,500); lo de Herralum para pintar no ha llegado y el ingeniero ya está molesto — le pediste que te llame. Veronica: salir a las 12; boomerang hoy 3:30–3:40 PM. Mödi Sofá: esperas el precio de 6 piezas (no te recomiendan el modelo con conectores visibles). Danny Poot: Herralum 22% en factura (no 25%); mandó foto de una incapacidad IMSS (10:55) para la decisión de Manuel Cabralez.",
+ "det": "wa-hourly-2026-12-04-1129.md",
+ "ts": "11:41 AM"
+},
+{
+ "id": "w-1204-1129-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Fernando Ruiz / Surtido Herramax / Veronica / Mejora continua",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 11:29: Fernando Ruiz «Gracias» (pagaré 11/12). Surtido: Don Charlie no necesita material de Playa Centro por ahora (10:44). Veronica: ya quedaron para hoy (salir 12, cita 3:30). Mejora continua: Nabile ya reenvió su reporte (8:46).",
+ "det": "wa-hourly-2026-12-04-1129.md",
+ "ts": "11:27 AM"
+},
+{
+ "id": "w-1204-1031-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 10:31 · March / René / Mau y Juan / Gabs / O.Mary Perera / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 10:42 AM (home's pro; esperó a que terminara la rutina de Sweet home): IMPORTANTE. NUEVO March 9:46: lista de faltas Herramax (27 nov–3 dic) con 3 decisiones para nómina: 1) ¿descontar a Manuel Alejandro Cabralez mié 2 y jue 3 por no mandar receta IMSS?; 2) ¿confirmas advertencia de suspensión a Omar Herbe Muñoz (falta sin aviso lun 30)?; 3) Valentina Guevara vie 27 y sáb 28 (muelas) sin documento: ¿pedir receta o registrar ya? René 10:08: «ven a mi oficina, necesito que veas un reporte». Herramax Mejora continua 10:47: Don Charlie dice que Rodrigo de sistemas no le da prioridad ni fecha al reporte que pide. Juan (Mau y Juan 10:00): ¿le puede llevar a VDS la pintura azul del cuarto de visitas para pintar un muro? — sin respuesta. O.Mary Perera 10:11: «ya tengo una lista nueva de préstamos». Veronica 9:57: ¿cuándo es la venta nocturna de Liverpool? (le dijiste que hoy). Gold Mid (+52 999 430 2846, 10:15): escoge 4 cócteles del menú; Gabs prefiere cócteles de 4 a 7, cena 8:30 y sábado a las 9; va a pedir permiso al Airbnb. Restaurante Nol: pediste mesa para 10 el vie 18 dic 8:30 PM (9:59), sin respuesta. 12:00 darle a Arely lo del recordatorio (monto $800 o $600 para March).",
+ "det": "wa-hourly-2026-12-04-1031.md",
+ "ts": "11:06 AM"
+},
+{
+ "id": "w-1204-1031-cerrado",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Fernando Ruiz / Amanda / Sweet home / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Cerrado 10:31: el video de 35 s de Juan era el pagaré 11/12 de Fernando Ruiz López ($10,000) y ya se lo reenviaste a Fernando (9:51). Amanda contestó (10:21) tras tu recibo Plata de $1,752 (guía DHL pagada). Arely (Sweet home 10:43–10:44): ok a limpiar el cuarto de visitas; llega como a las 12 porque se le atrasó su lavado y no importa si sale tarde. VA CIRCUITO: Ángeles respondió con foto (10:36) a si ya está todo el material de la Sra. Carmina; 11:02 «Sí ya se pasó».",
+ "det": "wa-hourly-2026-12-04-1031.md",
+ "ts": "11:02 AM"
+},
+{
+ "id": "w-1204-0925-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ronda 9:25 · VA CIRCUITO / Mau y Juan / Manufactura VAC / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 4 dic 9:25 AM (home's pro): nada nuevo en WhatsApp desde las 9:17 (lo último: VA CIRCUITO 9:08). Ya no sale «Se pausó la sincronización»: la Mac volvió a sincronizar. AHORA 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; 12:00 darle a Arely lo del recordatorio — March espera que le confirmes el monto ($800 o $600). Sigue pendiente: video de 35 s de Juan en Mau y Juan (7:25); nómina de instaladores en Manufactura VAC sin respuesta; uniformes y pendientes de VA CIRCUITO de tu mensaje de 6:36. Amazon: 701-8702940-3635417 llega hoy; 701-7914023-6627466 el 8–9 dic.",
+ "det": "wa-hourly-2026-12-04-0925.md",
+ "ts": "9:31 AM"
+},
+{
+ "id": "w-1204-0725-juan-video",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Juan (Vidrios y Aluminios Circuito / Mauricio Izzi) 7:25 AM: video de 35 s mostrando un documento impreso con sellos y firma (parece oficial/notarial, Yucatán). Era el pagaré 11/12 de Fernando Ruiz López ($10,000); ya se lo reenviaste a Fernando a las 9:51. Cerrado.",
+ "det": "wa-hourly-2026-12-04-0832.md",
+ "ts": "7:25 AM"
+},
+{
+ "id": "w-1204-0908-granplaza-ok",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Gran Plaza (Arq. Miguel Calderón): Mostrador preguntó 8:21 si se terminó todo; Ángeles 8:29 «sí» y 9:08 reenvió foto de la entrada de cristal y un video de 9 s «De la plaza». Cerrado. Uniformes: Ángeles junta tallas (Yatziri 8:28, «36 o grande» 8:29); falta que autorices la lista.",
+ "det": "wa-hourly-2026-12-04-0832.md",
+ "ts": "9:08 AM"
+},
+{
+ "id": "w-1204-0846-mejora",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Herramax Mejora continua",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Nabile 8:46: «ya reenvié el reporte» (cerrado). René 8:43 prepara un reporte de transferencias: «ayer pasaron 27 veces». Falta el avance de las listas de Sami.",
+ "det": "wa-hourly-2026-12-04-0832.md",
+ "ts": "8:46 AM"
+},
+{
+ "id": "w-1203-2127-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / FAMILIA / Plinio Lavin / Gabs / +52 999 425 7180",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 9:27 PM (Juan's): IMPORTANTE. Sin novedad de trabajo (VA CIRCUITO 6:13, Manufactura 5:53). La cita con el Arq. en Gran Plaza era a las 9:30 PM: anota lo que haya quedado. Mañana vie 4 (March 8:01, sin cambios): 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; 12:00 darle a Arely lo del recordatorio — falta confirmarle a March el monto ($800 o $600). OJO: quedó un borrador SIN ENVIAR a +52 999 425 7180 (cotización de barra de cócteles, de otra rutina). NUEVO FAMILIA ~9:40: Andrea Nacho mandó idea de regalo (The Ordinary Clear Set) para el intercambio del 20 dic. Plinio Lavin te mandó un audio de 44 s (8:45) que aquí no se pudo escuchar. Cerrado: ya le contestaste a Veronica; Gabs ya tiene tu sugerencia de restaurante (Emplumado).",
+ "det": "wa-hourly-2026-12-03-2127.md",
+ "ts": "9:43 PM"
+},
+{
+ "id": "w-1203-2022-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / Match Veronica / Mau y Juan / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 8:23 PM (Juan's): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. NUEVO March 8:01 PM: mañana vie 4 a las 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; a las 12:00 darle a Arely lo del recordatorio — March pide confirmar el monto ($800 o $600). Veronica 8:19 «¿Cómo te fue con tía?» sin contestar. FAMILIA: intercambio dom 20 dic después de la comida. Juan reenvió el ticket ZARA $1,487. Sin novedad de trabajo (VA CIRCUITO 6:13, Manufactura 5:53).",
+ "det": "wa-hourly-2026-12-03-2022.md",
+ "ts": "8:23 PM"
+},
+{
+ "id": "w-1203-2001-march-viernes",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "March 8:01 PM: mañana vie 4 dic 9:30–10:00 ir por el dinero de Alpina 2 y llevárselo a tía Fati; 12:00 darle a Arely lo del recordatorio ($800–$600 según tu nota). Confirmarle a March el monto exacto.",
+ "det": "wa-hourly-2026-12-03-2022.md",
+ "ts": "8:01 PM"
+},
+{
+ "id": "w-1203-2019-vero-tia",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Veronica 8:19 PM: «¿Cómo te fue con tía?» — sin contestar (antes preguntó si conseguiste lo de Zara; le dijiste que sí).",
+ "det": "wa-hourly-2026-12-03-2022.md",
+ "ts": "8:19 PM"
+},
+{
+ "id": "w-1203-1926-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ahorro Areli / Erika / Carteras / Paca / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 7:27 PM (Juan's): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. Sin mensajes nuevos de trabajo desde las 6:43 (VA CIRCUITO y Manufactura VAC ya los leíste; no se sabe si los instaladores hicieron su nómina). Ahorro Areli: le contestaste «Okok» a Arely (6:47); falta lo del pago. Personal sin pendientes (Erika, Alex, Carteras, Paca). Siguen: rectificar cristales de Crio, uniformes, agenda vie 4, palos de golf, cancelería Cordemex, promedio de nómina a Ángeles, cotización Arq. Calderón, Freddy/Berel, Costco, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. March sin nada nuevo.",
+ "det": "wa-hourly-2026-12-03-1926.md",
+ "ts": "7:27 PM"
+},
+{
+ "id": "w-1203-1843-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manufactura VAC / Ahorro Areli / Saul Cervera / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 6:43 PM (home's pro; Juan's ocupada por la rutina solar): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. NUEVO Manufactura VAC (Ángeles 5:53): don Freddy se va a las 7 PM y ningún instalador ha ido a hacer su nómina. NUEVO VA CIRCUITO (Mostrador 6:10): ya se pueden rectificar los cristales de Crio, la obra del centrito (Ángeles «Ok gracias» 6:13). CAMBIÓ Ahorro Areli (6:40): Arely contestó que esta semana no podrá ahorrar (árbol de Navidad y regalo de su nieta). Personal: Saul Cervera sale del grupo de Rubén y te pasa la administración (6:10). Siguen: uniformes, agenda vie 4, palos de golf, cancelería Cordemex, promedio de nómina a Ángeles, cotización Arq. Calderón, Freddy/Berel, Costco, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. Amanda: ya le mandaste el recibo (5:42). March sin nada nuevo.",
+ "det": "wa-hourly-2026-12-03-1843.md",
+ "ts": "6:43 PM"
+},
+{
+ "id": "w-1203-1753-manuf-nomina",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ángeles 5:53: «Compañeros instaladores, don Freddy se va a las 7 pm y nadie ha venido a realizar su nómina». Los instaladores no han pasado a hacer su nómina.",
+ "det": "wa-hourly-2026-12-03-1843.md",
+ "ts": "5:53 PM"
+},
+{
+ "id": "w-1203-1810-crio-rectificar",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Mostrador 6:10: «Ya se puede rectificar los cristales de Crio, la obra del centrito». Ángeles: «Ok gracias» (6:13). Falta programar quién va a rectificar.",
+ "det": "wa-hourly-2026-12-03-1843.md",
+ "ts": "6:10 PM"
+},
+{
+ "id": "w-1203-1840-arely-noahorro",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Ahorro Areli",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Arely 6:40 contestó tu mensaje de las 2:09: «No podré ahorrar / Ando viendo mi arbolito / Y el regalo de mi nieta». Esta semana no ahorra; le contestaste «Okok» (6:47). Falta lo del pago.",
+ "det": "wa-hourly-2026-12-03-1926.md",
+ "ts": "6:40 PM"
+},
+{
+ "id": "w-1203-1731-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Alex Santiago / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 5:31 PM (home's pro): IMPORTANTE. Sigue HOY 9:30 PM la cita con el Arq. en Gran Plaza, Local 31 planta baja. NUEVO VA CIRCUITO: Ángeles mandó la agenda de mañana vie 4 (4:38) y la lista de uniformes del taller con tallas (5:24) — falta que la revises/autorices. NUEVO Alex Santiago (5:04) te contestó sobre Arely. Nada cerrado. Siguen: palos de golf de Juan ($0), cancelería Cordemex ¿nueva o solo quitar?, promedio de nómina a Ángeles, cotización Arq. Calderón, Amanda DHL (~$1,003.59), Freddy/Berel, Costco mayonesa/shampoo, Ahorro Areli, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. March sin nada nuevo.",
+ "det": "wa-hourly-2026-12-03-1731.md",
+ "ts": "5:31 PM"
+},
+{
+ "id": "w-1203-1724-uniformes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ángeles 5:24 «Así la lista de los uniformes» — Uniformes Taller: Santiago M, Yael CH, Armando M, Roly M, Jesús G, José M, Josué M, Brayan XG, Jonathan M, Emmanuel XG (10: 1 CH, 6 M, 1 G, 2 XG). Revisar/autorizar el pedido.",
+ "det": "wa-hourly-2026-12-03-1731.md",
+ "ts": "5:24 PM"
+},
+{
+ "id": "w-1203-1638-agenda-vie4",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Agenda taller vie 4 dic (Ángeles 4:38 «Así hasta ahora»): Armando — Berel Motul 8:30–9:00 y Adrián Lira 11 AM aprox.; Jesús — Cumbres 3 PM y Seminario Mayor 8:30 a 9:00; Santiago y Josué — taller.",
+ "det": "wa-hourly-2026-12-03-1731.md",
+ "ts": "4:38 PM"
+},
+{
+ "id": "w-1203-1624-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Mau y Juan / Tia Gaby / Ángeles VAC / Vero / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 4:24 PM (home's pro): IMPORTANTE. NUEVO VA CIRCUITO 3:47: cita con el Arq. HOY 9:30 PM, Local 31 planta baja (la locataria abre). NUEVO Juan 3:42: «¿Sabe tu tía lo que cuestan los palos de golf?» — la tabla PING G440 de tía Gaby (3:41) trae todos los precios en $0; no le has contestado eso. NUEVO Taller 4:03: la cancelería desmontada de Berel Cordemex ya está en el taller; Mostrador pregunta si se hace nueva o solo se quitó. Cerrado: Ángeles — va al taller. Siguen: promedio de nómina a Ángeles (recordatorio 3 PM), cotización Arq. Calderón, Amanda DHL (~$1,003.59), Freddy/Berel, Costco mayonesa/shampoo, Ahorro Areli, Jorge Cauich, aguinaldos March, línea de tu papá, Juan/AA. March sin nada nuevo.",
+ "det": "wa-hourly-2026-12-03-1624.md",
+ "ts": "4:24 PM"
+},
+{
+ "id": "w-1203-1547-va-cita-930",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "HOY 9:30 PM cita con el Arq. en Gran Plaza, Local 31 planta baja: la locataria les abre y los espera (Mostrador lo reenvió 3:47; Taller enterado).",
+ "det": "wa-hourly-2026-12-03-1624.md",
+ "ts": "3:47 PM"
+},
+{
+ "id": "w-1203-1542-juan-golf",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan / Tia Gaby Nuevo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Juan 3:42: «¿Sabe tu tía lo que cuestan los palos de golf?». Tía Gaby mandó (3:41) la tabla «Juego de palos PING G440 para José Luis Muñoz G.» (madera 5, híbridos 3H/5H, hierros 6–9, PW/GW/SW, putter Scottsdale, bolsa Pioneer) con precios en $0. Falta cotizar/contestarle a Juan.",
+ "det": "wa-hourly-2026-12-03-1624.md",
+ "ts": "3:42 PM"
+},
+{
+ "id": "w-1203-1604-cordemex-taller",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Ángeles VAC",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Taller 4:03: «Se desmontó esta cancelería en Berel Cordemex, autoriza Mauricio Mendicuti» (croquis puerta residencial 3 m × 2.41 y fijos 3 m × 2.43); ya está en el taller (le dijiste a Ángeles «Taller»). Mostrador pregunta si se hace una nueva o solo se quitó — «hasta ahora solo quitar».",
+ "det": "wa-hourly-2026-12-03-1624.md",
+ "ts": "4:03 PM"
+},
+{
+ "id": "w-1203-1527-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Recordatorio / VA CIRCUITO / Ángeles VAC / Vero / Amanda / Freddy / Sweet home / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 3:27 PM (home's pro): IMPORTANTE. Recordatorio URGENTE de las 3:00: mandarle a Ángeles el promedio de la nómina (no se ve enviado). VA CIRCUITO 2:51: Mostrador reenvió lo que pide el Arq. Calderón para cotizar (puerta Louvre negra 2.4×1 m para la bodega, cristal fijo de la celosía, maniobra de la puerta de cristal, centraba). Cordemex: ya están quitando toda la cancelería (Ángeles 3:05). Siguen: pagarle a Amanda lo de DHL 5598595041 (~$1,003.59), reponerle a Freddy lo de Berel, Mayonesa y Shampoo en Costco, Ahorro Areli sin respuesta, llamar a O. Jorge Cauich, aguinaldos de March, la línea de tu papá.",
+ "det": "wa-hourly-2026-12-03-1527.md",
+ "ts": "3:27 PM"
+},
+{
+ "id": "w-1203-1500-angeles-nomina",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Angeles Vidrios y Aluminios Circuito",
+  "verificado": true,
+  "nota": "recordatorio"
+ },
+ "txt": "Recordatorio URGENTE 3:00 PM: mandarle a Ángeles el promedio de la nómina. En su chat no se ve enviado.",
+ "det": "wa-hourly-2026-12-03-1527.md",
+ "ts": "3:00 PM"
+},
+{
+ "id": "w-1203-1451-va-calderon",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 2:51: el Arq. Calderón pide cotizar 1 puerta igual a la del cuarto de servicio para la bodega (aluminio negro tipo Louvre, 2.4 m × 1 m), cristal fijo a hueso en 2 secciones para la celosía, la maniobra de la puerta de cristal (ir por ella e instalarla) y desinstalar/instalar la centraba existente. Nadie contestó.",
+ "det": "wa-hourly-2026-12-03-1527.md",
+ "ts": "2:51 PM"
+},
+{
+ "id": "w-1203-1505-cordemex",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica / Angeles VAC",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Cordemex: Vero pidió quitar TODA la cancelería (3:04); se lo pasaste a Ángeles y ya la están quitando (3:05). Cerrado.",
+ "det": "wa-hourly-2026-12-03-1527.md",
+ "ts": "3:05 PM"
+},
+{
+ "id": "w-1203-1432-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Amanda Paquetería / O. Freddy / Sweet home / Ahorro Areli / Mau y Juan / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 2:32 PM (home's pro): IMPORTANTE. Amanda mandó tus camisas y el accesorio del celular por DHL, guía 5598595041 (Nuevo Laredo → Campestre, 3 kg). Pagó $963.59 en efectivo + «de lo mío son 40»: págale y avísale lo del celular. Freddy 1:39: paga lo de Berel con el dinero de ayer y tú se lo repones. Arely 2:30: agrega Mayonesa y Shampoo a la lista de Costco. Ahorro Areli: falta que Arely conteste (2:09). Siguen: llamar a O. Jorge Cauich (1:01), aguinaldos de March (11:06), la línea de tu papá. Cerrado: comida con Tía Gaby en Bostons Gran Plaza; Vero ya recibió sus 3 cajas.",
+ "det": "wa-hourly-2026-12-03-1432.md",
+ "ts": "2:35 PM"
+},
+{
+ "id": "w-1203-1435-amanda-dhl",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Amanda Paqueteria Cruce Laredo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "📦 Amanda 2:34: envió por DHL Express tu paquete (ropa y accesorio para celular, 3 kg), guía 5598595041, de Nuevo Laredo a Calle 3A 244 Campestre. Pagó $963.59 en efectivo + $40 de ella. Págale y avísale lo del celular.",
+ "det": "wa-hourly-2026-12-03-1432.md",
+ "ts": "2:35 PM"
+},
+{
+ "id": "w-1203-1339-freddy-repon",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "O. Freddy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Freddy 1:39: paga lo de Berel en efectivo con el dinero de ayer y luego tú se lo repones («para adelantar»). Le dijiste que sí. Repónselo.",
+ "det": "wa-hourly-2026-12-03-1432.md",
+ "ts": "1:39 PM"
+},
+{
+ "id": "w-1203-1430-arely-costco",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Arely 2:30: a la lista de Costco le faltan Mayonesa y Shampoo. Agrégalos.",
+ "det": "wa-hourly-2026-12-03-1432.md",
+ "ts": "2:30 PM"
+},
+{
+ "id": "w-1203-1322-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "O. Jorge Cauich / Ángeles VAC / O. Freddy / Tía Gaby / VA CIRCUITO / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 1:22 PM (home's pro): IMPORTANTE. O. Jorge Cauich te devolvió la llamada a la 1:01 (perdida): le preguntaste si puedes facturar una renta a tu nombre, llámale. Alpina 2: falta pintura; entrar depende de la maquila; Ángeles va con Armando a rectificar vanos y luego con Freddy para mandar el material (12:59). Freddy 1:33: el pago de lo de Berel va en efectivo. Tía Gaby mandó 2 audios a la 1:10 (comida 2:30): avísale a Juan el lugar. Siguen: recordatorio de la línea de tu papá y la decisión de los aguinaldos de March (11:06). Cerrado: Ángeles fue a Cordemex con Freddy (12:47); Sra. Rossana sin cambios, instalación vie 11 y sáb 12 dic; Lilian en Copo; Emmanuel entra a Crio solo con su alta.",
+ "det": "wa-hourly-2026-12-03-1322.md",
+ "ts": "1:33 PM"
+},
+{
+ "id": "w-1203-1301-jorge-cauich",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "O. Jorge Cauich",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "O. Jorge Cauich: te llamó a la 1:01 PM (llamada perdida) después de que le preguntaste si puedes facturar una renta a tu nombre. Devuélvele la llamada.",
+ "det": "wa-hourly-2026-12-03-1322.md",
+ "ts": "1:01 PM"
+},
+{
+ "id": "w-1203-1259-alpina-maquila",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Angeles Vidrios y Aluminios Circuito",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Alpina 2: falta pintura (masilla lista). Entrar depende de la maquila; Ángeles va con Armando a rectificar vanos y luego con Freddy para que mande el material «lo antes posible» (12:59). Falta la fecha.",
+ "det": "wa-hourly-2026-12-03-1322.md",
+ "ts": "12:59 PM"
+},
+{
+ "id": "w-1203-1333-freddy-berel",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "O. Freddy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Freddy 1:33 PM: «El pago de lo de Berel va a ser en efectivo». Ten el efectivo listo.",
+ "det": "wa-hourly-2026-12-03-1322.md",
+ "ts": "1:33 PM"
+},
+{
+ "id": "w-1203-1228-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ángeles VAC / Vero / Tía Gaby / Mau y Juan / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 12:28 PM (home's pro): IMPORTANTE. Cancelería de Cordemex (Berel): ya se la pediste a Ángeles (12:08). Le dijiste «no pases, están pintando» (12:25), pero Vero avisó 12:31 «ya pueden entrar» y le preguntaste a Ángeles si ya puede ir (12:45); falta que diga qué día. Comida Tía Gaby 2:30: le preguntaste Taco 'Bout It o Bostons (12:30), sin respuesta; Juan «dónde tú digas». Recordatorio URGENTE: decirle a tu papá lo del cambio de compañía de su línea. March sigue esperando tu decisión sobre los aguinaldos corregidos (11:06). Cerrado: Eddie (vas a la cocina), David plomero terminó (confirma el pago), Joanka: San Antoni Cinta solucionado.",
+ "det": "wa-hourly-2026-12-03-1228.md",
+ "ts": "12:45 PM"
+},
+{
+ "id": "w-1203-1122-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Vero / March / David Plomero / Mau y Juan / VA CIRCUITO / Lizzeth RH",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 11:22 AM (home's pro): IMPORTANTE. Vero 11:08: «ve que quiten la cancelería de Cordemex y se resguarda» (dijiste «sip»): pídelo a VAC. March 11:06: copia corregida de aguinaldos lista (Armando Borges 5a3m, Henry Basto 2a6m; montos igual), sin enviar: ¿la manda a Lizzeth/Freddy o revisan criterio Pool/Sosa/Irving? David plomero 11:42: «Listo los pendientes» (Joanka le abrió): revisa y págale. Comida Tía Gaby 2:30: aún sin lugar (Bostons o Taco 'Bout It), Juan te ve allá. Sra. Rossana disponible desde las 12 (hoja de pago). Riel 3: Ángeles lo checa («Ok» 11:01). Lizzeth: Ivonne debe entregar portada de estado de cuenta (CLABE+cuenta). Eddie «ven a la cocina» (11:51). Cerrado: Nabile (ya vas), Erika.",
+ "det": "wa-hourly-2026-12-03-1122.md",
+ "ts": "11:54 AM"
+},
+{
+ "id": "w-1203-1142-david-listo",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "David Plomero-electrico 50 Mil",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "David el plomero 11:42: «Listo los pendientes» (Joanka sí le abrió). Revisa el trabajo y págale.",
+ "det": "wa-hourly-2026-12-03-1122.md",
+ "ts": "11:42 AM"
+},
+{
+ "id": "w-1203-1137-ivonne-clabe",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Lizzeth RH",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Lizzeth 11:37: Ivonne (Herramax) debe entregar la portada de su estado de cuenta con CLABE y número de cuenta para su alta. Avísale.",
+ "det": "wa-hourly-2026-12-03-1122.md",
+ "ts": "11:37 AM"
+},
+{
+ "id": "w-1203-1029-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / March / Tia Gaby / David Plomero / Manufactura VAC",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 10:29 AM (home's pro): IMPORTANTE. Ángeles (VA CIRCUITO 10:35–10:36) pregunta si hay 1.50 m de riel 3 blanco en la tienda: «Me confirman porfavor». March 9:46: aguinaldos 2026 de Freddy ($32,815, 7 personas) con antigüedades mal (Armando Borges, Henry Basto); dejó borrador para Lizzeth y Freddy sin enviar y espera tu OK. Comida con Tía Gaby hoy 2:30 PM: falta elegir lugar cerca de tu casa. David el plomero ya llegó («Aquí ando» 10:09) sin respuesta. Sra. Rossana no contesta a Mostrador (hoja de pago). Manufactura: «Se trabaja en ello» (10:20). Siguen: Nabile 11 AM, puertas escuela, paquetes Vero, Gabriel Canto, Daniel Poot, Tesla, Crio 8 dic.",
+ "det": "wa-hourly-2026-12-03-1029.md",
+ "ts": "10:36 AM"
+},
+{
+ "id": "w-1203-1035-va-riel3",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO — riel 3 blanco 1.50 m para Ángeles: Mostrador (10:38) le pidió que mande a checarlo porque no están don Enrique ni don Eddy; Ángeles «Ok 👍» (11:01). Solo confirmar.",
+ "det": "wa-hourly-2026-12-03-1122.md",
+ "ts": "11:01 AM"
+},
+{
+ "id": "w-1203-1021-tiagaby-comida",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Tia Gaby Nuevo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Comida con Tía Gaby hoy 2:30 PM: le preguntaste Taco 'Bout It o Bostons (12:30); ella mandó 2 audios a la 1:10 (no se pueden leer). Juan «dónde tú digas»: avísale el lugar.",
+ "det": "wa-hourly-2026-12-03-1322.md",
+ "ts": "1:10 PM"
+},
+{
+ "id": "w-1203-1032-va-rossana",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO — Sra. Rossana: queda como se presupuestó, sin cambios. Instalación viernes 11 y sábado 12 de diciembre (taller 1:19 PM).",
+ "det": "wa-hourly-2026-12-03-1122.md",
+ "ts": "10:57 AM"
+},
+{
+ "id": "w-1203-0923-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "David Plomero / Joanka / Nabile / VA CIRCUITO / Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 9:23 AM (home's pro): IMPORTANTE. Llévale las llaves a Joanka antes de las 10 (le dijiste «Ahora te las llevo» 9:11): David el plomero viene a las 10 por la cisterna sin agua/tinaco, todo en el techo, ya va «En camino» (9:17). Nabile: la visita del cliente cambió a las 11 AM («Claro ahí estaré»). VA CIRCUITO 9:29: Freddy reenvió de Judith (escuela) que hay que revisar la puerta de cristal de la Miss Yecelin (se arrastra, peligrosa) y la de la entrada al makers; Ángeles 9:34: «se checa al rato pero ya no es garantía» (cotizar). Gabriel Canto no ha contestado «¿Estás por aquí?» (9:09). Cerrado: Juan dio «Gracias» al reporte Herramax (8:47). Siguen: paquetes de Vero, Daniel Poot (Freddy), Tesla cerrado, Crio 8 dic. March sin nada nuevo.",
+ "det": "wa-hourly-2026-12-03-0923.md",
+ "ts": "9:34 AM"
+},
+{
+ "id": "w-1203-0911-joanka-llaves",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Joanka / David Plomero-electrico 50 Mil",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "David el plomero ya terminó: «Sip» (Joanka le abrió) y «Listo los pendientes» (11:42). Revisa y págale.",
+ "det": "wa-hourly-2026-12-03-1122.md",
+ "ts": "11:42 AM"
+},
+{
+ "id": "w-1203-0857-nabile-11am",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Nabile",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Nabile: la visita del cliente se cambió a hoy 11:00 AM; le dijiste «Claro ahí estaré» (8:59).",
+ "det": "wa-hourly-2026-12-03-0923.md",
+ "ts": "8:59 AM"
+},
+{
+ "id": "w-1203-0929-va-puertas-escuela",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 9:29 — Freddy reenvió correo de Judith: reportar puerta de cristal de la Miss Yecelin (planta baja secundaria; se arrastra, peligrosa; si no es garantía, cotizar nivelación) y la puerta de la entrada al makers; se puede revisar hoy si da tiempo. Ángeles 9:34: «Ok se checa al rato pero ya no es garantía».",
+ "det": "wa-hourly-2026-12-03-0923.md",
+ "ts": "9:34 AM"
+},
+{
+ "id": "w-1203-0828-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti / VA CIRCUITO / Banco Plata",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 3 dic 8:28 AM (home's pro): NUEVO Veronica 7:49 — captura de sus pedidos Amazon (Disney/Frozen) «Me los puedes llevar porfi» / 8:20 «o le dices a Arelly que lo cheque y paso al ratito»; le dijiste «Si» 8:24. VA CIRCUITO 8:17–8:33: Ángeles le presta camioneta a Yatziri; Emmanuel ya recibió uniformes (3 manga corta + 2 larga); Mostrador reenvía de Arq. Miguel Calderón el OK de Gran Plaza al permiso local 31 31 BIS (hoy; Gran Plaza 9:30 PM Armando). Banco Plata: código de acceso 11:00 PM de ayer (verifica que fuiste tú). Cerrado: Uber de Arely anoche. Siguen: Daniel Poot (Freddy), Tesla cerrado (Juan; tampoco contestó el reporte Herramax), Crio mar 8 dic 10 AM, FV Call Center, franela Arely, audio jorge lavador, alarma Sentra, Lic. José Luis 9 dic. March sin nada nuevo.",
+ "det": "wa-hourly-2026-12-03-0828.md",
+ "ts": "8:37 AM"
+},
+{
+ "id": "w-1203-0749-vero-paquetes",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PARECE CERRADO (2:09 PM le llevaste 3 cajas a su casa) — Veronica 7:49: «Me los puedes llevar porfi» (sus paquetes Amazon Disney/Frozen); 8:20: «O le dices a Arelly que lo cheque con calma y paso al ratito». Le dijiste «Si» (8:24): llévaselos o avisa a Arely.",
+ "det": "wa-hourly-2026-12-03-0828.md",
+ "ts": "8:24 AM"
+},
+{
+ "id": "w-1203-0823-va-granplaza",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 8:23 — Gran Plaza (Lic. Marco Antonio Hernández Corro) autorizó el permiso del local 31 31 BIS «cumpliendo con los protocolos al 100%» (reenviado del Arq. Miguel Calderón). Cuadra con Gran Plaza hoy 9:30 PM (Armando).",
+ "det": "wa-hourly-2026-12-03-0828.md",
+ "ts": "8:23 AM"
+},
+{
+ "id": "w-1202-2131-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Areli de Jesús campos cruz Help",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 2 dic 9:31 PM (Juan's): NUEVO Arely 9:30 PM — «Ya pida el uber», «Taqueria la avenida» y una llamada de voz perdida. Parece que te pide (o te avisa) lo del Uber en la Taquería La Avenida; devuélvele la llamada. Memes sin nada nuevo desde las 8:40 (ya leído desde el teléfono). Siguen: llamar a Daniel Poot (Freddy, herrajes en efectivo), Tesla bien cerrado (Juan 6:30), Crio mar 8 dic 10 AM, FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM; Joanka sin contestar (7:24).",
+ "det": "wa-hourly-2026-12-02-2131.md",
+ "ts": "9:37 PM"
+},
+{
+ "id": "w-1202-2130-arely-uber",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Areli de Jesús campos cruz Help",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "CERRADO — Uber de Arely (9:30 PM): le mandaste el viaje 9:36 («Llega en 12 min») y ella ya estaba afuera esperando.",
+ "det": "wa-hourly-2026-12-03-0828.md"
+},
+{
+ "id": "w-1202-2031-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Memes and Sht / O. Freddy Castillo / Paca del Bienestar",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 2 dic 8:31 PM (Juan's): nada accionable nuevo. Memes and Sht 7:44–8:40: 10 reels de IG de Vidrios Y Aluminios Circuito (Mauricio Izzi), puro meme, sin nada para ti. Freddy: a las 7:35 le contestaste «Sip» a lo de hablarle a Daniel Poot; ya te comprometiste, pero falta hacer la llamada. Paca: tu «Me mato» (7:35), social. Siguen: Tesla bien cerrado (Juan 6:30), llamar a Daniel Poot (herrajes en efectivo), Crio mar 8 dic 10 AM, FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM; Joanka no ha contestado lo del contacto de Arely (7:24).",
+ "det": "wa-hourly-2026-12-02-2031.md",
+ "ts": "8:40 PM"
+},
+{
+ "id": "w-1202-1926-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Paca del Bienestar / Joanka",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 2 dic 7:26 PM (Juan's): nada accionable nuevo. Paca del Bienestar 7:07–7:08: Ricardo Allen foto y «Quién decidió poner un Popeyes a 3 calles del Recado Azul... es diabólico» — social. Tú mandaste el contacto de Arely a Joanka (7:24), un reel a Vero (7:04), un sticker a Plinio (7:02) y una reacción en Memes. Siguen: Tesla bien cerrado (Juan 6:30), Freddy/Daniel Poot (herrajes en efectivo), Crio mar 8 dic 10 AM, FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM.",
+ "det": "wa-hourly-2026-12-02-1926.md",
+ "ts": "7:24 PM"
+},
+{
+ "id": "w-1202-1830-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan / VA CIRCUITO / Paca del Bienestar / Plinio Lavin",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 2 dic 6:30 PM (home's pro; Juan's ocupada por la lectura solar): NUEVO Mau y Juan 6:30 — Juan ya tiene el dinero de la renta ($13,600; le dijiste 6:15 que está en la cartera azul, no la negra) y te pide revisar que el Tesla quede bien cerrado. VA CIRCUITO 6:46: Mostrador solo «Gracias» a Ángeles (tallas mañana). Paca y Plinio: social, sin acción. Siguen: Freddy/Daniel Poot (herrajes en efectivo), Crio mar 8 dic 10 AM (curso, EPP, tallas, uniformes), FV Call Center (sucursal), franela para Arely, audio de jorge lavador, alarma Sentra, Lic. José Luis mié 9 dic 7:30 PM.",
+ "det": "wa-hourly-2026-12-02-1830.md",
+ "ts": "6:46 PM"
+},
+{
+ "id": "w-1202-1830-tesla",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "PENDIENTE — Juan 6:30 PM: «Ya tengo el dinero. Solo checa que sí esté bien cerrado el Tesla, porfa». Revisa en la app de Tesla que esté cerrado.",
+ "det": "wa-hourly-2026-12-02-1830.md",
+ "ts": "6:30 PM"
+},
+{
+ "id": "w-1202-1729-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "O. Freddy Castillo / Mau y Juan / VA CIRCUITO / Manufactura VAC / O. Gina",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 2 dic 5:29 PM (home's pro): NUEVO Freddy 5:45 — háblale a Daniel Poot para que los herrajes se paguen en efectivo sin factura (y ya pagó el aluminio a Elda). Mau y Juan 5:59 — Juan paga la renta a las 6:30 y pregunta «¿13600?» (contestaste «Sip»). VA CIRCUITO/Crio: Ángeles propone mar 8 dic 10 AM; Emmanuel calza 6.5; faltan uniformes de Emmanuel y Yael y las tallas de todos (Ángeles mañana). Mañana jue 3: Seminario 8:30 Jesús, Berel Motul 9:30 Armando, Cumbres 3 PM Jesús, Gran Plaza 9:30 PM Armando. Cerrado: Gina pasa los $800 de limpieza a Yatz/Lizet; Herramax Brüken «ya quedó». Siguen: FV Call Center (sucursal), franela para Areli, audio de jorge lavador, alarma Sentra.",
+ "det": "wa-hourly-2026-12-02-1729.md",
+ "ts": "6:04 PM"
+},
+{
+ "id": "w-1202-1745-freddy-poot",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "O. Freddy Castillo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Freddy 5:45 PM: «Por favor le puede hablar a Daniel Poot» para que los herrajes que pasó se paguen en efectivo sin factura, aprovechando que tiene el dinero. Le contestaste «Sip» a las 7:35 PM; falta que le hables a Daniel Poot.",
+ "det": "wa-hourly-2026-12-02-2031.md",
+ "ts": "7:35 PM"
+},
+{
+ "id": "w-1202-1721-va-crio-8dic",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO — Crio: Ángeles propone instalar el mar 8 dic 10 AM (antes de la auditoría del 10). Faltan: curso de seguridad (Santiago), EPP/tallas (Emmanuel 6.5) y uniformes de Emmanuel y Yael (Ángeles 5:01).",
+ "det": "wa-hourly-2026-12-02-1729.md",
+ "ts": "5:21 PM"
+},
+{
+ "id": "w-1202-1151-joseluis-9dic",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Lic. José Luis Muñoz Primo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Confirmado con el Lic. José Luis: miércoles 9 dic 7:30 PM — agendarlo.",
+ "det": "wa-hourly-2026-12-02-1222.md"
+},
+{
+ "id": "w-1202-1121-arely-abre",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "URGENTE — Sweet home 11:21 AM: Arely «M abre» — está en la puerta, ábrele.",
+ "det": "wa-hourly-2026-12-02-1122.md"
+},
+{
+ "id": "w-1202-1054-vero-carls",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Veronica 10:54: ¿vas a ver el local de Carl's Jr? «¿Te veo aquí? ¿O paso por ti?» — sin respuesta.",
+ "det": "wa-hourly-2026-12-02-1122.md"
+},
+{
+ "id": "w-1202-1100-papa-linea",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Recordatorio Mac (home's pro)",
+  "verificado": true,
+  "nota": "recordatorio"
+ },
+ "txt": "URGENTE — Recordatorio 11:00 AM: decirle a tu papá que su línea la tienes que cambiar de compañía.",
+ "det": "wa-hourly-2026-12-02-1122.md"
+},
+{
+ "id": "w-1202-1000-calidad-herramax",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Recordatorio Mac (home's pro)",
+  "verificado": true,
+  "nota": "recordatorio"
+ },
+ "txt": "URGENTE — Recordatorio 10:00 AM: Calidad, ir a Herramax a pararte ahí 1 hora.",
+ "det": "wa-hourly-2026-12-02-1022.md"
+},
+{
+ "id": "w-1202-1029-va-calderon",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 10:27–10:29: Arq. Miguel Calderón — traer puerta y ventana corrediza a COPO para instalar (ubicación y foto); Ángeles: «Es lo que hay que cotizar».",
+ "det": "wa-hourly-2026-12-02-1022.md"
+},
+{
+ "id": "w-1202-1040-cobertizo-areli",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Areli de Jesús campos cruz Help",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Cobertizo ML $6,139: el esposo de Areli lo arma por $1,200; avísale cuando lo compres.",
+ "det": "wa-hourly-2026-12-02-1022.md"
+},
+{
+ "id": "w-1202-0900-renta-alpina",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Recordatorio Mac (home's pro)",
+  "verificado": true,
+  "nota": "recordatorio"
+ },
+ "txt": "URGENTE — Recordatorio 9:00 AM: pagar renta de Alpina 29,889 / 22,295 / 7,594.",
+ "det": "wa-hourly-2026-12-02-0925.md"
+},
+{
+ "id": "w-1202-0837-va-motul",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "PENDIENTE — VA CIRCUITO 8:37 AM: Mostrador reenvía fotos + video de marco/puerta de aluminio dañado en Alpina sucursal Motul: «¿Cuándo lo podrían ir a checar?» — falta programar visita.",
+ "det": "wa-hourly-2026-12-02-0824.md"
+},
+{
+ "id": "w-1202-0714-paquete-terraza",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "+52 999 189 2761 / Mercado Libre",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "📦 Paquete Mercado Libre (Silla Portabebé Prinsel) entregado 7:04 AM; el repartidor lo dejó en la TERRAZA 7:14 AM (foto). Meterlo.",
+ "det": "wa-hourly-2026-12-02-0824.md"
+},
+{
+ "id": "w-1130-2026-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mau y Juan / Memes / Paca",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 8:26 PM (Juan's): nada urgente. Lo de Santa Fe ya se depositó (pagaré). Juan le escribe a Eldita para que pase mañana por la renta. Sigue esperando tu OK lo de March/VDS.",
+ "det": "wa-hourly-2026-11-30-2026.md",
+ "ts": "8:28 PM"
+},
+{
+ "id": "w-1130-1930-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ahorro Areli / Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 7:30 PM (Juan's): nada urgente nuevo. Arely acepta que le deposites $500 (7:15). Juan ya recibió (foto 6:29) y está en el club. Sigue esperando tu OK lo de March/VDS (prórroga de la proforma). El mensaje solar de las 6:47 en Mau y Juan salió con el texto repetido.",
+ "det": "wa-hourly-2026-11-30-1930.md",
+ "ts": "7:15 PM"
+},
+{
+ "id": "w-1130-1823-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / O. Freddy / Ahorro Areli / Fernando Ruiz",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 6:23 PM (Juan's): March (6:05) — la proforma VDS 4161/00 (€67,784.71) venció hoy; tiene listos textos para pedir prórroga a Giuseppe y que Juan confirme los 48 códigos, espera tu OK. Renta: Freddy mañana le habla a Simón Gaber. Fernando Ruiz mandó el comprobante de la renta (6:20). Arely transfiere $600 y mañana deja los $100.",
+ "det": "wa-hourly-2026-11-30-1823.md",
+ "ts": "6:24 PM"
+},
+{
+ "id": "w-1130-1723-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Erika / Nadya / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 5:23 PM (home's pro): URGE en VA CIRCUITO (5:13 PM) — Yatziri pide a Ángeles HOY la lista de material de doña Rossana para dejarlo pagado (mañana no va); Ángeles la está armando para cotizar en Alumayab. Erika (5:14): ya habló con Etel, quedaron en verla el miércoles 2 dic a las 10:00 AM. Nadya irá al banco mañana a las 9 AM (ya le contestaste 5:28). RappiCard de $7,233.03 ya quedó pagada (confirmación 4:39 PM). FAMILIA: lista de regalos de Amazon.",
+ "det": "wa-hourly-2026-11-30-1723.md",
+ "ts": "5:28 PM"
+},
+{
+ "id": "w-1130-1631-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "RappiCard / O. Freddy Castillo / Nadya / Herramax",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 4:31 PM (home's pro): RappiCard preguntaba si pagabas $7,233.03 hoy — YA PAGADA: RappiCard confirmó a las 4:39 PM el pago SPEI de $7,300.00 y en la hoja TC el saldo ya está en $0 (límite 28 dic). Tú le reenviaste el estado de cuenta a Freddy y a Nadya (4:40–4:42) porque el contador no ve la transferencia; falta que Nadya confirme. Herramax: Surtido resuelto (ya en la factura), Giovanni trabajando en el stock. Juan ya depositó el efectivo (cayeron 25).",
+ "det": "wa-hourly-2026-11-30-1631.md",
+ "ts": "4:42 PM"
+},
+{
+ "id": "w-1130-1526-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manufactura VAC / Liz Caja Chica",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 3:26 PM (home's pro): URGENTE VA, Freddy 2:57: el material de Nadya hay que pagarlo HOY (último día del mes); mandó la lista de barras (contramarco, chambrana, mosquitero, tubular para 15 travesaños, etc.). Doña Rossana: la clienta aún no confirma (Mostrador 2:37). Agenda mar 1-dic: Jesús Seminario Mayor; Santiago/Armando/Josué taller; Ángeles con Arq. Calderón 1 PM; Mano de los Ángeles 10 AM con Enrique. Liz: pasarle la hoja/fotos del pago de Juárez Medina (dijiste «La busco»).",
+ "det": "wa-hourly-2026-11-30-1526.md",
+ "ts": "3:26 PM"
+},
+{
+ "id": "w-1130-1428-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Liz Caja Chica / Plinio Lavin / O. Freddy Castillo",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 2:28 PM (home's pro): VA CIRCUITO, confirmado HOY 3:30–4 PM con Santiago; llevar recibo, pagan en efectivo (Mostrador 2:31). Freddy pidió sacar ya la relación de material de los gringos (ya pagaron; bayobe oscuro + cristal), Ángeles «Ok» 2:21. Cobranza noviembre: quedan 4 clientes pendientes (Liz 1:57); Plinio: Ana Yarell paga hoy, Sergio Iván no ha pagado, otros 2 pagaron en efectivo. Freddy: 15 barras no se cortan sin la medida del marco perimetral. Sigue: pagar $850 a Limber (pib).",
+ "det": "wa-hourly-2026-11-30-1428.md",
+ "ts": "2:31 PM"
+},
+{
+ "id": "w-1130-1331-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Limber/Corah / VA CIRCUITO / O. Freddy Castillo / Miriam Gestión Cobranza / Liz Caja Chica",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 30 nov 1:31–1:55 PM (home's pro): NUEVO Limber/Corah 1:04 PM: el pib son $850 sin espelón (900 con espelón) → pagarle $850. NUEVO VA CIRCUITO 1:22 PM: autorizaron el trabajo de Santiago; Ángeles puede ir HOY 3:30–4 PM con Santiago; la cotización de la Sra. Rossana aún no se define (quizá cambian 2 ventanas). Freddy 1:20: para respetar el Buen Fin tienen que pagar el 100%; falta que revises la cotización 893 de Nadya. CERRADO: Liz $2,000 transferidos 1:01 y recibidos; Miriam (Gestión Cobranza) mandó el comprobante PAGADO de $17,638.88 y la actualización a tu correo.",
+ "det": "wa-hourly-2026-11-30-1331.md",
+ "ts": "1:28 PM"
+},
+{
+ "id": "w-1130-0743-seguimiento",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Herramax Mejora continua / O. Freddy Castillo / Surtido tienda Herramax / Manufactura VAC / Herramax REDES / Ventas y promos HERRAMAX",
+  "verificado": true,
+  "nota": "seguimiento trabajo"
+ },
+ "txt": "Seguimiento de trabajo lun 30 nov 7:43 AM (home's pro, ChatStorage en vivo tras sincronizar WhatsApp; no se envió ningún mensaje). CERRADO / no repetir: Herramax Mejora continua — listas de Sami, el sáb 28 12:15 VENTAS HERRAMAX dijo que Sistemas lo tiene en curso (el reporte no está concluido). VA CIRCUITO — Biomédicos «se atiende» vie 27 10:30; Lizzeth pidió el número de Emmanuel a las 3:30 y Ángeles ya compartió el contacto a las 5:13; Doña Aida: el Mostrador el vie 27 10:30 dijo que ya tienen la información y sigue pendiente la cotización (no se repreguntó). Surtido tienda Herramax, Manufactura VAC, Herramax REDES y Ventas y promos HERRAMAX: sin pendientes abiertos que merezcan seguimiento (últimos msgs 28, 25, 13 y 13 nov). Abierto para ti: O. Freddy Castillo, sáb 28, descuento adicional de Rafael Morcillo (5% o 3.5%; el total con 20% es $2,608,990.73). Le dijiste que se lo comentabas a tu papá y le escribías; en el chat no hay decisión. No se le preguntó a Freddy.",
+ "det": "wa-seguimiento-trabajo-2026-11-30.md",
+ "ts": "7:43 AM"
+},
+{
+ "id": "w-1128-1130-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / Bubuland / Amazon México / Nabile",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 28 nov 11:30 AM (home's pro): March 10:44 dice que Daniel Poot mandó las faltas del 19 al 24 nov y falta que decidas lo de Valentina Guevara (4 días de reposo sin incapacidad del IMSS): ¿se registra como falta o se aplica otro criterio? CERRADO: Bubuland confirmó la cita de HOY a las 12:30 (David Hernández). Sigue el pago de Amazon del pedido 701-6099222-5885850. Sin acción: Nabile (ven el lunes en la comida) y Amazon (pedido nuevo 701-7610322-6483438 y un paquete entregado).",
+ "det": "wa-hourly-2026-11-28-1130.md",
+ "ts": "11:34 AM"
+},
+{
+ "id": "w-1128-1031-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / Amazon México / Bubuland / O. Freddy Castillo / Surtido tienda Herramax",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 28 nov 10:31 AM (home's pro): March 9:44 dice que la pijama Disney ($567.85, pedido 701-6099222-5885850) quedó en espera por el pago rechazado; actualiza la tarjeta en Amazon. Hoy llegan el pedido Frozen ($370.07) y los Pampers ZZZ. Bubuland HOY 12:00, sin confirmar. O. Freddy: descuento para Rafael Morcillo (pide 25%; el total con 20% es $2,608,990.73), lo estás platicando. Cerrado: Surtido Herramax (devolución talleres) y el otro pedido de Amazon ya pagado. Juan's MacBook volvió y WhatsApp ya se cerró ahí.",
+ "det": "wa-hourly-2026-11-28-1031.md",
+ "ts": "10:32 AM"
+},
+{
+ "id": "w-1128-0926-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Klar / Amazon México / Bubuland / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 28 nov 9:26 AM (home's pro): siguen el pago de Amazon rechazado (pedido 701-6099222-5885850) y la cita de HOY 12:00 en Bubuland, que no se ve confirmada. Nuevo: Klar 9:17 te pide completar la verificación de identidad en la app (Mi Cuenta › Límites, con INE o pasaporte) para activar el crédito. Sin acción: FAMILIA 8:43 (corazones de Mauricio Izzi).",
+ "det": "wa-hourly-2026-11-28-0926.md",
+ "ts": "9:17 AM"
+},
+{
+ "id": "w-1128-0826-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Amazon México / Bubuland / Mau y Juan / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 28 nov 8:26 AM (home's pro): IMPORTANTE. Amazon México 12:53 AM: el pago del pedido 701-6099222-5885850 NO fue autorizado; revisa o actualiza tu método de pago. HOY 12:00 es la cita en Bubuland con Vero (atienden hasta 12:30) y no se ve que se la hayas confirmado a Bubuland. Sigue: decirle a Juan dónde está tu control (ayer 8:26 PM). Juan's MacBook Pro sigue offline con WhatsApp abierto desde anoche; cárgala. Sin acción: FAMILIA (fotos de anoche, Mary 8:01 «Amo») y otros 2 pedidos de Amazon recibidos (llegan el 28 nov y el 2 dic).",
+ "det": "wa-hourly-2026-11-28-0826.md",
+ "ts": "12:53 AM"
+},
+{
+ "id": "w-1127-2126-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "FAMILIA / Paca del Bienestar / Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 27 nov 9:26 PM (Juan's): Juan's MacBook Pro se quedó sin batería a media ronda y WhatsApp quedó ABIERTO ahí (puede silenciar tu teléfono); conéctala al cargador. Sigue: decirle a Juan dónde está tu control (8:26) y confirmar Bubuland mañana 12:00. Sin acción: FAMILIA 8:40 (Manuel «Voy saliendo») y Paca del Bienestar 9:13 (link de Haemanthus).",
+ "det": "wa-hourly-2026-11-27-2126.md",
+ "ts": "9:13 PM"
+},
+{
+ "id": "w-1127-2024-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan / Paca del Bienestar / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 27 nov 8:24 PM (Juan's): Mau y Juan 8:26 PM, Juan pregunta «¿Dónde está tu control? Para que cierren» y te dejó una llamada perdida; dile dónde está. Sigue: confirmar a Bubuland la cita de mañana sáb 28 nov 12:00 y el depósito de 30 a Juan. Sin acción: Paca del Bienestar (8:12) y FAMILIA (7:39).",
+ "det": "wa-hourly-2026-11-27-2024.md",
+ "ts": "8:26 PM"
+},
+{
+ "id": "w-1127-1931-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Match Veronica / Bubuland / FAMILIA / Paca del Bienestar / Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 27 nov 7:31 PM (Juan's): IMPORTANTE. Vero aceptó ir a Bubuland MAÑANA sáb 28 nov (le dijiste «Creo que mañana» y contestó «Oki» a las 6:37); falta confirmarle a Bubuland la cita de las 12:00 (atienden 9:30 AM–12:30 PM). FAMILIA 7:32: Nacho avisa que van atrasados a la cena de las 8 PM. Paca del Bienestar 7:16: Jose Sabido invita al cine a ver Los Juegos del Hambre (opcional). Sigue pendiente el depósito de 30 a Juan.",
+ "det": "wa-hourly-2026-11-27-1931.md",
+ "ts": "7:32 PM"
+},
+{
+ "id": "w-1127-1822-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica / Bubuland / Carteras credimotors",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 27 nov 6:22 PM (Juan's): a las 5:49 le propusiste a Vero ir a Bubuland mañana a las 12:00 o el lunes, y no ha contestado. Bubuland sigue esperando que le confirmes la cita (desde las 5:17). Sigue pendiente el depósito de 30 a Juan. CERRADO: Carteras credimotors, la tarjeta de circulación que reenvió Gabriel Canto no es de nadie del grupo (6:03).",
+ "det": "wa-hourly-2026-11-27-1822.md",
+ "ts": "6:03 PM"
+},
+{
+ "id": "w-1127-1727-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Bubuland / Match Veronica / Mau y Juan / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 27 nov 5:27 PM (home's pro): IMPORTANTE. Bubuland te mandó los paquetes: Happy cuesta $18,000 hasta 89 personas y $19,600 de 90 a 120. Tienen libre el 12 y 13 de febrero y te ofrecen una cita para conocer el salón (lunes a sábado, 9:30 AM a 12:30 PM). Les dijiste «enseguida reporto y le digo» y contestaron «Claro» a las 5:17. Falta confirmarles la fecha. Vero (Match) preguntó «¿Cuándo vamos?» a las 5:20 y no le has contestado. En Mau y Juan le dijiste a Juan que «no tenían sistema» (4:33), así que el depósito de 30 sigue pendiente. CERRADO: Ángeles ya compartió el contacto de Emmanuel en VA CIRCUITO (5:13).",
+ "det": "wa-hourly-2026-11-27-1727.md",
+ "ts": "5:20 PM"
+},
+{
+ "id": "w-1127-1624-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan / FAMILIA / Plinio Lavin",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 27 nov 4:24 PM (home's pro): Mau y Juan 3:53–4:09, le ofreciste a Juan depositarle 30 a su Santander y contestó «Yes» (4:07). Falta el depósito. Mauricio Izzi pregunta «¿Para guardarlos? ¿Depositarlos?» (4:09). FAMILIA: la cena de hoy es a las 8:00 PM (Nacho «Gracias» 3:42). CERRADO: Plinio, el correo a Tesla USA ya se mandó.",
+ "det": "wa-hourly-2026-11-27-1624.md",
+ "ts": "4:09 PM"
+},
+{
+ "id": "w-1127-1531-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "FAMILIA / Match Veronica / Amanda Paquetería / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 27 nov 3:31 PM (home's pro): IMPORTANTE — FAMILIA 3:32, Tía Gaby Nuevo: la cena de hoy se recorre a las 8:00 PM, pide puntualidad. Vero 2:44–2:47 te mandó 4 tenis adidas Adizero Evo SL, «¿los ves bonitos?», sin respuesta. Amanda Paquetería Cruce Laredo: el iPhone de tu hermana no cruza hoy; está en Monterrey, lo envía el lunes y llegaría el martes 1 dic. VA CIRCUITO 3:30, Lizzzeth Tzel pide el número de Emmanuel. CERRADO: autorizaste la camioneta para que Don Enrique le enseñe a manejar a Emmanuel (Enrique «Ok» 2:56).",
+ "det": "wa-hourly-2026-11-27-1531.md",
+ "ts": "3:39 PM"
+},
+{
+ "id": "w-1126-1827-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Amazon México",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 26 nov 6:27 PM (home's pro): Amazon 5:58, pedido 701-9903275-1370602 recibido, entrega estimada 27 nov (otro pedido 702-4423873-1769014 llega el 30 nov). Había un borrador del mensaje solar («109 %… 303 %») pegado en el chat de Amazon: no se mandó y se borró. Sigue: promedio de la nómina a Ángeles.",
+ "det": "wa-hourly-2026-11-26-1827.md",
+ "ts": "5:58 PM"
+},
+{
+ "id": "w-1126-1728-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Dario",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 26 nov 5:28 PM (home's pro): VA CIRCUITO 4:46, Ángeles mandó la disponibilidad (ella no está; Josué y Jesús no vienen) y pide que Armando vaya con Elsy Ripoll a terminar de instalar y que le pregunten a la señora si ya se arregló lo de la corriente. Dario 5:30 «Oki» (control del garage). Sigue: promedio de la nómina a Ángeles. CERRADO: Mauricio Izzi (Mau y Juan) leído 5:17; René «Voy» 5:28.",
+ "det": "wa-hourly-2026-11-26-1728.md",
+ "ts": "5:30 PM"
+},
+{
+ "id": "w-1126-1630-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan / Diego Herramax / Tesla",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 26 nov 4:30 PM (home's pro): Mau y Juan 4:30–4:33, Mauricio Izzi «Listongo», «Puedes venir al estacionamiento» y «Romano?»: te espera en el estacionamiento. Diego Herramax 3:59 «No puedo salir de acá» (le preguntaste qué pasó y si quiere venir al taller). Sigue: promedio de la nómina a Ángeles (recordatorio 3 PM). CERRADO: Tesla contestó que el FSD le llega a cada quien variado, «debe estar llegando pronto».",
+ "det": "wa-hourly-2026-11-26-1630.md",
+ "ts": "4:33 PM"
+},
+{
+ "id": "w-1126-1125-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan / March / Surtido Herramax",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 26 nov 11:25 AM: Mau y Juan 11:31–11:32, Mauricio Izzi pregunta «¿nos vamos a cambiar a Mapfre todos?» y «¿nos van a respetar la antigüedad?» (le mandaste la cotización; lo de los boletos de Las Vegas: «Ahora te digo»). March 10:43: alerta de Buró de Crédito, consulta nueva de Banorte del 24 nov a tu nombre; si no la reconoces, contacta a Banorte al 81 8319 7200. CERRADO: no llevas a Vero a la Lincoln (tienes clientes gringos).",
+ "det": "wa-hourly-2026-11-26-1125.md",
+ "ts": "11:32 AM"
+},
+{
+ "id": "w-1126-1025-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ángeles / Carteras credimotors / Liz Caja Chica / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 26 nov 10:25 AM: Ángeles (1:1) 10:25 «¿estás ocupado?». Carteras credimotors 10:09, Gabriel Canto pide verificar si alguna factura de la relación de trámite de placas (26 nov) es tuya para devolverla. Liz Caja Chica 10:17: le dieron dos cheques a Mari para la caja de ahorro ($111,134 por saldar). March: ¿cancela Apple Family ($169, renueva mañana)? y token BBVA activado hoy 9:15 (si no fuiste tú, llama a Línea BBVA).",
+ "det": "wa-hourly-2026-11-26-1025.md",
+ "ts": "10:25 AM"
+},
+{
+ "id": "w-1126-0926-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Match Veronica / VA CIRCUITO / Nacho",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 26 nov 9:26 AM (home's pro): Vero 9:23 «¿me puedes llevar tú a la Lincoln?» sin respuesta. VA CIRCUITO 9:05, Ángeles pide decirle a don Enrique que vaya por la camioneta. Nacho 9:03 pasa hoy temprano (él o su mamá) por ellas y mañana las regresa: avisarle a Arely. Ojo: la lista de clientes abiertos se le mandó a Ángeles dos veces hoy (8:29 y 9:18 AM).",
+ "det": "wa-hourly-2026-11-26-0926.md",
+ "ts": "9:23 AM"
+},
+{
+ "id": "w-1126-0822-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan / VA CIRCUITO / Sweet home / Eddie",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 26 nov 8:22–8:35 AM (home's pro): sigue pendiente pasarle a Mauricio Izzi lo de los boletos de Las Vegas (desde ayer 7:33 PM). VA CIRCUITO 7:17 AM, Ángeles reenvía cambio de vidrio tintex 82 x 1.32 y ajuste de barandal («ya se pasó»); falta el informe de Josué para cotizar y cobrar a Doña Aida Ríos (Progreso). Siguen: cotización Biomédicos al cliente; compras de Arely (detergente ropa blanca, Fabuloso, fibra); Eddie «¿Qué te pareció?» (ayer 2:56 PM) sin respuesta. Agenda VAC hoy: Elsy Ripoll 9 AM – Armando; Sr. Josué 10 AM – Josué; Basterrechea; Taller; 10 AM cliente de Freddy; vence el pago No. 9 de March (Vazquez Borges). CERRADO: Vero preguntó el tiempo USA–Mérida y le contestaste «Un día».",
+ "det": "wa-hourly-2026-11-26-0822.md",
+ "ts": "8:35 AM"
+},
+{
+ "id": "w-1126-0717-va-aida-tintex",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "VA CIRCUITO 7:17 AM (Ángeles): ya se pasó la solicitud de cambio de vidrio tintex de 82 x 1.32 en ventana de proyección segundo nivel y ajuste de barandal (remaches vencidos). Además, a las 6:35 AM se mandó el pendiente de Doña Aida Ríos (Progreso): entonces faltaba el informe de Josué. Actualización lun 30 nov: el vie 27 10:30 el Mostrador ya tenía la información y sigue pendiente la cotización.",
+ "det": "wa-hourly-2026-11-26-0822.md",
+ "ts": "7:17 AM"
+},
+{
+ "id": "w-1125-1933-izzi-vegas",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Mauricio Izzi 7:33 PM: te pide que le des lo de los boletos del show de Las Vegas («para que no se me olvide»). 8:09: pregunta si le cuentan a Plinio el chisme de Raúl.",
+ "det": "wa-hourly-2026-11-25-2022.md",
+ "ts": "8:09 PM"
+},
+{
+ "id": "w-1125-1828-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan / Erika Lopez Gener / Amazon México / Plinio Lavin",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 25 nov 6:28–6:31 PM (home's pro; Juan's sin WhatsApp): Mauricio Izzi mandó un audio (0:07, no escuchado). Erika contestó «Ok» a tu «Te llamo ahora». Amazon: pedido 702-4423873-1769014 llega el 30 nov. Plinio ya llegó a tu casa.",
+ "det": "wa-hourly-2026-11-25-1828.md",
+ "ts": "6:31 PM"
+},
+{
+ "id": "w-1125-1710-arely-compras",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Arely 5:10 PM (Sweet home) hace falta: detergente para ropa blanca, Fabuloso y fibra para trastes. Estás en Costco.",
+ "det": "wa-hourly-2026-11-25-1724.md",
+ "ts": "5:10 PM"
+},
+{
+ "id": "w-1125-1710-va-biomedicos",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "VA CIRCUITO 5:10 PM: el Mostrador le mandó a Ángeles la cotización «Presu 18462 BIOMEDICOS.pdf». Falta que llegue al cliente.",
+ "det": "wa-hourly-2026-11-25-1724.md",
+ "ts": "5:10 PM"
+},
+{
+ "id": "w-1125-1724-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home / VA CIRCUITO / Surtido tienda Herramax / Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 25 nov 5:24–5:26 PM (home's pro): Arely pide detergente ropa blanca, Fabuloso y fibra. Cotización Biomédicos lista (PDF 5:10). CERRADO: Giovanni recibió todo el stock de piso de venta; ya estás con Juan en Costco.",
+ "det": "wa-hourly-2026-11-25-1724.md",
+ "ts": "5:26 PM"
+},
+{
+ "id": "w-1125-1631-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan / Sweet home / VA CIRCUITO / Manufactura VAC / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 25 nov 4:31–4:37 PM (home's pro): Juan ya está en Costco (trae $5,000 en efectivo; necesitan 3–4 mil); le dijiste que llegas cerca de las 5. Sweet home 4:32: le preguntaste a Arely qué hace falta, sin respuesta. VA: Ángeles dice que ya está todo en la camioneta roja (sello de hermeticidad, piezas 0.728, andamios, piedra roja, tapón). Sin acción: FAMILIA (Molly y Chispas), Giovanni va por el stock.",
+ "det": "wa-hourly-2026-11-25-1631.md",
+ "ts": "4:32 PM"
+},
+{
+ "id": "w-1125-1600-agenda-jue26",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Manufactura VAC / VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Agenda VAC jue 26 nov (foto 4:00 PM): Elsy Ripoll 9 AM – Armando; Sr. Josué 10 AM – Josué; Basterrechea – Emmanuel, Enrique, Jonatan, Ángeles; Taller – Santiago y Jesús.",
+ "det": "wa-hourly-2026-11-25-1631.md",
+ "ts": "4:00 PM"
+},
+{
+ "id": "w-1125-1632-arely-falta",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Sweet home 4:32 PM: le preguntaste a Arely «¿Qué hace falta?» / «???». Esperas su respuesta.",
+ "det": "wa-hourly-2026-11-25-1631.md",
+ "ts": "4:32 PM"
+},
+{
+ "id": "w-1124-1927-vero-cumple-alex",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Vero 7:27–7:28 PM, cumple de Alex: propone Poptime, Party club o Cielo mágico (Casa Wawa solo abre entre semana). Falta decidir el lugar.",
+ "det": "wa-hourly-2026-11-24-1925.md",
+ "ts": "7:28 PM"
+},
+{
+ "id": "w-1124-1925-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti / Memes and Sht / Sweet home",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 7:25–7:29 PM (home's pro; Juan's offline): Vero propone lugares para el cumple de Alex (Poptime, Party club, Cielo mágico). Sin acción: memes de Izzi, «Descansa» en Sweet home. Siguen: promedio de nómina a Ángeles, IMSS del Secre de Santiago, costo para doña Aida Ríos, audio de Danny Poot.",
+ "det": "wa-hourly-2026-11-24-1925.md",
+ "ts": "7:29 PM"
+},
+{
+ "id": "w-1124-1805-danny-audio",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "O. Danny Poot",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — O. Danny Poot 6:05 PM: nota de voz (1:02) en respuesta a tu pregunta de las 5:03 sobre el material que necesita Jesús (pedido el sábado). No se pudo escuchar; mañana antes del mediodía Samuel te manda la información que pediste.",
+ "det": "wa-hourly-2026-11-24-1827.md",
+ "ts": "6:05 PM"
+},
+{
+ "id": "w-1124-1827-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Sweet home / O. Danny Poot / O.Mary Perera",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 6:27–6:31 PM (home's pro; Juan's offline): Arely cerró y salió 6:12 PM (sin confirmar owalas). Danny Poot mandó audio sobre el material de Jesús. Don Fernando no aceptó el préstamo de 80. Siguen: promedio de nómina a Ángeles, IMSS del Secre de Santiago, costo para doña Aida Ríos.",
+ "det": "wa-hourly-2026-11-24-1827.md",
+ "ts": "6:31 PM"
+},
+{
+ "id": "w-1124-1730-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Carteras credimotors / VA CIRCUITO / Mau y Juan / O.Mary Perera",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 5:30–5:37 PM (home's pro): Carteras credimotors: Fátima pide a Vero la cuenta de las botellas (te tocan 20). VA: aún no hay lista de limpieza, Ángeles compra papel. O.Mary: préstamo de 80 confirmado. Siguen: promedio de nómina a Ángeles (3:00 PM), IMSS del Secre de Santiago y costo para doña Aida Ríos, cobro de Josué.",
+ "det": "wa-hourly-2026-11-24-1730.md",
+ "ts": "5:37 PM"
+},
+{
+ "id": "w-1124-1602-va-crio-imss",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — VA CIRCUITO 4:02–4:10 PM: para el Crío de mañana (Santiago 10:30 AM) piden botas, chaleco, casco y credencial de elector; el Secre de Santiago NO puede entrar porque no está dado de alta en el seguro social. Ángeles propone que vaya Emmanuel.",
+ "det": "wa-hourly-2026-11-24-1623.md",
+ "ts": "4:10 PM"
+},
+{
+ "id": "w-1124-1606-va-aida-rios",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Doña Aida Ríos (Progreso): el Mostrador el vie 27 nov 10:30 AM dijo que ya tienen la información y sigue pendiente la cotización. Confirmado en vivo lun 30 nov 7:43 AM, sin mensajes nuevos (no se repreguntó). Antes: el 24 nov el Mostrador dijo que quería saber cuánto es el trabajo en progreso.",
+ "det": "wa-seguimiento-trabajo-2026-11-30.md",
+ "ts": "7:43 AM"
+},
+{
+ "id": "w-1124-1623-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manufactura VAC / Ya no corremos ni leemos",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 4:23–4:34 PM (home's pro): VA: Secre de Santiago sin IMSS para el Crío de mañana (va Emmanuel) y doña Aida Ríos pregunta el costo del trabajo en progreso. Agenda mié 25: Seminario Jesús, Taller Armando, Crío 10:30 Santiago, Josué no disponible. Sigue: promedio de nómina a Ángeles (3:00 PM) y cobro de Josué.",
+ "det": "wa-hourly-2026-11-24-1623.md",
+ "ts": "4:34 PM"
+},
+{
+ "id": "w-1124-1329-gaby-ines",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Tia Gaby Nuevo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Tia Gaby 1:25–1:29 PM: te estuvo esperando y dejó «las 2» (INE) con Adier. Falta recogerlas.",
+ "det": "wa-hourly-2026-11-24-1331.md",
+ "ts": "1:29 PM"
+},
+{
+ "id": "w-1124-1331-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Tia Gaby / Sam Zamorano / Inbursa / Club privee / Mariana Hernandez",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 1:31–1:40 PM (home's pro): Tía Gaby dejó las 2 INE con Adier. CERRADO Sam: los cepillos quedaron en el hotel. Sin acción: promos de Inbursa y Mariana Hernandez, plática en Club privee. Sigue: cobro de Josué (VA CIRCUITO).",
+ "det": "wa-hourly-2026-11-24-1331.md",
+ "ts": "1:40 PM"
+},
+{
+ "id": "w-1124-1404-izzi-atascon",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Mau y Juan 2:04 PM: Mauricio Izzi te pide su combo del Atascón + 1 taquito. Falta pedirlo o contestarle.",
+ "det": "wa-hourly-2026-11-24-1431.md",
+ "ts": "2:04 PM"
+},
+{
+ "id": "w-1124-1401-emmanuel-ubic",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "+52 999 388 5571",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — +52 999 388 5571 (~Emmanuel Mosqueda, no es contacto) 2:01 PM: «Hola mau» y te mandó su ubicación sin decir para qué. Falta ver qué necesita.",
+ "det": "wa-hourly-2026-11-24-1431.md",
+ "ts": "2:01 PM"
+},
+{
+ "id": "w-1124-1431-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Mau y Juan / +52 999 388 5571 / Match Veronica / Palacio de Hierro",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 2:31–2:36 PM (home's pro): Izzi pide combo del Atascón; Emmanuel Mosqueda mandó ubicación; VA: bisagra terminada, el Mostrador revisa las otras reparaciones. Sigue: cobro de Josué.",
+ "det": "wa-hourly-2026-11-24-1431.md",
+ "ts": "2:36 PM"
+},
+{
+ "id": "w-1124-1500-angeles-nomina",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Angeles (recordatorio Mac)",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — Recordatorio URGENTE de hoy 3:00 PM: falta mandarle a Ángeles el promedio de la nómina.",
+ "det": "wa-hourly-2026-11-24-1522.md",
+ "ts": "3:00 PM"
+},
+{
+ "id": "w-1124-1522-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "René Herramax / Yani Ucan Nana / Memes and Sht / Total Play",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 3:22–3:26 PM (home's pro): René explicó que el AJUSTE A4532 es una entrada ficticia para facturar; Yani ya recogió lo de la oficina de Vero. Siguen: promedio de nómina a Ángeles, Atascón de Izzi, Emmanuel Mosqueda, cobro de Josué.",
+ "det": "wa-hourly-2026-11-24-1522.md",
+ "ts": "3:26 PM"
+},
+{
+ "id": "w-1124-1227-va-josue-seg",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — VA CIRCUITO 11:54–12:27 PM (saldo de Josué): Ángeles reenvió lo de Santiago: fueron dos puertas, una más en el baño de mujeres, «ya está listo»; las escuadras vencieron y se armó de nuevo. Ángeles está en obra y llamará al Mostrador; reenvió 2 audios (12:27). Falta cerrar el cobro.",
+ "det": "wa-hourly-2026-11-24-1226.md",
+ "ts": "12:27 PM"
+},
+{
+ "id": "w-1124-1226-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Mau y Juan / Mariana Hernandez Promotora",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 12:26–12:31 PM (home's pro): VA CIRCUITO aclara el caso de Josué (Santiago dice que ya quedó; falta el cobro). Sin acción: reel de Mauricio Izzi en Mau y Juan y la promo Buen Fin de Mariana Hernandez.",
+ "det": "wa-hourly-2026-11-24-1226.md",
+ "ts": "12:31 PM"
+},
+{
+ "id": "w-1124-1141-va-josue",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "PENDIENTE — VA CIRCUITO 11:27–11:41 AM: falta el pago del saldo del señor Josué; no paga porque dice que no terminaron el trabajo — solo cambiaron una bisagra. El Mostrador pregunta a Ángeles qué pasó y cuándo se va a cambiar la otra. Sin respuesta aún.",
+ "det": "wa-hourly-2026-11-24-1133.md",
+ "ts": "11:41 AM"
+},
+{
+ "id": "w-1124-1130-sam-cepillos",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Sam Zamorano",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Sam Zamorano: los 2 cepillos no estaban en su casa; CERRADO 12:01 PM: los dejaste en el hotel. También le confirmaste (1:12) que entraste sin querer a la cuenta de Google pszamoranofelix@gmail.com.",
+ "det": "wa-hourly-2026-11-24-1331.md",
+ "ts": "1:18 PM"
+},
+{
+ "id": "w-1124-1133-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Sam Zamorano / Sweet home / March / Liz Caja Chica",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 11:33–11:48 AM (home's pro): NUEVO VA CIRCUITO: Josué retiene su saldo hasta que cambien la otra bisagra. Sam: los cepillos no están. Arely llegó 11:32 (pidió que le abran). March: correa CASETiFY en tránsito (Laredo 27–28 nov). CERRADO Liz Caja Chica: sellos con factura OK ($115 de más), contestaste «Ya».",
+ "det": "wa-hourly-2026-11-24-1133.md",
+ "ts": "11:48 AM"
+},
+{
+ "id": "w-1124-1026-liz-sellos",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Liz Caja Chica 10:26 AM: sellos (Credimotors / Recibí cobranza) salieron con factura a Herramax. CERRADO 10:44–10:46: dijiste que no hay problema; $115 de más por la factura; contestaste «Ya».",
+ "det": "wa-hourly-2026-11-24-1133.md",
+ "ts": "10:46 AM"
+},
+{
+ "id": "w-1124-1002-march-iphone",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "March 10:02: iPhone 18 Pro Max 512GB (tsommers58, orden 14-15452-89613, $1,531.68) confirmado; llega a Laredo 25–30 nov; esperar guía de envío.",
+ "det": "wa-hourly-2026-11-24-1025.md",
+ "ts": "10:02 AM"
+},
+{
+ "id": "w-1124-0924-va-crio-cristal",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "VA CIRCUITO 9:23: Lizzeth Tzel avisa que Crio autorizó el cambio de cristal (presupuesto en foto); Ángeles lo agenda a las 12 PM. También: espejos 3 m × 137 confirmados y Jesús Gómez puede verlos en obra.",
+ "det": "wa-hourly-2026-11-24-0930.md",
+ "ts": "9:24 AM"
+},
+{
+ "id": "w-1124-0924-casatextil",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Casa Textil Arte Zapoteco",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Casa Textil Arte Zapoteco (+52 951 360 5107) respondió con mensaje automático 9:24 a tu «Hola buenos días»: falta decirles qué necesitas.",
+ "det": "wa-hourly-2026-11-24-0930.md",
+ "ts": "9:24 AM"
+},
+{
+ "id": "w-1124-0814-lizzeth-checador",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Lizzeth RH",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Lizzeth RH 8:14 AM: confirma que la info del checador de Herramax tienda (últimos 3 meses) la tiene Sistemas — hay que pedírsela a Rodrigo de sistemas.",
+ "det": "wa-hourly-2026-11-24-0825.md",
+ "ts": "8:14 AM"
+},
+{
+ "id": "w-1124-0825-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Lizzeth RH / Sushitos",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 24 nov 8:25–8:31 AM (home's pro): Lizzeth RH 8:14 confirma que la info del checador de Herramax tienda la tiene Sistemas (pedírsela a Rodrigo). March: descuentos por faltante de tela ($7,800) siguen por decidir en la junta de 9:00. Sin acción: Sushitos (broma de Juan Zamorano).",
+ "det": "wa-hourly-2026-11-24-0825.md",
+ "ts": "8:31 AM"
+},
+{
+ "id": "w-1123-2129-march-descuentos",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "March 9:07 PM: Daniel Poot propone descontar $1,300 por nómina a 6 personas por faltante de tela de auditoría (total $7,800): Prisma Sulub, Yazmin Cauich, «Graty Itza» (¿Grety Itza?), María José Oropeza, Nabil Mangas y Danny Poot; sin evidencia adjunta. Decide si apruebas o pides el detalle de la auditoría a Daniel/Fátima antes de la junta de mañana mar 24, 9:00 AM.",
+ "det": "wa-hourly-2026-11-23-2129.md",
+ "ts": "9:07 PM"
+},
+{
+ "id": "w-1123-1929-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ahorro Areli / Roddolfo / Banco Plata",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 7:29–7:40 PM (home's pro; Juan's offline): CERRADO transferencia de $1,000 a Arely (recibo 7:23, «Gracias» 7:26). Regalo de Carol (sáb 28): Roddolfo sugiere cosas de Disney o una muñeca de Disney. Sigue: agregar el otro número de Mauricio Izzi a Mau y Juan.",
+ "det": "wa-hourly-2026-11-23-1929.md",
+ "ts": "7:26 PM"
+},
+{
+ "id": "w-1123-1830-arely-1000",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Areli de Jesús campos cruz Help / Ahorro Areli",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Arely 6:44–6:47 PM te pidió transferirle $1,000 (le dijiste múltiplos de 500; contestó «1000» + 2 audios). En Ahorro Areli 6:43 PM: «No ahorre esta semana». CERRADO 7:23 PM: transferiste $1,000 (recibo en Ahorro Areli) y Arely dio las gracias 7:26.",
+ "det": "wa-hourly-2026-11-23-1830.md",
+ "ts": "6:47 PM"
+},
+{
+ "id": "w-1123-1830-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Areli Help / Ahorro Areli / Mau y Juan / Roddolfo / Xavi Tienda / Amazon",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 6:30–7:00 PM (home's pro; Juan's offline): NUEVO Arely pide $1,000 y no ahorró esta semana. Mau y Juan: Mauricio Izzi pide agregar su otro número al grupo (dijiste Ok). Roddolfo aún no contesta qué regalarle a Carol. CERRADO: INE de Xavi (Diego tenía las copias, Xavi «Ok» 5:41). Amazon 701-1404356-6026668 entregado 6:02.",
+ "det": "wa-hourly-2026-11-23-1830.md",
+ "ts": "6:48 PM"
+},
+{
+ "id": "w-1123-1723-xavi-ine",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Xavi Tienda",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Xavi Tienda 5:16 PM: doña Gabi le dijo que pase a buscar los INE. CERRADO 5:41 PM: Diego Empresa tenía las copias y Xavi las recogió («Ok»).",
+ "det": "wa-hourly-2026-11-23-1723.md",
+ "ts": "5:16 PM"
+},
+{
+ "id": "w-1123-1723-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Xavi Tienda / Lizzeth RH / Surtido tienda Herramax",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 5:23–5:30 PM (home's pro): NUEVO Xavi pasa por los INE de Tía Gaby. Lizzeth RH aún no contesta lo del checador de Herramax tienda (4:39 PM). Sin acción: Surtido Herramax (pedido piso de ventas, interno).",
+ "det": "wa-hourly-2026-11-23-1723.md",
+ "ts": "5:30 PM"
+},
+{
+ "id": "w-1123-1622-crio",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "VA CIRCUITO 3:44 PM: con Crio (Ing. Felipe Cruz) los trabajadores deben presentarse en caseta con identificación (se queda retenida mientras trabajan). Mañana 12 PM con Jesús.",
+ "det": "wa-hourly-2026-11-23-1622.md",
+ "ts": "3:44 PM"
+},
+{
+ "id": "w-1123-1622-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manufactura VAC / Mau y Juan / Rappi / Banco Plata",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 4:22–4:31 PM (home's pro): Manufactura VAC: agenda mar 24 (Bastorrachea–Freddy–Ángeles 10 AM; Jesús Gómez 10 AM–Josué; Luis González 10 AM–Enrique; Carolina 10 AM–Jesús; Crío 12 PM–Jesús; Julián I 10 AM–Santiago); Carmina Campos con Santiago 9 AM. VA CIRCUITO: espejos de Jesús Gómez 3 m × 1.37. Sin acción: Juan «Voy», Rappi cierre de caso, códigos Banco Plata.",
+ "det": "wa-hourly-2026-11-23-1622.md",
+ "ts": "4:31 PM"
+},
+{
+ "id": "w-1123-1525-amanda-pago",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Amanda Paqueteria Cruce Laredo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Amanda Paquetería 3:03–3:09 PM: su servicio son $185 aparte del DHL de los lentes ($2,471.65). Mandó su cuenta BBVA (Amanda Mellissa Treviño Sánchez). Falta transferirle y avisarle si pediste algo para tu hermana.",
+ "det": "wa-hourly-2026-11-23-1525.md",
+ "ts": "3:09 PM"
+},
+{
+ "id": "w-1123-1525-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Amanda Paquetería / VA CIRCUITO / Areli Help / Mau y Juan / Rappi",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 3:25–3:32 PM (home's pro): NUEVO Amanda Paquetería mandó su cuenta (DHL $2,471.65 + $185). VA CIRCUITO: Ángeles mandó la agenda de mar 24/mié 25 (Bastorrachea; Julián Izaguirre 10 AM; Sra. Carolina 10 AM; Crio García 12 PM; Josué 10 AM). Areli Help mandó el link de la silla portabebé Prinsel ($596.98 ML). Juan 3:17 «¿Qué haces?». Sin acción: Rappi (pedido tardío ya llegó), flyer de constelaciones.",
+ "det": "wa-hourly-2026-11-23-1525.md",
+ "ts": "3:32 PM"
+},
+{
+ "id": "w-1123-1426-sanalu",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "San Aluminiero",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "San Aluminiero 2:27 PM insiste con su préstamo (~3,000): «disculpa que te vuelva a molestar… me imagino quedará para mañana pero como te comenté sí me urge». El viernes le dijiste que sería la siguiente semana. Espera tu respuesta.",
+ "det": "wa-hourly-2026-11-23-1426.md",
+ "ts": "2:27 PM"
+},
+{
+ "id": "w-1123-1426-dhl",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Amanda Paqueteria Cruce Laredo",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Amanda Paquetería 2:40 PM mandó cotización DHL de los lentes «Le añadí seguro»: Express Domestic 12:00 $1,602.93 + combustible $306.48 + demand surcharge $15.23 + seguro $464.00 + empaque $83.00 = TOTAL $2,471.65 MXN (IVA incluido). Falta tu OK/pago.",
+ "det": "wa-hourly-2026-11-23-1426.md",
+ "ts": "2:40 PM"
+},
+{
+ "id": "w-1123-1426-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "San Aluminiero / Amanda Paquetería / VA CIRCUITO / REDES VA PRIVADO / Ya no corremos",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 2:26–2:44 PM (home's pro): NUEVO San Aluminiero insiste con su préstamo (le urge); Amanda Paquetería: DHL de los lentes $2,471.65 con seguro. VA CIRCUITO: doña Carolina mañana 10 AM, Jesús hoy en Cumbres, templados del Seminario se confirman hoy en la tarde; Yatziri pidió pendientes de mañana. Siguen: Tía Gaby copias de INE; CRIC 15409 mañana 12 PM. Sin acción: REDES VA PRIVADO (fotos del equipo), Ya no corremos (plática).",
+ "det": "wa-hourly-2026-11-23-1426.md",
+ "ts": "2:44 PM"
+},
+{
+ "id": "w-1123-1123-va-garantia",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Garantía PENDIENTE desde 6 nov: filtración de agua en cancel (Freddy 11:13); mover puerta terraza no es garantía. Detalle — VA CIRCUITO 11:12–11:13 AM (O. Freddy Castillo): reenvió foto de agua filtrándose por la base de un cancel corredizo hacia el piso de madera + audio 0:36 (no escuchado). «Angels, desde el 6 de noviembre están solicitando esta garantía»; «Recuérdale a Jesús igualmente la puerta de la terraza, moverla un poco también»; «Lo de la puerta NO es garantía, la filtración sí». Parece el caso de doña Carolina (Jesús va mar 24, 10 AM).",
+ "det": "wa-hourly-2026-11-23-1123.md",
+ "ts": "11:13 AM"
+},
+{
+ "id": "w-1123-1123-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / March / Freddy / Amanda Paquetería",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 11:23–11:25 AM (home's pro): NUEVO VA CIRCUITO: Freddy pide atender la garantía por filtración (pedida desde el 6 nov) y recordarle a Jesús mover la puerta de la terraza (eso no es garantía). Siguen: March espera respuesta sobre el pago No. 9 Vazquez Borges ($10,694.44, vence 26 nov); preguntar a clientes por su material en el taller (almacenamiento). Cerrado: Freddy 1:1 «Ya te lo envié» → «gracias»; Amanda Paquetería manda hoy lo de los lentes XREAL. Sweet home y Miriam ya leídos desde otro dispositivo.",
+ "det": "wa-hourly-2026-11-23-1123.md",
+ "ts": "11:25 AM"
+},
+{
+ "id": "w-1123-1030-march-pago9",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "March 10:02 AM: pago No. 9 de Vazquez Borges Jannina de Jesús ($10,694.44, vence jue 26 nov) aparece sin registrar en la tabla de Miram Cervantes (CORAH); pagos 1–8 sí (último 28-oct). March pregunta si ya entró por otro medio o si prepara seguimiento a Miram / la cliente.",
+ "det": "wa-hourly-2026-11-23-1030.md",
+ "ts": "10:02 AM"
+},
+{
+ "id": "w-1123-1030-va-almacen",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "VA CIRCUITO 10:15–10:20 AM (taller): álbum de 3 fotos de material de clientes acumulado y «que pregunten a estos clientes qué hacemos con su material que ya tiene tiempo aquí en el taller (vamos a cobrar almacenamiento)». Doña Carolina: Mostrador reenvió video 1:39 + audio 0:41 (10:29); Ángeles 10:33: «Mañana 10 am estaría Jesús» (mar 24).",
+ "det": "wa-hourly-2026-11-23-1030.md",
+ "ts": "10:33 AM"
+},
+{
+ "id": "w-1123-1030-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March / VA CIRCUITO / Sweet home / Miriam / Club privee",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 10:30–10:42 AM (home's pro): NUEVO March pide decidir seguimiento del pago No. 9 Vazquez Borges ($10,694.44, vence 26 nov). VA CIRCUITO: preguntar a clientes por su material guardado (se cobrará almacenamiento); doña Carolina mañana 10 AM con Jesús. Cerrado: Sweet home (Arely plancha y hielos hoy; ropa 2 veces por semana), Miriam «Sí» a mandarlo una vez al mes, Club privee social. Siguen: borrador de Ángeles (no verificado esta ronda), Herramax «???» 8:37 sin respuesta, Jose Sabido sin noticias.",
+ "det": "wa-hourly-2026-11-23-1030.md",
+ "ts": "10:42 AM"
+},
+{
+ "id": "w-1123-angeles-borrador",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Angeles Vidrios y Aluminios Circuito",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Borrador duplicado en el chat de Ángeles: «Buenos días Ángeles 👋 Clientes pendientes…» sigue en el cuadro de texto aunque la lista ya se envió a las 8:19 AM (Leído). Bórralo antes de darle Enter o le llega duplicada.",
+ "det": "Visto en las rondas de 8:28 y 9:22 AM (wa-hourly-2026-11-23-0922.md). Cerrado hoy: Surtido tienda Herramax, salida de bodega 2 (René 9:16, Luis Ojeda 9:18).",
+ "ts": "9:29 AM"
+},
+{
+ "id": "w-1123-0922-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Ángeles / Surtido tienda Herramax / Herramax Mejora continua",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 9:22–9:29 AM (home's pro): sigue el BORRADOR duplicado de clientes abiertos en el chat de Ángeles (la lista ya se envió 8:19) — borrarlo antes de darle Enter. Cerrado: Surtido tienda Herramax, salida de bodega 2 lista (René 9:16 «Armando quedaron las salidas», Luis Ojeda 9:18 «Sí»). Herramax Mejora continua: tu «???» de 8:37 sin respuesta. Siguen: Manufactura VAC pendientes de hoy, VA CIRCUITO (Josué Presu 13977, resellado doña Gaby 10:00, cuenta Sra. Carolina, vano Yuli Chuc, cotización Lilian Carrillo), Jose Sabido (papá esperando quirófano).",
+ "det": "wa-hourly-2026-11-23-0922.md",
+ "ts": "9:29 AM"
+},
+{
+ "id": "w-1123-0828-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manufactura VAC / Ángeles / Jose Sabido",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 8:28–8:34 AM (home's pro): VA CIRCUITO 7:58 Ángeles: bisagras y templado de Jesús Gómez ya en taller; visita Lilian Carrillo hecha. Ojo: borrador duplicado de clientes abiertos en el chat de Ángeles (ya se envió 8:19) — borrarlo. Jose Sabido 7:01: papá esperaba quirófano, sin noticias. Pendientes VA: Josué (Presu 13977), resellado doña Gaby 10:00, cuenta a Sra. Carolina, medidas de vano Yuli Chuc.",
+ "det": "wa-hourly-2026-11-23-0828.md",
+ "ts": "8:34 AM"
+},
+{
+ "id": "w-1123-0627-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Club privee / Jose Sabido / March / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 6:20–6:27 AM (home's pro LK2TXYMG7R; Juan's desconectada): Club privee, FAMILIA y March sin mensajes nuevos vs la ronda de las 5:44 AM. Jose Sabido: se abrió el 1:1; último mensaje sigue siendo el «Si» de ayer 9:38 PM, sin update de la cirugía. REDES VA PRIVADO sigue con 5 no leídos (no se abrió).",
+ "det": "wa-hourly-2026-11-23-0627.md",
+ "ts": "6:27 AM"
+},
+{
+ "id": "w-1123-0627-jose",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Jose Sabido",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Jose Sabido: se abrió el 1:1 a las 6:26 AM. No hay mensajes de hoy. El hilo termina en el «Si» de Mauricio de ayer 9:38 PM (antes, Jose preguntó «Ya terminastes? Pa chismear»). Su papá iba a quirófano hoy lun 23, 5:00–6:00 AM; a las 6:26 AM todavía no hay update.",
+ "det": "wa-hourly-2026-11-23-0627.md",
+ "ts": "6:26 AM"
+},
+{
+ "id": "w-1123-0544-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Club privee / Jose Sabido / March / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 23 nov 5:34–5:44 AM (home's pro LK2TXYMG7R; Juan's desconectada): NUEVO Club privee (8 no leídos) armó el menú del Thanksgiving del vie 27 — a Mau y Juan les tocan los macarrones; Tía Gaby confirmó a las 4:49 AM que es el viernes. Jose Sabido: último mensaje «Sí» de ayer, sin update esta mañana (su papá iba a quirófano 5–6 AM). March y FAMILIA sin mensajes nuevos desde anoche. REDES VA PRIVADO tenía 5 no leídos (no se abrió).",
+ "det": "wa-hourly-2026-11-23-0544.md",
+ "ts": "5:44 AM"
+},
+{
+ "id": "w-1123-0544-jose",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Jose Sabido",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Jose Sabido: a las 5:42 AM el 1:1 seguía con último mensaje «Sí» de ayer, sin badge ni update de esta mañana. Su papá iba a quirófano hoy lun 23, 5:00–6:00 AM.",
+ "det": "wa-hourly-2026-11-23-0544.md",
+ "ts": "5:42 AM"
+},
+{
+ "id": "w-1123-0544-club",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Club privee",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Club privee, dom 22 9:46–10:33 PM y lun 23 4:49 AM: Tía Gaby confirmó el menú del viernes 27 — Tía Gaby pavo y filete, Tía Maritony pierna, Tía JL pastel, Mau y Juan macarrones, Vero y Rodo puré de papa, Nacho 1 sandwichon, Mary ensalada, Tía Gaby panecitos. Roddolfo preguntó si era el viernes; Tía Gaby a las 4:49 AM dijo «Si». Se re-marcó como no leído.",
+ "det": "wa-hourly-2026-11-23-0544.md",
+ "ts": "4:49 AM"
+},
+{
+ "id": "w-1122-1839-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Jose Sabido / Ruben Aldana / March / FAMILIA",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 22 nov 6:27–6:39 PM (home's pro LK2TXYMG7R; primera lectura completa desde vie 20 9:45 PM): NUEVO Jose Sabido 6:32–6:33, su papá está en el hospital («está adentro, lo acompaño»; no saben si se queda hoy). Ruben Aldana te esperaba desde las 6:27 en un lugar (foto + «afuera si quieres entramos») después de tu «Ya voy» 6:19. March 11:26 AM: semana 22–28 nov (Microsoft 365 se renueva vie 27; Unani lun 23 dudosa; AquaTru mar 24; TC jue–sáb; Inbursa antes del 1 dic; Arely jue 26). FAMILIA: Tía Gaby «A perfecto!» 5:39, sin acción clara. Aviso no abierto: «Calidad urgente ir a Herramax… hoy 10:00 am» (ya pasó). XREAL: confirmar envío Laredo → Mérida.",
+ "det": "wa-hourly-2026-11-22-1839.md",
+ "ts": "6:39 PM"
+},
+{
+ "id": "w-1122-1839-jose",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Jose Sabido",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Jose Sabido, 6:32–6:33 PM: su papá está en el hospital («Esta ahi adentro, lo acompaño»; «No sabemos si se tiene que quedar hoy»; «Ni que show»). Tú le preguntaste a las 6:30 «Y tu mami?» y a las 6:19 «Cómo te fue?». Los tres mensajes se re-marcaron como no leídos.",
+ "det": "wa-hourly-2026-11-22-1839.md",
+ "ts": "6:33 PM"
+},
+{
+ "id": "w-1122-1839-ruben",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Ruben Aldana",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "Ruben Aldana, 6:27–6:28 PM: «Perfect bby ando aquí» + foto del lugar, y «Afuerita pero si tú deseas entramos». Tú le habías dicho «Ya voy» a las 6:19. El re-marcado como no leído pudo fallar (aviso de memoria del sistema).",
+ "det": "wa-hourly-2026-11-22-1839.md",
+ "ts": "6:28 PM"
+},
+{
+ "id": "w-1122-1839-march",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "March 11:26 AM, semana 22–28 nov: Microsoft 365 Family se renueva vie 27 ($169/mes; cancelar a más tardar el 26 si no lo quieres). Lun 23 12:00–14:00 Unani «dinámica» en calendario, dudosa (confirmar: las clases son los miércoles). Mar 24: cartas a Gabri y vence la autorización del vendedor para devolver el AquaTru. Mié 25 12:00–14:00 Unani con David Duarte. Jue 26 9:00: Telcel, Rappi, Scotia Juan, AMEX y Home Depot (vencen el 28). Vie 27: Walmart y Coche Kix Nr (29). Sáb 28: BBVA CASA (30). Recoger Súper Crédito Inbursa en Yucatán Mérida antes del 1 dic. Jue 26 14:00: pedirle a Arely ahorro, pago y foto (Ahorro Areli). Pedido XREAL: confirmar envío Laredo → Mérida. Re-marcado no leído.",
+ "det": "wa-hourly-2026-11-22-1839.md",
+ "ts": "11:26 AM"
+},
+{
+ "id": "w-1122-1839-familia",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "FAMILIA",
+  "verificado": true,
+  "nota": "chat"
+ },
+ "txt": "FAMILIA 5:39 PM: Tía Gaby Nuevo dijo «A perfecto!». Antes, Mary Llamadas mandó ejemplos de compras y aclaró (5:28) que son de Canadá y solo ilustran el tipo de cosa (tú preguntaste si estaban en Amazon Mx). Sin acción clara. Re-marcado no leído.",
+ "det": "wa-hourly-2026-11-22-1839.md",
+ "ts": "5:39 PM"
+},
+{
+ "id": "w-1120-2126-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / VA CIRCUITO / Totalplay Cobranza / Herramax Mejora continua / Amanda Paquetería",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 9:26–9:45 PM (Juan's; home's pro offline): NUEVO March: Netflix cupo extra sigue activo (USD 7.99/mes), decidir si cancelas o invitas a alguien; Liverpool $8,748 puede venir repartido $4,374 Amex ••6007 y $4,374 Visa ••1586, sin acción tuya salvo que el chequeo diga que falta. eBay: dos ofertas por el iPhone 18 Pro Max vencen sáb en la mañana. XREAL Aura MAÑANA sáb 21 2–6 PM Laredo TX con firma. VA CIRCUITO: doña Carolina mañana; Ángeles espera modelo de bisagra. Totalplay $1,469.82 vencía hoy. Herramax: queja Prisma pendiente.",
+ "det": "wa-hourly-2026-11-20-2126.md",
+ "ts": "9:45 PM"
+},
+{
+ "id": "w-1120-2028-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Amanda Paquetería / Paca del Bienestar",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 8:28–8:35 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. VA CIRCUITO: Ángeles pregunta qué modelo de bisagra se cotizó (foto de Mostrador), sin contestar; doña Carolina MAÑANA sáb 21 nov. Herramax: queja de cliente en Prisma pendiente. Amanda Paquetería: esperas costo para mandar el iPhone. Paca del Bienestar: el grupo va a casa de Mau (8:27 PM), nada que contestar. Cerrado: Saul Cervera (café). XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
+ "det": "wa-hourly-2026-11-20-2028.md",
+ "ts": "8:35 PM"
+},
+{
+ "id": "w-1120-1928-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Amanda Paquetería / Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 7:28–7:33 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. VA CIRCUITO: Ángeles pregunta qué modelo de bisagra se cotizó (foto de Mostrador), sin contestar; doña Carolina MAÑANA sáb 21 nov. Herramax Mejora continua: queja de cliente en Prisma pendiente. Amanda Paquetería: esperas costo para mandar el iPhone (le recordaste 7:20 PM). Cerrado: Mau y Juan, ya mandaste el número de José Sabido. Siguen: XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
+ "det": "wa-hourly-2026-11-20-1928.md",
+ "ts": "7:33 PM"
+},
+{
+ "id": "w-1120-1826-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Mau y Juan / Manufactura VAC",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 6:26–6:36 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. NUEVO VA CIRCUITO 6:29–6:30 PM: Ángeles pregunta qué modelo de bisagra se cotizó (foto de Mostrador) o si hay foto; sin contestar. Doña Carolina es MAÑANA sáb 21 nov (Yatziri confirmó). Herramax Mejora continua: queja de cliente en Prisma pendiente. Juan ya está en la casa (6:02 PM). Siguen: XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
+ "det": "wa-hourly-2026-11-20-1826.md",
+ "ts": "6:37 PM"
+},
+{
+ "id": "w-1120-1725-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / VA CIRCUITO / Herramax Mejora continua / Mau y Juan / Manufactura VAC",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 5:25–5:43 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. VA CIRCUITO: el trabajo de doña Carolina es MAÑANA sáb 21 nov (Ángeles 5:30 PM lo confirmó); Ángeles pidió dirección/ubicación del cliente (Mostrador la mandó 5:03). Manufactura VAC 5:11: foto 'Pendientes de mañana' (no se pudo leer). Herramax Mejora continua: queja de cliente en Prisma sigue pendiente. Mau y Juan: Juan en la casa a las 6 PM. Siguen: XREAL Aura sáb 21 2–6 PM Laredo TX con firma; expediente Profuturo vencido.",
+ "det": "wa-hourly-2026-11-20-1725.md",
+ "ts": "5:43 PM"
+},
+{
+ "id": "w-1120-1625-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / Herramax Mejora continua / Mau y Juan / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 4:25–4:37 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. Herramax Mejora continua: queja de cliente por atención en Prisma sigue pendiente. Mau y Juan: que Juan esté en la casa a las 6 PM. VA CIRCUITO: trabajo del Sr. Josué (2 puertas abatibles) queda para el lunes. San Aluminiero cerrado. Siguen: XREAL Aura sáb 21 2–6 PM (firma), expediente Profuturo vencido."
+},
+{
+ "id": "w-1120-1532-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "San Aluminiero / Herramax Mejora continua / Totalplay Cobranza / Mau y Juan / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 3:32–3:37 PM (Juan's; home's pro offline): NUEVO San Aluminiero 3:23 PM pregunta si ya checaste su pendiente (retiro de su caja de ahorro; espera desde el miércoles). Siguen: Herramax Mejora continua queja de cliente en Prisma (1:47); Totalplay HOY vence $1,469.82; Mau y Juan: Juan en la casa a las 6 PM y audio de las 12:20 sin escuchar; VA CIRCUITO sin respuesta a tus preguntas de las 7:41 AM; Amanda Paquetería espera costo del iPhone; XREAL Aura sáb 21 nov 2–6 PM; Profuturo expediente vencido.",
+ "det": "wa-hourly-2026-11-20-1532.md",
+ "ts": "3:38 PM"
+},
+{
+ "id": "w-1120-1431-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Herramax Mejora continua / Totalplay Cobranza / Sweet home / Mau y Juan / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 2:31–2:40 PM (Juan's; home's pro offline): NUEVO Herramax Mejora continua 1:47: Nabile dice que un cliente se quejó de mala atención en la sucursal Prisma (no le mostraron una bisagra hidráulica). Siguen: Totalplay HOY vence $1,469.82; Sweet home: Arely pidió que le abras (11:24); Mau y Juan: Juan en la casa a las 6 PM, audio de las 12:20 sin escuchar; Amanda Paquetería espera costo del iPhone; VA CIRCUITO: horario de Josué y hora del sábado ventana Yuli Chuc sin respuesta desde 7:41; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Profuturo expediente vencido.",
+ "det": "wa-hourly-2026-11-20-1431.md",
+ "ts": "2:40 PM"
+},
+{
+ "id": "w-1120-1324-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / Sweet home / Mau y Juan / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 1:24–1:40 PM (Juan's; home's pro offline): Totalplay HOY vence $1,469.82. Sweet home: Arely pidió que le abras (11:24). Mau y Juan: Juan en la casa a las 6 PM; audio suyo de las 12:20 sin escuchar. VA CIRCUITO: siguen sin contestar tus preguntas de las 7:41 (horario de Josué con don Julián Izaguirre; hora del sábado ventana Yuli Chuc). XREAL Aura llega sáb 21 nov 2–6 PM a Laredo TX con firma; Profuturo expediente vencido.",
+ "det": "wa-hourly-2026-11-20-1324.md",
+ "ts": "1:40 PM"
+},
+{
+ "id": "w-1120-1123-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Sweet home / Totalplay Cobranza / VA CIRCUITO / Amanda Paquetería",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 11:23 AM (Juan's; home's pro offline): NUEVO Sweet home 11:24 Arely pide que le abras (sin contestar). Totalplay HOY vence $1,469.82. VA CIRCUITO: sin respuesta a tus preguntas de las 7:41; Ángeles 11:26 pide ubicación. Amanda Paquetería: esperas costo de enviar el iPhone. Cerrado: Liz Caja Chica y Gabriel Canto (pagaré).",
+ "det": "Pendientes: abrirle a Arely; pagar Totalplay; Juan confirma hora 12–12:30 (saraguatos); March: Disney+ triple, Profuturo, Veronica cupo extra."
+},
+{
+ "id": "w-1120-1031-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / Fatima Mendicuti / Liz Caja Chica / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 10:31 AM (Juan's; home's pro offline): Totalplay Cobranza: HOY vence, saldo $1,469.82. Fatima Mendicuti (10:28) ya está en su lugar: puedes pasar con ella (lista cobranza Credimotors, ya le contestaste). Liz Caja Chica: dijiste 'no lo he recibido' (10:26), esperas algo de ella. VA CIRCUITO: sin respuesta a lo tuyo de las 7:41; Ángeles (10:28) pide que venga una camioneta por escaleras. March (10:01): tienes dos ofertas vivas en eBay. Siguen: Tía Gaby Amigo Secreto; Profuturo; XREAL Aura sáb 21 nov 2–6 PM; Manuel (Herramax); Mary Perera; Gabriel Canto.",
+ "det": "wa-hourly-2026-11-20-1031.md",
+ "ts": "10:39 AM"
+},
+{
+ "id": "w-1120-0922-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza / Carteras credimotors / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 20 nov 9:22 AM (Juan's; home's pro offline): NUEVO Totalplay Cobranza 8:55 AM: HOY vence el pago, saldo $1,469.82. Carteras credimotors 9:31: Match pasará el dato de cuánto se le debe a Vero. Siguen: VA CIRCUITO horario de hoy Josué con don Julián Izaguirre y hora del sábado ventana Yuli Chuc (sin respuesta desde 7:41); Tía Gaby Amigo Secreto; March Profuturo expediente vencido; XREAL Aura sáb 21 nov 2–6 PM Laredo TX; Manuel (Herramax); O.Mary Perera préstamos; Gabriel Canto llamada.",
+ "det": "wa-hourly-2026-11-20-0922.md",
+ "ts": "9:33 AM"
+},
+{
+ "id": "w-1119-2131-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Tia Gaby Nuevo / March / Manuel (Herramax)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 9:31–9:40 PM (Juan's; home's pro offline): NUEVO Tía Gaby 9:14 PM pregunta cómo ver quiénes ya están en el Amigo Secreto 22 (borrador propuesto, no enviado). NUEVO March 9:06 PM: Profuturo dice que tu expediente de identificación venció (app Profuturo Móvil > Trámites > Actualización de Expediente). Siguen: Manuel (Herramax) te esperaba en el taller; O.Mary Perera lista de préstamos; Gabriel Canto espera tu llamada; VA CIRCUITO horarios de mañana vie 20 y hora del sábado ventana Yuli Chuc; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno comisiones y Disney+ triple.",
+ "det": "wa-hourly-2026-11-19-2131.md",
+ "ts": "9:40 PM"
+},
+{
+ "id": "w-1119-2026-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manuel (Herramax) / Areli Help",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 8:26–8:32 PM (Juan's; home's pro offline): NUEVO VA CIRCUITO 8:04 PM, O. Freddy Castillo: mañana lo de don Julián Izaguirre es en su casa de Mérida, no en la de la playa (Tony va a estar en la casa de la playa); falta confirmar la hora. Siguen: Manuel (Herramax, +52 999 177 0388) te esperaba en el taller; O.Mary Perera lista de préstamos; Gabriel Canto Trabajo espera tu llamada; VA CIRCUITO hora del sábado ventana Yuli Chuc; Areli Help microondas y 2 latas de PIB; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno y Disney+ triple.",
+ "det": "wa-hourly-2026-11-19-2026.md",
+ "ts": "8:32 PM"
+},
+{
+ "id": "w-1119-1927-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Areli Help / Manuel (Herramax) / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 7:27–7:30 PM (Juan's; sin abrir chats): nada nuevo urgente desde las 6:31. Areli Help ya aparece leído. Siguen: Areli Help darle el microondas de la casa y 2 latas de PIB; Manuel (Herramax, +52 999 177 0388) te esperaba en el taller; O.Mary Perera lista de préstamos; Gabriel Canto Trabajo espera tu llamada; VA CIRCUITO hora del sábado ventana Yuli Chuc + horarios de mañana vie 20; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno y Disney+ triple.",
+ "det": "wa-hourly-2026-11-19-1927.md",
+ "ts": "7:30 PM"
+},
+{
+ "id": "w-1119-1831-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Areli Help / Manuel (Herramax) / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 6:31–6:50 PM (Juan's; chats abiertos y leídos): NUEVO Areli Help 6:36: dijo «Sii» al microondas de la casa (tú preguntaste 5:56) → darle el microondas; sus 2 audios 4:51 PM sin escuchar. Siguen: Manuel (Herramax, +52 999 177 0388) te esperaba en el taller desde 5:25 PM; O.Mary Perera lista de préstamos; Gabriel Canto Trabajo espera tu llamada; VA CIRCUITO hora del sábado ventana Yuli Chuc + horarios de mañana vie 20 + material Sra. Elsy Ripoll; XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Areli 2 latas PIB; Totalplay $1,469.82; Klar; Inbursa; Tesla; March visto bueno y Disney+ triple. Memes and Sht: nada que hacer.",
+ "det": "wa-hourly-2026-11-19-1831.md",
+ "ts": "6:50 PM"
+},
+{
+ "id": "w-1119-1626-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Manuel (chofer Herramax) / Surtido tienda Herramax / VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 4:26 PM (Juan's; pantalla se apagó ~4:40, ronda corta): Manuel, chofer de Herramax (+52 999 177 0388), leyó tu «¿Estás por aquí?» de 4:18 y no ha contestado; quiere pedirte un favor. Surtido tienda Herramax 3:52 PM: Don Charlie pide alguien para dar salida en bodega 2. VA CIRCUITO: hora del sábado para rectificar ventana de Yuli Chuc sigue sin respuesta. Arely salió 4:13 PM (llegó 11:35 AM). Siguen: XREAL Aura sáb 21 nov 2–6 PM Laredo TX con firma; Jorge Barredo factura camioneta blanca; Liz Caja Chica pagarés HOY; Klar; Totalplay $1,469.82; Inbursa; Tesla; March visto bueno y Disney+ triple.",
+ "det": "wa-hourly-2026-11-19-1626.md",
+ "ts": "4:45 PM"
+},
+{
+ "id": "w-1119-1430-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / March / Jorge Barredo",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 2:30 PM (Juan's; solo lista visible, no se abrió ningún chat): nada nuevo desde la 1:26 (contador 38). Siguen: VA CIRCUITO material de la Sra. Elsy Ripoll (ya no tiene caso que vayas); March: XREAL Aura llegan sáb 21 nov 2–6 PM con firma en Laredo, TX (a nombre de Amanda Tevino); Jorge Barredo factura camioneta blanca; Klar activar crédito; Liz Caja Chica pagarés HOY jue 19; Totalplay $1,469.82; Inbursa tarjeta nueva; Tesla mensaje en app; March visto bueno «aprobar l…» y Disney+ triple.",
+ "det": "wa-hourly-2026-11-19-1430.md",
+ "ts": "2:32 PM"
+},
+{
+ "id": "w-1119-1326-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / March / Jorge Barredo",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 1:26 PM (Juan's; solo lista visible, no se abrió ningún chat): nada nuevo urgente desde las 12:24 (contador 38). Siguen: VA CIRCUITO material de la Sra. Elsy Ripoll (dicen que ya no tiene caso que vayas); March: XREAL Aura llegan sáb 21 nov 2–6 PM con firma en Laredo, TX (a nombre de Amanda Tevino); Jorge Barredo factura camioneta blanca; Klar activar crédito; Liz Caja Chica pagarés HOY jue 19; Totalplay $1,469.82; Inbursa tarjeta nueva; Tesla mensaje en app; March visto bueno «aprobar l…» y Disney+ triple; O.Mary Perera $44,590. Cerrado: Alvaro Rosas «Nada gracias».",
+ "det": "wa-hourly-2026-11-19-1326.md",
+ "ts": "1:28 PM"
+},
+{
+ "id": "w-1119-1224-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Alvaro Rosas / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 12:24 PM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO VA CIRCUITO 11:39 (8 sin leer) Ángeles: «Por eso estoy comentando que ya no tiene caso que vaya» (sigue lo del material de la Sra. Elsy Ripoll). NUEVO Alvaro Rosas 12:08 (1 sin leer): «No». March 11:25 (4 sin leer): XREAL Aura llegan sáb 21 nov 2–6 PM con firma, entrega en Laredo, TX a nombre de Amanda Tevino. Siguen: Jorge Barredo factura camioneta blanca; Klar activar crédito; Liz Caja Chica pagarés HOY jue 19; Totalplay $1,469.82; Inbursa tarjeta nueva; Tesla mensaje en app; Manufactura VAC «Pendientes de mañana»; March visto bueno «aprobar l…» y cobro triple Disney+; O.Mary Perera $44,590. Contador 39.",
+ "det": "wa-hourly-2026-11-19-1224.md",
+ "ts": "12:26 PM"
+},
+{
+ "id": "w-1119-1124-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Jorge Barredo / Klar",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 11:24 AM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO VA CIRCUITO 11:16 (1 sin leer) Yatziri Citlaly: «Buen día no han pasado el material de la Señora Elsy Ripoll». NUEVO Jorge Barredo 10:38: «Disculpa Jorgito sabes qué pasó con la factura de la camioneta blanca?» (sin respuesta visible). Klar 11:02: recordatorio otra vez, faltan pasos para activar el crédito. Siguen: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Liz Caja Chica: recoger pagarés HOY jue 19; Memes and Sht (reenvío Circuito, 2); Tesla mensaje en app; Totalplay $1,469.82; Inbursa tarjeta nueva; O.Mary Perera $44,590; Areli Help 2 latas de PIB; FACEBOOK VA cotización celosía Saul Cervera. Contador 39.",
+ "det": "wa-hourly-2026-11-19-1124.md",
+ "ts": "11:25 AM"
+},
+{
+ "id": "w-1119-1030-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "REDES VA PRIVADO / March / Liz Caja Chica",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 10:30 AM (Juan's; solo lista visible, no se abrió ningún chat): nada urgente nuevo. REDES VA PRIVADO 10:30 Ruben Aldana «Muchas gracias» (solo agradecimiento). Surtido tienda Herramax: Don Charlie 9:35 dice que jaladera y sellapolvo ya están en piso de venta (cerrado). Siguen: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Liz Caja Chica: recoger pagarés HOY jue 19; Memes and Sht (reenvío Circuito, 2); Tesla mensaje en app; Totalplay $1,469.82; Klar; Inbursa tarjeta nueva; O.Mary Perera $44,590; Areli Help 2 latas de PIB; FACEBOOK VA cotización celosía Saul Cervera.",
+ "det": "wa-hourly-2026-11-19-1030.md",
+ "ts": "10:32 AM"
+},
+{
+ "id": "w-1119-0930-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / Liz Caja Chica / Memes and Sht",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 9:30 AM (Juan's; solo lista visible, no se abrió ningún chat): nada nuevo desde las 8:29 (contador 40, bajó de 42). Siguen sin leer: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Memes and Sht (reenvío Circuito, 2); Tesla mensaje en app (1); San Aluminiero, Surtido tienda Herramax, Manufactura VAC y VA CIRCUITO marcados no leídos. Liz Caja Chica: recoger pagarés HOY jue 19; Totalplay $1,469.82; Klar; Inbursa tarjeta nueva; O.Mary Perera $44,590; Areli Help 2 latas de PIB; FACEBOOK VA cotización celosía Saul Cervera.",
+ "det": "wa-hourly-2026-11-19-0930.md",
+ "ts": "9:30 AM"
+},
+{
+ "id": "w-1119-0829-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Hades & Mauricio / March",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 19 nov 8:29 AM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO Hades & Mauricio 3:38 AM (2 sin leer) «Hades: 105» (sin contexto). Siguen: March pide tu visto bueno para «aprobar l…» (ayer 9:05 PM, 3 sin leer); Liz Caja Chica: recoger pagarés HOY jue 19; Memes and Sht (reenvío Circuito); Tesla mensaje en app; Surtido tienda Herramax camioneta jaladeras/sellapolvos; VA CIRCUITO «No hay trabajo»; Manufactura VAC pendientes; Areli Help 2 latas de PIB; Totalplay $1,469.82; Klar; Inbursa; O.Mary Perera $44,590.",
+ "det": "wa-hourly-2026-11-19-0829.md",
+ "ts": "8:31 AM"
+},
+{
+ "id": "w-1118-2125-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March / Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 18 nov 9:25 PM (Juan's; solo lista visible, no se abrió ningún chat): NUEVO March 9:05 PM (3 sin leer) «Necesito tu visto bueno para: aprobar l…» — pide tu aprobación de algo (texto cortado). NUEVO Mau y Juan 8:49 PM: reenvío de Vidrios y Aluminios Circuito «Estamos e…». Siguen: Areli Help llamada perdida (6:45 PM), Surtido tienda Herramax camioneta jaladeras/sellapolvos (3:34), Lizzeth RH retención caja de ahorros (4:00), VA CIRCUITO «No hay trabajo» (4:36), Manufactura VAC «Pendientes de mañana» (4:38), Tesla mensaje en app (5:05), March Disney+ triple, Liz Caja Chica pagarés jue 19, Totalplay $1,469.82, Klar, Inbursa, O.Mary Perera $44,590.",
+ "det": "wa-hourly-2026-11-18-2125.md",
+ "ts": "9:26 PM"
+},
+{
+ "id": "w-1118-2027-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 18 nov 8:27 PM (Juan's; solo lista visible, no se abrió ningún chat): nada urgente nuevo. Nuevo sin leer: Memes and Sht 2 (7:35, link compartido de Vidrios y Aluminios Circuito). Siguen: Areli Help llamada perdida (6:45 PM) y 2 latas de PIB, Surtido tienda Herramax camioneta jaladeras/sellapolvos (3:34), Lizzeth RH retención caja de ahorros (4:00), VA CIRCUITO «No hay trabajo» (4:36), Manufactura VAC «Pendientes de mañana» (4:38), Tesla mensaje en app (5:05), March Disney+ triple, Liz Caja Chica pagarés jue 19, Totalplay $1,469.82, Klar, Inbursa, O.Mary Perera $44,590.",
+ "det": "wa-hourly-2026-11-18-2027.md",
+ "ts": "8:29 PM"
+},
+{
+ "id": "w-1118-1927-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Areli de Jesús campos cruz Help",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Ronda mié 19:27 (Juan's; sin abrir chats nuevos): NUEVO Areli Help 6:45 PM llamada de voz perdida de Areli (devolver si hace falta; sigue lo de las 2 latas de PIB desde 1:36 PM). Plinio Lavin ya leído (atendido). Siguen: Surtido tienda Herramax camioneta jaladeras/sellapolvos (3:34), Lizzeth RH retención caja de ahorros (4:00), VA CIRCUITO «No hay trabajo» (4:36), Manufactura VAC «Pendientes de mañana» (4:38), Tesla mensaje en app (5:05), March Disney+ triple, Liz Caja Chica pagarés jue 19, Totalplay $1,469.82, Klar, Inbursa, O.Mary Perera $44,590.",
+ "det": "wa-hourly-2026-11-18-1927.md",
+ "ts": "7:33 PM"
+},
+{
+ "id": "w-1118-1823-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Plinio Lavin / VA CIRCUITO / Manufactura VAC",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 18 nov 6:23 PM (Juan's; home's pro offline): Plinio Lavin (2 SIN LEER 6:23) «Ya llegueeeee» y «Open sesamoooooo» — ya llegó y quiere que le abran. VA CIRCUITO 4:36 (SIN LEER) Ángeles: «No hay trabajo». Manufactura VAC 4:38 (SIN LEER): «Pendientes de mañana» del mostrador (contenido no visto). Tesla 5:05 (SIN LEER): mensaje nuevo en la app. Mau y Juan 6:05: «Súper» (sin pendiente). Siguen: Surtido tienda Herramax camioneta por jaladeras y sellapolvos (Carlos 3:34), Lizzeth RH última retención caja de ahorros (4:00), March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito, Inbursa recoger tarjeta.",
+ "det": "wa-hourly-2026-11-18-1823.md",
+ "ts": "6:28 PM"
+},
+{
+ "id": "w-1118-1726-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO / Manufactura VAC / Tesla",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 18 nov 5:26 PM (Juan's; home's pro offline; sin abrir chats, solo vista previa): VA CIRCUITO 4:36 (3 SIN LEER) Ángeles: «No hay trabajo» — ver si es respuesta a los pendientes de mañana que pidió Yatziri. Manufactura VAC 4:38 (SIN LEER): el mostrador de Vidrios y Aluminios Circuito mandó «Pendientes de mañana» (contenido no visto). Tesla 5:05 (SIN LEER): aviso de mensaje nuevo en la app (posible lo de Conectividad premium). San Aluminiero 5:24: «Ok gracias». Siguen: Surtido tienda Herramax camioneta por jaladeras y sellapolvos (Carlos 3:34), Lizzeth RH última retención caja de ahorros (4:00), March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito, Inbursa recoger tarjeta.",
+ "det": "wa-hourly-2026-11-18-1726.md",
+ "ts": "5:40 PM"
+},
+{
+ "id": "w-1118-1623-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Surtido tienda Herramax",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ronda mié 18 nov 4:23 PM (Juan's; home's pro offline; sin abrir chats): Surtido tienda Herramax 3:34 (SIN LEER) Carlos pide mandar una camioneta por jaladeras y sellapolvos. San Aluminiero 4:15 (SIN LEER): «de aquí al sábado no se podría» (sin contexto completo). Lizzeth RH 4:00 pregunta cuándo es la última retención de la caja de ahorros. Siguen: Yatziri pide tus pendientes de mañana (VA CIRCUITO), March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito, Inbursa recoger tarjeta.",
+ "det": "wa-hourly-2026-11-18-1623.md",
+ "ts": "4:27 PM"
+},
+{
+ "id": "w-1118-1426-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ronda mié 18 nov 2:26 PM (Juan's; home's pro offline; sin abrir chats): VA CIRCUITO 2:00 (4 sin leer) Ángeles pide que don Enrique lleve la camioneta hoy en el horario que indicó (no se ve en la vista previa; hoy no le da tiempo de ir). O.Mary Perera 1:29: sigue esperando que le avises cuando esté en su lugar para llevarle $44,590. Nuevos sin leer: March 2:04 (foco BERCOL llega hoy), Amazon México 2:21 (paquete entregado). Siguen: March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito.",
+ "det": "wa-hourly-2026-11-18-1426.md",
+ "ts": "2:27 PM"
+},
+{
+ "id": "w-1118-1329-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "O.Mary Perera",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Ronda mié 18 nov 1:29 PM (Juan's; home's pro offline; sin abrir chats): O.Mary Perera: llevarle $44,590 (rentas oct + nov) ~2 PM cuando ella confirme que está en su lugar. VA CIRCUITO 1:20 (3 sin leer): «Mándan esto de la Changan». Siguen: March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, Klar activar crédito tarjeta física.",
+ "det": "wa-hourly-2026-11-18-1329.md",
+ "ts": "1:31 PM"
+},
+{
+ "id": "w-1118-1222-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 18 nov 12:25 PM (Juan's; home's pro offline; sin abrir chats): sin urgentes nuevos. Nuevo: Klar (11:28) pide finalizar la activación de tu crédito en la app para enviar la tarjeta física; O.Mary Perera (12:24) dice «ya tengo el dinero jeje». Siguen: March posible cobro triple Disney+, pagarés Liz jue 19 nov, Totalplay $1,469.82, VA CIRCUITO.",
+ "det": "wa-hourly-2026-11-18-1222.md",
+ "ts": "12:25 PM"
+},
+{
+ "id": "w-1118-1122-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Ronda mié 18 nov 11:22 AM (Juan's; home's pro offline): NUEVO March 11:25 (sin leer): «Hoy se cobró Disney+ tres veces…» — posible cobro triple de Disney+; revisa tarjeta/cuenta (en correo solo aparece un cargo de $2,839 a las 3:48 AM). VA CIRCUITO 10:46 Ángeles: agenda en proceso, camioneta la recogen más tarde, Lilian Carrillo el viernes, horarios después. Liz 11:16 va a llevar la renta.",
+ "det": "Pendientes: Disney+ triple · pagarés jue 19 · Totalplay $1,469.82 · VA CIRCUITO (Changan, herrajes Elsy Ripoll, agenda/Lilian Carrillo) · Manufactura VAC · FACEBOOK VA celosía Saul Cervera",
+ "ts": "11:22 AM"
+},
+{
+ "id": "w-1118-1022-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Ronda mié 18 nov 10:22 AM (Juan's; home's pro offline): Liz Caja Chica pide recoger los pagarés el JUEVES 19 nov (no el 20) para que Irving los lleve el 20 temprano; en su chat hay un borrador de nota de voz de 3:26 sin enviar. Totalplay $1,469.82 sigue sin leer.",
+ "det": "Pendientes: pagarés jue 19 · borrador voz Liz · Totalplay · VA CIRCUITO (Changan, herrajes Elsy Ripoll, agenda Lilian Carrillo) · Manufactura VAC · FACEBOOK VA celosía Saul Cervera"
+},
+{
+ "id": "w-1118-0922-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Totalplay Cobranza",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 18 nov 9:22 AM (Juan's; home's pro offline; pantalla bloqueada, lectura por accesibilidad): NUEVO Totalplay Cobranza 8:53 AM avisa que se acerca la fecha límite de pago de la factura de $1,469.82 (sigue sin leer). Liz Caja Chica CERRADO: las comisiones no salen del resguardo de la renta y mandó «Cobranzas Actualizadas» 8:50; pagarés el 19 nov. Siguen: VA CIRCUITO (Changan, herrajes Elsy Ripoll, agenda/Lilian Carrillo), Manufactura VAC, FACEBOOK VA celosía Saul Cervera, Sweet home disfraz de gato.",
+ "det": "wa-hourly-2026-11-18-0922.md",
+ "ts": "9:22 AM"
+},
+{
+ "id": "w-1118-0830-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Ronda mié 18 nov 8:30 AM (Juan's; home's pro offline; no se abrió ningún chat nuevo): Liz Caja Chica 8:27 AM te recordó que tiene $15,889 de resguardo de renta no fiscal por si de ahí salen las comisiones de $11,500; espera tu respuesta (pagarés el 19 nov). VA CIRCUITO 7:48 AM Freddy: lo de Luis Álvarez ya está listo y ya pagó (cerrado). Paca: social, sin acción. Siguen: camioneta Changan, herrajes de doña Elsy Ripoll, agenda/doña Lilian Carrillo, Manufactura VAC foto de pendientes, March Beats/Liverpool 0890202712, FACEBOOK VA cotización Saul Cervera, disfraz de gato Sweet home.",
+ "det": "wa-hourly-2026-11-18-0830.md",
+ "ts": "8:46 AM"
+},
+{
+ "id": "w-1117-2128-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 9:28–9:37 PM (Juan's; home's pro offline): nada urgente nuevo. March (8:56 PM): los Beats Powerbeats Fit salen entregados hoy 12:10 (UPS/eBay), revisa si los dejaron; XREAL Aura #MG58783 en camino, guía UPS 1Z6V540V4299402955 sin fecha estimada. Paca del Bienestar: Rosali propone no ir a Xmatkuil el jueves y solo al jazz el viernes; Jose Sabido no puede ir jueves ni viernes. Siguen abiertos: VA CIRCUITO herrajes/material de doña Elsy Ripoll; Changan (camioneta) sin confirmación de recogida; Surtido tienda Herramax (llamada de atención a Luis Ojeda); carta de entrega y saldo de Luis Alvarez; horarios de la agenda de mañana; FACEBOOK VA cotización celosía Saul Cervera; Manufactura VAC «Pendientes de mañana»; Sweet home Arely sin contestar lo del disfraz; Open ••9516 vencía hoy ($2,527); mandarle a Angeles el promedio de la nómina; doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, Plinio Lavin mié 18, Klar.",
+ "det": "wa-hourly-2026-11-17-2128.md",
+ "ts": "9:37 PM"
+},
+{
+ "id": "w-1117-2028-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 8:28–8:31 PM (Juan's; home's pro offline): nada urgente nuevo. Siguen abiertos: VA CIRCUITO herrajes/material de doña Elsy Ripoll; Changan (camioneta, límite 5:30 PM) sin confirmación de recogida; Surtido tienda Herramax 5:33 PM llamada de atención a Luis Ojeda; carta de entrega y saldo de Luis Alvarez; horarios de la agenda de mañana; FACEBOOK VA cotización celosía Saul Cervera; Manufactura VAC «Pendientes de mañana»; Sweet home Arely sin contestar lo del disfraz de gato; Open ••9516 vence hoy ($2,527); mandarle a Angeles el promedio de la nómina; doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18, Klar. Erika Lopez Gener: charla personal, sin pendiente.",
+ "det": "wa-hourly-2026-11-17-2028.md",
+ "ts": "8:31 PM"
+},
+{
+ "id": "w-1117-1922-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 7:22–7:23 PM (Juan's; home's pro offline; no se abrió ningún chat): sin actividad nueva desde las 6:29 PM (contador 34). Siguen abiertos: VA CIRCUITO herrajes/material de doña Elsy Ripoll (Mostrador 4:47; Angeles 4:55 dice que no se pidió y solo faltan herrajes); Changan (camioneta, límite 5:30 PM) sin confirmación de recogida; Surtido tienda Herramax 5:33 PM llamada de atención a Luis Ojeda; carta de entrega y saldo de Luis Alvarez (2:24 PM); horarios de la agenda de mañana (2:56 PM); FACEBOOK VA cotización celosía Saul Cervera; Manufactura VAC «Pendientes de mañana»; Sweet home Arely sin contestar lo del disfraz de gato; Open ••9516 vence hoy ($2,527); recordatorio 3 PM mandar a Angeles el promedio de la nómina. Siguen de antes: eBay/UPS, doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18 ~6:20 PM, préstamo a Jesús Aluminiero, Klar. Banco Plata es OTP (no se abrió)."
+},
+{
+ "id": "w-1117-1730-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 5:30–5:37 PM (Juan's; home's pro offline): VA CIRCUITO: Mostrador (4:47) dice pendiente el material de doña Elsy Ripoll; Angeles (4:55): «No se pidió nada, aquí tengo el material, solo herrajes» → falta aclarar quién pide los herrajes. Changan: la camioneta se debía recoger HOY antes de 5:30 PM y ya pasó la hora, sin confirmación en el chat. Surtido tienda Herramax 5:33 PM: llamada de atención a Luis Ojeda por afectar material de almacenes de piso de venta y Bruken. Herramax Mejora continua: pasaste la junta a la siguiente semana (5:10 PM). Siguen: carta de entrega y saldo de Luis Alvarez (2:24 PM), horarios de la agenda de mañana (2:56 PM), FACEBOOK VA cotización celosía Saul Cervera, Manufactura VAC «Pendientes de mañana», Sweet home (Arely no contestó lo del disfraz; ya salió 4:26 PM), Open ••9516 vence hoy $2,527, mandarle a Angeles el promedio de la nómina, doña Lilian Carrillo (borrador sin enviar), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18 ~6:20 PM, préstamo Jesús Aluminiero, Klar, paquete eBay/UPS.",
+ "det": "wa-hourly-2026-11-17-1729.md",
+ "ts": "5:37 PM"
+},
+{
+ "id": "w-1117-1629-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 4:29–4:34 PM (Juan's; home's pro offline): siguen urgentes en VA CIRCUITO: recoger la camioneta en Changan HOY antes de las 5:30 PM (aviso 3:13 PM) y la carta de entrega y saldo del cliente Luis Alvarez (Angeles, 2:24 PM); falta confirmar horarios de la agenda de mañana (2:56 PM). FACEBOOK VA: cotización de celosía con cristal transparente para Saul Cervera (desde ayer). Manufactura VAC: imagen «Pendientes de mañana» (3:20 PM). Sweet home: Arely salió a las 4:26 PM y no contestó lo del disfraz de gato (2:13 PM). ZaMen 4:25 PM Pabs: «Ya se va Arely». Open ••9516 vence hoy ($2,527). Recordatorio 3:00 PM: mandarle a Angeles el promedio de la nómina. Siguen: doña Lilian Carrillo (borrador sin enviar), Herramax Mejora continua (René «Puedo hoy»), Sr. Luis Sosa, Memorae Herramax, March, Plinio Lavin mié 18 ~6:20 PM, préstamo Jesús Aluminiero, Klar, paquete eBay/UPS. Banco Plata 6 sin abrir (códigos OTP).",
+ "det": "wa-hourly-2026-11-17-1629.md",
+ "ts": "4:34 PM"
+},
+{
+ "id": "w-1117-1525-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 3:25–3:41 PM (Juan's; home's pro offline): NUEVO VA CIRCUITO: recoger la camioneta en Changan HOY antes de las 5:30 PM (aviso 3:13 PM); Angeles 2:56 PM mandó la agenda de mañana (lo que no tiene horario está por confirmar); carta de entrega y saldo del cliente Luis Alvarez (2:24 PM). FACEBOOK VA 3:13 PM: Presu 18427 Claudia Canto (PDF, sin abrir); Saul Cervera sigue esperando cotización de celosía (cristal transparente). Manufactura VAC 3:20 PM: imagen «Pendientes de mañana» (no cargó). Recordatorio 3:00 PM: mandarle a Angeles el promedio de la nómina. Open ••9516 vence hoy. Siguen: visita doña Lilian Carrillo (hay BORRADOR sin enviar en VA CIRCUITO), Sr. Luis Sosa saldo, Herramax Mejora continua (René «Puedo hoy»), March 1 chamarra, Plinio Lavin mié 18 ~6:20 PM, Klar. Cerrado: comisiones octubre de O. Freddy (ya contestaste). Pantalla de Juan's se bloqueó ~3:40 PM.",
+ "det": "wa-hourly-2026-11-17-1525.md",
+ "ts": "3:41 PM"
+},
+{
+ "id": "w-1117-1428-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 2:28–2:48 PM (Juan's; home's pro offline; PARCIAL: la pantalla se bloqueó ~2:40 y no se pudo seguir): NUEVO VA CIRCUITO 2:24 PM Angeles: «Les encargo la carta de entrega del cliente Luis Alvarez y su saldo» (pendiente de oficina/Mostrador). Cerrado: obra de don Jesús Gómez; Angeles dice que mié 18 y jue 19 trabajan ahí de 11 AM a 5 o 6 PM. March (2:04 PM): paquete eBay/UPS hoy (ya entregado 12:10 PM). Gabriela Castillo: nada que hacer. Sin responder: Sweet home, Arely, disfraz de gato (2:13 PM). Borrador sin enviar en VA CIRCUITO. Pantalla de Juan's bloqueada: las próximas rondas no podrán leer WhatsApp hasta desbloquear.",
+ "det": "Archivo wa-hourly-2026-11-17-1428.md"
+},
+{
+ "id": "w-1117-1323-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 1:23–1:44 PM (Juan's; home's pro offline; no se abrió ningún chat): NUEVO VA CIRCUITO 1:41 PM: «Angeles buenas tardes en cuanto puedas me compartes tus pendientes de mañana» (esperando a Angeles). Sigue abierto: Mostrador 12:03 PM, don Jesús Gómez pregunta cuándo terminan la obra, nadie ha dado fecha. No leídos: Surtido tienda Herramax 3 (Carlos Madariaga ofrece apoyo), ZaMen 3, Herramax Mejora continua 1, Sweet home 3, Reparto de tienda 6. Borrador sin enviar en VA CIRCUITO.",
+ "det": "Archivo wa-hourly-2026-11-17-1323.md"
+},
+{
+ "id": "w-1117-1229-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 12:29–12:34 PM (Juan's; home's pro offline): NUEVO VA CIRCUITO 12:03 PM, Mostrador: don Jesús Gómez sigue preguntando cuándo terminan la obra (falta bastante) y piden confirmar para dar respuesta al cliente; nadie ha contestado. March 1 sin leer (Open ••9516 vence hoy $2,527; la hoja TC ya la marca en $0). Banco Plata 5 (OTP). Cerrado: camioneta Changan ya pagada (Freddy 8:47); Arely ya entró (11:08). VA CIRCUITO sigue con BORRADOR sin enviar. Siguen: visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa saldo; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Manufactura VAC foto pendientes; disfraz de gato a Yatsi jue 19; Klar; Ahorro Areli.",
+ "det": "wa-hourly-2026-11-17-1229.md",
+ "ts": "12:35 PM"
+},
+{
+ "id": "w-1117-1129-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 11:29–11:33 AM (Juan's; home's pro offline; solo primeros 10 chats por accesibilidad, no se abrió ninguno): no leídos visibles Banco Plata 5 (OTP, solo en el teléfono) y March 1 (11:25: Open ••9516 vence hoy $2,527; la hoja TC ya la marca en $0, confirma si ya pagaste). Contador Chats 29 (a las 10:22 eran 27). Cerrado: Sam avisó «ya le abrimos a Areli» (11:08). VA CIRCUITO sigue con BORRADOR sin enviar: mándalo o bórralo. Siguen: VA CIRCUITO visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Klar activar crédito; Ahorro Areli foto libreta.",
+ "det": "wa-hourly-2026-11-17-1129.md",
+ "ts": "11:35 AM"
+},
+{
+ "id": "w-1117-1022-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 10:22–10:25 AM (Juan's; home's pro offline; solo primeros 10 chats, no se abrió ninguno): sin urgentes nuevos; ningún chat visible con globo de no leído (Plata y Paca ya leídos en otro dispositivo); contador Chats 27 (a las 9:23 eran 30), el resto de la lista no se vio. VA CIRCUITO sigue con BORRADOR sin enviar («Buen día. Pendientes sueltos…»): mándalo o bórralo. Siguen: VA CIRCUITO visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Klar activar crédito; Ahorro Areli foto libreta; Pagos: Open hoy.",
+ "det": "wa-hourly-2026-11-17-1022.md",
+ "ts": "10:25 AM"
+},
+{
+ "id": "w-1117-0923-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 17 nov 9:23–9:31 AM (Juan's; home's pro offline; solo primeros 10 chats por accesibilidad, no se abrió ninguno): no leídos visibles Plata 1 (aviso de pago, cuadra con Plata 20 nov), Paca del Bienestar 2 (sticker de Jose Sabido), Banco Plata 3 (OTP, informativo). Dock 30 no leídos. VA CIRCUITO tiene un BORRADOR sin enviar («Buen día. Pendientes sueltos…» 9:00 a.m.): mándalo o bórralo. Siguen: VA CIRCUITO visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; Herramax calidad; March 1 chamarra; Plinio Lavin mié 18 ~6:20 PM; Klar activar crédito; Ahorro Areli foto libreta.",
+ "det": "wa-hourly-2026-11-17-0923.md",
+ "ts": "9:31 AM"
+},
+{
+ "id": "w-1117-0827-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda NO leída"
+ },
+ "txt": "Ronda mar 17 nov 8:27–8:33 AM (Juan's; home's pro offline): NO se pudo leer WhatsApp — macOS bloqueó a Grok Bot («prevented from modifying apps»). El Dock marca 29 no leídos (anoche 28): hay ≥1 mensaje nuevo sin ver. Siguen abiertos: VA CIRCUITO visita a doña Lilian Carrillo (ayer 3:35 PM); FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; don Jesús Gómez hoy; Herramax calidad; March 1 chamarra; Klar; Ahorro Areli; Open hoy. Hace falta permitir a Grok Bot en Privacidad y seguridad (Automatización/Gestión de apps) en Juan's o prender home's pro.",
+ "det": "wa-hourly-2026-11-17-0827.md",
+ "ts": "8:33 AM"
+},
+{
+ "id": "w-1116-2127-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 9:27–9:31 PM (Juan's; home's pro no se intentó; lectura solo por captura de la lista, no se abrió ningún chat): sin urgentes nuevos; contador Chats 28 igual. Tú ya mandaste recibo_17.11.2026.pdf a Ahorro Areli (8:30 PM). Siguen: VA CIRCUITO agendar visita a doña Lilian Carrillo; FACEBOOK VA cotización Saul Cervera; Sr. Luis Sosa paga saldo cuando repare el albañil; ir a Herramax (calidad urgente); Klar; Manufactura VAC (foto de pendientes); Pagos: Mifel y Totalplay hoy, Open mar 17.",
+ "det": "wa-hourly-2026-11-16-2127.md",
+ "ts": "9:27 PM"
+},
+{
+ "id": "w-1116-2127-march",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "pendiente (solo vista previa)"
+ },
+ "txt": "March 8:56 PM: «Solo queda 1 chamarra, la del pedido 0…» (texto cortado; solo vista previa). Revisa si hay que confirmar o recoger.",
+ "det": "wa-hourly-2026-11-16-2127.md",
+ "ts": "8:56 PM"
+},
+{
+ "id": "w-1116-2023-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 8:23–8:30 PM (Juan's; home's pro offline; no se abrió ningún chat): sin mensajes entrantes nuevos desde la ronda de las 7:22 PM; contador Chats 28 igual; lo último fue tu sticker a Plinio Lavin (6:27 PM). Siguen: VA CIRCUITO agendar visita a doña Lilian Carrillo (3:35 PM); FACEBOOK VA cotización celosía a Saul Cervera (3:36 PM); Sr. Luis Sosa paga saldo cuando el albañil repare; don Jesús Gómez mar 17; Memorae promos Herramax (5:06 PM); Manufactura VAC foto de pendientes; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; Klar; Ahorro Areli; pagos Mifel y Totalplay hoy, Open mar 17.",
+ "det": "wa-hourly-2026-11-16-2023.md",
+ "ts": "8:26 PM"
+},
+{
+ "id": "w-1116-1922-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 7:22–7:30 PM (Juan's; home's pro offline; pantalla bloqueada pero se leyó por accesibilidad): sin mensajes entrantes nuevos desde las 6:30 PM; Mau y Juan ya lo contestaste (7:21 PM «Estamos yendo a H&M»). Cerrado: llevar al niño (Roddolfo, 6:09 PM en camino). Nuevo/informativo: Plinio Lavin quedó el mié 18 nov ~6:20 PM. Siguen: VA CIRCUITO agendar visita a doña Lilian Carrillo (puertas cuarto de máquinas, 3:35 PM); FACEBOOK VA cotización celosía a Saul Cervera (3:36 PM); Sr. Luis Sosa no paga saldo hasta que el albañil repare por fuera; don Jesús Gómez mar 17; Memorae promos Herramax (5:06 PM); Manufactura VAC foto de pendientes; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; Klar; Ahorro Areli; pagos Mifel y Totalplay hoy, Open mar 17. Contador 28. Tesla 5:05 PM solo vista previa.",
+ "det": "wa-hourly-2026-11-16-1922.md",
+ "ts": "7:22 PM"
+},
+{
+ "id": "w-1116-1922-plinio",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Plinio Lavin",
+  "verificado": true,
+  "nota": "informativo"
+ },
+ "txt": "Plinio Lavin 6:26 PM: quedaron de verse el mié 18 nov como a las 6:20 PM («SUPER POSIBLE»). Informativo.",
+ "det": "wa-hourly-2026-11-16-1922.md",
+ "ts": "6:27 PM"
+},
+{
+ "id": "w-1116-1631-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 4:31–4:40 PM (Juan's; home's pro offline): atendiste desde el teléfono Mau y Juan, Paca del Bienestar y Match Veronica. Liverpool (bot) cerró la conversación. Siguen: Klar, Ahorro Areli, Manufactura VAC (foto de pendientes), préstamo Jesús Aluminiero (lo ve Ángeles), disfraz de gato para Yatsi el jue 19, borrar borradores en Sweet home y en Angeles Vidrios.",
+ "det": "wa-hourly-2026-11-16-1631.md",
+ "ts": "4:31 PM"
+},
+{
+ "id": "w-1116-1631-lilian",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "VA CIRCUITO 3:35 PM: doña Lilian Carrillo pide que vayan a ver cómo sujetar las puertas de aluminio del cuarto de máquinas (mandó fotos). Hay que agendar la visita.",
+ "det": "wa-hourly-2026-11-16-1631.md",
+ "ts": "3:35 PM"
+},
+{
+ "id": "w-1116-1631-saul",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "FACEBOOK VA",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "FACEBOOK VA 3:16–3:36 PM: Saul Cervera (de Rubén) pide cotizar un detalle de celosía de aluminio con cristal transparente. Falta la cotización.",
+ "det": "wa-hourly-2026-11-16-1631.md",
+ "ts": "3:36 PM"
+},
+{
+ "id": "w-1116-1631-sosa",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "VA CIRCUITO 1:10 PM: Sr. Luis Sosa dice que no paga el saldo hasta que el albañil repare por fuera. Sigue pendiente.",
+ "det": "wa-hourly-2026-11-16-1631.md",
+ "ts": "1:10 PM"
+},
+{
+ "id": "w-1116-1424-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda parcial"
+ },
+ "txt": "Ronda lun 16 nov 2:24–2:43 PM (Juan's; home's pro offline; PARCIAL: la pantalla se bloqueó ~2:40): March (2:04 PM) dice que la promo Black Friday de XREAL NO baja la Aura (sigue $1,099 USD hasta diciembre) — con eso se contesta lo pendiente de la Aura. VA CIRCUITO (1:10 PM, 3 sin leer): Ángeles reenvió un video de 24 s que no se alcanzó a ver (vista previa «Sr luis sosa. Quedó que el alb…»). Liverpool era el bot y cerró la conversación. Sin leer antes de abrir: The Home Depot México 2. Llegaron 2 mensajes a Mau y Juan (2:32–2:33) sin leer.",
+ "det": "wa-hourly-2026-11-16-1424.md",
+ "ts": "2:43 PM"
+},
+{
+ "id": "w-1116-1424-va-video",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "VA CIRCUITO 1:10 PM: Ángeles reenvió un video de 24 s (3 mensajes sin leer, texto completo no visto; vista previa «Sr luis sosa. Quedó que el alb…»). Revísalo.",
+ "det": "wa-hourly-2026-11-16-1424.md",
+ "ts": "1:10 PM"
+},
+{
+ "id": "w-1116-1223-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 12:23–12:35 PM (Juan's; home's pro offline): Paca del Bienestar (12:32): el plan del jueves en la tarde no les queda a Ruben y compañía; proponen vernos después del viernes para café o cena. Manufactura VAC (12:15): llegó la agenda de mañana mar 17 (Omar Lara 10 am; Murillo 10 am; Luis A. 3 pm; Alberto Solís 2:30–3 pm; Taller Jesús). VA CIRCUITO: Ángeles ya contestó «Inalámbrica» sobre la obra de Omar Lara. Siguen: Mary Llamadas, March (feriado/pagos mañana), Erika, Klar, Moniman, XREAL Aura, Ahorro Areli, decirle a tu papá lo de su línea.",
+ "det": "wa-hourly-2026-11-16-1223.md",
+ "ts": "12:33 PM"
+},
+{
+ "id": "w-1116-1223-paca",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Paca del Bienestar",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "Paca del Bienestar 12:32 PM: el plan del jueves en la tarde no les queda a Ruben y compañía (su semana más pesada); proponen vernos después del viernes para café o cena. Contesta si te late otra fecha.",
+ "det": "wa-hourly-2026-11-16-1223.md",
+ "ts": "12:32 PM"
+},
+{
+ "id": "w-1116-1132-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 11:32–11:40 AM (Juan's; home's pro offline): Mary Llamadas (11:27) espera que le contestes cómo verificar que una empresa de turismo es legítima. March (11:25): hoy no hay FIX por feriado (DOF $18.5525; para dólares de hoy se usa $18.6188); Mifel y Totalplay (y la Tesla vencida ayer) se pueden pagar mañana mar 17 por la app sin recargos; mañana vence TC Open. VA CIRCUITO: va Josué a las 12 con la Sra. Lía; Ángeles lleva la factura de brocas FAB'S. Siguen: Erika (te marca por el tip), Manufactura VAC sin respuesta, Klar, Moniman, XREAL Aura (March), Ahorro Areli, decirle a tu papá lo de su línea.",
+ "det": "wa-hourly-2026-11-16-1132.md",
+ "ts": "11:32 AM"
+},
+{
+ "id": "w-1116-1132-mary",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mary Llamadas",
+  "verificado": true,
+  "nota": "1:1 · pendiente"
+ },
+ "txt": "Mary Llamadas 11:27 AM: pregunta cómo confirmar que una empresa de turismo es legítima y no estafa (su mamá quiere que investigues más). Te espera.",
+ "det": "wa-hourly-2026-11-16-1132.md",
+ "ts": "11:27 AM"
+},
+{
+ "id": "w-1116-1132-march-feriado",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "March 11:25 AM: por el feriado bancario Mifel, Totalplay y la Tesla se pueden pagar mañana mar 17 sin recargos (también vence TC Open mañana).",
+ "det": "wa-hourly-2026-11-16-1132.md",
+ "ts": "11:25 AM"
+},
+{
+ "id": "w-1116-1023-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 10:23–10:35 AM (Juan's; home's pro offline): Erika Lopez Gener contestó 10:14 «Te marco» a tu «llámame cuando puedas» (9:57): está por llamarte por lo del tip. VA CIRCUITO: Alberto Solís no puede hoy, se reprograma para mañana 2:30–3:00 pm (lo lleva Ángeles; subió foto de la agenda de mañana 10:30). Siguen: hoy pagar Mifel y Totalplay, mañana TC Open; Manufactura VAC sin respuesta a lo preguntado 9:25; Klar; Moniman; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Ahorro Areli.",
+ "det": "wa-hourly-2026-11-16-1023.md",
+ "ts": "10:23 AM"
+},
+{
+ "id": "w-1116-1023-erika-llamada",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Erika Lopez Gener",
+  "verificado": true,
+  "nota": "1:1 · pendiente"
+ },
+ "txt": "Erika Lopez Gener 10:14 AM: contestó «Te marco» a tu «Amiga que bueno, llámame cuando puedas» (9:57). Contesta su llamada para lo del tip.",
+ "det": "wa-hourly-2026-11-16-1023.md",
+ "ts": "10:14 AM"
+},
+{
+ "id": "w-1116-1023-va-solis",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "informativo"
+ },
+ "txt": "VA CIRCUITO (10:22–10:30): Alberto Solís no puede hoy; quedó para mañana de 2:30 a 3:00 pm (Ángeles lo atiende y subió la foto de la agenda de mañana). Falta confirmar quién fue hoy a la ventanita de Chuburná.",
+ "det": "wa-hourly-2026-11-16-1023.md",
+ "ts": "10:30 AM"
+},
+{
+ "id": "w-1116-0924-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 9:24–9:41 AM (Juan's; home's pro offline): sin urgentes nuevos. Klar (8:56) insiste otra vez: completa la activación del crédito en la app. Manufactura VAC: a las 9:25 se mandó la pregunta de pendientes de hoy (foto del sábado) y nadie ha contestado. Siguen: hoy pagar Mifel y Totalplay, mañana TC Open; quién va hoy a la ventanita de VA CIRCUITO en Chuburná; Erika (tip); March espera sobre XREAL Aura; don Jesús Gómez mañana (VA CIRCUITO).",
+ "det": "wa-hourly-2026-11-16-0924.md",
+ "ts": "9:40 AM"
+},
+{
+ "id": "w-1116-0924-klar",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Klar",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "Klar 8:56 AM: tu proceso de activación de crédito sigue pendiente; entra a la app de Klar (el envío de la tarjeta física requiere completarlo).",
+ "det": "wa-hourly-2026-11-16-0924.md",
+ "ts": "8:56 AM"
+},
+{
+ "id": "w-1116-0832-erika-tip",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Erika Lopez Gener",
+  "verificado": true,
+  "nota": "1:1 · pendiente"
+ },
+ "txt": "Erika Lopez Gener 8:03 AM: contestó a tu mensaje de anoche (9:54–9:55 PM, «te quería pedir un tip»): «Hola Mau, me dormí súper temprano». Está esperando que le hagas la pregunta del tip.",
+ "det": "wa-hourly-2026-11-16-0832.md",
+ "ts": "8:03 AM"
+},
+{
+ "id": "w-1116-0832-miriam-bibiana",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Miriam Gestión Cobranza",
+  "verificado": true,
+  "nota": "1:1 · ya pagado"
+ },
+ "txt": "Miriam Gestión Cobranza 8:00 AM: comprobante Santander 16/11/2026 7:24 AM por $1,500.00 a la cuenta de Bibiana Jazmín Baas Pérez («Pago comisión Sra. Bibiana»). Informativo: la comisión ya quedó pagada.",
+ "det": "wa-hourly-2026-11-16-0832.md",
+ "ts": "8:00 AM"
+},
+{
+ "id": "w-1116-0832-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 16 nov 8:32–8:41 AM (Juan's; home's pro offline): NUEVO Erika Lopez Gener 8:03 AM contestó «Hola Mau, me dormí súper temprano» a tu mensaje de anoche del tip; espera que le hagas la pregunta. Miriam Gestión Cobranza 8:00 AM mandó el comprobante Santander 7:24 AM por $1,500 a Bibiana Jazmín Baas Pérez («Pago comisión Sra. Bibiana»): ya quedó pagada. INVEX fue publicidad. Siguen: hoy Mifel y Totalplay; mañana TC Open; VA CIRCUITO ventanita Chuburná hoy; Moniman sorteo del intercambio (le contestaste anoche con un sticker); impermeabilización con la tía; March XREAL Aura; Manufactura VAC foto de pendientes de lunes; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; don Jesús Gómez mar 17; Klar y Ahorro Areli. Contador 31.",
+ "det": "wa-hourly-2026-11-16-0832.md",
+ "ts": "8:41 AM"
+},
+{
+ "id": "w-1115-2130-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Paca del Bienestar",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 9:30–9:37 PM (Juan's): sin urgentes nuevos. Lo nuevo fue Paca del Bienestar (10 mensajes sociales sobre la Feria de Xmatkuil, sin acción; re-marcado no leído). Tú ya contestaste en Mau y Juan (9:32) y a Moniman (9:34). Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli; REDES VA PRIVADO disfraz de gato a Yatsi jue 19. Contador 30.",
+ "det": "wa-hourly-2026-11-15-2130.md",
+ "ts": "9:37 PM"
+},
+{
+ "id": "w-1115-2000-moniman",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Moniman",
+  "verificado": true,
+  "nota": "pendiente"
+ },
+ "txt": "Moniman (8:00–8:01 PM): pregunta cómo o cuándo se sortea el nombre del intercambio, porque nunca ha usado esa app (mandó un sticker). Espera tu respuesta: dile cuándo/cómo será el sorteo y explícale la app.",
+ "det": "wa-hourly-2026-11-15-2028.md",
+ "ts": "8:00 PM"
+},
+{
+ "id": "w-1115-2028-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Moniman",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 8:28–8:30 PM (Juan's): NUEVO Moniman (8:00–8:01 PM) pregunta cómo o cuándo se va a sortear el nombre del intercambio, porque nunca ha usado esa app, y mandó un sticker; espera tu respuesta (contéstale cuándo/cómo será el sorteo y explícale la app). Mau y Juan sigue no leído (último mensaje es el solar). Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli; REDES VA PRIVADO disfraz de gato a Yatsi jue 19; (social) Izzi «¿Estás en Detox social?». Contador 30.",
+ "det": "wa-hourly-2026-11-15-2028.md",
+ "ts": "8:30 PM"
+},
+{
+ "id": "w-1115-1929-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 7:29–7:31 PM (Juan's): sin actividad nueva desde las 6:30; no se abrió nada. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli; REDES VA PRIVADO disfraz de gato a Yatsi jue 19. Contador 30.",
+ "det": "wa-hourly-2026-11-15-1929.md",
+ "ts": "7:30 PM"
+},
+{
+ "id": "w-1115-1832-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 6:32–6:36 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue Mau y Juan: Izzi preguntó «Estás bien?» y «Estás en Detox social?» (6:04); ya le contestaste lo anterior, social y sin acción obligada. ZaMen ya lo leíste. Siguen: pagar TC Open y Tesla Santander, impermeabilización con la tía, VA CIRCUITO ventanita Chuburná."
+},
+{
+ "id": "w-1115-1722-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "ZaMen",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 5:22–5:29 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue ZaMen: Sam escribió «vamos al kayak» (4:46), social y sin acción. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
+ "det": "wa-hourly-2026-11-15-1722.md",
+ "ts": "5:29 PM"
+},
+{
+ "id": "w-1115-1629-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "ZaMen",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 4:29–4:32 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue ZaMen: plática social, ya salieron y nadie necesita nada. Paca del Bienestar ya lo leíste tú. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
+ "det": "wa-hourly-2026-11-15-1629.md",
+ "ts": "4:31 PM"
+},
+{
+ "id": "w-1115-1528-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 3:28–3:30 PM (Juan's; home's pro offline): sin urgentes nuevos. Lo único nuevo fue Paca del Bienestar (stickers, social, sin acción). Match Veronica ya lo leíste tú («Ya voy», 2:46) y se cerró. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
+ "det": "wa-hourly-2026-11-15-1528.md",
+ "ts": "3:30 PM"
+},
+{
+ "id": "w-1115-1423-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 2:23–2:27 PM (Juan's; home's pro offline): Match Veronica te pregunta «Llevo a Yani ? O mejor no» (2:24) para la fiesta; es social y sigue sin respuesta tuya. ZaMen ya lo leíste tú. Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 30.",
+ "det": "wa-hourly-2026-11-15-1423.md",
+ "ts": "2:27 PM"
+},
+{
+ "id": "w-1115-1331-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 1:31–1:35 PM (Juan's; home's pro offline): sin urgentes nuevos. Match Veronica (plática de planes/fiesta, sin acción) y ZaMen (maletas ya contestado: «no gracias»; stickers). Siguen: hoy pagar TC Open y Tesla Santander; Mifel y Totalplay vencen lun 16; impermeabilización con la tía; March espera respuesta sobre XREAL Aura; Manufactura VAC (foto de pendientes lunes); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Klar y Ahorro Areli. Contador 31."
+},
+{
+ "id": "w-1115-1230-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "ZaMen",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 12:30–12:37 PM (Juan's; home's pro offline): NUEVO en ZaMen, Mauricio Izzi (Vidrios Y Aluminios Circuito) pregunta «Necesitan algo de sus maletas?» (12:35; antes «Estamos en la casa» 12:34); nadie ha contestado. Tilapios Merida es plática social. Siguen: hoy pagar TC Open y Tesla Santander; impermeabilización con la tía; VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March espera respuesta); foto pendientes Manufactura VAC; Saul disfraz de gato jue 19; don Jesús Gómez mar 17; Klar activar crédito; Ahorro Areli; borradores sin enviar en Sweet home y Angeles Vidrios.",
+ "det": "wa-hourly-2026-11-15-1230.md",
+ "ts": "12:37 PM"
+},
+{
+ "id": "w-1115-1131-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 11:31–11:36 AM (Juan's; home's pro offline): sin urgentes nuevos. Match Veronica (plática, «Si claro» 11:26), Paca del Bienestar y Tilapios Merida son pláticas sociales, sin acción. Siguen: hoy pagar TC Open y Tesla Santander; impermeabilización con la tía; VA CIRCUITO ventanita Chuburná lunes (lo ve Ángeles); XREAL Aura (March); Sweet home: borrador repetido; Manufactura VAC foto pendientes lunes; Klar/Ahorro Areli."
+},
+{
+ "id": "w-1115-1025-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 10:25–10:47 AM (Juan's; home's pro offline): NUEVO Match Veronica Mendicuti te pregunta «le respondo algo?» (10:32) sobre ir a lo de abuelito / movimiento en Montecristo; te espera. Paca del Bienestar es plática social. Siguen: hoy pagar TC Open y Tesla Santander; impermeabilización con la tía (10:00); VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March); foto pendientes Manufactura VAC; Saul disfraz de gato jue 19; don Jesús Gómez mar 17; Klar activar crédito; borradores sin enviar en Sweet home y Angeles Vidrios.",
+ "det": "wa-hourly-2026-11-15-1025.md",
+ "ts": "10:47 AM"
+},
+{
+ "id": "w-1115-0928-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 9:28–9:31 AM (Juan's): sin urgentes ni no leídos nuevos (contador 33 sin cambio); solo actividad tuya (Match Veronica 8:55). Siguen: hoy pagar TC Open y Tesla Santander; 10:00 decirle a la tía lo de la impermeabilización; VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March espera respuesta); foto pendientes Manufactura VAC; Saul disfraz de gato jue 19; don Jesús Gómez mar 17; Klar activar crédito; borrador sin enviar en Sweet home.",
+ "det": "wa-hourly-2026-11-15-0928.md",
+ "ts": "9:29 AM"
+},
+{
+ "id": "w-1115-0831-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 15 nov 8:31–8:36 AM (Juan's): sin urgentes nuevos de personas (contador 33 sin cambio). March (resumen semanal 7:07): hoy pagar TC Open (vence mar 17) y Tesla Santander vence hoy; 10:00 decirle a la tía lo de la impermeabilización; vuelo Puebla sáb 21 es de Pablo y Samantha (check-in mié 18 11:37); mié 18 TC Plata y clase Unani; pendiente recoger Súper Crédito Inbursa. Siguen: VA CIRCUITO ventanita Chuburná lunes; XREAL Aura (March espera respuesta); foto pendientes Manufactura VAC; borrador sin enviar en Sweet home.",
+ "det": "wa-hourly-2026-11-15-0831.md",
+ "ts": "8:36 AM"
+},
+{
+ "id": "w-1114-2022-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 8:22–8:24 PM (Juan's): sin urgentes ni no leídos nuevos (contador 35→33, leíste desde otro dispositivo). Siguen: VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» en Manufactura VAC; préstamo a Jesús Aluminiero con Ángeles; Saul disfraz de gato jue 19; don Jesús Gómez martes 17; Klar activar crédito; borrador sin enviar en Sweet home.",
+ "det": "wa-hourly-2026-11-14-2022.md",
+ "ts": "8:24 PM"
+},
+{
+ "id": "w-1114-1831-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 6:31–6:33 PM (Juan's; home's pro offline): sin urgentes nuevos. Solo Memes and Sht (meme de Instagram, sin acción) y Paca del Bienestar (plática de Mario Kart/Ocarina, sin acción). Siguen: borrador repetido del recordatorio en Sweet home (se puede borrar); Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC; VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-14-1831.md",
+ "ts": "6:33 PM"
+},
+{
+ "id": "w-1114-1726-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 5:26–5:31 PM (Juan's; home's pro offline): sin urgentes nuevos. Solo Paca del Bienestar (plática casual, sin acción). Siguen: borrador repetido del recordatorio en Sweet home (se puede borrar); Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC; VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-14-1726.md",
+ "ts": "5:31 PM"
+},
+{
+ "id": "w-1114-1631-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 4:31–4:34 PM (Juan's; home's pro offline): sin urgentes nuevos. Sweet home 4:25 PM: Arely avisó «Cierre ya m voy» (hoy no se ve en el grupo su aviso de llegada; solo el cierre). Siguen: borrador repetido del recordatorio de las 2:06 en el cuadro de Sweet home (ya se envió; se puede borrar); Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC (1:57); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Plinio por tu gripe; Jose Sabido «Todo biem y tu?»; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-14-1631.md",
+ "ts": "4:34 PM"
+},
+{
+ "id": "w-1114-1523-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 3:23–3:27 PM (Juan's; home's pro offline): sin urgentes nuevos; solo tu link de Instagram en ZaMen (2:52 PM). Siguen: Sam pregunta en ZaMen si ya llegaste (2:10); foto «Pendientes para el lunes» de Mostrador en Manufactura VAC (1:57); VA CIRCUITO quién va el lunes a la ventanita en Chuburná; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Plinio por tu gripe; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17. Aviso: hay un borrador sin enviar en Sweet home («Hola Arely, recordatorio de las 2:…») — decide si se manda o se borra.",
+ "det": "wa-hourly-2026-11-14-1523.md",
+ "ts": "3:27 PM"
+},
+{
+ "id": "w-1114-1422-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 2:22–2:31 PM (Juan's; home's pro offline): sin urgentes nuevos. ZaMen 2:10 PM: Sam te pregunta «@Mendicuti ya llegaste?» (sin respuesta tuya). Manufactura VAC 1:57 PM: Mostrador mandó foto «Pendientes para el lunes» (foto no visible desde aquí; revísala). Jose Sabido: «Todo biem y tu?» (opcional). Siguen: VA CIRCUITO quién va el lunes a la ventanita en Chuburná (lo ve Ángeles); préstamo de 15 a Jesús Aluminiero con Ángeles; Saul disfraz de gato para Yatsi jue 19; don Jesús Gómez martes 17; Plinio por tu gripe; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-14-1422.md",
+ "ts": "2:31 PM"
+},
+{
+ "id": "w-1114-1324-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 1:24–1:33 PM (Juan's; home's pro offline): sin urgentes nuevos. VA CIRCUITO 1:15: Ángeles mandó la agenda del lunes 16 (Santiago: Alberto Solís 12 pm · Jesús: taller · Armando: Elsy Ripoll 8:30 · Josué: Luis Sosa 10 am) y Mostrador pregunta quién va el lunes a rectificar una ventanita en Chuburná (lo resuelve Ángeles). Plinio Lavin te preguntó por tu gripe (12:24). Siguen: préstamo de 15 a Jesús Aluminiero con Ángeles; Saul disfraz de gato para Yatsi el jue 19; don Jesús Gómez martes 17; Klar activar crédito; Ahorro Areli; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-14-1324.md",
+ "ts": "1:32 PM"
+},
+{
+ "id": "w-1114-1222-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 12:22–12:29 PM (Juan's; home's pro offline): sin urgentes nuevos. Jesús Aluminiero pidió un préstamo de 15 (11:39); le dijiste que lo vea con Ángeles y aceptó (11:49), queda en manos de Ángeles. Siguen: Saul (REDES VA PRIVADO) disfraz de gato para Yatsi el jue 19; VA CIRCUITO don Jesús Gómez martes 17 y agenda; Klar completar activación del crédito; Ahorro Areli (cuánto se le paga + foto de libreta); Herramax calidad 1 h; Erika te espera la llamada; pagos Tesla dom 15, Mifel/Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-14-1222.md",
+ "ts": "12:30 PM"
+},
+{
+ "id": "w-1114-1027-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 10:27–10:39 AM (Juan's; home's pro sin WhatsApp abierto): sin urgentes nuevos. REDES VA PRIVADO 10:17: Saul pide prestado tu disfraz de gato para que Yatsi grabe un video «el siguiente jueves» (19 nov); dijiste «Si claro» → tenlo listo. VA CIRCUITO 9:36: Ángeles — don Jesús Gómez (Xcanatún) iría el martes 17, el vidrio de Luis Sosa ya está, la agenda se está trabajando (confirma día/hora). FACEBOOK VA: promos fuera del Buen Fin siguen igual (Freddy «Si»). Siguen: Klar (activar crédito para la tarjeta física), Club privee (comida/encuesta), Ahorro Areli (cuánto se le paga y foto; tú «Ok» 10:05), Sweet home (lista del súper), Mau y Juan (restaurante, pieza del préstamo). Hoy 10:00 AM Herramax a pararte 1 h por calidad.",
+ "det": "Archivo ronda 10:27 (contador final 31)"
+},
+{
+ "id": "w-1114-0925-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 9:25–9:36 AM (Juan's; home's pro sin WhatsApp abierto): sin urgentes nuevos. Hoy 10:00 AM Herramax a pararte 1 h por calidad; comida con Tía Gaby (Club privee) y Alan García 1:30 PM. Klar 8:57 AM: completa la activación del crédito en la app para que te envíen la tarjeta física (aviso repetido desde 11 nov). Mau y Juan: Izzi 9:20 «Buenos días», te recoge en la Forester. Sweet home: sigue sin verse la lista del súper. Ahorro Areli: falta cuánto se le paga y foto de libreta.",
+ "det": "wa-hourly-2026-11-14-0925.md",
+ "ts": "9:36 AM"
+},
+{
+ "id": "w-1114-0822-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 14 nov 8:22–8:45 AM (Juan's; home's pro sin WhatsApp abierto): sin urgentes nuevos. Hoy 10:00 AM Herramax a pararte 1 h por calidad; comida con Tía Gaby (Club privee, ya no marcado: verifica si ya respondiste) y Alan García 1:30 PM. Mau y Juan: Izzi 7:50 AM «Te amo Mai lob», te recoge en la Forester. Sweet home: Arely salió vie 5:09 PM; sigue sin verse la lista del súper. Ahorro Areli: falta cuánto se le paga y foto de libreta. Jose Sabido: solo charla (minoxidil)."
+},
+{
+ "id": "w-1113-2129-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 9:29–9:33 PM (Juan's): sin mensajes entrantes nuevos desde 7:28 PM (contador 35). Siguen: Club privee — Tía Gaby te invita a comer mañana sáb 14 + encuesta «Qué quieren comer» (falta confirmar y votar); Ahorro Areli — Arely «No voy a ahorrar esta semana», falta cuánto se le paga y la foto de la libreta; Sweet home — lista del súper sin verse. Abiertos: confirmar con Izzi lo de mañana, restaurante que preguntó Izzi, Erika Lopez (llamarle), Herramax parada 1 h por calidad, papá cambio de línea, 7 fotos cancel baño Ángeles, promociones 15% a las chavas, pagos Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17."
+},
+{
+ "id": "w-1113-2025-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 8:25–8:28 PM (Juan's): sin mensajes entrantes nuevos desde 7:28 PM. Siguen: Club privee — Tía Gaby te invita a comer mañana sáb 14 + encuesta «Qué quieren comer» (falta confirmar y votar); Ahorro Areli — Arely «No voy a ahorrar esta semana», falta cuánto se le paga y la foto de la libreta; Sweet home — lista del súper sin verse. Abiertos: confirmar con Izzi lo de mañana, restaurante que preguntó Izzi, Erika Lopez (llamarle), Herramax parada 1 h por calidad, papá cambio de línea, 7 fotos cancel baño Ángeles, promociones 15% a las chavas, pagos Tesla dom 15 / Mifel y Totalplay lun 16 / Open mar 17, promedio de nómina a Ángeles, archivos fin de mes Rodrigo Martínez.",
+ "det": "wa-hourly-2026-11-13-2025.md",
+ "ts": "8:28 PM"
+},
+{
+ "id": "w-1113-1924-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 7:24–7:28 PM (Juan's): Club privee — Tía Gaby te invita a comer mañana sáb 14 y hizo encuesta «Qué quieren comer» (Arrachera 1 voto); falta confirmar y votar. Ahorro Areli — Arely 7:26 PM: «No voy a ahorrar esta semana»; sigue faltando cuánto se le paga y la foto de la libreta. Sweet home: lista del súper sin verse (Arely salió 5:09 PM). Abiertos: confirmar con Izzi lo de mañana, restaurante que preguntó Izzi, Erika Lopez (llamarle), Herramax parada 1 h por calidad, papá cambio de línea, 7 fotos cancel baño Ángeles, promociones 15% a las chavas, pagos Tesla dom 15 / Mifel y Totalplay lun 16 / Open mar 17, promedio de nómina a Ángeles, archivos fin de mes Rodrigo Martínez.",
+ "det": "wa-hourly-2026-11-13-1924.md",
+ "ts": "7:28 PM"
+},
+{
+ "id": "w-1113-1825-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 6:25–6:35 PM (Juan's; home's pro bloqueada): sin novedades urgentes. Plinio Lavin: plática personal, sin acción. Mau y Juan: sin mensajes nuevos de Izzi desde 5:26. Abiertos: Sweet home — lista del súper del sábado sin verse (Arely salió 5:09 PM); confirmar con Izzi lo de mañana; nombre del restaurante; pieza del préstamo; Erika Lopez (llamarle); decirle a tu papá lo de su línea; ir a Herramax 1 hora por calidad; 7 fotos de cancel de baño (VA CIRCUITO); promos Herramax 15% a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-13-1825.md",
+ "ts": "6:35 PM"
+},
+{
+ "id": "w-1113-1729-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 5:29–5:38 PM (Juan's; home's pro bloqueada): Sweet home — Arely cerró y salió 5:09 PM (~1 h 20 min antes de lo habitual) sin verse la lista del súper del sábado pedida a las 2:11 PM. Mau y Juan — Izzi ofrece recogerte mañana en la Forester en la entrada del pueblo (hoyos profundos); ya le diste gracias 5:32. Erika Lopez Gener te dijo «Márcame» (5:37). Abiertos: nombre del restaurante que preguntó Izzi; pieza que falta del préstamo; Plinio Lavin plan de hoy; decirle a tu papá lo de su línea; ir a Herramax 1 hora por calidad; 7 fotos de cancel de baño (VA CIRCUITO); promos Herramax 15% a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-13-1729.md",
+ "ts": "5:38 PM"
+},
+{
+ "id": "w-1113-1628-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 4:28–4:35 PM (Juan's; home's pro offline): Mau y Juan — Mauricio Izzi pregunta «¿Te acuerdas cómo se llama el restaurante a donde fuimos?» (4:28), espera tu respuesta. VA CIRCUITO / Manufactura VAC: la agenda del sáb 14 suma Alan García 1:30–2:00 PM con Armando (Ángeles, 4:16); tintex de 10 sí hay en bodega. Abiertos: pieza que falta del préstamo con Izzi; Plinio Lavin pregunta cómo te sientes (2:46 PM); decirle a tu papá lo de su línea; ir a Herramax 1 hora por calidad; 7 fotos de cancel de baño (VA CIRCUITO); promos Herramax 15% (13–17 nov) a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-13-1628.md",
+ "ts": "4:35 PM"
+},
+{
+ "id": "w-1113-1525-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 3:25–3:35 PM (Juan's; home's pro con pantalla bloqueada): VA CIRCUITO cerró la agenda del sáb 14 (Luis Álvarez 10 AM con Emmanuel, Jonathan y Enrique; Elsy Ripoll 11:30 con Armando); lo del tintex/camioneta lo resuelven Freddy y Ángeles. Herramax REDES: Arianne pregunta a Nabile por un ejemplo y una imagen de la ventosa. Paca del Bienestar cerrado; DiDi Card promo. Abiertos: Plinio Lavin pregunta cómo te sientes y si sigue lo de hoy (2:46 PM); Mau y Juan: pieza que falta del préstamo con Mauricio Izzi; decirle a tu papá lo de su línea (recordatorio 11:00); ir a Herramax 1 hora por calidad (10:00); 7 fotos de cancel de baño (VA CIRCUITO 11:18); promos Herramax 15% (13–17 nov) a las chavas; Gema comida; Ahorro Areli. Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-13-1525.md",
+ "ts": "3:35 PM"
+},
+{
+ "id": "w-1113-1326-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 1:26–1:35 PM (Juan's; home's pro inalcanzable): VA CIRCUITO — Yatziri pide a Ángeles sus pendientes de mañana (1:22). Paca del Bienestar: Jose Sabido busca donador de sangre para su papá (1:12). Klar sigue pidiendo activar el crédito. Abiertos: decirle a tu papá lo de su línea (recordatorio 11:00), 7 fotos de cancel de baño de Ángeles (VA CIRCUITO 11:18), promociones Herramax 15% (13–17 nov) a las chavas, Gema comida la próxima semana, Erika $1,485 Banorte, Ahorro Areli (Arely debe decir cuánto ahorra y cuánto se le paga). Pagos: Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17.",
+ "det": "wa-hourly-2026-11-13-1326.md",
+ "ts": "1:35 PM"
+},
+{
+ "id": "w-1113-1229-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 12:29–12:38 PM (terminó en Juan's; home's pro inalcanzable): sin no leídos nuevos. ZaMen: Pabs «Ya llegó Arely, le abrimos» (11:34), lo de Sweet home quedó cerrado. Mau y Juan: dos videos de Juan (11:56, 12:04 abriendo caja FedEx), sin acción. Siguen abiertos: decirle a tu papá lo de su línea (recordatorio 11:00), 7 fotos de cancel de baño de Ángeles en VA CIRCUITO (11:18), promociones Herramax 15% a las chavas, Erika $1,485 Banorte, Ahorro Areli.",
+ "det": "wa-hourly-2026-11-13-1229.md",
+ "ts": "12:37 PM"
+},
+{
+ "id": "w-1113-1127-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 11:27–11:36 AM (Juan's): Sweet home — Arely (11:32) «M abre»; a las 10:52 esperaba que pasara la lluvia, parece que ya llegó y pide que le abran; VA CIRCUITO — Ángeles mandó 7 fotos de un cancel de baño (11:18) sin texto; recordatorio 11:00: decirle a tu papá que su línea la tienes que cambiar de compañía; Herramax REDES — Nabile mandó fotos/videos de la activación Buen Fin; Mau y Juan — Juan «Super» a lo de Sisal.",
+ "det": "leído 11:27–11:36"
+},
+{
+ "id": "w-1113-1024-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 10:24–10:37 AM (Juan's; home's pro bloqueada/inalcanzable): VA CIRCUITO — Freddy (9:40) pregunta quién se queda con Morgan, tiene cristales para cortar; Herramax REDES — 15% en toda la tienda del 13 al 17 nov, nadie avisó; Mejora continua — ventiladores amarillos para evento de doña Fátima; Jenny Cen mandó tabla por sucursal; Match ruta de tortas 11:00 AM; calidad Herramax 10:00 (recordatorio).",
+ "det": "leído 10:24–10:37"
+},
+{
+ "id": "w-1113-0928-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 9:28–9:40 AM (Juan's; home's pro bloqueada): NUEVO Mau y Juan (8:43) — dale los controles a Yoanka; VA CIRCUITO — Santiago no llegó con el cliente del señor Luis ni contesta, Ángeles va con Emmanuel (9:31) y Freddy pregunta qué hizo Santiago esta semana; Memorae (9:00) — pasar todas las promociones a las chavas; Match Verónica respondió para las 11.",
+ "det": "wa-hourly-2026-11-13-0928.md"
+},
+{
+ "id": "w-1113-0830-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda vie 13 nov 8:30–8:40 AM (Juan's; home's pro inalcanzable): NUEVO Gema depositó el interés de noviembre a STP (5:49 AM, monto no visible; comida la próxima semana); Luis Alberto: casa de Sisal lista desde ayer (puedes llegar antes); March: pagos Tesla dom 15, Mifel y Totalplay lun 16, Open mar 17; Tesla app mensaje nuevo.",
+ "det": "wa-hourly-2026-11-13-0830.md"
+},
+{
+ "id": "w-1113-0801-gema",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Gema Celeste Gonzalez Sal",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Gema 8:01–8:03 AM: te depositó el interés de noviembre (SPEI a STP, op. 13 nov 5:49 AM; monto no visible). Confirma que llegó; «nos debemos la comida», la próxima semana se ponen de acuerdo.",
+ "det": "wa-hourly-2026-11-13-0830.md"
+},
+{
+ "id": "w-1113-0759-sisal",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Luis Alberto rosado fortuny",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Luis Alberto 7:59 AM: la casa de Sisal (Baak'el Nah) la prepararon desde ayer y ya está lista por si quieres llegar antes (check-in 3 PM, check-out antes de 11 AM). Avísale a qué hora llegas.",
+ "det": "wa-hourly-2026-11-13-0830.md"
+},
+{
+ "id": "w-1112-2127-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 9:27–9:33 PM (Juan's): sin novedades accionables (solo Paca del Bienestar social y encuesta LBP Academy). Ahorro Areli: Arely mandó foto de libreta (6:43 PM) pero sigue sin decir cuánto ahorra ni cuánto se le paga. Erika Lopez te dijo «Si márcame» (8:45 PM). Match Verónica: mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Abiertos: Xavi Tienda, O. Gina automatizaciones, VA Circuito Changan/cristal, devolución CEDIS Giovanni, promedio de nómina a Ángeles, Rodrigo Martínez archivos fin de mes, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-2127.md",
+ "ts": "9:33 PM"
+},
+{
+ "id": "w-1112-2029-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 8:29–8:33 PM (Juan's): sin novedades accionables. Ahorro Areli: Arely mandó foto de libreta (6:43 PM) pero sigue sin decir cuánto ahorra ni cuánto se le paga. Sweet home: Arely «Cierre ya sali» 7:04 PM. Erika Lopez «Como sigues?» sin responder. Match Verónica: mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Abiertos: Xavi Tienda, O. Gina automatizaciones, VA Circuito Changan/cristal, devolución CEDIS Giovanni, promedio de nómina a Ángeles, Rodrigo Martínez archivos fin de mes, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-2029.md",
+ "ts": "8:33 PM"
+},
+{
+ "id": "w-1112-1928-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 7:28–7:36 PM (Juan's): Arely mandó la FOTO de la libreta de Ahorro Areli (6:43 PM: 17, 24, 31 oct y 7 nov $500 c/u + renglón cortado «… noviembre 500») pero NO dijo cuánto ahorra ni cuánto se le paga hoy. Sweet home: Arely avisó «Cierre ya sali» 7:04 PM. Erika Lopez pregunta «Como sigues?» (6:59, sin responder). Match Verónica: mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Abiertos: Xavi Tienda en tu casa, O. Gina automatizaciones, VA Circuito camioneta Changan/cristal Luis Sosa, devolución CEDIS Giovanni, promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-1928.md",
+ "ts": "7:36 PM"
+},
+{
+ "id": "w-1112-1824-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 6:24–6:32 PM (Juan's): Match Verónica Mendicuti recuerda mañana vie 13 nov 11:00 AM ruta de tortas. Herramax: activación Buen Fin mañana 9–12. Ventas y promos HERRAMAX y Paca del Bienestar solo informativos. Abiertos: Xavi Tienda en tu casa, O. Gina automatizaciones, VA Circuito camioneta Changan/cristal Luis Sosa, devolución CEDIS Giovanni, promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-1824.md",
+ "ts": "6:32 PM"
+},
+{
+ "id": "w-1112-1729-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 5:29–5:45 PM (Juan's; home's pro inalcanzable al inicio): Giovanni Herramax pasa mañana el bono de tickets a Miriam (cerrado). Xavi Tienda sigue en tu casa desde 3:19 PM. O. Gina reaccionó 👍 a una foto (5:10): confirma si ya quedaron las automatizaciones. Herramax REDES: Nabile pide aclarar promos nov/dic. Mañana vie 13 nov: activación Buen Fin Herramax 9–12. Abiertos: promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-1729.md",
+ "ts": "5:45 PM"
+},
+{
+ "id": "w-1112-1628-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 4:28–4:37 PM (Juan's; home's pro se bloqueó e quedó inalcanzable): VA CIRCUITO — Ángeles (4:30) pregunta qué se sabe de la camioneta Changan y (4:34) si don Enrique puede ir por el cristal de Luis Sosa. Xavi Tienda sigue en tu casa desde 3:19 PM. Abiertos: O. Gina automatizaciones, devolución CEDIS/bono tickets (Giovanni), promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz. Mañana vie 13 nov: activación Buen Fin Herramax 9–12.",
+ "det": "Álbum de 2 fotos en VA CIRCUITO no se pudo ver. wa-hourly-2026-11-12-1628.md",
+ "ts": "4:37 PM"
+},
+{
+ "id": "w-1112-1527-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 3:27–3:40 PM (Juan's; home's pro con pantalla bloqueada): Xavi Tienda ya está en tu casa desde 3:19 PM esperando (cosas de Navidad); abrirle/avisar a Ruben Aldana. Herramax REDES flyer publicado; Match Verónica cerrado. Abiertos: O. Gina automatizaciones, Giovanni (devolución CEDIS, ya llegó a tu correo), promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-1527.md",
+ "ts": "3:40 PM"
+},
+{
+ "id": "w-1112-1433-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 2:33–2:47 PM (Juan's; home's pro inalcanzable): O. Gina ya terminó las comisiones (2:32) y vuelve a pedir «¿mandarme hoy las automatizaciones?» (2:44, tercera vez hoy). Herramax: activación Buen Fin mañana vie 13 nov 9 AM–12 PM (flyer aprobado). ZaMen: playa mañana ~12–1. Xavi Tienda contestó «Ok» a ir a las 3 (Ruben Aldana debe abrirles). Abiertos: Giovanni (devolución CEDIS + bono tickets Miriam), promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-1433.md",
+ "ts": "2:48 PM"
+},
+{
+ "id": "w-1112-1332-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 1:32–1:45 PM (Juan's; home's pro AX vacío y luego inalcanzable): O. Gina pide la automatización (1:03, insistió 1:20 «Hoy paso las comisiones»); Giovanni Herramax mandó la devolución CEDIS a tu correo y recordó el bono de tickets con Miriam para vendedoras. Abiertos: promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos de fin de mes de Rodrigo Martínez, instalación Xcanatún, Erika $1,485 Banorte, Ruben Aldana (avisar cuando lleguen Xavi y Areli ~3 PM).",
+ "det": "Cerrado: junta Mejora continua suspendida (René 12:35). wa-hourly-2026-11-12-1332.md",
+ "ts": "1:44 PM"
+},
+{
+ "id": "w-1112-1226-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 12:26–12:45 PM (Juan's; home's pro con AX vacío): Ruben Aldana abrirá a Xavi y Areli ~3 PM — avísale cuando lleguen. Siguen pendientes: promedio de nómina a Ángeles, IA de citas de Vidrios y Aluminios Circuito, archivos de fin de mes de Rodrigo Martínez, fecha de instalación Xcanatún (VA CIRCUITO), Erika Lopez $1,485 Banorte.",
+ "det": "Cerrados: René llaves VDS; Ruben publicará activación Buen Fin. Sweet home: Arely 11:36 «M abres».",
+ "ts": "12:44 PM"
+},
+{
+ "id": "w-1112-1126-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 11:26–11:36 AM (Juan's; home's pro otra vez captura negra): VA CIRCUITO operativo (cristal Luis Sosa listo en Vidrio Bisel; visita doctor después de 2 hasta 5:30). Herramax: activación Buen Fin vie 13 nov 9–12 con tómbola; Nabile pide publicarla en la página (Herramax REDES). Openbank/Mariana: promos. Abiertos: promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos de fin de mes de Rodrigo, instalación Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio nota de voz.",
+ "det": "wa-hourly-2026-11-12-1126.md"
+},
+{
+ "id": "w-1112-1029-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 10:29–10:36 AM (Juan's; home's pro dio pantalla negra e inalcanzable): René Herramax: junta suspendida, viene a tu lugar («Voy» 10:29). VA CIRCUITO: pedido urgente regadera Dr. Rafael Domínguez (QR de acceso; operativo entre Ángeles y Mostrador). Jo Alcocer: promo Buen Fin (publicidad). Abiertos: mandar a Ángeles promedio de nómina, revisar IA de citas VA Circuito Mostrador, archivos de fin de mes Rodrigo Martínez, Herramax REDES (Buen Fin), instalación VA CIRCUITO Xcanatún, Erika $1,485 Banorte, O. Freddy Castillo, Plinio Lavin nota de voz.",
+ "det": "wa-hourly-2026-11-12-1029.md"
+},
+{
+ "id": "w-1112-0931-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 9:31–9:38 AM (Juan's; home's pro sin accesibilidad): nuevo no urgente: CONTEO TIENDA devolución Carlos Madariaga, VA CIRCUITO camioneta mañana (Ángeles dijo que sí), Herramax REDES Nabile pide promos Buen Fin (Saul mandó video). Gabriel Canto 9:35 nuevo sin abrir. Abiertos: avisar HOY a René Herramax si hay junta o se pospone, promedio de nómina a Ángeles, IA de citas VA Circuito Mostrador, archivos fin de mes de Rodrigo Martínez, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte, Plinio nota de voz.",
+ "det": "wa-hourly-2026-11-12-0931.md"
+},
+{
+ "id": "w-1112-0827-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda jue 12 nov 8:27–8:36 AM (Juan's; home's pro se cayó a media ronda): nada nuevo accionable. Abiertos: avisar HOY a René Herramax si hay junta o se pospone (y confirmar hora Mejora continua), mandar a Ángeles el promedio de nómina, revisar IA de citas VA Circuito Mostrador, archivos de fin de mes de Rodrigo Martínez, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte, Plinio nota de voz.",
+ "det": "wa-hourly-2026-11-12-0827.md"
+},
+{
+ "id": "w-1111-2130-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 9:30–9:33 PM (Juan's): nada nuevo accionable. Solo Luis Alberto rosado fortuny (guía Baak'el Nah Sisal 7:12 AM; tú «Mil gracias» 8:59 PM). Pendientes: avisar mañana a René Herramax si hay junta; mandar a Ángeles promedio de nómina (recordatorio macOS); revisar IA de citas VA Circuito; Rodrigo Martínez archivos de fin de mes.",
+ "det": "wa-hourly-2026-11-11-2130.md"
+},
+{
+ "id": "w-1111-2030-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 8:30–8:33 PM (Juan's): nada nuevo accionable. Ya contestaste a René Herramax (junta por definir, «mañana te digo» → avisarle mañana si hay junta jueves) y a Erika (docs Plata, nota de voz). CONTEO TIENDA: conteo acabado, solo capturando.",
+ "det": "wa-hourly-2026-11-11-2030.md"
+},
+{
+ "id": "w-1111-1930-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 7:30–7:34 PM (Juan's): nada nuevo accionable. Mercado Libre 6:59: colchón entregado (cerrado). Tilapios Merida 7:30: Erika mandó pago $200 Soka Gakkai y vuelos Viva GDL→MID 4–9 ene (contestaste «Omg»). Siguen abiertos: René Herramax 3:59 (¿estás o de viaje?), mandarle a Ángeles el promedio de nómina, confirmar hora junta Mejora continua jue 12, revisar IA de citas Circuito Mostrador, archivos fin de mes de Rodrigo, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte (sin confirmar), Plinio nota de voz.",
+ "det": "wa-hourly-2026-11-11-1930.md"
+},
+{
+ "id": "w-1111-1826-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 6:26–6:43 PM (home's pro colgado → Juan's): NUEVO Mercado Libre 6:23 PM: tu Pack de Colchón llega HOY antes de las 7:10 PM a Calle 3-A 244, Campestre; clave NATURAL (solo en persona al repartidor). Siguen abiertos: René Herramax 3:59 (¿estás o de viaje?), mandarle a Ángeles el promedio de nómina, confirmar hora junta Mejora continua jue 12, revisar IA de citas Circuito Mostrador, archivos fin de mes de Rodrigo, VA CIRCUITO instalación Xcanatún, Erika $1,485 Banorte (sin confirmar), Plinio nota de voz.",
+ "det": "wa-hourly-2026-11-11-1826.md"
+},
+{
+ "id": "w-1111-1823-mercadolibre",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mercado Libre",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Mercado Libre 6:23 PM: el colchón llega HOY antes de las 7:10 PM (Calle 3-A 244, Campestre). Clave para recibir: NATURAL.",
+ "det": "wa-hourly-2026-11-11-1826.md"
+},
+{
+ "id": "w-1111-1729-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 5:29–5:41 PM: nada nuevo accionable (solo reel en Memes and Sht 4:43). René Herramax 3:59 sigue sin respuesta.",
+ "det": "wa-hourly-2026-11-11-1729.md"
+},
+{
+ "id": "w-1111-1625-rene",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "René Herramax",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "René Herramax 3:59 PM: «¿Estás por aquí o estás de viaje? Para ver unos pendientes de piso de venta.» Espera tu respuesta.",
+ "det": "wa-hourly-2026-11-11-1625.md"
+},
+{
+ "id": "w-1111-1625-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 4:25–4:44 PM (home's pro): NUEVO René Herramax 3:59 (¿estás o de viaje? pendientes de piso de venta). Arely cerró en Sweet home 4:17 PM («ya salí»). Surtido tienda Herramax cerrado (stock entregado, devolución hecha). Mejora continua: René pide a Nabil la lista del Buen Fin (no es para ti); sigue pendiente confirmar hora de la junta del jue 12. Abiertos: Mandarle a Ángeles el promedio de la nómina (recordatorio 3 PM), Mostrador IA citas (lo checo), Rodrigo (archivos fin de mes), Herramax REDES (tu lista 7:55), Xcanatún don Jesús, Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
+ "det": "wa-hourly-2026-11-11-1625.md"
+},
+{
+ "id": "w-1111-1527-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 3:27–3:35 PM (home's pro): solo VA CIRCUITO nuevo (imagen de Ángeles 3:01, cuadrilla Bastonachea 10 AM); nada para ti. Arely 2:57 cerrado.",
+ "det": "wa-hourly-2026-11-11-1527.md"
+},
+{
+ "id": "w-1111-1429-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 2:29–2:40 PM (home's pro): Vidrios y Aluminios Circuito Mostrador pide revisar que la IA agende citas desde las 9 AM (Ángeles agenda a las 10); ya contestaste «lo checo» 1:56. Nada más para ti. Abiertos: Rodrigo (archivos fin de mes), Herramax REDES (tu lista de 7:55), Xcanatún don Jesús, Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
+ "det": "wa-hourly-2026-11-11-1429.md"
+},
+{
+ "id": "w-1111-1324-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 1:24–1:28 PM (home's pro): nada para ti. VA CIRCUITO: don Luis Álvarez (calle 75 x 46 y 48, Temozón Norte) pide levantamiento de ventana/mosquiteros/bisagras; Ángeles lo agendó jueves 12 nov 4 PM; garantía Sra. Concepción Reyes agendada 9 AM. Abiertos: Rodrigo (archivos fin de mes), Herramax REDES (tu lista de 7:55 sin respuesta), Xcanatún don Jesús, Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
+ "det": "wa-hourly-2026-11-11-1324.md"
+},
+{
+ "id": "w-1111-1227-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 12:27–12:36 PM (home's pro + Juan's MacBook): nada urgente nuevo. Herramax REDES: Nabile aprobó el diseño Buen Fin (cerradura abatible $201.50; solo perfil 1\" y 3\", blanco y negro); nada para ti, pero tu lista de pendientes de las 7:55 AM sigue sin respuesta. Gabriel Canto Trabajo: ya le contestaste «gracias» 11:42 (cerrado). Abiertos: Rodrigo (archivos fin de mes), VA CIRCUITO (Xcanatún), Erika $1,485 Banorte, O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), Klar (entrega).",
+ "det": "wa-hourly-2026-11-11-1227.md"
+},
+{
+ "id": "w-1111-1227-redes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herramax REDES",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Herramax REDES 12:28: tu lista de pendientes de las 7:55 AM (marcas/modelos para diciembre, artículos prioritarios, automatizaciones) aún sin respuesta de Nabile.",
+ "det": "wa-hourly-2026-11-11-1227.md"
+},
+{
+ "id": "w-1111-1126-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 11:26–11:35 AM (home's pro): NUEVO Gabriel Canto Trabajo 10:59 «¿Puedes hablar?» sin respuesta tuya (antes te mandó fotos de césped y gravilla de don Alvarito). Cerrados: pago de la Dra. Michelle (Virginia Hospitalia) y depósito Hospitalia en Mau y Juan. Rodrigo sin novedad: archivos de fin de mes siguen sin llegar.",
+ "det": "wa-hourly-2026-11-11-1126.md"
+},
+{
+ "id": "w-1111-1029-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 10:29–10:40 AM (home's pro): nada urgente nuevo. Rodrigo Martínez sigue sin mandar los archivos de fin de mes (le escribiste «ME URGE» 10:27; 10:36 contestó que está ocupado, sin hora). Lizzeth RH 10:24: correo de comisiones extras Herramax tienda; espera los resultados de Rodrigo.",
+ "det": "wa-hourly-2026-11-11-1029.md"
+},
+{
+ "id": "w-1111-1029-rodrigo",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Rodrigo Martínez",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Rodrigo Martínez 10:36 AM: sigue sin mandar los archivos/reportes de fin de mes (pedidos ayer 10:01; urgidos hoy 10:27); dice que anda con carta porte, Buen Fin y apertura de tiendas, sin dar hora. Bloquea también las comisiones para Lizzeth RH.",
+ "det": "wa-hourly-2026-11-11-1029.md"
+},
+{
+ "id": "w-1111-1029-lizzeth",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Lizzeth RH",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Lizzeth RH 10:24: te mandó por correo las comisiones extras de Herramax tienda; le dijiste que Rodrigo no te ha pasado los resultados; 10:31 «Oki». Queda en espera de Rodrigo.",
+ "det": "wa-hourly-2026-11-11-1029.md"
+},
+{
+ "id": "w-1111-0925-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mié 11 nov 9:25–9:36 AM (Juan's MacBook): nada urgente nuevo. VA CIRCUITO 8:50 Ángeles acusó «Ok» al comprobante de gasolina (Xcanatún sigue sin fecha). Klar 9:26 aviso de entrega (solo vista previa). Siguen abiertos: Xcanatún don Jesús, Erika Lopez Gener ($1,485 Banorte), O. Freddy Castillo (cámaras), Plinio Lavin (nota de voz), borrador de nota de voz en Angeles Vidrios.",
+ "det": "wa-hourly-2026-11-11-0925.md"
+},
+{
+ "id": "w-1110-2124-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 9:24–9:35 PM (Juan's MacBook): Erika Lopez Gener 9:13 PM te mandó la cuenta Banorte para los $1,485 (DHL $685.39 + $800): falta que hagas la transferencia. Plinio Lavin dejó nota de voz 0:28 (9:23); Mau y Juan y Limpieza Energética sin nada accionable. Sigue abierto O. Freddy Castillo (cámaras del taller).",
+ "det": "wa-hourly-2026-11-10-2124.md"
+},
+{
+ "id": "w-1110-2124-erika-banorte",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Erika Lopez Gener",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Erika Lopez Gener 9:13 PM: mandó la cuenta Banorte (a nombre de Erika Laura Lopez Gener; datos en el chat) para que le pagues $1,485 (DHL $685.39 + $800). Falta transferir.",
+ "det": "wa-hourly-2026-11-10-2124.md"
+},
+{
+ "id": "w-1110-2124-plinio-voz",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Plinio Lavin",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Plinio Lavin 9:23 PM: nota de voz de 0:28 (sin escuchar).",
+ "det": "wa-hourly-2026-11-10-2124.md"
+},
+{
+ "id": "w-1110-2023-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 8:23–8:30 PM (Juan's MacBook): nuevo solo Match Verónica 8:21 (plática personal, nada accionable). Siguen abiertos Erika Lopez Gener (pagar $1,485; ya preguntaste la cuenta 7:46 PM, falta su respuesta) y O. Freddy Castillo (revisar cámaras del taller).",
+ "det": "wa-hourly-2026-11-10-2023.md"
+},
+{
+ "id": "w-1110-1931-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 7:31–7:43 PM (Juan's MacBook): nada nuevo importante. Mendicuti Enseñat Arjona (Global Entry/AmCham), Paca del Bienestar y Memes: nada accionable. Siguen abiertos Erika Lopez Gener ($1,485), O. Freddy Castillo (cámaras/contratación), Match Verónica 3:12 (a qué hora cierra el Atascón).",
+ "det": "wa-hourly-2026-11-10-1931.md"
+},
+{
+ "id": "w-1110-1824-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 6:24–6:29 PM (home's pro): nada nuevo urgente. Nuevos: RappiCard 6:21 (promo), Mendicuti Enseñat Arjona 6:02 (Global Entry, nada para ti), CONTEO TIENDA 5:56 (portón, cerrado). Siguen abiertos O. Freddy Castillo (cámaras/contratación), Erika Lopez Gener ($1,485), VA CIRCUITO, Rodrigo (archivos fin de mes), DHL Fashion Nova.",
+ "det": "wa-hourly-2026-11-10-1824.md"
+},
+{
+ "id": "w-1110-1727-ronda",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 5:27–5:44 PM (Juan's MacBook; home's pro tenía Chrome al frente): NUEVO O. Freddy Castillo 5:00 PM (queja por contratación nueva en taller sin trabajo; Jhonatan sentado; revisa cámaras). Mañana mié 11 Lilian Carrillo 2:00 PM con Santiago (cerrado). Erika $1,485, VA CIRCUITO (Xcanatún; factura Movicenter/Armadora) y Rodrigo (archivos fin de mes) siguen abiertos.",
+ "det": "wa-hourly-2026-11-10-1727.md"
+},
+{
+ "id": "w-1110-1727-freddy",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "O. Freddy Castillo",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "O. Freddy Castillo 5:00 PM: se queja de que contrataron a uno más para el taller aunque no hay trabajo (con trabajo apenas sale la nómina) y dice que Jhonatan pasa casi todo el tiempo sentado; te pide revisar las cámaras.",
+ "det": "wa-hourly-2026-11-10-1727.md"
+},
+{
+ "id": "w-1110-1727-areli-help",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Areli de Jesús campos cruz Help",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Areli Help 4:44 PM: foto que no cargó, busca a alguien que venda algo como lo de la foto (no urgente).",
+ "det": "wa-hourly-2026-11-10-1727.md"
+},
+{
+ "id": "w-1110-1630-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 4:30–4:34 PM (home's pro): NUEVO Erika Lopez Gener 3:52 PM (foto guía y ticket DHL $685.39; escribe «$685 + 800 = $1,485.00», parece cobro a ti) y Memes and Sht 3:44 (reel, nada pendiente). VA CIRCUITO (Xcanatún, teléfono Movicenter/Armadora) y Rodrigo (archivos fin de mes) sin cambios.",
+ "det": "wa-hourly-2026-11-10-1630.md"
+},
+{
+ "id": "w-1110-1630-erika",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Erika Lopez Gener",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Erika Lopez Gener 3:52 PM: mandó la guía DHL (MX-GDL → MID, 1.2 kg) y el ticket DHL (total $685.39, ella pagó $700 efectivo) y escribió «$685 + 800 = $1,485.00». Parece que te cobra $1,485 (DHL $685 + $800): confirma con ella y págale.",
+ "det": "wa-hourly-2026-11-10-1630.md"
+},
+{
+ "id": "w-1110-1531-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 3:31–3:38 PM (home's pro): nuevo Match Verónica 3:12 PM (pregunta a qué hora cierra el Atascón; sin urgencia) y Mau y Juan 2:33 PM (Juan tiene las llaves del balcón del cuarto de visitas). VA CIRCUITO (Xcanatún, teléfono Movicenter/Armadora) y Rodrigo (archivos fin de mes) sin cambios.",
+ "det": "wa-hourly-2026-11-10-1531.md"
+},
+{
+ "id": "w-1110-1531-match-vero",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Match Verónica 3:12 PM: «¿sabes a qué hora cierra el Atascón?» (pregunta para ti; antes 1:58 PM colchón de Telchac).",
+ "det": "wa-hourly-2026-11-10-1531.md"
+},
+{
+ "id": "w-1110-1428-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 2:28–2:36 PM (home's pro): solo nuevo Match Verónica 1:58 PM (colchón de Telchac: ella te compra uno y se quedan con ese; sin urgencia). VA CIRCUITO (Xcanatún, teléfono Movicenter/Armadora) y Rodrigo (archivos fin de mes) sin cambios.",
+ "det": "wa-hourly-2026-11-10-1428.md"
+},
+{
+ "id": "w-1110-1323-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 1:23–1:30 PM (home's pro): VA CIRCUITO 1:06 Ángeles confirma más tarde la fecha de instalación en Xcanatún y manda los pendientes de mañana al llegar al taller; Rodrigo sigue sin mandar los archivos de fin de mes; DHL Fashion Nova se entrega hoy con firma.",
+ "det": "wa-hourly-2026-11-10-1323.md"
+},
+{
+ "id": "w-1110-1323-va-pendientes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 12:59 PM: Mostrador pide a Ángeles sus pendientes de mañana; ella los manda al llegar al taller. Xcanatún: Ángeles confirma la fecha más tarde.",
+ "det": "wa-hourly-2026-11-10-1323.md"
+},
+{
+ "id": "w-1110-1232-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 12:32–12:40 PM (home's pro): NUEVO VA CIRCUITO: don Jesús (vía Mostrador 12:20) pregunta cuándo instalan en Xcanatún; factura Movicenter a nombre de Armadora: Ángeles pide mandar el teléfono de la hoja (11:52). Lizzzeth: pago multiservicios ya hecho. Rodrigo (12:16): hoy manda los archivos de fin de mes.",
+ "det": "wa-hourly-2026-11-10-1232.md"
+},
+{
+ "id": "w-1110-1232-va-xcanatun",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 12:20 PM: Mostrador pregunta de parte de don Jesús cuándo van a instalar en Xcanatún (sin respuesta aún).",
+ "det": "wa-hourly-2026-11-10-1232.md"
+},
+{
+ "id": "w-1110-1232-va-movicenter",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 11:52 AM: la factura Movicenter va a nombre de Armadora; Ángeles pide enviar el número de teléfono escrito en la hoja para validar y pedir la factura.",
+ "det": "wa-hourly-2026-11-10-1232.md"
+},
+{
+ "id": "w-1110-1126-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 11:26–11:35 AM (home's pro): NUEVO DHL Fashion Nova 2992664076 se entrega HOY y requiere firma; Nabile (REDES) cerradura $201.50 c/u, el resto lo pasa mañana; Freddy: VA CIRCUITO 2o nivel ya está, Puerto espera ~10 días; Giovanni (Mejora continua) cobrará a vendedoras los metros dañados. Re-marcados DHL y Mejora continua.",
+ "det": "wa-hourly-2026-11-10-1126.md"
+},
+{
+ "id": "w-1110-1126-mejora",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herramax Mejora continua",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Giovanni 10:44: los metros de película dañados se cobrarán a las vendedoras por no cuidar el material (foto rollo 27); Danny Poot «Ok enterado». Sigue pendiente confirmar hora de la junta del jueves 12.",
+ "det": "wa-hourly-2026-11-10-1126.md"
+},
+{
+ "id": "w-1110-1026-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 10:26–10:41 AM (home's pro): NUEVO Rodrigo Martínez 10:01 te pide los archivos de fin de mes; VA CIRCUITO: Presu 1B401 Lilian Carrillo se agenda mañana (Mostrador confirma horario y quién va). Sin re-marcados.",
+ "det": "wa-hourly-2026-11-10-1026.md"
+},
+{
+ "id": "w-1110-1026-rodrigo",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Rodrigo Martínez",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Rodrigo Martínez 10:01 AM: «compañero me puedes mandar los archivos de fin de mes pf» (solo vista previa). Ojo: los reportes de octubre de Rodrigo no estaban en Drive (10:07).",
+ "det": "wa-hourly-2026-11-10-1026.md"
+},
+{
+ "id": "w-1110-1026-va-lilian",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Presu 1B401 Lilian Carrillo: Ángeles (10:18) «sería mañana»; Mostrador (10:19) confirma horario y quién va más tarde. Sigue pendiente tu hoja del 1er nivel (210–213) para Freddy y Puerto.",
+ "det": "wa-hourly-2026-11-10-1026.md"
+},
+{
+ "id": "w-1110-0925-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda mar 10 nov 9:25–9:42 AM (home's pro): nada urgente nuevo. VA CIRCUITO: Freddy (9:16) pidió mandar a buscar la camioneta roja; Ángeles (9:19) dice que va Santiago por ella y con doña Aida a las 10 am (horario tapa lisa resuelto). Sigue abierto VA CIRCUITO: hoja 1er nivel cancelerías 210–213 para Freddy. Memes and Sht: reels (personal). Pendientes de grupos sin enviado verificado: VA CIRCUITO, Manufactura VAC, Herramax REDES.",
+ "det": "wa-hourly-2026-11-10-0925.md"
+},
+{
+ "id": "w-1109-2129-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 9:29–9:36 PM (home's pro): nada nuevo urgente. Nuevo personal: Club privee Tía Gaby 9:29 liga de Facebook. Sigue abierto VA CIRCUITO (hoja 1er nivel cancelerías 210–213 para Freddy; horario Sra. Aida Ríos tapa lisa). Sweet home: Areli «Cierre» 6:20 sin abrir; Mau y Juan: tarjeta Scotiabank 5074 de Juan; Mejora continua: hora junta jue 12; Giovanni: falta decirle 1er/2do/3er lugar tickets vendedoras.",
+ "det": "wa-hourly-2026-11-09-2129.md"
+},
+{
+ "id": "w-1109-2030-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 8:30–8:37 PM (home's pro): nada nuevo urgente. Nuevo personal: Match Veronica Mendicuti 8:32 «Siguiente traje de Santa» + foto Carter's (sin pregunta). Sigue abierto VA CIRCUITO (hoja 1er nivel cancelerías 210–213 para Freddy; horario Sra. Aida Ríos tapa lisa). Sweet home: Areli «Cierre» 6:20 sin abrir; Plata 6:22 código (no se abre); Mau y Juan: tarjeta Scotiabank 5074 de Juan; Mejora continua: hora junta jue 12; Giovanni Herramax: falta decirle 1er/2do/3er lugar tickets vendedoras (bono vie 13).",
+ "det": "wa-hourly-2026-11-09-2030.md"
+},
+{
+ "id": "w-1109-2030-match-vero",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Match Veronica Mendicuti 8:32 PM: «Siguiente traje de Santa» + foto de traje Carter's para bebé; quizá espera tu opinión (re-marcado no leído).",
+ "det": "wa-hourly-2026-11-09-2030.md"
+},
+{
+ "id": "w-1109-2030-gio-tickets",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Giovanni Herramax",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Giovanni (2:32 PM) pide saber quién quedó 1er/2do/3er lugar en tickets de vendedoras; el bono de tickets se adelanta al vie 13 con la nómina (ya contestado 2:29).",
+ "det": "wa-hourly-2026-11-09-2030.md"
+},
+{
+ "id": "w-1109-1926-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 7:26–7:36 PM (home's pro): nada nuevo urgente. ZaMen (vuelo PC27FC): Pabs no necesita maleta documentada; tortillas y carne seca en cabina; granola 1 kg OK (Izzi 7:25 «Con eso está súper bien»). Sigue abierto VA CIRCUITO: hoja 1er nivel cancelerías 210–213 para Freddy y horario con Sra. Aida Ríos (tapa lisa). Sweet home: Areli «Cierre» 6:20 sin abrir; Mau y Juan: tarjeta Scotiabank 5074 de Juan; Mejora continua: hora de la junta jue 12 pendiente.",
+ "det": "wa-hourly-2026-11-09-1926.md"
+},
+{
+ "id": "w-1109-1839-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda parcial lun 6:31–6:42 PM (lista solamente; Mauricio usaba WhatsApp en vivo): nada nuevo accionable. Sigue abierto ZaMen (avisar a Izzi si documentan maleta PC27FC) y VA CIRCUITO (hoja 210–213 para Freddy; horario Sra. Aida Ríos tapa lisa). Sweet home: Areli «Cierre» 6:20 (sin abrir); Mejora continua: hora de la junta jue 12 pendiente. Ya enviaste recibo_10.11.2026.pdf a Ahorro Areli/Areli Help (6:22).",
+ "det": "wa-hourly-2026-11-09-1839.md"
+},
+{
+ "id": "w-1109-1726-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 5:26–5:33 PM (home's pro): nada nuevo accionable. Sigue abierto ZaMen: Izzi (3:06) pide avisar si documentan maleta PC27FC; tortillas en cabina ya cerrado (4:43). VA CIRCUITO: Freddy sin hoja 1er nivel (cancelerías 210–213) y horario con Sra. Aida Ríos para tapa lisa.",
+ "det": "wa-hourly-2026-11-09-1726.md"
+},
+{
+ "id": "w-1109-1628-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 4:28–4:31 PM (home's pro): nada nuevo accionable en trabajo. ZaMen: Pabs pregunta (3:54) si las tortillas van en cabina (ya leído, sin respuesta); sigue abierto avisar a Izzi si documentan maleta. Erika foto personal 3:58 re-marcada no leída.",
+ "det": "wa-hourly-2026-11-09-1628.md"
+},
+{
+ "id": "w-1109-1527-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 3:27–3:35 PM (home's pro): NUEVO VA CIRCUITO detalle tapa lisa Sra. Aida Ríos sin horario; agenda mar 10 en Manufactura VAC; ZaMen pide avisar si documentan maleta; Freddy hoja 210–213 sigue sin respuesta.",
+ "det": "wa-hourly-2026-11-09-1527.md"
+},
+{
+ "id": "w-1109-1527-va-aida",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ángeles 2:42 PM: quedó pendiente un detalle de la tapa lisa con la señora Aida Ríos (no se le dio a Santiago al instalar). Sin horario aún; Ángeles avisa cuando lo coordine (Santiago asignado mañana).",
+ "det": "wa-hourly-2026-11-09-1527.md"
+},
+{
+ "id": "w-1109-1527-agenda-mar10",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Mostrador 2:56 PM subió agenda de MAÑANA mar 10: R. Bastarrachea 10 am (Jesús, Armando, Enrique, Jonathan); Dr. Rafael 11 am (Jesús); Carmen C. 10 am (Josué); Sara G. 11:00–11:30 (Josué); Aida Ríos (Santiago, sin hora); pasar por un recibo.",
+ "det": "wa-hourly-2026-11-09-1527.md"
+},
+{
+ "id": "w-1109-1527-zamen-maleta",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "ZaMen",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "ZaMen 3:06 PM: Mauricio Izzi pide avisar lo antes posible si quieren documentar una maleta (vuelo PC27FC).",
+ "det": "wa-hourly-2026-11-09-1527.md"
+},
+{
+ "id": "w-1109-1427-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 2:27–2:36 PM (home's pro): VA CIRCUITO, Freddy (2:17) no encuentra la hoja del 1er nivel; faltan cancelerías 210–213; Ángeles solo tiene planta baja. Material de Ángeles ya pagado (Yatziri 2:19).",
+ "det": "wa-hourly-2026-11-09-1427.md"
+},
+{
+ "id": "w-1109-1427-va-hoja",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Freddy Castillo 2:17 PM: no encuentra la hoja del 1er nivel; le faltan cancelerías 210, 211, 212 y 213 (pasillo sin baño). Ángeles solo tiene planta baja. Falta ubicar esa hoja. Ángeles debe pasar a Yatziri sus pendientes de mañana.",
+ "det": "wa-hourly-2026-11-09-1427.md"
+},
+{
+ "id": "w-1109-1341-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 1:25–1:41 PM (home's pro LK2TXYMG7R): nada urgente nuevo desde 12:26. FACEBOOK VA: código de Facebook ya compartido a Saul (1:26, cerrado). Ángeles Circuito contestó «Voy» a tu «llámame» (12:33). Mau y Juan: pediste a Juan ver el grupo de Rosali (12:41), sin respuesta. Taller LIMPIEZA ENERGÉTICA 11/11 11:11 AM (ya en recordatorios). Sin leer: Liz Caja Chica 11:47, Mejora continua 11:27, Memes. Unread 30.",
+ "det": "wa-hourly-2026-11-09-1325.md"
+},
+{
+ "id": "w-1109-1226-cristal-rafael",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Cristal templado Dr. Rafael CONFIRMADO para MAÑANA mar 10 nov 11:00 AM (Freddy 11:34; Ángeles «Ok»). Freddy 11:52: la maquila del Arq. Adrián Lira ya está lista (entregar/avisar).",
+ "det": "wa-hourly-2026-11-09-1226.md"
+},
+{
+ "id": "w-1109-1341-mauyjuan",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Mau y Juan: Bibi viene mañana (Juan habla con Fátima Vargas); pediste a Juan ir a la casa de San Antonio Cinta y ver el grupo de Rosali (12:41, sin respuesta). Sigue: confirmar que se pasó la Scotiabank ••••5074 al consultorio (9:13).",
+ "det": "wa-hourly-2026-11-09-1226.md / 1325.md"
+},
+{
+ "id": "w-1109-1341-liz-cajachica",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Liz Caja Chica",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Liz Caja Chica 11:47: «Va, estamos pendientes de ello» (sin leer).",
+ "det": "wa-hourly-2026-11-09-1325.md"
+},
+{
+ "id": "w-1109-1226-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 12:26–12:40 PM (home's pro): VA CIRCUITO 7 nuevos (cristal mañana 11 AM, maquila Arq. Lira lista, pregunta de pago de material 12:04); Mau y Juan (sopa resuelta 11:51); Lizzeth RH 12:25 («¿ya lo contratamos?»). Unread 28.",
+ "det": "wa-hourly-2026-11-09-1226.md"
+},
+{
+ "id": "w-1109-0931-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 9:23–9:31 AM (Juan's N64WLHQ0DV; home's pro sin WA): NUEVO Mau y Juan 9:13 — Juan mandó Scotiabank ••••5074 a nombre de Juan Zamorano Felix para el depósito del consultorio (falta pasársela). Giovanni Herramax 9:14 vuelve a pedir el stock. Sigue nota de voz 19 s de jorge lavador 7:33 sin oír. Recordatorio pantalla: Calidad urgente Herramax 1 h HOY 10:00. Unread 29→30. Pendientes #1–#11 sin cerrar.",
+ "det": "wa-hourly-2026-11-09-0922.md"
+},
+{
+ "id": "w-1109-0931-scotia-juan",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true
+ },
+ "txt": "Mau y Juan 9:13 AM: Juan mandó tarjeta Scotiabank terminación 5074 (Juan Zamorano Felix) para el depósito que pidió el consultorio — falta pasarle ese número.",
+ "det": "wa-hourly-2026-11-09-0922.md"
+},
+{
+ "id": "w-1109-0931-gio-stock",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Giovanni Herramax",
+  "verificado": true
+ },
+ "txt": "Giovanni 9:14 AM: «Me mandas el stock porfa» (re-pedido; sáb 10:02 + Mau «sip» 10:23 — sigue pendiente).",
+ "det": "wa-hourly-2026-11-09-0922.md"
+},
+{
+ "id": "w-1109-0828-ronda",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda lun 8:28–8:37 AM (Juan's N64WLHQ0DV): jorge lavador nota de voz 19 s 7:33 sin escuchar; recordatorio Calidad urgente Herramax 10:00. Pendientes de tienda: máquina extra para Emi en Alumayab → Inge Daniel «ok» 8:23 (cerrado). Unread 28.",
+ "det": "wa-hourly-2026-11-09-0828.md"
+},
+{
+ "id": "w-1109-0828-jorge-audio",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "jorge nuevo lavador Ultimo",
+  "verificado": true
+ },
+ "txt": "jorge lavador: nota de voz 19 s hoy 7:33 AM — no se puede oír desde aquí; escúchala.",
+ "det": "wa-hourly-2026-11-09-0828.md"
+},
+{
+ "id": "w-1108-1630-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 4:30–4:33 PM (Juan's N64WLHQ0DV): nada accionable. Única novedad: Memes and Sht 3:41 PM con un link de IG que mandaste tú. Unread 28 / Groups 9. Pendientes sin cambios.",
+ "det": "wa-hourly-2026-11-08-1630.md"
+},
+{
+ "id": "w-1108-1422-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 2:30–2:38 PM (Juan's N64WLHQ0DV): nada urgente ni laboral nuevo. Solo charla social en Paca del Bienestar (Ruben y Jose, 1:28–1:37 PM; nadie te escribe a ti; re-marcado no leído). Memes and Sht y Amazon México (pedido 701-4044046-5691469 llega hoy) siguen marcados no leídos. Unread 28 / Groups 9. Pendientes sin cambios.",
+ "det": "wa-hourly-2026-11-08-1422.md"
+},
+{
+ "id": "w-1108-1322-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 1:23–1:25 PM (Juan's N64WLHQ0DV): sin actividad nueva desde las 12:35. Memes and Sht (11:13) y Amazon México (pedido 701-4044046-5691469 llega hoy) siguen marcados no leídos; Mau y Juan leído. Unread 27 / Grupos 8. Pendientes sin cambio.",
+ "det": "wa-hourly-2026-11-08-1322.md"
+},
+{
+ "id": "w-1108-1222-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 12:31–12:35 PM (Juan's N64WLHQ0DV): nada nuevo ni accionable. Mau y Juan ya lo leíste (último «Están en la cocina» 11:36); Memes and Sht (11:13) y Amazon México (10:06, pedido 701-4044046-5691469 llega hoy) siguen marcados no leídos. Unread 27 / Grupos 8.",
+ "det": "wa-hourly-2026-11-08-1222.md"
+},
+{
+ "id": "w-1108-1022-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 10:25–10:31 AM (Juan's N64WLHQ0DV): nada urgente/accionable. Lo nuevo: 3 avisos Amazon México (pedido 701-4044046-5691469 llega HOY). Memes and Sht y Match Veronica ya los leyó Mauricio. Mau y Juan: resumen solar de las 10:15. Unread 26. Pendientes #1–#9 sin cambio; #10 gotas de Erika para Juan. Archivados y CORAH no se tocaron.",
+ "det": "wa-hourly-2026-11-08-1022.md"
+},
+{
+ "id": "w-1108-1022-amazon",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Amazon México",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Amazon México (3 no leídos, se re-marcó no leído): aviso de entrega vie 7 (otro pedido); «Tu pedido 701-4044046-5691469 … entrega estimada 8 de noviembre»; y hoy 10:06 «¡Buenas noticias! El pago de tu pedido…». Informativo — sal Morton $220 debe llegar HOY.",
+ "det": "wa-hourly-2026-11-08-1022.md"
+},
+{
+ "id": "w-1108-0923-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda dom 8:23–8:29 AM (Juan's N64WLHQ0DV): nada urgente/accionable. Coordinas en vivo con Vero el desayuno (9:03–9:24). Memes and Sht = reels (re-marcado no leído). Unread 30→29. Pendientes #1–#9 sin cambio; #10 gotas de Erika para Juan (ya le diste ❤️ al sticker). Archivados y CORAH no se tocaron.",
+ "det": "wa-hourly-2026-11-08-0923.md"
+},
+{
+ "id": "w-1108-0822-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda anterior dom 8:23–8:30 AM (Juan's N64WLHQ0DV): nada urgente. Desayuno con Vero/Juan en vivo; Tilapios gotas #10. Unread 30→31.",
+ "det": "wa-hourly-2026-11-08-0822.md"
+},
+{
+ "id": "w-1108-0822-gotas",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Tilapios Merida",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Tilapios 8:24 AM: le pediste a Erika otras gotas para Juan (casa y trabajo); Erika contestó con sticker 8:25 y le diste ❤️ — pendiente que las mande (sin cambio 10:25).",
+ "det": "wa-hourly-2026-11-08-0923.md"
+},
+{
+ "id": "w-1108-0822-vero-desayuno",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Vero 8:26–9:24 AM: coordinas en vivo el desayuno (chocolatines, roles de canela, croissant de jamón y queso; nota de voz ~9:24 no escuchada). Lo atiendes tú; nada pendiente para el tablero.",
+ "det": "wa-hourly-2026-11-08-0923.md"
+},
+{
+ "id": "w-1108-0822-mauyjuan",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Mau y Juan",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Mau y Juan: invitaste a Juan a desayunar (7:55–7:56); a las 8:47 le mandaste una foto (enviada ✓, Juan no la había visto a las 9:24). Personal.",
+ "det": "wa-hourly-2026-11-08-0923.md"
+},
+{
+ "id": "w-1107-2123-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 9:23–9:25 PM (Juan's N64WLHQ0DV): nada nuevo desde 20:30 (último Tilapios Merida 20:04 Erika «Pinche frío»; Match Veronica álbum 20:03). Unread 31 (Match Veronica se había marcado leído al activar la app; se re-marcó no leído y se cerró el chat). Pendientes #1–#9 sin cambio. FAMILIA/Manuel sigue CERRADO. Archivados y Tiendas CORAH no se tocaron.",
+ "det": "wa-hourly-2026-11-07-2123.md"
+},
+{
+ "id": "w-1107-2030-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 8:31–8:43 PM (Juan's N64WLHQ0DV): Unread 33→31. Sin novedad laboral nueva vs 19:23. Nuevos: Tilapios Merida (Izzi «Jajaja» 19:57 al chiste del abrigo Ludovico + Erika «Pinche frío» 20:04; personal) y Match Veronica Mendicuti (álbum 20:03 de 2 fotos y 2 videos de niños/familia; videos solo miniaturas; personal). FAMILIA y El Palacio de Hierro ya no estaban no leídos (se leyeron en otro dispositivo); pendiente FAMILIA/Manuel sigue CERRADO. Re-marcados Tilapios y Match Veronica. Pendientes #2–#10 sin cambio.",
+ "det": "wa-hourly-2026-11-07-2030.md"
+},
+{
+ "id": "w-1107-2030-tilapios",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Tilapios Merida",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Tilapios Merida: Izzi 19:57 «Jajaja» (respuesta al comentario de Erika del abrigo de Ludovico Peluche) y Erika 20:04 «Pinche frío». Personal/clima; sin pendiente.",
+ "det": "wa-hourly-2026-11-07-2030.md"
+},
+{
+ "id": "w-1107-2030-vero",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Match Veronica Mendicuti",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Match Veronica Mendicuti 20:03: álbum familiar de 2 fotos y 2 videos de niños (miniaturas: Veronica con un niño; video 0:12 de dos niños en la calle; niña en área de juego; video 0:10 interior). Videos no se reprodujeron. Personal; sin pendiente laboral.",
+ "det": "wa-hourly-2026-11-07-2030.md"
+},
+{
+ "id": "w-1107-1923-ronda",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "(varios)",
+  "verificado": true,
+  "nota": "ronda"
+ },
+ "txt": "Ronda sáb 7:23–7:36 PM (Juan's N64WLHQ0DV): Unread 33. Sin novedad laboral nueva vs 18:31. Nuevos: FAMILIA (Tía Gaby 18:37 listó festejos; Manuel 18:43 «Todo aclarado!!!» — pendiente de contestar a Manuel CERRADO), Tilapios Merida (Erika 19:04 comentario del abrigo Ludovico Peluche, personal) y El Palacio de Hierro (promo tarjeta triples puntos 6–16 nov, comercial). Re-marcados Tilapios, Palacio de Hierro y FAMILIA. «Mau y Juan» no se re-marcó (ya estaba leído).",
+ "det": "wa-hourly-2026-11-07-1923.md"
+},
+{
+ "id": "w-1107-1923-familia-festejos",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "FAMILIA",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "FAMILIA: Tía Gaby (18:37) listó los festejos — 27 nov Thanksgiving; 13 dic desayuno familiar López y Enseñat; 20 dic posada con intercambio de regalos; 24 dic cena de Navidad. Todos invitados. Manuel (18:43): «Ah, gracias!!! Todo aclarado!!!» (cerró su duda del 20 dic vs 24–25).",
+ "det": "wa-hourly-2026-11-07-1923.md"
+},
+{
+ "id": "w-1107-1231-manuf-lunes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Manufactura VAC 12:03: 2 fotos «Pendientes para el lunes» (imágenes no abiertas; 2 sin leer) — revisarlas y dar seguimiento el lunes 9",
+ "det": "wa-hourly-2026-11-07-1231.md"
+},
+{
+ "id": "w-1107-1231-va-pendientes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA CIRCUITO 11:41–11:57: pidieron a Ángeles «tus pendientes del lunes»; taller mandó imagen. Camioneta: «Entra a Servicio» → «Oki gracias» (resuelto)",
+ "det": "wa-hourly-2026-11-07-1231.md"
+},
+{
+ "id": "w-1107-1126-gina",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "O. Gina",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "O. Gina 10:57–11:03: abanicos (7; Mau explicó focos); pide plan para Antonio Cinta (sin respuesta explícita aún); casa tentativamente lista la próxima semana. Mau estuvo en la plática en vivo.",
+ "det": "wa-hourly-2026-11-07-1126.md"
+},
+{
+ "id": "w-1107-1025-mejora-junta",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herramax Mejora continua",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Mejora continua: los 5 confirmaron junta JUEVES 12 nov (09:48–10:14); falta que Mau confirme la hora (sin cambio 12:31; 6 sin leer)",
+ "det": "wa-hourly-2026-11-07-1126.md"
+},
+{
+ "id": "w-1107-1025-gio-stock",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Giovanni Herramax",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Giovanni 10:02: pide el stock de esta semana — Mau contestó «sip» 10:23; falta mandarlo (sin cambio 12:31)",
+ "det": "wa-hourly-2026-11-07-1126.md"
+},
+{
+ "id": "w-1107-0825-manuf-material",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ángeles ~8:18 AM: «se solicita el material para pagarlo» (trae imagen/lista adjunta, no abierta) — pagar/confirmar lista",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1107-0825-cristal",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Freddy ~7:40 AM: el Dr. Rafael no puede hoy; entre semana sí — avisar para agendar el cambio de cristal templado (Ángeles 8:12 «correcto se agenda»)",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1106-2128-material-pago",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ángeles vie ~16:03: «paso la lista de material para que se pague» — sin «ya pagué» explícito de esa lista (tapa 2\" ya llegó 8:22 y mosquitero ya pagado 8:11)",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1106-2128-danny",
+ "urg": "rojo",
+ "whatsapp": {
+  "chat": "O. Danny Poot",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Danny iba a pasar ayer sáb 7 por cobro/ajuste de telas (vie ~14:35 «mañana»); sin mensaje nuevo en la ronda dom 10:25 AM",
+ "det": "wa-hourly-2026-11-08-0923.md"
+},
+{
+ "id": "w-1106-2128-puerto",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ángeles vie ~15:38: Puerto pendiente — ya pasaron los días que pedía el cliente para los detalles del depto; sin update",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1107-0825-material2-ok",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ángeles ~8:22 AM: la tapa lisa 2\" ya está en el taller (cierra la falta de material 2\")",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1107-0825-mosquitero",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Ana María ~8:11 AM: material del mosquitero cajón YA PAGADO",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1107-0825-surtido-ok",
+ "urg": "verde",
+ "whatsapp": {
+  "chat": "Surtido tienda Herramax",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "Luis Ojeda ~6:58 AM «Si ya quedó»: transferencia Armando/Carlos cerrada",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1106-2128-redes",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Herramax REDES",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "REDES: Nabile marcas/imperdibles/Buen Fin/automatizaciones; recordatorio 6:52 AM sin respuesta",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1106-2128-limber",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "Limber/Corah",
+  "verificado": true,
+  "nota": "1:1"
+ },
+ "txt": "Limber firma tras «voy en 5» — confirma si quedó; sin update",
+ "det": "wa-hourly-2026-11-07-0825.md"
+},
+{
+ "id": "w-1106-2128-va-varios",
+ "urg": "amarillo",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "grupo"
+ },
+ "txt": "VA vigentes: bancarios puerta pivote (Juan Jiménez/Nicolás); Cumbres (Jesús, confirmar terminado); Jovita/Josué recibo; plaza; Miriam cobranza efectivo",
+ "det": "wa-hourly-2026-11-07-0825.md"
+}
 ];;
 
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {
-  "id": "s-1229-2055-faustos",
-  "urg": "rojo",
-  "txt": "Encarga la cena de mañana mié 30 dic de Faustos para 5 personas, con el cheesecake de fresa que aceptó Fátima. La reunión de Carteras credimotors es a las 8:30 PM; revisa que no se cruce con la fiesta del trabajo de ese día."
- },
- {
-  "id": "s-1229-2055-pagos-29",
-  "urg": "rojo",
-  "txt": "Confirma esta noche los pagos de Walmart y Coche Kix, que vencían hoy mar 29 dic, y revisa Scotiabank Infinite ••••1586 ($59,785.38): venció el lun 28 dic y sigue sin marca de pago en Control de Gastos."
- },
- {
-  "id": "s-1229-2055-rappicard",
-  "urg": "rojo",
-  "txt": "Prepara para mañana mié 30 dic el pago de RappiCard ••••7806: $9,332.67 para no generar intereses; mínimo $962.50. Ese mismo día también vence BBVA Casa."
- },
- {
-  "id": "s-1229-2055-agenda-30",
-  "urg": "amarillo",
-  "txt": "Agenda de mañana mié 30 dic: cumple años Pedro Alejandro; a la 1:00 PM, Carlos Molina con Josue según la agenda de VAC, y Armando pasa por un recibo (Calle 64 / Calle 87); a las 4:30 PM, reunión con Saul Cervera Merca."
- },
- {
-  "id": "s-1229-2055-cruzar-nominas",
-  "urg": "amarillo",
-  "txt": "Responde a March sobre el cruce de nóminas: sigue esperando que decidas si corrigen los puntos señalados o los dejas así. Revisa también la pregunta de Giovanni Herramax sobre comentarle a Daniel lo de la empleada en la PC de mostrador."
- },
- {
-  "id": "s-1229-2055-nevera-efectivo",
-  "urg": "amarillo",
-  "txt": "Revisa los pendientes de hoy mar 29 dic: recoger la nevera con Noemi (RH) y confirmar que recibiste el efectivo de Dany por la venta de motores."
- },
- {
-  "id": "s-1229-2055-sueno",
-  "urg": "verde",
-  "txt": "Procura acostarte antes de la 1:00 AM. Anoche dormiste 5 h 17 min según Ultrahuman (4.47 h según Oura); tu recuperación de hoy es 76 en Ultrahuman, 62% en Whoop y 60 en Oura."
- },
- {
-  "id": "s-1229-2055-horquillas",
-  "urg": "verde",
-  "txt": "Mañana mié 30 dic es la llegada estimada a Mérida de las 6 horquillas de Amazon, que ya van en camino."
- }
+{
+ "id": "s-1229-2151-faustos",
+ "urg": "rojo",
+ "txt": "Haz esta noche o mañana temprano el pedido de Faustos para 5 personas, con cheesecake de fresa. La cena de Carteras credimotors es mañana mié 30 dic a las 8:30 PM y todavía no hay confirmación del pedido."
+},
+{
+ "id": "s-1229-2151-pagos-pendientes",
+ "urg": "rojo",
+ "txt": "Confirma antes de terminar el día los pagos de Walmart y Coche Kix, que vencían hoy mar 29 dic. Revisa también Scotiabank Infinite ••••1586: $59,785.38, venció el lun 28 dic y no tiene marca de pago en Control de Gastos."
+},
+{
+ "id": "s-1229-2151-pagos-30",
+ "urg": "rojo",
+ "txt": "Mañana mié 30 dic vencen RappiCard ••••7806 ($9,332.67 para no generar intereses) y BBVA Casa. Revisa además la fecha de Amex: un aviso en la Mac indicaba el 30 dic, mientras Control de Gastos marca AmEx Platinum ••••6007 para el 31 dic."
+},
+{
+ "id": "s-1229-2151-agenda-vac",
+ "urg": "amarillo",
+ "txt": "Mañana mié 30 dic, la agenda de VAC tiene a Carlos Molina con Josue a la 1:00 PM; a esa misma hora Armando pasa por un recibo en Calle 64 con Calle 87. A las 4:30 PM revisas las publicaciones del mes con Saul Cervera Merca."
+},
+{
+ "id": "s-1229-2151-trabajo",
+ "urg": "amarillo",
+ "txt": "Antes de mañana, decide y responde a March sobre las correcciones del cruce de nóminas. Mañana temprano se espera respuesta de Herrajes Administración sobre el pedido de Ciudad del Carmen."
+},
+{
+ "id": "s-1229-2151-inbursa",
+ "urg": "amarillo",
+ "txt": "Considera recoger mañana mié 30 dic tu tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida: el límite es el jue 31 dic y, si no la recoges, se cancela la Inbursa Sam’s Club."
+},
+{
+ "id": "s-1229-2151-descanso",
+ "urg": "verde",
+ "txt": "Prioriza el descanso esta noche: Ultrahuman registró 5 h 17 min de sueño y ahora marca recuperación 71 (Whoop 62%, Oura 60). March te recordó acostarte a las 9:45 PM para dormir a las 10:00 PM."
+},
+{
+ "id": "s-1229-2151-mary-amazon",
+ "urg": "verde",
+ "txt": "Mañana mié 30 dic llega, según lo estimado, el pedido de Amazon con las 6 horquillas. Pregúntale a Mary a dónde irá después de la comida y recuérdale decirte cuánto le debes de Costco."
+}
 ];
 const SALUD = {
   avisos: [
