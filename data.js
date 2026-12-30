@@ -70,6 +70,14 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-0104-1000-va-pdf-angeles",
+  "urg": "verde",
+  "dia": "lun 4 ene 2027, 10:00 AM · sin confirmar",
+  "txt": "Ángeles propone hacer el trabajo del PDF que mandó VAC; falta confirmar el lugar (VA CIRCUITO).",
+  "det": "WhatsApp VA CIRCUITO, ronda mié 30 dic 12:28 PM (vía Chief 12:49 PM, hora de Mérida)",
+  "hasta": "2027-01-04T23:59:00-06:00"
+ },
+ {
   "id": "r-1230-deposito-fernando-ruiz",
   "prio": true,
   "urg": "amarillo",
@@ -89,8 +97,8 @@ const RECORDATORIOS = [
  {
   "id": "r-1230-visita-manuel-alberto",
   "urg": "verde",
-  "dia": "hoy mié 30 dic · después de la comida de la 1:30 PM",
-  "txt": "Posible visita a casa de Manuel Alberto Mendicuti para ver las cosas de la abuelita; falta que confirme.",
+  "dia": "hoy mié 30 dic · después de la comida de la 1:00 PM",
+  "txt": "Posible visita a casa de Manuel Alberto Mendicuti para ver las cosas de la abuelita; queda dudosa porque avisó que la casa está desordenada.",
   "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
@@ -139,8 +147,8 @@ const RECORDATORIOS = [
   "id": "r-1230-almuerzo-mary",
   "prio": true,
   "urg": "amarillo",
-  "dia": "hoy mié 30 dic, 1:30 PM · Winfa",
-  "txt": "Almuerzo con Mary en Winfa; Candy Petra también confirmó. Después van a casa de la abuelita.",
+  "dia": "hoy mié 30 dic, 1:00 PM · Winfa",
+  "txt": "Almuerzo con Mary en Winfa, se adelantó a la 1:00 PM; Candy Petra también confirmó. Después van a casa de la abuelita.",
   "det": "WhatsApp, ronda mié 30 dic 9:24–9:31 AM (vía Chief 9:33 AM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
