@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Martes 29 de diciembre de 2026",
-  "updated": "Actualizado 10:53 PM (hora de Mérida)",
+  "updated": "Actualizado 11:56 PM (hora de Mérida)",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -12906,46 +12906,41 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1229-2253-dormir",
+    "id": "s-1229-2356-dormir",
     "urg": "rojo",
-    "txt": "Apaga las pantallas y vete a dormir esta noche: Ultrahuman registró solo 5 h 17 min de sueño (Oura 4.47 h). Procura acostarte antes de la 1:00 AM para levantarte descansado mañana."
+    "txt": "Esta noche apaga pantallas y acuéstate antes de la 1:00 AM: Ultrahuman registró 5 h 17 min de sueño (índice 76, recuperación 71) y Oura 4.47 h (sueño 53, preparación 60)."
   },
   {
-    "id": "s-1230-2253-pedido-faustos",
+    "id": "s-1230-2356-rappi",
     "urg": "rojo",
-    "txt": "Confirma mañana temprano el pedido de comida italiana de Faustos para 5 personas, más el cheesecake de fresa. La cena es mañana mié 30 dic a las 8:30 PM y en la última ronda de WhatsApp no había confirmación del pedido."
+    "txt": "Mañana mié 30 dic vence RappiCard ••••7806: $9,332.67 para no generar intereses."
   },
   {
-    "id": "s-1230-2253-rappi-bbva",
+    "id": "s-1230-2356-vencidos",
     "urg": "rojo",
-    "txt": "Mañana mié 30 dic paga RappiCard ••••7806 ($9,332.67 para no generar intereses; mínimo $963) y revisa BBVA Casa, que también vence ese día según WhatsApp."
+    "txt": "Sigue sin marca de pago Scotiabank Infinite ••••1586, $59,785.38, que venció el 28 dic. Confirma si ya se pagó antes de mañana."
   },
   {
-    "id": "s-1230-2253-confirmar-pagos",
-    "urg": "rojo",
-    "txt": "Mañana confirma y marca los pagos de Walmart y Coche Kix, que vencían hoy 29 dic, y el de Scotiabank Infinite ••••1586 ($59,785.38, venció el 28 dic), que sigue sin marca de pago."
-  },
-  {
-    "id": "s-1230-2253-amex",
+    "id": "s-1230-2356-amex",
     "urg": "amarillo",
-    "txt": "Resuelve cuál es la fecha correcta de pago de Amex: un recordatorio de la Mac decía 30 dic y Control de Gastos marca AmEx Platinum ••••6007 para el jue 31 dic, con $28,304.04 para no generar intereses."
+    "txt": "Aclara la fecha de Amex: un recordatorio decía que se paga el 30 dic, y Control de Gastos marca AmEx Platinum ••••6007 el jue 31 dic, con $28,304.04 para no generar intereses."
   },
   {
-    "id": "s-1230-2253-agenda-vac",
+    "id": "s-1230-2356-agenda",
     "urg": "amarillo",
-    "txt": "Organiza mañana la 1:00 PM de VAC: Carlos Molina se reúne con Josue y Armando pasa por un recibo en Calle 64 con Calle 87. Después tienes a las 4:30 PM la revisión de publicaciones con Saul Cervera Merca."
+    "txt": "Mañana mié 30 dic, a la 1:00 PM, Carlos Molina se reúne con Josue y Armando pasa por un recibo en Calle 64 con Calle 87. A las 4:30 PM es la revisión de publicaciones con Saul Cervera Merca."
   },
   {
-    "id": "s-1230-2253-trabajo",
-    "urg": "amarillo",
-    "txt": "Mañana responde a March sobre el cruce de nóminas y a Giovanni de Herramax, y pregunta por el pedido de Ciudad del Carmen, del que se esperaba respuesta mañana temprano."
-  },
-  {
-    "id": "s-1230-2253-movimiento",
+    "id": "s-1230-2356-mary",
     "urg": "verde",
-    "txt": "Mañana haz actividad moderada: hoy llevas 9,864 pasos según Ultrahuman, y Oura marca preparación 60 con sueño de 53 puntos. Puedes aprovechar la salida para recoger tu tarjeta de Inbursa, con límite el jue 31 dic."
+    "txt": "Mañana después de la comida Mary Llamadas dijo que va a ir a un lugar que no especificó, después de hablar con Manuel."
+  },
+  {
+    "id": "s-1230-2356-movimiento",
+    "urg": "verde",
+    "txt": "Hoy Ultrahuman cuenta 9,864 pasos y un índice de movimiento de 85. Mañana conviene mantener actividad moderada."
   }
-];
+]
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
