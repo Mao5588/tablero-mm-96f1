@@ -69,6 +69,14 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {
+  "id": "r-0105-local-gaby-castillo",
+  "urg": "verde",
+  "dia": "alrededor del mar 5 ene 2027",
+  "txt": "Crees que ese día te entregan el local para revisarlo con Gaby Castillo. Paraíso se entrega cuando ella confirme el doble depósito; se queda con las llaves para promoverlo.",
+  "det": "WhatsApp, ronda mié 30 dic 9:24–9:31 AM (vía Chief 9:33 AM, hora de Mérida)",
+  "hasta": "2027-01-06T23:59:00-06:00"
+ },
 {
  "id": "r-0106-0900-tc-juan-citibanamex",
  "urg": "verde",
@@ -89,9 +97,9 @@ const RECORDATORIOS = [
   "id": "r-1230-almuerzo-mary",
   "prio": true,
   "urg": "amarillo",
-  "dia": "hoy mié 30 dic · hora y lugar por definir",
-  "txt": "Almuerzo con Mary; mencionaron Hot Spicy China Food, falta confirmar hora y lugar.",
-  "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
+  "dia": "hoy mié 30 dic, 1:30 PM · Winfa",
+  "txt": "Almuerzo con Mary en Winfa; Candy Petra también confirmó. Después van a casa de la abuelita.",
+  "det": "WhatsApp, ronda mié 30 dic 9:24–9:31 AM (vía Chief 9:33 AM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
  {
