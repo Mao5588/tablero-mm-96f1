@@ -70,6 +70,14 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-1231-alumineros-horario",
+  "urg": "verde",
+  "dia": "jue 31 dic, hasta las 2:00 PM",
+  "txt": "Los alumineros trabajan el jueves 31 dic hasta las 2:00 PM; el vie 1 ene 2027 es día inhábil.",
+  "det": "WhatsApp chat March, 2:40 PM mié 30 dic (vía Chief 2:56 PM, hora de Mérida)",
+  "hasta": "2027-01-01T23:59:00-06:00"
+ },
+ {
   "id": "r-0104-1000-va-pdf-angeles",
   "urg": "verde",
   "dia": "lun 4 ene 2027, 10:00 AM · sin confirmar",
