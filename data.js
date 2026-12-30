@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 8:01 PM (hora de Mérida)",
+  updated: "Actualizado 8:58 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -95,16 +95,6 @@ const RECORDATORIOS = [
   "hasta": "2026-12-30T23:59:00-06:00"
  },
  {
-  "id": "r-1229-1800-mejora-junta",
-  "pendiente": false,
-  "prio": true,
-  "urg": "rojo",
-  "dia": "hoy mar 29 dic · 6:00 PM",
-  "txt": "Junta de Herramax Mejora continua a las 6:00 PM. Faltarán dos: Samuel (con permiso) y Don Charlie Dominguez (urgencia, con permiso de Daniel).",
-  "det": "wa-hourly-2026-12-29-1629.md · Herramax Mejora continua / Giovanni Herramax (hora de Mérida)",
-  "hasta": "2026-12-29T19:00:00-06:00"
- },
- {
   "id": "r-1230-1300-va-armando-recibo",
   "urg": "amarillo",
   "dia": "mañana mié 30 dic · 1:00 PM",
@@ -137,20 +127,20 @@ const RECORDATORIOS = [
   "det": "wa-hourly-2026-12-29-1025.md · Amazon México, 10:06 AM (hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
- {
+{
   "id": "r-0105-0900-tc-platinum-amex",
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
- {
+{
   "id": "r-1229-unani-vacaciones",
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -249,12 +239,12 @@ const RECORDATORIOS = [
   "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
- {
+{
   "id": "r-0104-0935-vuelo-vb3068",
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -290,12 +280,12 @@ const RECORDATORIOS = [
   "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)",
   "hasta": "2027-01-14T23:59:00-06:00"
  },
- {
+{
   "id": "r-1231-1400-arely-ahorro",
   "urg": "amarillo",
   "dia": "jue 31 dic 2:00 PM",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2026-12-31T14:15:00-06:00"
  },
  {
@@ -322,36 +312,36 @@ const RECORDATORIOS = [
   "det": "WhatsApp chat «Nacho», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
   "hasta": "2027-01-05T23:59:00-06:00"
  },
- {
+{
   "id": "r-1230-0900-tc-volaris-j",
   "urg": "verde",
   "dia": "mié 30 dic 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Volaris J (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2026-12-30T10:00:00-06:00"
  },
- {
+{
   "id": "r-1230-0900-tc-hsbc-juan",
   "urg": "verde",
   "dia": "mié 30 dic 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — HSBC Juan (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2026-12-30T10:00:00-06:00"
  },
- {
+{
   "id": "r-1230-0900-tc-volaris",
   "urg": "verde",
   "dia": "mié 30 dic 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Volaris (aviso 2 días antes).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2026-12-30T10:00:00-06:00"
  },
- {
+{
   "id": "r-0101-0900-tc-costco",
   "urg": "verde",
   "dia": "vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído mar 29 dic 3:53 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mar 29 dic 8:56 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
  },
  {
@@ -1786,12 +1776,12 @@ const CORREOS = [
    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJtqK-IAAA"
   }
  },
- {
+{
   "id": "c-1209-1238-odoo-dsi-inv01117",
   "urg": "amarillo",
   "de": "Hugo Carmona · DISEÑO DE SOLUCIONES INTELIGENTES (Odoo)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 9 dic, 12:38 PM · sin leer",
+  "cuando": "mié 9 dic, 12:38 PM · sin leer",
   "asunto": "Factura (Ref INV/2026/01117)",
   "porque": "DSI envió la factura INV/2026/01117 (ref. S04306) a Armadora Mexicana de Aluminio por $2,039.98. Pendiente revisar/pagar.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a25c19418100068",
@@ -1802,12 +1792,12 @@ const CORREOS = [
    "messageId": "1a25c19418100068"
   }
  },
- {
+{
   "id": "c-1205-1118-uala-edocta",
   "urg": "verde",
   "de": "Ualá (notificaciones@uala.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy sáb 5 dic, 11:18 AM",
+  "cuando": "sáb 5 dic, 11:18 AM",
   "asunto": "¡Conoce tu estado de cuenta aquí!, Noviembre 2026",
   "porque": "Informativo: Ualá avisa que ya está disponible tu estado de cuenta de noviembre 2026. Sin acción urgente.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a24736f6d2ebaed",
@@ -1834,12 +1824,12 @@ const CORREOS = [
    "messageId": "1a247134d7b9d10d"
   }
  },
- {
+{
   "id": "c-1204-1641-bbva-dictamen",
   "urg": "rojo",
   "de": "Aclaraciones BBVA (aclaraciones2.mx@bbva.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer vie 4 dic, 4:41 PM · sin leer",
+  "cuando": "vie 4 dic, 4:41 PM · sin leer",
   "asunto": "DICTAMEN_ACLARACION_0000018024095",
   "porque": "BBVA dictaminó que tu aclaración del 28 nov (caso 0000018024095, abono del 27/11/2026 por $40,000.00) PROCEDE, pero no pudo depositarte porque excediste el máximo mensual de depósitos. Para el reembolso hay que llamar a Línea BBVA (55 5226 2663, lun–dom 8:00–22:00), generar un nuevo folio de aclaración y recoger un cheque de caja por $40,000.00 en una sucursal con identificación oficial vigente.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a243386af76896a",
@@ -1866,12 +1856,12 @@ const CORREOS = [
    "messageId": "1a246d802e1bf8d1"
   }
  },
- {
+{
   "id": "c-1203-1935-scotia-zara",
   "urg": "verde",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy jue 3 dic, 3:39 y 7:35 PM · sin leer",
+  "cuando": "jue 3 dic, 3:39 y 7:35 PM · sin leer",
   "asunto": "Alerta ScotiaWeb: Compra TDC · ZARA MERIDA $1,227.00 y REST BOSTONS GRAN PLAZA $1,423.70",
   "porque": "Dos compras en TDC terminación 1586 hoy 3 dic: $1,423.70 en REST BOSTONS GRAN PLAZ (3:39 PM) y $1,227.00 en 12108 ZARA MERIDA (7:35 PM).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a23dda15f2bfd59",
@@ -1882,12 +1872,12 @@ const CORREOS = [
    "messageId": "1a23eb0fde65b62e"
   }
  },
- {
+{
   "id": "c-1203-1521-poot-faltas-herramax",
   "urg": "amarillo",
   "de": "Daniel Poot (dpoot@corah.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 3 dic, 2:21 PM · sin leer",
+  "cuando": "jue 3 dic, 2:21 PM · sin leer",
   "asunto": "LISTA DE FALTA DE LOS EMPLEADOS DE HERRAMAX",
   "porque": "Daniel Poot mandó a Lizzet (RH), René Mejía y a ti la lista de faltas de empleados de Herramax (empieza con Valentina Bersabé Guevara, vie 27 y sáb 28, y Carlos Domínguez). Todavía no se carga en el Sheet de asistencias; espera tu visto bueno.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a23d91475385cdc",
@@ -1898,12 +1888,12 @@ const CORREOS = [
    "messageId": "1a23d91475385cdc"
   }
  },
- {
+{
   "id": "c-1202-0916-nabile-reporte",
   "urg": "amarillo",
   "de": "Suc. Herramax Circuito (Nabil Mangas) (ventas5@herramax.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 2 dic, 9:16 AM · sin leer",
+  "cuando": "mié 2 dic, 9:16 AM · sin leer",
   "asunto": "reporte",
   "porque": "Nabile mandó un reporte por correo (adjunto) a las 9:16 AM. Revisa si es el de la junta que le pediste.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a23754716627986",
@@ -1914,12 +1904,12 @@ const CORREOS = [
    "messageId": "1a23754716627986"
   }
  },
- {
+{
   "id": "c-1202-0800-freelance-dic",
   "urg": "amarillo",
   "de": "Freelance (team@freelancemid.com)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 2 dic, 8:00 AM · sin leer",
+  "cuando": "mié 2 dic, 8:00 AM · sin leer",
   "asunto": "FACTURA REDES SOCIALES /ARMADORA DE ALUMINIO DICIEMBRE",
   "porque": "Llegó la factura de diciembre de Redes Sociales de Armadora de Aluminio, para revisarla y pagarla.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2370e8ae325de8",
@@ -1946,12 +1936,12 @@ const CORREOS = [
    "messageId": "1a236a50dce184b3"
   }
  },
- {
+{
   "id": "c-1202-0714-ml-silla",
   "urg": "verde",
   "de": "Mercado Libre (no-reply@info.mercadolibre.com.mx)",
   "cuenta": "Hotmail (también en Gmail mau5588)",
-  "cuando": "hoy mié 2 dic, 7:14 AM",
+  "cuando": "mié 2 dic, 7:14 AM",
   "asunto": "Llegó tu compra, ¡que la disfrutes!",
   "porque": "Entregaron la Silla Portabebé Prinsel Koala Premier Unicornio (rosa con puntos blancos) el mié 2 dic a las 7:14 AM, dejada en la terraza.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a236e48a828d8bb",
@@ -1971,12 +1961,12 @@ const CORREOS = [
   "asunto": "IMPORTANTE: Tu pago no pudo ser procesado",
   "porque": "NR Finance (Nissan) no pudo cobrar la mensualidad del contrato 992025061824014 ($4,182.23) por falta de fondos. Lo van a volver a intentar; deja saldo en la cuenta domiciliada o paga por sus medios oficiales."
  },
- {
+{
   "id": "c-1202-0916-jaladera",
   "urg": "amarillo",
   "de": "Bodega Circuito Herramax (cdominguez@herramax.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 2 dic, 9:16 AM · sin leer",
+  "cuando": "mié 2 dic, 9:16 AM · sin leer",
   "asunto": "RV: solicitud de jaladera",
   "porque": "Carlos de Bodega Circuito pide recolectar en Viga Valladolid, en el próximo viaje, la jaladera JA-2218IS (4 pzas) para el piso de venta de Herramax-tienda.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a23754358d0f7e9",
@@ -2019,12 +2009,12 @@ const CORREOS = [
    "messageId": "1a232a86dcb2a5ba"
   }
  },
- {
+{
   "id": "c-1201-1034-amex-57300",
   "urg": "verde",
   "de": "American Express",
   "cuenta": "Hotmail (también en Gmail mau5588)",
-  "cuando": "ayer mar 1 dic, 10:34 AM",
+  "cuando": "mar 1 dic, 10:34 AM",
   "asunto": "Un mensaje de servicio de American Express",
   "porque": "AmEx avisó que está en proceso de débito un pago de $57,300.00 a la tarjeta terminación 6007. En la hoja TC esa línea ya aparece en saldo $0 (corte $71,200.29, límite 28 dic). Había un segundo aviso el mismo minuto por $200.00 a la terminación 1008.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a232758e363632e",
@@ -2035,12 +2025,12 @@ const CORREOS = [
    "messageId": "1a232758e363632e"
   }
  },
- {
+{
   "id": "c-1201-1246-chatgpt",
   "urg": "verde",
   "de": "Apple (no_reply@email.apple.com)",
   "cuenta": "Hotmail (también en Gmail mau5588)",
-  "cuando": "ayer mar 1 dic, 12:46 PM",
+  "cuando": "mar 1 dic, 12:46 PM",
   "asunto": "Renovación de tu suscripción",
   "porque": "Apple avisa que ChatGPT Pro 100 se renovará el 7 dic 2026 por $1,989.00/mes. Para evitar el cargo hay que cancelar al menos un día antes.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a232ee0b4e68049",
@@ -2051,12 +2041,12 @@ const CORREOS = [
    "messageId": "1a232ee0b4e68049"
   }
  },
- {
+{
   "id": "c-1201-1047-banamex-edo",
   "urg": "verde",
   "de": "Banamex (estadosdecuenta@banamex.com)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 1 dic, 9:47 AM",
+  "cuando": "mar 1 dic, 9:47 AM",
   "asunto": "Envio de estado de cuenta",
   "porque": "Ya está listo el estado de cuenta de la tarjeta Banamex terminación 3494 (en Control de Gastos, Banamex Platinum ••••3494 vence el 16 dic por $9,278.79).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2324a119a2627c",
@@ -2067,12 +2057,12 @@ const CORREOS = [
    "messageId": "1a2324a119a2627c"
   }
  },
- {
+{
   "id": "c-1130-1624-samuel-herraje",
   "urg": "verde",
   "de": "Bodega Circuito Herramax (cdominguez@herramax.com.mx) / Samuel Can Can",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy lun 30 nov, 4:24 PM",
+  "cuando": "lun 30 nov, 4:24 PM",
   "asunto": "RV: solicitud de herraje",
   "porque": "Samuel Can Can contestó «Ok Enterado» al pedido de Bodega Circuito para Herramax-tienda: 8 juegos JALA590 (Ganchos L-3 GC-03 HEU). Pasa el chofer de Herramax. René te había copiado a las 3:40 PM.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a22e8f164a15a4e",
@@ -2083,12 +2073,12 @@ const CORREOS = [
    "messageId": "1a22e8f164a15a4e"
   }
  },
- {
+{
   "id": "c-1130-1639-rappi-pago",
   "urg": "verde",
   "de": "RappiCard (no-reply@mailing.rappicard.com.mx)",
   "cuenta": "Hotmail",
-  "cuando": "hoy lun 30 nov, 4:39 PM",
+  "cuando": "lun 30 nov, 4:39 PM",
   "asunto": "Recibimos el pago de tu Rappicard",
   "porque": "RappiCard confirmó el pago por SPEI de $7,300.00 a las 4:39 PM (tarjeta RappiCard ••••3313). El saldo de la hoja TC ya está en $0, con límite pasado al 28 dic (corte $7,233.03).",
   "outlook": {
@@ -2097,12 +2087,12 @@ const CORREOS = [
    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJJRzwAA"
   }
  },
- {
+{
   "id": "c-1130-1637-scotia-pago",
   "urg": "verde",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx)",
   "cuenta": "Hotmail + Gmail mau5588",
-  "cuando": "hoy lun 30 nov, 4:37 PM",
+  "cuando": "lun 30 nov, 4:37 PM",
   "asunto": "Alerta ScotiaWeb",
   "porque": "Scotiabank confirmó que recibió $9,500.00 en tu TDC terminación 1586 el 30/11/2026. En la hoja TC esa tarjeta (Signature SC / Scotiabank) ya aparece en $0, límite 28 dic. Después, a las 5:00 PM, llegó una compra de $1,840.00 en REST LAPA LAPA con la misma TDC.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a22e9b804999339",
@@ -2118,12 +2108,12 @@ const CORREOS = [
    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJJRywAA"
   }
  },
- {
+{
   "id": "c-1130-1246-vogue",
   "urg": "verde",
   "de": "Apple (no_reply@email.apple.com)",
   "cuenta": "Hotmail",
-  "cuando": "hoy lun 30 nov, 12:46 PM",
+  "cuando": "lun 30 nov, 12:46 PM",
   "asunto": "Renovación de tu suscripción",
   "porque": "Apple avisa que Vogue – Yearly Subscription se renovará automáticamente el 5 dic 2026 por $399.00/año. Para evitar el cargo hay que cancelar al menos un día antes. Ya está en Suscripciones.",
   "outlook": {
@@ -2148,12 +2138,12 @@ const CORREOS = [
    "messageId": "1a22bfa108c1d67d"
   }
  },
- {
+{
   "id": "c-1130-1017-sap-ariba",
   "urg": "verde",
   "de": "SAP CloudSupport Alerts (sapcloudsupport@alerts.ondemand.com)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy lun 30 nov, 10:17 AM · sin leer",
+  "cuando": "lun 30 nov, 10:17 AM · sin leer",
   "asunto": "REMINDER: SAP Ariba Certificate Renewal (EVC4710800)",
   "porque": "Aviso a mendicuti.m@corah.com.mx: SAP Ariba reemplaza certificados el 5 dic 2026, 7:00–11:00 AM PST. Pide distribuirlo a TI/red/seguridad. Los dominios del aviso son de sapariba.cn. No reemplazar certificados hasta que SAP termine la actualización.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a22d4ac20a5b44d",
@@ -2196,12 +2186,12 @@ const CORREOS = [
    "messageId": "1a21a4b5d89711ec"
   }
  },
- {
+{
   "id": "c-1126-1620-bodega-incidencias",
   "urg": "amarillo",
   "de": "Auxiliar Bodega Circuito (bodega.circuito2@herramax.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 26 nov, 4:20 PM · sin leer",
+  "cuando": "jue 26 nov, 4:20 PM · sin leer",
   "asunto": "incidencias de bodega de herramax",
   "porque": "Buenas tardes; anexa el Word «INCIDENCIAS DE LA BODEGA DE HERRAMAX.docx» con las incidencias que ha habido en la tienda. El cuerpo no detalla cuáles son (el adjunto no se abrió en esta corrida).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a219f2a1011c95e",
@@ -2212,12 +2202,12 @@ const CORREOS = [
    "messageId": "1a219f2a1011c95e"
   }
  },
- {
+{
   "id": "c-1126-1445-scotia-platos-oxxo",
   "urg": "verde",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy jue 26 nov, 1:28 y 2:45 PM",
+  "cuando": "jue 26 nov, 1:28 y 2:45 PM",
   "asunto": "Alerta ScotiaWeb: Compra TDC · REST PLATOS ROTOS 2 $480 y OXXO $30",
   "porque": "Dos compras en TDC terminación 1586 el 26/11: $480.00 en REST PLATOS ROTOS 2 (2:45 PM) y $30.00 en OXXOJUAREZ NORTE MID (1:28 PM, sin leer).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2199b74080f01d",
@@ -2228,12 +2218,12 @@ const CORREOS = [
    "messageId": "1a2199b74080f01d"
   }
  },
- {
+{
   "id": "c-1126-1448-plinio-fsd",
   "urg": "verde",
   "de": "Plinio Lavin (pliniolavin@gmail.com)",
   "cuenta": "Gmail mau5588 (reenvío a Hotmail)",
-  "cuando": "hoy jue 26 nov, 2:48 PM",
+  "cuando": "jue 26 nov, 2:48 PM",
   "asunto": "Fwd: Ya está disponible nuestra versión más reciente de FSD (Supervisado)",
   "porque": "Plinio, de la agencia Tesla de Mérida, reenvió el boletín de Tesla México (2:17 PM): FSD (Supervisado) v15 ya está disponible, con suscripción. Es el boletín general, no una respuesta a lo de los topes.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2199e80e993ef8",
@@ -2244,12 +2234,12 @@ const CORREOS = [
    "messageId": "1a2199e80e993ef8"
   }
  },
- {
+{
   "id": "c-1126-1341-zamorano-vds",
   "urg": "amarillo",
   "de": "Juan Zamorano Félix (jzamorano@herramax.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 26 nov, 1:41 PM",
+  "cuando": "jue 26 nov, 1:41 PM",
   "asunto": "O - d'acquisto",
   "porque": "Juan envió a VDS Automation la orden de compra (PDF Pedido Nov 2026.pdf) y pide las schede de ricambi del motore Carrera 800 kg 24v y del AT-Plus 2500 kg 230v. Te va en copia (mendicuti.m@corah.com.mx).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a21960bfb9b20f5",
@@ -2260,12 +2250,12 @@ const CORREOS = [
    "messageId": "1a21960bfb9b20f5"
   }
  },
- {
+{
   "id": "c-1126-1340-amex-limite",
   "urg": "amarillo",
   "de": "American Express (AmericanExpress@welcome.americanexpress.com)",
   "cuenta": "Hotmail / Gmail mau5588",
-  "cuando": "hoy jue 26 nov, 1:40 PM · sin leer",
+  "cuando": "jue 26 nov, 1:40 PM · sin leer",
   "asunto": "Próxima fecha límite de pago",
   "porque": "AMEX Platinum (terminación 6007): se acerca la fecha límite. El aviso pedía mínimo $8,750.00 sobre corte $71,200.29. Hoja TC saldo $0 / Due 28 dic. Mauricio confirmó el 29 nov que ya la pagó.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2195f580e70f99",
@@ -2276,12 +2266,12 @@ const CORREOS = [
    "messageId": "1a2195f580e70f99"
   }
  },
- {
+{
   "id": "c-1126-1239-unani-clase6",
   "urg": "verde",
   "de": "Academia Unani de David Duarte",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 26 nov, 12:39 PM · sin leer",
+  "cuando": "jue 26 nov, 12:39 PM · sin leer",
   "asunto": "Nuevo anuncio en PAP 8 | BÁSICO | PLUS - GRUPO A: Disponible Clase 6",
   "porque": "Ya está la grabación de la Clase 6. Para verla hay que haber completado el examen de la clase anterior.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a21927dc0e0c204",
@@ -2292,12 +2282,12 @@ const CORREOS = [
    "messageId": "1a21927dc0e0c204"
   }
  },
- {
+{
   "id": "c-1126-1148-rene-sobrepedido",
   "urg": "amarillo",
   "de": "René Mejía CEDIS (rmejia@herramax.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 26 nov, 11:48 AM",
+  "cuando": "jue 26 nov, 11:48 AM",
   "asunto": "HERRAJES SOBREPEDIDO SIN MOVIMIENTO",
   "porque": "René escribe «ESTO ES LO QUE NO TIENE MOVIMIENTO» y anexa el Excel HERRAJE SOBREPEDIDO.xlsx (también a mendicuti_m@corah.com.mx).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a218f8e61681fdd",
@@ -2308,12 +2298,12 @@ const CORREOS = [
    "messageId": "1a218f8e61681fdd"
   }
  },
- {
+{
   "id": "c-1126-1146-telcel-pago",
   "urg": "verde",
   "de": "Telcel + Scotiabank",
   "cuenta": "Hotmail / Gmail mau5588",
-  "cuando": "hoy jue 26 nov, 11:46 AM–12:03 PM",
+  "cuando": "jue 26 nov, 11:46 AM–12:03 PM",
   "asunto": "Resumen de compra Telcel · Alerta Scotia PORTAL TELCEL FACT $1,349",
   "porque": "Pago de factura Telcel exitoso: $1,349.00 al 9994495540, folio Telcel 200669, el 26/11 a las 12:03 con TDC terminación 1586. Scotiabank avisó la compra PORTAL TELCEL FACT por $1,349.00.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a21906ecc29a303",
@@ -2340,12 +2330,12 @@ const CORREOS = [
    "messageId": "1a21852f8d173438"
   }
  },
- {
+{
   "id": "c-1126-0727-uber-scotia",
   "urg": "verde",
   "de": "Uber + PayPal + Scotiabank",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy jue 26 nov, 7:27–7:46 AM",
+  "cuando": "jue 26 nov, 7:27–7:46 AM",
   "asunto": "Viaje Uber $45.43 · PayPal UBR Flex · Alerta Scotia TDC 1586",
   "porque": "Uber de esta mañana (7:27 AM) por $45.43 MXN; PayPal lo autorizó y Scotiabank avisó la compra PAYPAL *UBRFLEXMEXI en TDC terminación 1586 el 26/11.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2181b72a49815c",
@@ -2404,12 +2394,12 @@ const CORREOS = [
   },
   "link": "https://mail.google.com/mail/u/0/#inbox/1a20535c2ad77f3d"
  },
- {
+{
   "id": "c-1121-1655-scotia-biblos",
   "urg": "verde",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy sáb 21 nov, 4:34 PM · sin leer",
+  "cuando": "sáb 21 nov, 4:34 PM · sin leer",
   "asunto": "Alerta ScotiaWeb: Compra TDC · REST BIBLOS $1,232.00",
   "porque": "Scotiabank avisa una compra de $1,232.00 en REST BIBLOS con TDC 1586 (hoy 4:34 PM); revisa que la reconozcas.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2003f20bb3910c",
@@ -2436,12 +2426,12 @@ const CORREOS = [
    "messageId": "1a1ffe3021df851c"
   }
  },
- {
+{
   "id": "c-1121-1452-apple-m365",
   "urg": "amarillo",
   "de": "Apple (no_reply@email.apple.com) + PayPal",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy sáb 21 nov, 2:51–2:52 PM · sin leer",
+  "cuando": "sáb 21 nov, 2:51–2:52 PM · sin leer",
   "asunto": "Renovación de tu suscripción · Microsoft 365 Family $169.00/mes",
   "porque": "Apple avisa que Microsoft 365 Family (1 mes) se renueva el 27 nov por $169.00/mes; además PayPal recibo de $499.00 MXN pagado a Apple Services LATAM (2:52 PM; el recibo no dice el concepto, revisa si lo reconoces).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ffe13779deeec",
@@ -2468,12 +2458,12 @@ const CORREOS = [
    "messageId": "1a1ff7713dfff6c2"
   }
  },
- {
+{
   "id": "c-1121-1247-scotia-tdc",
   "urg": "verde",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy sáb 21 nov, 12:34 y 12:47 PM · sin leer",
+  "cuando": "sáb 21 nov, 12:34 y 12:47 PM · sin leer",
   "asunto": "Alerta ScotiaWeb: Compra TDC (2 avisos)",
   "porque": "Scotiabank avisa dos compras con tu TDC hoy (12:34 y 12:47 PM); revisa que las reconozcas.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ff6f691805a51",
@@ -2500,12 +2490,12 @@ const CORREOS = [
    "messageId": "1a1ff6fbcaa3818f"
   }
  },
- {
+{
   "id": "c-1121-1234-telmex-pago",
   "urg": "verde",
   "de": "Telmex (MiTelmex@mi.telmex.com)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy sáb 21 nov, 12:34 PM · sin leer",
+  "cuando": "sáb 21 nov, 12:34 PM · sin leer",
   "asunto": "Confirmación de pago de Recibo Telmex",
   "porque": "Telmex confirma el pago de tu recibo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ff634aab8f801",
@@ -2516,12 +2506,12 @@ const CORREOS = [
    "messageId": "1a1ff634aab8f801"
   }
  },
- {
+{
   "id": "c-1120-2251-amazon-devolucion",
   "urg": "verde",
   "de": "Amazon (order-update@amazon.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy sáb 21 nov, 10:50 PM (vie) · sin leer",
+  "cuando": "sáb 21 nov, 10:50 PM (vie) · sin leer",
   "asunto": "Se solicitó la devolución del pedido 701-6722111-8125032",
   "porque": "Amazon registró la solicitud de devolución del pedido 701-6722111-8125032 (AquaTru).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1fc70fa5e6f8a0",
@@ -2532,12 +2522,12 @@ const CORREOS = [
    "messageId": "1a1fc70fa5e6f8a0"
   }
  },
- {
+{
   "id": "c-1121-0848-liverpool-camino",
   "urg": "verde",
   "de": "Liverpool (pedidos@txn.liverpool.com.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy sáb 21 nov, 8:48 AM · sin leer",
+  "cuando": "sáb 21 nov, 8:48 AM · sin leer",
   "asunto": "Tu pedido ya va en camino",
   "porque": "Liverpool avisa que tu pedido ya salió y va en camino.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1fe94ea45fd54c",
@@ -2548,12 +2538,12 @@ const CORREOS = [
    "messageId": "1a1fe94ea45fd54c"
   }
  },
- {
+{
   "id": "c-1121-0812-disney-paypal",
   "urg": "verde",
   "de": "PayPal (service@paypal.com)",
   "cuenta": "Gmail casamendicutiensenat",
-  "cuando": "hoy sáb 21 nov, 8:12 AM · sin leer",
+  "cuando": "sáb 21 nov, 8:12 AM · sin leer",
   "asunto": "Disney Platform Dist...: $18.22 USD",
   "porque": "PayPal avisa un cobro de $18.22 USD a Disney (suscripción) en la cuenta casamendicutiensenat.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1fe73689c25369"
@@ -2617,12 +2607,12 @@ const CORREOS = [
    "messageId": "1a1f665770af6abd"
   }
  },
- {
+{
   "id": "c-1119-1445-apple-recibo",
   "urg": "verde",
   "de": "Apple (no_reply@email.apple.com)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy jue 19 nov, 2:45 PM · sin leer",
+  "cuando": "jue 19 nov, 2:45 PM · sin leer",
   "asunto": "Tu recibo de Apple",
   "porque": "Recibo Apple 19 nov (pedido MVS3FQN8FS): Apple One Premium mensual $529.00, se renovará el 19 dic 2026 (ya registrado en Suscripciones). Informativo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f58e55a324558",
@@ -2633,12 +2623,12 @@ const CORREOS = [
    "messageId": "1a1f58e55a324558"
   }
  },
- {
+{
   "id": "c-1119-1557-unani-clase5",
   "urg": "verde",
   "de": "Academia Unani de David Duarte",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 19 nov, 3:57 PM · sin leer",
+  "cuando": "jue 19 nov, 3:57 PM · sin leer",
   "asunto": "Nuevo anuncio en PAP 8 | BÁSICO | PLUS - GRUPO A: Disponible Clase 5",
   "porque": "Ya está disponible la grabación de la clase 5 del programa Paso a Paso Básico (Unani). Próximas: lun 23 y mié 25 nov 12 PM.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f5d0b64628ef8",
@@ -2649,12 +2639,12 @@ const CORREOS = [
    "messageId": "1a1f5d0b64628ef8"
   }
  },
- {
+{
   "id": "c-1119-1413-uber-paypal",
   "urg": "verde",
   "de": "PayPal + Scotiabank",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 19 nov, 2:12 PM · sin leer",
+  "cuando": "jue 19 nov, 2:12 PM · sin leer",
   "asunto": "Autorizó un pago para UBR Flex México · Alerta ScotiaWeb: Compra TDC",
   "porque": "Cargo de $1,382.43 MXN a UBR Flex México (Uber) vía PayPal, cobrado a la TDC Scotiabank terminación 1586. Informativo; revisa que lo reconozcas.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f570ee64c8b75",
@@ -2665,12 +2655,12 @@ const CORREOS = [
    "messageId": "1a1f570ee64c8b75"
   }
  },
- {
+{
   "id": "c-1119-1332-volaris-invex",
   "urg": "verde",
   "de": "INVEX (tuestadodecuenta@invextarjetas.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 19 nov, 1:32 PM · sin leer",
+  "cuando": "jue 19 nov, 1:32 PM · sin leer",
   "asunto": "Estado de Cuenta de tu Tarjeta de Crédito Volaris INVEX",
   "porque": "INVEX envió el estado de cuenta de tu tarjeta Volaris (adjunto; monto no leído). Revisa saldo/fecha límite en el PDF; en la hoja TC Volaris está en $0.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f54bee92791fa",
@@ -2681,12 +2671,12 @@ const CORREOS = [
    "messageId": "1a1f54bee92791fa"
   }
  },
- {
+{
   "id": "c-1119-1325-scotia-oxxo",
   "urg": "verde",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx)",
   "cuenta": "Hotmail + Gmail mau5588",
-  "cuando": "hoy jue 19 nov, 1:25 PM · sin leer",
+  "cuando": "jue 19 nov, 1:25 PM · sin leer",
   "asunto": "Alerta ScotiaWeb: Compra TDC",
   "porque": "Compra de $31.00 en OXXO Juárez Norte MID con la TDC terminación 1586 (19/11). Informativo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f54506ed4c0c6",
@@ -2697,12 +2687,12 @@ const CORREOS = [
    "messageId": "1a1f54506ed4c0c6"
   }
  },
- {
+{
   "id": "c-1119-1210-banamex-617",
   "urg": "verde",
   "de": "Banamex (estadosdecuenta@banamex.com)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 19 nov, 12:10 PM · sin leer",
+  "cuando": "jue 19 nov, 12:10 PM · sin leer",
   "asunto": "Envio de estado de cuenta",
   "porque": "Banamex avisa que el estado de cuenta de tu Cuenta ****617 ya está listo en la App Banamex o adjunto. Informativo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f500a4dac888f",
@@ -2723,22 +2713,22 @@ const CORREOS = [
   "porque": "Pago de factura Telcel en línea exitoso (comprobante a mau5588@hotmail.com) y Scotiabank registró la compra de $1,399.99 en HTECH COM TELCEL con la TDC terminación 1586 (19/11). Probablemente cubre el Telcel pendiente (venció el 10 nov); confirma que el monto sea el de la factura.",
   "link": "https://outlook.live.com/mail/0/inbox"
  },
- {
+{
   "id": "c-1118-2136-openbank-pago",
   "urg": "verde",
   "de": "Openbank (noreply@openbank.mx)",
   "cuenta": "Hotmail + Gmail mau5588",
-  "cuando": "hoy mié 18 nov, 9:36 PM · sin leer",
+  "cuando": "mié 18 nov, 9:36 PM · sin leer",
   "asunto": "Gracias por tu pago ✅",
   "porque": "Openbank recibió el pago de tu TDC Open terminación 9516 por $2,600.00. Con esto queda atendido el aviso de saldo vencido de las 5:02 PM.",
   "link": "https://outlook.live.com/mail/0/inbox"
  },
- {
+{
   "id": "c-1118-1810-poot-faltas",
   "urg": "amarillo",
   "de": "Daniel Poot (dpoot@corah.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 18 nov, 6:10 PM · sin leer",
+  "cuando": "mié 18 nov, 6:10 PM · sin leer",
   "asunto": "LISTA DE FALTA DE LOS EMPLEADOS HERRAMAX VENTAS",
   "porque": "Danny Poot le manda a Lizzet González (RH), con copia a Rene Mejía y a ti, la lista de faltas de los compañeros de Herramax Ventas (Grety Gisela Itza vie 13: 1 día de vacaciones; Valentina Bersabe Guevara mar 17; y más en el correo). Informativo para nómina, sin acción tuya salvo que quieras revisar.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f1246ec95d575",
@@ -2749,12 +2739,12 @@ const CORREOS = [
    "messageId": "1a1f1246ec95d575"
   }
  },
- {
+{
   "id": "c-1118-1758-apple-icloud-web",
   "urg": "amarillo",
   "de": "Apple (noreply@email.apple.com)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "hoy mié 18 nov, 5:58 PM · sin leer",
+  "cuando": "mié 18 nov, 5:58 PM · sin leer",
   "asunto": "Your Apple Account was used to sign in to iCloud via a web browser.",
   "porque": "Apple avisa que tu Apple Account (mau5588@hotmail.com) inició sesión en iCloud vía navegador web (3:57 PM PST = 5:57 PM Mérida, sistema Linux). Probablemente fue la sesión de la compu de trabajo del asistente; si NO la reconoces, cambia la contraseña de Apple.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f1191f7b64640",
@@ -2765,12 +2755,12 @@ const CORREOS = [
    "messageId": "1a1f1191f7b64640"
   }
  },
- {
+{
   "id": "c-1118-1732-poot-festivo",
   "urg": "amarillo",
   "de": "Daniel Poot (dpoot@corah.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 18 nov, 5:32 PM · sin leer",
+  "cuando": "mié 18 nov, 5:32 PM · sin leer",
   "asunto": "RELACION DIA FESTIVO EMPLEADOS DE HERRAMAX TIENDA",
   "porque": "Danny Poot le manda a Lizzet (RH), con copia a Rene Mejía y a ti, la relación de empleados de Herramax tienda del día festivo: Prisma Griselda Sulub no se le paga y lo cambia por el lun 23 nov; Danny Poot Coba no se le paga y lo cambia por un día por definir; además Yazmin G. Cauich, Samuel Can, Grety Itza, Diego A. Poot, Manuel A. Cabralez y Carlos H. Domínguez. Informativo para nómina, sin acción tuya salvo que quieras revisar.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f100f86e26b1c",
@@ -2807,12 +2797,12 @@ const CORREOS = [
    "messageId": "1a1f0d89976a9192"
   }
  },
- {
+{
   "id": "c-1118-1402-rh-diferencias",
   "urg": "amarillo",
   "de": "RH Corah (Lizeth N. Gonzalez Segura, lgonzalez@corah.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 18 nov, 2:02 PM · sin leer",
+  "cuando": "mié 18 nov, 2:02 PM · sin leer",
   "asunto": "RV: DIFERENCIAS A FAVOR",
   "porque": "Lizeth reenvía (con copia a ti) el aviso de Georgina Kan: la fórmula calculó mal el porcentaje en las comisiones de vendedoras de Herramax de sep y oct; adjunta COMISIONES SEP/OCT con las diferencias a pagar. Georgina no estará jue 19, vie 20, sáb 21 y lun 23 y pide tomar el festivo como asistencia. Lizeth solo respondió «Enterada».",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f041083664873",
@@ -2839,12 +2829,12 @@ const CORREOS = [
    "messageId": "1a1f01d57e77a937"
   }
  },
- {
+{
   "id": "c-1119-1040-paypal-apple529",
   "urg": "verde",
   "de": "PayPal (service@paypal.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy jue 19 nov, 10:40 AM · sin leer",
+  "cuando": "jue 19 nov, 10:40 AM · sin leer",
   "asunto": "Recibo de su pago a Apple Services LATAM...",
   "porque": "Renovación mensual Apple One Premier: PayPal $529.00 MXN a Apple Services LATAM (Id. 8AG72359GT143590P). Coincide con tu suscripción (ya actualizada). Informativo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1f4adf5c72a6c0",
@@ -2855,12 +2845,12 @@ const CORREOS = [
    "messageId": "1a1f4adf5c72a6c0"
   }
  },
- {
+{
   "id": "c-1118-1143-paypal-apple598",
   "urg": "amarillo",
   "de": "PayPal (service@paypal.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 18 nov, 11:43 AM · sin leer",
+  "cuando": "mié 18 nov, 11:43 AM · sin leer",
   "asunto": "Recibo de su pago a Apple Services LATAM...",
   "porque": "Cargo automático PayPal de $598.00 MXN a Apple Services LATAM (Id. 3HB42690DK2248908). El recibo no dice qué suscripción es: revisa si la reconoces.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1efc13fade6976",
@@ -2871,12 +2861,12 @@ const CORREOS = [
    "messageId": "1a1efc13fade6976"
   }
  },
- {
+{
   "id": "c-1118-0348-disney",
   "urg": "amarillo",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx) + PayPal (service@paypal.com.mx)",
   "cuenta": "Hotmail + Gmail mau5588",
-  "cuando": "hoy mié 18 nov, 3:48–3:49 AM · sin leer",
+  "cuando": "mié 18 nov, 3:48–3:49 AM · sin leer",
   "asunto": "Alerta ScotiaWeb: Compra TDC $2,839.00 PAYPAL *DISNEYPLUS · Recibo de su pago a WDC (Mexico)",
   "porque": "Cargo de $2,839.00 MXN a la TDC Scotiabank 1586 vía PayPal (Disney+ / WDC México). Es monto alto: confirma que lo reconoces (¿plan anual?).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ee0f70284426c",
@@ -2892,12 +2882,12 @@ const CORREOS = [
    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJpgxubQAA"
   }
  },
- {
+{
   "id": "c-1118-0319-banamex-862",
   "urg": "verde",
   "de": "Banamex (estadosdecuenta@banamex.com)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 18 nov, 3:19 AM · sin leer",
+  "cuando": "mié 18 nov, 3:19 AM · sin leer",
   "asunto": "Envío de estado de cuenta (Tarjeta ****862)",
   "porque": "Ya está listo el estado de cuenta de tu tarjeta Banamex ****862 (App Banamex o adjunto).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1edf3e8163b8c9",
@@ -2908,12 +2898,12 @@ const CORREOS = [
    "messageId": "1a1edf3e8163b8c9"
   }
  },
- {
+{
   "id": "c-1117-1929-xreal-ups",
   "urg": "amarillo",
   "de": "XREAL US Shop (support@xreal.com)",
   "cuenta": "Hotmail + Gmail mau5588",
-  "cuando": "ayer mar 17 nov, 7:29 PM · sin leer",
+  "cuando": "mar 17 nov, 7:29 PM · sin leer",
   "asunto": "A shipment from order #MG58783 is on the way",
   "porque": "Tu pre-orden de las XREAL AURA ya salió: pedido #MG58783 en camino por UPS, guía 1Z6V540V4299402955. Rastréalo con el botón «Track order».",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ec45b294e325a",
@@ -2929,21 +2919,21 @@ const CORREOS = [
    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJpgxTEwAA"
   }
  },
- {
+{
   "id": "c-1117-1118-regions-terms",
   "urg": "verde",
   "de": "Regions (alerts@regions.com)",
   "cuenta": "Hotmail (+ Gmail mau5588)",
-  "cuando": "ayer mar 17 nov, 11:18 AM · sin leer",
+  "cuando": "mar 17 nov, 11:18 AM · sin leer",
   "asunto": "Important Update to Terms & Conditions",
   "porque": "Regions avisa que actualizó el Acuerdo de Banca Electrónica; informativo, sin acción urgente."
  },
- {
+{
   "id": "c-1117-1659-hbo-casa-renov",
   "urg": "verde",
   "de": "Google Play (googleplay-noreply@google.com) + PayPal",
   "cuenta": "Gmail casamendicutiensenat (+ Gmail mau5588)",
-  "cuando": "ayer mar 17 nov, 3:59 PM · sin leer",
+  "cuando": "mar 17 nov, 3:59 PM · sin leer",
   "asunto": "Your Google Play Order Receipt (HBO Max Standard) · Recibo de su pago a Google",
   "porque": "HBO Max Standard (cuenta casa) renovó: $18.49 USD/mes pagado con PayPal mau5588@gmail.com (id 7VD433085E5965525). Ya actualizado en Suscripciones. Informativo.",
   "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a1eb85a91853f5c",
@@ -2954,12 +2944,12 @@ const CORREOS = [
    "messageId": "1a1eb85a91853f5c"
   }
  },
- {
+{
   "id": "c-1117-1607-aa-trip-credit",
   "urg": "amarillo",
   "de": "American Airlines (no-reply@info.email.aa.com)",
   "cuenta": "Gmail mau5588 (Hotmail)",
-  "cuando": "ayer mar 17 nov, 4:07–4:08 PM · sin leer",
+  "cuando": "mar 17 nov, 4:07–4:08 PM · sin leer",
   "asunto": "Your Trip Credit (códigos UCXZKQ y SHYBTA)",
   "porque": "AA te dio dos Trip Credit para viajes futuros (códigos de confirmación UCXZKQ y SHYBTA); se canjean en aa.com o por teléfono. No se ve el monto ni la vigencia en el correo: revísalo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1eb8e4d650b235",
@@ -2970,12 +2960,12 @@ const CORREOS = [
    "messageId": "1a1eb8e4d650b235"
   }
  },
- {
+{
   "id": "c-1117-1542-scotia-transf",
   "urg": "verde",
   "de": "Scotiabank (avisosScotiabank@scotiabank.com.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "ayer mar 17 nov, 3:42 PM · sin leer",
+  "cuando": "mar 17 nov, 3:42 PM · sin leer",
   "asunto": "Alerta ScotiaWeb: Transferencia completada $9,500.00",
   "porque": "Transferencia exitosa de $9,500.00 desde la cuenta ****2827 a la ****8664 (3:42 PM, ScotiaWeb/ScotiaMóvil). Coincide con la hoja TC (3:44 PM: Scotiabank en $0). Informativo; si no la hiciste, repórtala.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1eb76280339963",
@@ -2986,12 +2976,12 @@ const CORREOS = [
    "messageId": "1a1eb76280339963"
   }
  },
- {
+{
   "id": "c-1117-1334-paypal-cable",
   "urg": "verde",
   "de": "PayPal (service@paypal.com.mx) + Scotiabank",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "ayer mar 17 nov, 1:33 PM",
+  "cuando": "mar 17 nov, 1:33 PM",
   "asunto": "Recibo de su pago a Cable y Comunicación… $1,615.00 · Alerta ScotiaWeb: Compra TDC",
   "porque": "Pagaste $1,615.00 MXN por PayPal a «Cable y Comunicación…»; Scotiabank avisó el cargo PAY PAL*CABLEYCOMUN en la TDC 1586. Informativo (sin acción si lo reconoces).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1eb00891269bff",
@@ -3002,12 +2992,12 @@ const CORREOS = [
    "messageId": "1a1eb00891269bff"
   }
  },
- {
+{
   "id": "c-1117-1330-izzi-password",
   "urg": "amarillo",
   "de": "izzi (notificaciones@izzi.mx)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "ayer mar 17 nov, 1:30 PM",
+  "cuando": "mar 17 nov, 1:30 PM",
   "asunto": "Tu nuevo password en izzi",
   "porque": "izzi mandó el enlace para restablecer la contraseña de Mi Cuenta (cuenta 55114471). Si tú no lo pediste, ignóralo o revisa la cuenta.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1eafd984c793f7",
@@ -3082,12 +3072,12 @@ const CORREOS = [
    "messageId": "1a1ea859f400a938"
   }
  },
- {
+{
   "id": "c-1117-1129-openbank-apartados",
   "urg": "verde",
   "de": "Openbank (noreply@openbank.mx)",
   "cuenta": "Hotmail (+ Gmail mau5588)",
-  "cuando": "ayer mar 17 nov, 11:29 AM · sin leer",
+  "cuando": "mar 17 nov, 11:29 AM · sin leer",
   "asunto": "Abono exitoso ✅ $10,076.50 a Apartados Open",
   "porque": "Abonaste $10,076.50 desde tu cuenta ****0006 a tus Apartados Open (11:29 AM). Es un abono a apartados, no un pago de la TC Open ••9516 (la hoja TC ya la muestra en $0). Informativo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ea8e95a468d3d",
@@ -3103,12 +3093,12 @@ const CORREOS = [
    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACaYK4tUAAAA="
   }
  },
- {
+{
   "id": "c-1117-1734-tatiana-sobrante",
   "urg": "amarillo",
   "de": "Tatiana López (costos8@corah.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 17 nov, 5:34 PM · sin leer",
+  "cuando": "mar 17 nov, 5:34 PM · sin leer",
   "asunto": "RE: \"ENTRADA DE MATERIAL X SOBRANTE HERRAMAX TIENDA\"",
   "porque": "Adjunta el comprobante del ajuste que se pidió; pide validar el movimiento y confirmar de recibido.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ebc87974b0a81",
@@ -3119,12 +3109,12 @@ const CORREOS = [
    "messageId": "1a1ebdcdfcbd5018"
   }
  },
- {
+{
   "id": "c-1117-1112-odoo-pago",
   "urg": "verde",
   "de": "Logística y Cuentas por Cobrar (Odoo / Diseño de Soluciones Inteligentes)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 17 nov, 11:12 AM · sin leer",
+  "cuando": "mar 17 nov, 11:12 AM · sin leer",
   "asunto": "Pago recibido (Ref PBNK1/2026/01030) $2,039.98",
   "porque": "Recibo de pago de Diseño de Soluciones Inteligentes a Armadora Mexicana de Aluminio por $2,039.98. Informativo (cuentas por cobrar).",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1ea7ee0ca53943",
@@ -3183,12 +3173,12 @@ const CORREOS = [
    "messageId": "1a1e7e076da347dc"
   }
  },
- {
+{
   "id": "c-1117-0833-memorae-resumen",
   "urg": "verde",
   "de": "Memorae (memorae@memorae.ai)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 17 nov, 8:33 AM · sin leer",
+  "cuando": "mar 17 nov, 8:33 AM · sin leer",
   "asunto": "Día tranquilo: solo luna en cuarto creciente · 17 nov",
   "porque": "Resumen diario de Memorae: hoy no hay reuniones ni tareas en tus calendarios. Informativo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1e9ed7b3d76e10",
@@ -3199,12 +3189,12 @@ const CORREOS = [
    "messageId": "1a1e9ed7b3d76e10"
   }
  },
- {
+{
   "id": "c-1117-0714-xreal-envio",
   "urg": "amarillo",
   "de": "XREAL Support (support@xreal.com)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 17 nov, 1:14 AM · sin leer",
+  "cuando": "mar 17 nov, 1:14 AM · sin leer",
   "asunto": "Your feedback has a new reply: Shipping status for pre-order #MG58783",
   "porque": "Eva (XREAL) responde a tu correo: las AURA Founder Editions ya se preparan para enviarse; el envío empieza el 17 nov y las primeras entregas serán en los días siguientes. Te mandarán correo con guía cuando salga tu pedido.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1e85b6b69e793b",
@@ -5289,7 +5279,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
- {
+{
   "id": "w-1229-1731-dany-motores",
   "urg": "rojo",
   "whatsapp": {
@@ -5297,9 +5287,9 @@ const WHATSAPP = [
    "verificado": true,
    "nota": "nombre exacto según Chief"
   },
-  "dia": "hoy mar 29 dic · 5:23–5:31 PM",
-  "txt": "Dany avisó a las 5:23 PM: «Buenas tardes mau tengo venta sin factura de motores te lo llevo» (respondiste «Gracias»). A las 5:31 PM preguntó: «Te lo alcanzo o vienes mau». Espera tu respuesta para coordinar la entrega.",
-  "det": "wa-hourly-2026-12-29-1726.md (terminó 5:37 PM, hora de Mérida)",
+  "dia": "hoy mar 29 dic · 5:23–5:37 PM",
+  "txt": "Dany avisó de una venta sin factura de motores («te lo llevo») y preguntó si te lo lleva o pasas por él. A las 5:37 PM le respondiste «Dame un momento / Si no a las 6». Falta confirmar que recibiste el efectivo de la venta.",
+  "det": "wa-hourly-2026-12-29-2025.md (terminó 8:40 PM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
  {
@@ -5698,18 +5688,6 @@ const WHATSAPP = [
   "dia": "ayer lun 28 dic · 4:00–4:13 PM",
   "txt": "Le pediste a Lizzeth RH los datos de nómina de René Mejía (cuánto recibe de nómina y bonos). Contestó «Listo» a las 4:13 PM. A las 4:14 PM llegó el correo «Herramax bodega» con el Excel: Mejía Campos Widelbardo Rene, sueldo semanal $3,612, no tiene bono.",
   "det": "wa-hourly-2026-12-28-1622.md"
- },
- {
-  "id": "w-1228-1316-credimotors-miercoles",
-  "urg": "amarillo",
-  "whatsapp": {
-   "chat": "Carteras credimotors",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "ayer lun 28 dic · 1:14–2:02 PM",
-  "txt": "Plan del miércoles 30 dic: ya confirmaron Fatima Mendicuti («Si puedo 👍🏻», 1:16 PM) y Gabriel Canto («Ok», 1:58 PM), y tú mandaste un sticker (2:02 PM). Falta definir hora y lugar.",
-  "det": "wa-hourly-2026-12-28-1426.md"
  },
  {
   "id": "w-1228-1233-liz-escrituras",
@@ -12865,34 +12843,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1229-2001-pagos-hoy",
+  "id": "s-1229-2055-faustos",
   "urg": "rojo",
-  "txt": "Confirma antes de cerrar el día los pagos de Walmart y Coche Kix (vencían hoy mar 29 dic) y prepara RappiCard ••••7806, que vence mañana mié 30 dic ($9,332.67 sin intereses; mínimo $962.50)."
+  "txt": "Encarga la cena de mañana mié 30 dic de Faustos para 5 personas, con el cheesecake de fresa que aceptó Fátima. La reunión de Carteras credimotors es a las 8:30 PM; revisa que no se cruce con la fiesta del trabajo de ese día."
  },
  {
-  "id": "s-1229-2001-scotia-1586",
+  "id": "s-1229-2055-pagos-29",
   "urg": "rojo",
-  "txt": "Scotiabank Infinite ••••1586 ($59,785.38) venció el lun 28 dic y sigue sin marca de pago en Control de Gastos. Revisa si ya quedó pagada."
+  "txt": "Confirma esta noche los pagos de Walmart y Coche Kix, que vencían hoy mar 29 dic, y revisa Scotiabank Infinite ••••1586 ($59,785.38): venció el lun 28 dic y sigue sin marca de pago en Control de Gastos."
  },
  {
-  "id": "s-1229-2001-manana",
+  "id": "s-1229-2055-rappicard",
+  "urg": "rojo",
+  "txt": "Prepara para mañana mié 30 dic el pago de RappiCard ••••7806: $9,332.67 para no generar intereses; mínimo $962.50. Ese mismo día también vence BBVA Casa."
+ },
+ {
+  "id": "s-1229-2055-agenda-30",
   "urg": "amarillo",
-  "txt": "Mañana mié 30 dic: cumpleaños de Pedro Alejandro, Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87), reunión con Saul Cervera a las 4:30 PM y posada de Carteras Credimotors."
+  "txt": "Agenda de mañana mié 30 dic: cumple años Pedro Alejandro; a la 1:00 PM, Carlos Molina con Josue según la agenda de VAC, y Armando pasa por un recibo (Calle 64 / Calle 87); a las 4:30 PM, reunión con Saul Cervera Merca."
  },
  {
-  "id": "s-1229-2001-presentacion",
+  "id": "s-1229-2055-cruzar-nominas",
   "urg": "amarillo",
-  "txt": "Revisa la versión nueva de 20 láminas de la presentación de cierre de Herramax: diciembre estimado $3.25 millones y meta 2027 de $44.5 millones."
+  "txt": "Responde a March sobre el cruce de nóminas: sigue esperando que decidas si corrigen los puntos señalados o los dejas así. Revisa también la pregunta de Giovanni Herramax sobre comentarle a Daniel lo de la empleada en la PC de mostrador."
  },
  {
-  "id": "s-1229-2001-sueno",
-  "urg": "verde",
-  "txt": "Meta de hoy: acostarte antes de la 1:00 AM. Anoche dormiste 5 h 17 min (Ultrahuman) / 4.47 h (Oura), con recuperación de 76 (Ultrahuman), 62% (Whoop) y 60 (Oura)."
+  "id": "s-1229-2055-nevera-efectivo",
+  "urg": "amarillo",
+  "txt": "Revisa los pendientes de hoy mar 29 dic: recoger la nevera con Noemi (RH) y confirmar que recibiste el efectivo de Dany por la venta de motores."
  },
  {
-  "id": "s-1229-2001-amazon",
+  "id": "s-1229-2055-sueno",
   "urg": "verde",
-  "txt": "Mañana mié 30 dic es la llegada estimada del pedido de Amazon de 6 horquillas, que ya va en camino."
+  "txt": "Procura acostarte antes de la 1:00 AM. Anoche dormiste 5 h 17 min según Ultrahuman (4.47 h según Oura); tu recuperación de hoy es 76 en Ultrahuman, 62% en Whoop y 60 en Oura."
+ },
+ {
+  "id": "s-1229-2055-horquillas",
+  "urg": "verde",
+  "txt": "Mañana mié 30 dic es la llegada estimada a Mérida de las 6 horquillas de Amazon, que ya van en camino."
  }
 ];
 const SALUD = {
