@@ -8,7 +8,7 @@
 const META = {
   nombre: "Mau",
   fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 7:01 PM (hora de Mérida)",
+  updated: "Actualizado 8:01 PM (hora de Mérida)",
   filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   ciudad: "Mérida",
   ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
@@ -12845,34 +12845,34 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1229-1901-pagos-hoy",
+  "id": "s-1229-2001-pagos-hoy",
   "urg": "rojo",
-  "txt": "Confirma antes de cerrar el día los pagos de Walmart y Coche Kix (vencen hoy mar 29 dic) y prepara RappiCard ••••7806 (vence mañana mié 30 dic; mínimo reportado $963)."
+  "txt": "Confirma antes de cerrar el día los pagos de Walmart y Coche Kix (vencían hoy mar 29 dic) y prepara RappiCard ••••7806, que vence mañana mié 30 dic ($9,332.67 sin intereses; mínimo $962.50)."
  },
  {
-  "id": "s-1229-1901-dany-motores",
+  "id": "s-1229-2001-scotia-1586",
   "urg": "rojo",
-  "txt": "Responde a Dany Dany Pot si te alcanza los motores de la venta sin factura o si pasas tú (preguntó a las 5:31 PM: «Te lo alcanzo o vienes mau»)."
+  "txt": "Scotiabank Infinite ••••1586 ($59,785.38) venció el lun 28 dic y sigue sin marca de pago en Control de Gastos. Revisa si ya quedó pagada."
  },
  {
-  "id": "s-1229-1901-nominas-march",
-  "urg": "rojo",
-  "txt": "Define con March si pides corregir las nóminas o las dejas así: Herramax tienda no trae las incidencias reportadas y en Alumineros hay personas con días o sueldo en $0."
- },
- {
-  "id": "s-1229-1901-giovanni",
+  "id": "s-1229-2001-manana",
   "urg": "amarillo",
-  "txt": "Responde a Giovanni Herramax si le comenta a Daniel lo de la empleada en la computadora de mostrador."
+  "txt": "Mañana mié 30 dic: cumpleaños de Pedro Alejandro, Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87), reunión con Saul Cervera a las 4:30 PM y posada de Carteras Credimotors."
  },
  {
-  "id": "s-1229-1901-sueno",
+  "id": "s-1229-2001-presentacion",
+  "urg": "amarillo",
+  "txt": "Revisa la versión nueva de 20 láminas de la presentación de cierre de Herramax: diciembre estimado $3.25 millones y meta 2027 de $44.5 millones."
+ },
+ {
+  "id": "s-1229-2001-sueno",
   "urg": "verde",
   "txt": "Meta de hoy: acostarte antes de la 1:00 AM. Anoche dormiste 5 h 17 min (Ultrahuman) / 4.47 h (Oura), con recuperación de 76 (Ultrahuman), 62% (Whoop) y 60 (Oura)."
  },
  {
-  "id": "s-1229-1901-manana-agenda",
+  "id": "s-1229-2001-amazon",
   "urg": "verde",
-  "txt": "Mañana mié 30 dic: cumpleaños de Pedro Alejandro, Armando pasa por un recibo a la 1:00 PM (Calle 64 / Calle 87), llegada estimada de Amazon (6 horquillas) y avanzar pasta de Fernando Puc (mié 30 o jue 31)."
+  "txt": "Mañana mié 30 dic es la llegada estimada del pedido de Amazon de 6 horquillas, que ya va en camino."
  }
 ];
 const SALUD = {
@@ -14014,7 +14014,7 @@ const URGENTES = [
   },
   {
     "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
-    "txt": "🤖 Revisar la presentación de cierre de año, sobre todo las láminas 9 y 15; sigue pendiente confirmar los ocho acuerdos de la lámina 15. La versión nueva tiene 19 láminas en la carpeta HERRAMAX, para la junta del martes 29 a las 6 PM. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (lun 28 dic 2026, 12:04 PM Mérida; act. 12:06 PM).",
+    "txt": "🤖 Revisar la versión nueva de 20 láminas de la presentación de cierre de año (carpeta HERRAMAX): diciembre estimado en $3.25 millones, 2026 en $40.42 millones y meta 2027 de $44.5 millones. — Claude Duet · Presentación de cierre de año de Herramax · Lista para revisar (mar 29 dic 2026, 5:28 PM Mérida; act. 5:29 PM).",
     "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-28 · actualizado 28 dic 2026, 12:06 PM · lectura 29 dic 2026, 9:24 AM Mérida",
     "fecha": "2026-12-28",
     "sec": "urgente",
