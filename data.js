@@ -70,6 +70,23 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-1230-deposito-fernando-ruiz",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "hoy mié 30 dic",
+  "txt": "Hacer el depósito a Fernando Ruiz Santa Fe (Banamex, a nombre de Fernando Ruiz López); los datos probablemente están en su foto de las 11:28 AM.",
+  "det": "WhatsApp, ronda mié 30 dic 11:24 AM (vía Chief 11:31 AM, hora de Mérida)",
+  "hasta": "2026-12-31T23:59:00-06:00"
+ },
+ {
+  "id": "r-1230-nomina-armando-borges",
+  "urg": "amarillo",
+  "dia": "hoy mié 30 dic",
+  "txt": "Revisar la nómina de Armando Borges: cree que le faltan $200. El descuento de la pintura empezaría la próxima semana.",
+  "det": "WhatsApp, ronda mié 30 dic 11:24 AM (vía Chief 11:31 AM, hora de Mérida)",
+  "hasta": "2027-01-02T23:59:00-06:00"
+ },
+ {
   "id": "r-1230-visita-manuel-alberto",
   "urg": "verde",
   "dia": "hoy mié 30 dic · después de la comida de la 1:30 PM",
@@ -82,7 +99,7 @@ const RECORDATORIOS = [
   "prio": true,
   "urg": "amarillo",
   "dia": "hoy mié 30 dic",
-  "txt": "Oscar (Herramax) está suspendido hoy 30 dic y el mar 5 ene; no tiene seguro social: revisar su alta en el IMSS.",
+  "txt": "Oscar (Herramax, 22 años, hijo de Enrique) está suspendido hoy 30 dic y el mar 5 ene; no llevó justificante y no tiene seguro social: revisar su alta en el IMSS.",
   "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
   "hasta": "2027-01-05T23:59:00-06:00"
  },
@@ -5405,7 +5422,7 @@ const WHATSAPP = [
   "nota": "nombre exacto según Chief"
  },
  "dia": "hoy mié 30 dic · 9:52 AM",
- "txt": "Primo Mario Ek retrasará la entrega del viaje a Cd. del Carmen hasta aprox. mar 5 ene; Valladolid, Tizimín, Oxkutzcab y Ticul se entregan lun 4 ene. Falta confirmar si ya se pasó Motul.",
+ "txt": "Primo Mario Ek retrasará la entrega del viaje a Cd. del Carmen hasta aprox. mar 5 ene; Valladolid, Tizimín, Oxkutzcab y Ticul se entregan lun 4 ene. Motul ya se envió (Herrajes Administración, 11:24 AM).",
  "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2027-01-05T23:59:00-06:00"
 },
