@@ -69,6 +69,22 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-1230-mary-salida",
+  "urg": "verde",
+  "dia": "mañana mié 30 dic · después de la comida",
+  "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
+  "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "r-1230-alex-imss",
+  "urg": "verde",
+  "dia": "mañana mié 30 dic · 7:00",
+  "txt": "Alex Santiago no va al gimnasio: tiene capacitación del IMSS a las 7 en la T1.",
+  "det": "WhatsApp Alex Santiago (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
   "id": "r-1230-agenda-vac",
   "prio": true,
   "urg": "verde",
