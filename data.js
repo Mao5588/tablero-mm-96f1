@@ -6,12 +6,12 @@
    ===================================================================== */
 (function(){
 const META = {
-  nombre: "Mau",
-  fecha: "Martes 29 de diciembre de 2026",
-  updated: "Actualizado 10:02 PM (hora de Mérida)",
-  filtro: "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
-  ciudad: "Mérida",
-  ntfyTopic: "mm-dash-610df2ac31de195df08b959e"   // avisos de "Hecho" → https://ntfy.sh/<topic> (ver HECHOS_README.md)
+  "nombre": "Mau",
+  "fecha": "Martes 29 de diciembre de 2026",
+  "updated": "Actualizado 10:53 PM (hora de Mérida)",
+  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
+  "ciudad": "Mérida",
+  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
 };
 
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
@@ -68,768 +68,768 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
-{
- "id": "r-1230-amex-fechas",
- "urg": "amarillo",
- "dia": "mié 30 a jue 31 dic",
- "txt": "Revisar la fecha de pago de Amex: un recordatorio en la Mac decía «Amex se paga el 30»; en Control de Gastos, AmEx Platinum ••••6007 vence el jue 31 dic.",
- "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida) + Control_Gastos_Diciembre_2026.xlsx",
- "hasta": "2026-12-31T23:59:00-06:00"
-},
-{
- "id": "r-1230-mary-salida",
- "urg": "verde",
- "dia": "mañana mié 30 dic · después de la comida",
- "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
- "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-1230-alex-imss",
- "urg": "verde",
- "dia": "mañana mié 30 dic · 7:00",
- "txt": "Alex Santiago no va al gimnasio: tiene capacitación del IMSS a las 7 en la T1.",
- "det": "WhatsApp Alex Santiago (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-1230-agenda-vac",
- "prio": true,
- "urg": "verde",
- "dia": "mañana mié 30 dic",
- "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
- "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-0101-reunion-amigos",
- "prio": true,
- "urg": "verde",
- "dia": "vie 1 o sáb 2 ene · hora por definir",
- "txt": "Reunión con los amigos (Saúl propuso «1 o 2» y un cafecito con pan). Jose Sabido no puede el sábado porque tiene boda.",
- "det": "WhatsApp «Ya no corremos ni leemos» 6:06–8:30 PM (vía Chief 8:41 PM, hora de Mérida)",
- "hasta": "2027-01-02T23:59:00-06:00"
-},
-{
- "id": "r-1230-pedro-alejandro-cumple",
- "urg": "verde",
- "dia": "mañana mié 30 dic · todo el día",
- "txt": "Cumpleaños de Pedro Alejandro.",
- "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-1230-1300-va-armando-recibo",
- "urg": "amarillo",
- "dia": "mañana mié 30 dic · 1:00 PM",
- "txt": "Visita de Armando para pasar por recibo (zona Calle 64 / Calle 87, confirmada por Ángeles y VAC).",
- "det": "wa-hourly-2026-12-29-1426.md · VA CIRCUITO, 2:00 PM (hora de Mérida)",
- "hasta": "2026-12-30T14:00:00-06:00"
-},
-{
- "id": "r-1230-pasta-fernando-puc",
- "prio": true,
- "urg": "amarillo",
- "dia": "mié 30 o jue 31 dic",
- "txt": "Terminar la pasta de Fernando Puc el miércoles 30 o jueves 31 dic (VA CIRCUITO).",
- "det": "WhatsApp VA CIRCUITO, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
- "hasta": "2026-12-31T23:59:00-06:00"
-},
-{
- "id": "r-0115-bonos-rene-mejia",
- "urg": "amarillo",
- "dia": "vie 15 ene 2027 (el 15 de cada mes)",
- "txt": "Bonos de René Mejía: $8,500 en efectivo el 15 de cada mes ($4,500 CEDIS Herramax y $4,000 Tienda Herramax).",
- "det": "WhatsApp, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
- "hasta": "2027-01-15T23:59:00-06:00"
-},
-{
- "id": "r-1230-amazon-horquillas",
- "urg": "verde",
- "dia": "mañana mié 30 dic · sin hora",
- "txt": "Llegada estimada del pedido de Amazon de 1 artículo (6 horquillas); pago confirmado y ya va en camino.",
- "det": "wa-hourly-2026-12-29-1025.md · Amazon México, 10:06 AM (hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-0105-0900-tc-platinum-amex",
- "urg": "verde",
- "dia": "mar 5 ene 2027 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2027-01-05T09:30:00-06:00"
-},
-{
- "id": "r-1229-unani-vacaciones",
- "urg": "verde",
- "dia": "14 dic 2026 – 12 ene 2027",
- "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2027-01-13T00:00:00-06:00"
-},
-{
- "id": "r-1229-renta-maria-perera",
- "prio": true,
- "urg": "amarillo",
- "dia": "sin fecha",
- "txt": "Llevarle la renta de diciembre a Maria Perera y revisar con ella los préstamos.",
- "det": "WhatsApp de hoy mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
-},
-{
- "id": "r-1229-sears-veronica",
- "pendiente": false,
- "urg": "amarillo",
- "dia": "hoy mar 29 dic",
- "txt": "Ir a Sears con Match Veronica antes de buscar a su hijo: ella dijo «Vamos» (12:43 PM), sin hora fija. Si pasas a su lugar, no hables: Jenny está grabando.",
- "det": "WhatsApp de hoy mar 29 dic (vía Chief 1:18 PM, hora de Mérida)",
- "hasta": "2026-12-29T23:59:00-06:00"
-},
-{
- "id": "r-1230-1300-armando-recibo",
- "prio": true,
- "urg": "amarillo",
- "dia": "mié 30 dic, 1:00 PM",
- "txt": "Armando pasa por un recibo en Calle 64 con Calle 87 (VA CIRCUITO).",
- "det": "WhatsApp VA CIRCUITO (vía Chief 2:40 PM mar 29 dic, hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-1231-liz-reporte-credimotors",
- "prio": true,
- "urg": "amarillo",
- "dia": "jue 31 dic",
- "txt": "Liz te envía el reporte de Credimotors por el cierre (ya estuviste de acuerdo).",
- "det": "WhatsApp (vía Chief 5:38 PM mar 29 dic, hora de Mérida)",
- "hasta": "2026-12-31T23:59:00-06:00"
-},
-{
- "id": "r-1229-nevera-noemi",
- "prio": true,
- "urg": "amarillo",
- "dia": "hoy mar 29 dic",
- "txt": "Recoger nevera con Noemi (RH).",
- "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
- "hasta": "2026-12-29T23:59:00-06:00"
-},
-{
- "id": "r-1230-1630-saul-publicaciones",
- "prio": true,
- "urg": "amarillo",
- "dia": "mañana mié 30 dic · 4:30 PM",
- "txt": "Mié 30 dic a las 4:30 PM: reunión con Saul Cervera Merca para revisar las publicaciones del mes (lugar no indicado).",
- "det": "WhatsApp REDES VA PRIVADO, mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
- "hasta": "2026-12-30T18:00:00-06:00"
-},
-{
- "id": "r-1229-pagos-march",
- "urg": "rojo",
- "dia": "hoy mar 29 dic",
- "txt": "Hoy vencen Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana mié 30 dic vence BBVA Casa.",
- "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-1229-costco-cena-31",
- "prio": true,
- "urg": "amarillo",
- "dia": "hoy mar 29 dic",
- "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
- "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-1231-cena-viaje-sf",
- "urg": "amarillo",
- "dia": "jue 31 dic · hora por definir",
- "txt": "Jue 31 dic: cena de Año Nuevo con el grupo «Viaje a San Francisco» (6 personas), organizada por Diana Arjona. A ustedes les toca llevar el postre; todavía falta la hora.",
- "det": "WhatsApp chat «Viaje a San Francisco» (28 dic 7:29–7:40 PM, vía Chief 8:30 PM, hora de Mérida)",
- "hasta": "2026-12-31T23:59:00-06:00"
-},
-{
- "id": "r-1231-inbursa-super-credito",
- "prio": true,
- "urg": "rojo",
- "dia": "a más tardar jue 31 dic",
- "txt": "Recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida a más tardar el jueves 31 dic 2026; si no, se cancela la Inbursa Sam's Club.",
- "det": "WhatsApp chat «Inbursa» (28 dic 5:24 PM, vía Chief 5:48 PM, hora de Mérida)",
- "hasta": "2026-12-31T23:59:00-06:00"
-},
-{
- "id": "r-1230-posada-credimotors",
- "prio": true,
- "urg": "amarillo",
- "dia": "mañana mié 30 dic, 8:30 PM · en casa de Gabriel",
- "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
- "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
-{
- "id": "r-0104-0935-vuelo-vb3068",
- "urg": "verde",
- "dia": "lun 4 ene · 9:35–11:53 AM",
- "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2027-01-04T12:00:00-06:00"
-},
-{
- "id": "r-1231-marigabys-after",
- "urg": "amarillo",
- "dia": "jue 31 dic · hora no mencionada",
- "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste el dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado.",
- "det": "wa-hourly-2026-12-27-1723.md (ronda 5:23 PM, hora de Mérida): Geraldine contestó a las 5:06 PM",
- "hasta": "2026-12-31T23:59:00-06:00"
-},
-{
- "id": "r-1228-instalacion-veronica",
- "fecha": "2026-12-28",
- "hora": "Sin hora",
- "cat": "recordatorio",
- "titulo": "Instalación (lun 28 al jue 31 dic · solo faltarían mamparas de los baños)",
- "detalle": "Confirmado en chat Match Veronica Mendicuti (sáb 26 dic 2:45 PM): el lunes 28 entran a instalar, debe quedar todo el jueves 31 y solo faltarían las mamparas de los baños.",
- "fuente": "WhatsApp · Match Veronica Mendicuti (confirmado por Mauricio)"
-},
-{
- "id": "r-0114-1300-ana-paola-alaciado",
- "urg": "verde",
- "dia": "jue 14 ene 2027 1:00 PM",
- "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada el sáb 26 dic en WhatsApp y agendada en Google Calendar.",
- "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)",
- "hasta": "2027-01-14T14:30:00-06:00"
-},
-{
- "id": "r-0114-ana-paola-alaciado",
- "urg": "amarillo",
- "dia": "mié 14 ene 2027 · hora por definir",
- "txt": "Alaciado (Brazilian) con Ana Paola: miércoles 14 de enero de 2027, hora por definir. Acordaron ese día (mínimo 30 días después del tratamiento previo) y queda pendiente escribirse para agendar la hora.",
- "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)",
- "hasta": "2027-01-14T23:59:00-06:00"
-},
-{
- "id": "r-1231-1400-arely-ahorro",
- "urg": "amarillo",
- "dia": "jue 31 dic 2:00 PM",
- "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2026-12-31T14:15:00-06:00"
-},
-{
- "id": "r-0112-1800-plinio-erika",
- "urg": "verde",
- "dia": "mar 12 ene 2027 6:00 PM",
- "txt": "Cita confirmada con Plinio Lavin y Erika: martes 12 de enero de 2027 a las 6:00 PM. Plinio confirmó («Hermana adorada fantasticooooo / Me encanta / Muchas gracias»).",
- "det": "WhatsApp chat «Plinio Lavin», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
- "hasta": "2027-01-12T18:30:00-06:00"
-},
-{
- "id": "r-0112-1930-saul-erika",
- "urg": "verde",
- "dia": "mar 12 ene 2027 7:30 PM (confirmada)",
- "txt": "Cita confirmada con Saul Cervera Merca y Erika: martes 12 de enero de 2027 a las 7:30 PM. Saul confirmó el jue 24 dic a las 11:42 AM («está perfecto Mau / muchas gracias!»).",
- "det": "WhatsApp chat «Saul Cervera Merca», ronda wa-hourly-2026-12-24-1233.md (jue 24 dic, hora de Mérida)",
- "hasta": "2027-01-12T20:00:00-06:00"
-},
-{
- "id": "r-1227-nacho-dzitya",
- "urg": "amarillo",
- "dia": "después del dom 27 dic (por definir)",
- "txt": "Visita o cita con Nacho en Dzityá, por definir: después de llegar el domingo 27 de diciembre de 2026. Fecha y hora exactas pendientes; Nacho mandó notas de voz y espera respuesta.",
- "det": "WhatsApp chat «Nacho», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
- "hasta": "2027-01-05T23:59:00-06:00"
-},
-{
- "id": "r-1230-0900-tc-volaris-j",
- "urg": "verde",
- "dia": "mié 30 dic 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — Volaris J (aviso 2 días antes).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2026-12-30T10:00:00-06:00"
-},
-{
- "id": "r-1230-0900-tc-hsbc-juan",
- "urg": "verde",
- "dia": "mié 30 dic 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — HSBC Juan (aviso 2 días antes).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2026-12-30T10:00:00-06:00"
-},
-{
- "id": "r-1230-0900-tc-volaris",
- "urg": "verde",
- "dia": "mié 30 dic 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — Volaris (aviso 2 días antes).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2026-12-30T10:00:00-06:00"
-},
-{
- "id": "r-0101-0900-tc-costco",
- "urg": "verde",
- "dia": "vie 1 ene 2027 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
- "det": "Google Calendar (principal) leído mar 29 dic 9:51 PM (hora de Mérida)",
- "hasta": "2027-01-01T10:00:00-06:00"
-},
-{
- "id": "r-0104-erika-visita-merida",
- "urg": "verde",
- "dia": "dom 10 ene 2027 10:54 PM – vie 15 ene 2027 5:35 PM",
- "txt": "Visita de Erika Lopez Gener a Mérida: se movió del 4–9 de enero al domingo 10 al viernes 15 de enero de 2027. El jue 24 dic, entre 10:10 y 10:12 AM, ella propuso el cambio y tú confirmaste «Del 10 al 15 está perfecto amiga». Los vuelos quedaron confirmados entre 10:46 y 10:48 AM: VivaAerobus clave MJ4L3X. Llega el domingo 10 de enero, sale de GDL a las 8:30 PM y llega a MID a las 10:54 PM. Regresa el viernes 15 de enero, sale de MID a las 5:35 PM y llega a GDL a las 8:10 PM. Le mandaste la captura preguntando «Amiga así?» y contestó «Si así Mau / Está perfecto».",
- "det": "WhatsApp chat «Erika Lopez Gener», rondas wa-hourly-2026-12-24-1028.md y wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
- "hasta": "2027-01-15T23:59:00-06:00"
-},
-{
- "id": "r-1216-2251-amazon-efectivo",
- "urg": "amarillo",
- "dia": "mié 16 dic, antes de las 10:51 PM",
- "txt": "Pagar en efectivo el pedido de Amazon reservado (cargador inalámbrico 3 en 1, pedido 701-1663287-1435405): $399.98 MXN con PayNet ref. 425-005-282 en Oxxo, 7-Eleven o Circle K. Si no lo pagas, se cancela solo.",
- "det": "Correo Amazon (Hotmail) dom 13 dic 10:51 PM + captura en chat Tia Gaby Nuevo (ronda WhatsApp de Chief lun 14 dic 8:30 AM)",
- "link": "https://outlook.live.com/mail/0/inbox"
-},
-{
- "id": "r-cena-jose-sabido",
- "urg": "verde",
- "dia": "sin fecha ni lugar",
- "txt": "Cena con Jose Sabido («la Josa») en un restaurante, llevando pastel (sugiere pistache); fecha, hora y lugar por definir.",
- "det": "WhatsApp Jose Sabido y Nacho (ronda jue 17 dic 2:28 PM, hora de Mérida; vía Chief 2:43 PM)",
- "hasta": "2027-01-15T23:59:00-06:00",
- "prio": true
-},
-{
- "id": "r-1224-vac-nomina-instaladores",
- "urg": "amarillo",
- "dia": "desde jue 24 dic (antes de 2:00 PM)",
- "txt": "En VAC, la nómina de los instaladores se hace antes de las 2:00 PM a partir del jueves 24 de diciembre.",
- "det": "WhatsApp Manufactura VAC (jue 17 dic 12:20 PM, hora de Mérida; vía Chief 12:46 PM)",
- "hasta": "2026-12-31T23:59:00-06:00"
-},
-{
- "id": "r-etelvina-merida",
- "urg": "amarillo",
- "dia": "sin fecha",
- "txt": "Etelvina se va a quedar contigo en Mérida (fecha pendiente de confirmar).",
- "det": "WhatsApp Etelvina / Mau y Juan (ronda jue 17 dic 9:27 AM, hora de Mérida; vía Chief 9:34 AM)",
- "hasta": "2027-01-31T23:59:00-06:00"
-},
-{
- "id": "r-1202-walmart",
- "pendiente": false,
- "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
- "urg": "rojo",
- "dia": "HOY mié 2 dic",
- "txt": "Pagar Walmart INVEX Clásica ••••5072 $2,525.76 (vence hoy; Control de Gastos diciembre).",
- "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
- "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
-},
-{
- "id": "r-1202-unani",
- "urg": "amarillo",
- "dia": "hoy mié 2 dic 12:00–2:00 PM",
- "txt": "Unani, clase en vivo con David Duarte, de 12:00 p.m. a 2:00 p.m.",
- "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento 4guiucqgp2eu9jo20953pd7bms)",
- "link": "https://www.google.com/calendar/event?eid=NGd1aXVjcWdwMmV1OWpvMjA5NTNwZDdibXMgbWF1NTU4OEBt&ctz=America/Merida"
-},
-{
- "id": "r-1202-nrfinance",
- "urg": "rojo",
- "dia": "ayer 7:51 PM (reintento pendiente)",
- "txt": "NR Finance no pudo cobrar la mensualidad del contrato 992025061824014 ($4,182.23) por falta de fondos. Van a reintentar; deja saldo en la cuenta domiciliada o paga por sus medios oficiales.",
- "det": "Hotmail, Información Cobranza NRFM, 1 dic 7:51 PM"
-},
-{
- "id": "r-1203-aeromex",
- "urg": "amarillo",
- "dia": "mañana jue 3 dic",
- "txt": "Pagar Aeroméxico Horizon ••••6603 (Juan) $41,747.46 (vence 3 dic; Control de Gastos diciembre).",
- "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
- "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
-},
-{
- "id": "r-1202-princesa",
- "urg": "amarillo",
- "dia": "HOY mié 2 dic",
- "txt": "Amazon.com.mx #701-1235249-3197837 (Ropa de Vestir de Princesa para Niñas) estaba para llegar hoy; aún no hay correo de entrega.",
- "det": "paquetes.json + correos 10:21 AM",
- "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-1235249-3197837"
-},
-{
- "id": "r-1204-inbursa",
- "pendiente": false,
- "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
- "urg": "rojo",
- "dia": "VENCIDO vie 4 dic",
- "txt": "Pagar Inbursa Clásica ••••9142 $2,587.44 (venció 4 dic; Inbursa avisó por WhatsApp sáb 5 dic 12:19 PM que el pago mínimo $2,485.00 no se ha reflejado).",
- "det": "Control_Gastos_Diciembre_2026 + WhatsApp Inbursa sáb 5 dic 12:19 PM",
- "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
-},
-{
- "id": "r-1203-arely",
- "urg": "amarillo",
- "dia": "jue 3 dic 2:00 PM",
- "txt": "Arely: pedirle cuánto ahorra y cuánto se le paga, y la foto de cada hora (jueves).",
- "det": "Google Calendar re-leído mié 2 dic 10:22 AM",
- "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjEyMDNUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
-},
-{
- "id": "r-1201-usps-iphone",
- "urg": "rojo",
- "dia": "desde vie 27 nov 9:45 PM",
- "txt": "USPS 9438308106245810620280 (eBay iPhone 18 Pro Max a Laredo) sigue en Awaiting Delivery Scan. Solicitud eBay 5391597727 (artículo no recibido); el vendedor dice que USPS Laredo está investigando. eBay puede intervenir desde el sáb 5 dic.",
- "det": "Correo eBay mié 2 dic 8:42 AM; último evento USPS vie 27 nov 9:45 PM",
- "link": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9438308106245810620280"
-},
-{
- "id": "r-1207-chatgpt",
- "urg": "verde",
- "dia": "lun 7 dic (renovación automática)",
- "txt": "ChatGPT Pro (Apple) se renueva el 7 dic por $1,989.00/mes. Cancela un día antes si no lo quieres conservar.",
- "det": "Apple / Hotmail mar 1 dic 12:46 PM",
- "link": "https://mail.google.com/mail/u/0/#inbox/1a232ee0b4e68049",
- "gmail": {
-  "cuenta": "mau5588@gmail.com",
-  "conector": "user-Gmail",
-  "threadId": "1a232ee0b4e68049",
-  "messageId": "1a232ee0b4e68049"
- }
-},
-{
- "id": "r-1201-renta",
- "urg": "amarillo",
- "dia": "venció ayer 1 dic",
- "txt": "Pagar la renta (la hoja TC la tiene para el 1 dic, sin monto en saldo ni corte).",
- "det": "Hoja TC Sheet1; vencimiento 1 dic, sigue pendiente el 2 dic 10:22 AM",
- "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
-},
-{
- "id": "r-1202-erika-etel",
- "urg": "amarillo",
- "dia": "hoy mié 2 dic 10:00–11:00 AM",
- "txt": "Cita con Etel (Erika) hoy 10:00–11:00 AM. Sigue en el calendario.",
- "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento u39578lqhci64akeiipstebhsk)",
- "link": "https://www.google.com/calendar/event?eid=dTM5NTc4bHFoY2k2NGFrZWlpcHN0ZWJoc2sgbWF1NTU4OEBt&ctz=America/Merida"
-},
-{
- "id": "r-1205-vogue",
- "urg": "verde",
- "dia": "sáb 5 dic (renovación automática)",
- "txt": "Vogue – Yearly Subscription (Apple) se renueva automáticamente el 5 dic por $399.00/año. Cancela un día antes si no la quieres conservar.",
- "det": "Apple / Hotmail lun 30 nov 12:46 PM",
- "outlook": {
-  "cuenta": "mau5588@hotmail.com",
-  "conector": "user-Outlook-xai",
-  "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA"
- }
-},
-{
- "id": "r-1126-1400-arely-ahorro",
- "urg": "amarillo",
- "dia": "HOY jue 26 nov (pendiente foto y monto de pago)",
- "txt": "Arely ya contestó a las 3:57 PM que esta semana no va a ahorrar. Todavía faltan la foto de la libreta y que escriba cuánto se le va a pagar esta semana.",
- "det": "WhatsApp Ahorro Areli / Google Calendar",
- "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjExMjZUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
-},
-{
- "id": "r-1126-tc-sab28",
- "pendiente": false,
- "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
- "urg": "amarillo",
- "dia": "hoja TC sáb 28 nov 10:40 AM",
- "txt": "AMEX ••••6007: la hoja TC ya la marca saldo $0 y el límite pasó al 28 dic (corte $71,200.29). Siguen con saldo en la hoja, fecha 28 nov: Volaris INVEX $56,856.12, Inbursa Juan $41,747.46, Volaris J $21,798.56, Signature SC $9,500, Rappi $7,233.03 y Scotia Juan $1,530.69. WALMART $2,587.44 aparece al 29 nov. Mauricio confirmó (dom 29 nov ~11:10 PM) que ya pagó AMEX ••••6007 $71,200.29; sale del 30 nov y del pendiente.",
- "det": "Hoja TC Sheet1 re-leída dom 29 nov ~11:15 PM: AMEX Due 28 dic, Corte $71,200.29, Saldo $0. Pago confirmado por Mauricio.",
- "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
-},
-{
- "id": "r-1126-arely-compras",
- "urg": "amarillo",
- "dia": "HOY jue 26 nov (pendiente de ayer 5:10 PM)",
- "txt": "Compras de Arely: detergente para ropa blanca, Fabuloso y fibra para trastes.",
- "det": "WhatsApp Sweet home"
-},
-{
- "id": "r-1126-izzi-vegas",
- "urg": "amarillo",
- "dia": "HOY (desde ayer 7:33 PM)",
- "txt": "Pasarle a Mauricio Izzi lo de los boletos del show de Las Vegas.",
- "det": "WhatsApp Mau y Juan"
-},
-{
- "id": "r-1127-m365",
- "urg": "amarillo",
- "dia": "vie 27 nov (renovación); cancelar a más tardar HOY",
- "txt": "Microsoft 365 Family se renueva mañana por $169/mes. Si no lo quieres conservar, cancélalo hoy en el enlace de Apple.",
- "det": "Apple / correo 21 nov"
-},
-{
- "id": "r-1127-walmart",
- "pendiente": false,
- "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
- "urg": "amarillo",
- "dia": "dom 29 nov (aviso mañana vie 27)",
- "txt": "Pagar TC WALMART $2,587.44 (vence domingo 29).",
- "det": "Hoja TC Sheet1 leída 3:55 PM (texto previo decía 9:06 AM; la frescura de tarjetas es 3:55 PM)",
- "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
-},
-{
- "id": "r-1127-kix",
- "pendiente": false,
- "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
- "urg": "amarillo",
- "dia": "dom 29 nov (aviso mañana vie 27)",
- "txt": "Pagar TC Coche Kix Nr (vence domingo 29; la hoja de las 3:55 PM no traía monto).",
- "det": "Google Calendar / Hoja TC",
- "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
-},
-{
- "id": "r-1128-carol",
- "urg": "amarillo",
- "dia": "sáb 28 nov 7:00–10:00 PM",
- "txt": "Cumpleaños 39 de Carol en Sushi Sama, Francisco de Montejo.",
- "det": "Google Calendar",
- "link": "https://www.google.com/calendar/event?eid=cDQ3ODdidGFtZHFibTZtdDg5cnN2Z21yZHMgbWF1NTU4OEBt&ctz=America/Merida"
-},
-{
- "id": "r-1130-1200-unani",
- "urg": "amarillo",
- "dia": "HOY lun 30 nov 12:00–14:00",
- "txt": "Unani – Clase dinámica con asesores (calendario). La descripción del evento nota que la imagen del calendario Unani pone las clases en miércoles; confirma que sí es hoy.",
- "det": "Google Calendar · event 9ioafla7l3u7v503lh73ggirj0",
- "link": "https://www.google.com/calendar/event?eid=OWlvYWZsYTdsM3U3djUwM2xoNzNnZ2lyajAgbWF1NTU4OEBt&ctz=America/Merida"
-},
-{
- "id": "r-1130-gema",
- "urg": "amarillo",
- "dia": "lun 30 nov (límite)",
- "txt": "Pago Gema Celeste (compromiso de pago a más tardar el 30 de noviembre).",
- "det": "Google Calendar / WhatsApp",
- "link": "https://www.google.com/calendar/event?eid=MnBsNXR0b2wwNjJhc3JhNTFqcWRqaXVsOG8gbWF1NTU4OEBt&ctz=America/Merida"
-},
-{
- "id": "r-1206-oura",
- "urg": "verde",
- "dia": "dom 6 dic (renovación)",
- "txt": "La suscripción a Oura se renueva el 6 de diciembre (aviso de Oura hoy en Hotmail).",
- "det": "Hotmail"
-},
-{
- "id": "r-1123-1200-unani",
- "urg": "amarillo",
- "dia": "lun 23 nov 12:00–14:00 (ya pasó)",
- "txt": "Unani – Clase dinámica con asesores (calendario, lun 23 nov). March la marcaba dudosa (las clases son los miércoles).",
- "det": "Google Calendar · March"
-},
-{
- "id": "r-1124-0900-gabri",
- "urg": "amarillo",
- "dia": "mañana mar 24 nov 9:00 AM",
- "txt": "Darle las carteras a Gabri",
- "det": "Google Calendar"
-},
-{
- "id": "r-1127-pavo-macarrones",
- "urg": "amarillo",
- "dia": "vie 27 nov (Thanksgiving)",
- "txt": "Club privee: a Mau y Juan les tocan los macarrones. Tía Gaby confirmó que la comida es el viernes.",
- "det": "WhatsApp Club privee"
-},
-{
- "id": "r-1128-signature",
- "urg": "amarillo",
- "dia": "sáb 28 nov",
- "txt": "Pagar Signature SC $9,500 (hoja TC, vence 28 nov). No está en el recuento de March de los pagos del 26.",
- "det": "Hoja TC Sheet1 leída 5:32 AM"
-},
-{
- "id": "r-1211-telmex-infinitum",
- "urg": "amarillo",
- "dia": "vie 11 dic (límite)",
- "txt": "Pagar recibo Telmex Infinitum noviembre $899 (número 9999446330; corte 18 nov). El aviso llegó a spam el dom 22 a las 3:42 PM.",
- "det": "Gmail mau5588 spam"
-},
-{
- "id": "r-1111-1240-armadora-placita",
- "urg": "amarillo",
- "dia": "mié 11 nov 12:40 PM (pendiente)",
- "txt": "Armadora Placita: autorizar plano especial (bomberos/protección civil) y $2,000 que pide Jurídico (Alan Puc)",
- "det": "Gmail mau5588"
-},
-{
- "id": "r-1109-1204-va-material",
- "urg": "rojo",
- "dia": "lun 9 nov (pendiente)",
- "txt": "VA CIRCUITO: confirmar a Ángeles si ya se pagó el material (pregunta 12:04 PM)",
- "det": "VA CIRCUITO"
-},
-{
- "id": "r-1109-1000-calidad-herramax",
- "urg": "rojo",
- "dia": "lun 9 nov 10:00 AM (pendiente)",
- "txt": "Calidad urgente: ir a Herramax y pararte ahí 1 hora",
- "det": "Recordatorio WhatsApp / pantalla"
-},
-{
- "id": "r-1109-0931-scotia-consultorio",
- "urg": "rojo",
- "dia": "lun 9 nov (pendiente)",
- "txt": "Pasar al consultorio la Scotiabank ••••5074 de Juan (Mau y Juan 9:13)",
- "det": "Mau y Juan"
-},
-{
- "id": "r-1109-0931-gio-stock",
- "urg": "rojo",
- "dia": "lun 9 nov (pendiente)",
- "txt": "Mandar stock de la semana a Giovanni (re-pedido 9:14; sáb «sip»)",
- "det": "Giovanni Herramax"
-},
-{
- "id": "r-1109-0828-jorge-audio",
- "urg": "amarillo",
- "dia": "lun 9 nov (pendiente)",
- "txt": "Escuchar nota de voz 19 s de jorge lavador (7:33 AM)",
- "det": "jorge nuevo lavador Ultimo"
-},
-{
- "id": "r-1107-1025-gio-stock",
- "urg": "rojo",
- "dia": "sáb 7 (pendiente)",
- "txt": "Mandar stock de la semana a Giovanni (pidió 10:02; Mau dijo «sip» 10:23)",
- "det": "Giovanni Herramax"
-},
-{
- "id": "r-1107-1025-mejora-hora",
- "urg": "amarillo",
- "dia": "venció jue 12 nov (pendiente)",
- "txt": "Confirmar hora de junta Mejora continua (era jueves 12 nov; los 5 ya confirmaron fecha)",
- "det": "Herramax Mejora continua"
-},
-{
- "id": "r-1106-2255-danny",
- "urg": "rojo",
- "dia": "sáb 7 (pendiente)",
- "txt": "Danny Poot iba a pasar ayer por cobro/ajuste telas (reconfirmó WA vie ~14:35; sin mensaje nuevo 10:25)",
- "det": "O. Danny Poot"
-},
-{
- "id": "r-1106-2255-amex",
- "urg": "rojo",
- "dia": "vencía sáb 7 (pendiente)",
- "txt": "Pagar PLATINUM AMEX $32,700 (hoja TC 10:58 AM Corte/Saldo $0 Due 7 dic; se mantiene hasta Hecho)",
- "det": "≠ AMEX ••••6007",
- "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
-},
-{
- "id": "r-1107-1126-gina",
- "urg": "amarillo",
- "dia": "esta semana",
- "txt": "O. Gina: indicar plan para Antonio Cinta; casa tentativamente lista la próxima semana",
- "det": "O. Gina"
-},
-{
- "id": "r-1107-0855-manuf-material",
- "urg": "rojo",
- "dia": "sáb 7 ~8:18 AM (pendiente)",
- "txt": "Manufactura: Ángeles solicita el material para pagarlo",
- "det": "Manufactura VAC"
-},
-{
- "id": "r-1106-2255-material-pago",
- "urg": "rojo",
- "dia": "vie 6 nov",
- "txt": "VA: Ángeles pide pagar lista de material (~16:03; sin «ya pagué»; tapa 2\" ya llegó)",
- "det": "VA CIRCUITO"
-},
-{
- "id": "r-1106-2255-puerto",
- "urg": "amarillo",
- "dia": "vie 6 nov",
- "txt": "VA Puerto pendiente — días del cliente ya pasaron (Ángeles ~15:38; sin update)",
- "det": "VA CIRCUITO"
-},
-{
- "id": "r-1107-1155-ytm-cobro",
- "urg": "verde",
- "dia": "sáb 7 ~11:02 AM",
- "txt": "YouTube Music Premium (Apple) renovó: PayPal $169 a Apple Services LATAM · Id. 3V2232889H986533X · próxima 7 dic",
- "det": "Suscripciones"
-},
-{
- "id": "r-1107-0435-chatgpt-cobro",
- "urg": "verde",
- "dia": "sáb 7 ~4:35 AM",
- "txt": "ChatGPT Pro (Apple) renovó: PayPal $1,989 a Apple Services LATAM · próxima 7 dic",
- "det": "Suscripciones"
-},
-{
- "id": "r-1107-1155-imprint",
- "pendiente": false,
- "nota_oculto": "29 dic: aviso del 7 nov ya viejo; el cobro y el método de pago viven en Suscripciones",
- "urg": "amarillo",
- "dia": "sáb 7",
- "txt": "Imprint Learn Visually (Google Play) cobrado ayer sáb 7 $229 (recibo 4:41 PM) · Google Play avisó 4:43 PM que Amex-1008 está vencida: actualiza el método de pago",
- "det": "Suscripciones"
-},
-{
- "id": "r-1106-2255-substack",
- "urg": "amarillo",
- "dia": "jue 12 nov",
- "txt": "Substack Predictive History (Apple) renueva $135/mes",
- "det": "Suscripciones"
-},
-{
- "id": "r-1108-0954-telcel",
- "urg": "verde",
- "dia": "ya no está en la hoja",
- "txt": "La fila de Telcel que vencía el 10 nov ya no aparece en la hoja TC (actualizada vie 20 nov 9:34 AM). Quedan Telcel el 28 nov y el 10 dic, sin monto de corte. El 19 nov se vio un pago de $1,399.99 en htech.com/telcel con TDC Scotia **1586.",
- "det": "Drive TC",
- "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
-},
-{
- "id": "r-1108-0900-jefit",
- "urg": "verde",
- "dia": "dom 8 nov ~9:00 AM",
- "txt": "JEFIT Elite (Google Play) renovó HOY: $299.00 MXN vía PayPal (GPA.3366-6745-7951-40273..47) · próxima 8 dic",
- "det": "Suscripciones"
-},
-{
- "id": "r-1108-1257-claude",
- "urg": "verde",
- "dia": "dom 8 nov 12:57 PM",
- "txt": "Claude Max renovó HOY: $100.00 USD = $1,862.97 MXN con TDC Scotiabank 1586 (antes $200 USD) · próxima 8 dic",
- "det": "Suscripciones"
-},
-{
- "id": "r-1115-1000-tia-imper",
- "urg": "amarillo",
- "dia": "dom 15 nov 10:00 AM (ya pasó; pendiente)",
- "txt": "Urgente (calendario): decirle a la tía que ves lo de la impermeabilización",
- "det": "Google Calendar",
- "link": "https://www.google.com/calendar/event?eid=MW44cnRlOXJyZ2hoZHJoYm9sMTVjY3A3NjggbWF1NTU4OEBt&ctz=America/Merida"
-},
-{
- "id": "r-1119-0900-scotia",
- "urg": "verde",
- "dia": "jue 19 nov 9:00 AM (ya pasó; pendiente)",
- "txt": "Calendario: aviso Pagar TC Scotiabank (vence ~21)",
- "det": "Google Calendar"
-},
-{
- "id": "r-1120-0900-santj",
- "urg": "verde",
- "dia": "vie 20 nov 9:00 AM",
- "txt": "Calendario: aviso Pagar TC Santander J (vence ~22)",
- "det": "Google Calendar"
-},
-{
- "id": "r-1106-2255-igome",
- "urg": "verde",
- "dia": "jue 3 dic 6:30 PM",
- "txt": "IGOME Encuentro Comunidad 2026 — Rodium Business Center (registro previo)",
- "det": "correo Esther Rodríguez"
-},
-{
- "id": "r-1107-1923-festejos",
- "urg": "verde",
- "dia": "27 nov / 13, 20 y 24 dic",
- "txt": "Familia: 27 nov Thanksgiving · 13 dic desayuno López y Enseñat · 20 dic posada con intercambio · 24 dic cena de Navidad (Tía Gaby 18:37; todos invitados)",
- "det": "WhatsApp FAMILIA"
-}
+  {
+    "id": "r-1230-amex-fechas",
+    "urg": "amarillo",
+    "dia": "mié 30 a jue 31 dic",
+    "txt": "Revisar la fecha de pago de Amex: un recordatorio en la Mac decía «Amex se paga el 30»; en Control de Gastos, AmEx Platinum ••••6007 vence el jue 31 dic.",
+    "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida) + Control_Gastos_Diciembre_2026.xlsx",
+    "hasta": "2026-12-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-mary-salida",
+    "urg": "verde",
+    "dia": "mañana mié 30 dic · después de la comida",
+    "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
+    "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-alex-imss",
+    "urg": "verde",
+    "dia": "mañana mié 30 dic · 7:00",
+    "txt": "Alex Santiago no va al gimnasio: tiene capacitación del IMSS a las 7 en la T1.",
+    "det": "WhatsApp Alex Santiago (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-agenda-vac",
+    "prio": true,
+    "urg": "verde",
+    "dia": "mañana mié 30 dic",
+    "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
+    "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-0101-reunion-amigos",
+    "prio": true,
+    "urg": "verde",
+    "dia": "vie 1 o sáb 2 ene · hora por definir",
+    "txt": "Reunión con los amigos (Saúl propuso «1 o 2» y un cafecito con pan). Jose Sabido no puede el sábado porque tiene boda.",
+    "det": "WhatsApp «Ya no corremos ni leemos» 6:06–8:30 PM (vía Chief 8:41 PM, hora de Mérida)",
+    "hasta": "2027-01-02T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-pedro-alejandro-cumple",
+    "urg": "verde",
+    "dia": "mañana mié 30 dic · todo el día",
+    "txt": "Cumpleaños de Pedro Alejandro.",
+    "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-1300-va-armando-recibo",
+    "urg": "amarillo",
+    "dia": "mañana mié 30 dic · 1:00 PM",
+    "txt": "Visita de Armando para pasar por recibo (zona Calle 64 / Calle 87, confirmada por Ángeles y VAC).",
+    "det": "wa-hourly-2026-12-29-1426.md · VA CIRCUITO, 2:00 PM (hora de Mérida)",
+    "hasta": "2026-12-30T14:00:00-06:00"
+  },
+  {
+    "id": "r-1230-pasta-fernando-puc",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "mié 30 o jue 31 dic",
+    "txt": "Terminar la pasta de Fernando Puc el miércoles 30 o jueves 31 dic (VA CIRCUITO).",
+    "det": "WhatsApp VA CIRCUITO, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
+    "hasta": "2026-12-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-0115-bonos-rene-mejia",
+    "urg": "amarillo",
+    "dia": "vie 15 ene 2027 (el 15 de cada mes)",
+    "txt": "Bonos de René Mejía: $8,500 en efectivo el 15 de cada mes ($4,500 CEDIS Herramax y $4,000 Tienda Herramax).",
+    "det": "WhatsApp, ronda 10:25 AM mar 29 dic (vía Chief, hora de Mérida)",
+    "hasta": "2027-01-15T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-amazon-horquillas",
+    "urg": "verde",
+    "dia": "mañana mié 30 dic · sin hora",
+    "txt": "Llegada estimada del pedido de Amazon de 1 artículo (6 horquillas); pago confirmado y ya va en camino.",
+    "det": "wa-hourly-2026-12-29-1025.md · Amazon México, 10:06 AM (hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-0105-0900-tc-platinum-amex",
+    "urg": "verde",
+    "dia": "mar 5 ene 2027 9:00 AM",
+    "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2027-01-05T09:30:00-06:00"
+  },
+  {
+    "id": "r-1229-unani-vacaciones",
+    "urg": "verde",
+    "dia": "14 dic 2026 – 12 ene 2027",
+    "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2027-01-13T00:00:00-06:00"
+  },
+  {
+    "id": "r-1229-renta-maria-perera",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "sin fecha",
+    "txt": "Llevarle la renta de diciembre a Maria Perera y revisar con ella los préstamos.",
+    "det": "WhatsApp de hoy mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
+  },
+  {
+    "id": "r-1229-sears-veronica",
+    "pendiente": false,
+    "urg": "amarillo",
+    "dia": "hoy mar 29 dic",
+    "txt": "Ir a Sears con Match Veronica antes de buscar a su hijo: ella dijo «Vamos» (12:43 PM), sin hora fija. Si pasas a su lugar, no hables: Jenny está grabando.",
+    "det": "WhatsApp de hoy mar 29 dic (vía Chief 1:18 PM, hora de Mérida)",
+    "hasta": "2026-12-29T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-1300-armando-recibo",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "mié 30 dic, 1:00 PM",
+    "txt": "Armando pasa por un recibo en Calle 64 con Calle 87 (VA CIRCUITO).",
+    "det": "WhatsApp VA CIRCUITO (vía Chief 2:40 PM mar 29 dic, hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-1231-liz-reporte-credimotors",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "jue 31 dic",
+    "txt": "Liz te envía el reporte de Credimotors por el cierre (ya estuviste de acuerdo).",
+    "det": "WhatsApp (vía Chief 5:38 PM mar 29 dic, hora de Mérida)",
+    "hasta": "2026-12-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-1229-nevera-noemi",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "hoy mar 29 dic",
+    "txt": "Recoger nevera con Noemi (RH).",
+    "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
+    "hasta": "2026-12-29T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-1630-saul-publicaciones",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "mañana mié 30 dic · 4:30 PM",
+    "txt": "Mié 30 dic a las 4:30 PM: reunión con Saul Cervera Merca para revisar las publicaciones del mes (lugar no indicado).",
+    "det": "WhatsApp REDES VA PRIVADO, mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
+    "hasta": "2026-12-30T18:00:00-06:00"
+  },
+  {
+    "id": "r-1229-pagos-march",
+    "urg": "rojo",
+    "dia": "hoy mar 29 dic",
+    "txt": "Hoy vencen Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; mañana mié 30 dic vence BBVA Casa.",
+    "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-1229-costco-cena-31",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "hoy mar 29 dic",
+    "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
+    "det": "WhatsApp de hoy mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-1231-cena-viaje-sf",
+    "urg": "amarillo",
+    "dia": "jue 31 dic · hora por definir",
+    "txt": "Jue 31 dic: cena de Año Nuevo con el grupo «Viaje a San Francisco» (6 personas), organizada por Diana Arjona. A ustedes les toca llevar el postre; todavía falta la hora.",
+    "det": "WhatsApp chat «Viaje a San Francisco» (28 dic 7:29–7:40 PM, vía Chief 8:30 PM, hora de Mérida)",
+    "hasta": "2026-12-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-1231-inbursa-super-credito",
+    "prio": true,
+    "urg": "rojo",
+    "dia": "a más tardar jue 31 dic",
+    "txt": "Recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida a más tardar el jueves 31 dic 2026; si no, se cancela la Inbursa Sam's Club.",
+    "det": "WhatsApp chat «Inbursa» (28 dic 5:24 PM, vía Chief 5:48 PM, hora de Mérida)",
+    "hasta": "2026-12-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-posada-credimotors",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "mañana mié 30 dic, 8:30 PM · en casa de Gabriel",
+    "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
+    "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
+    "hasta": "2026-12-30T23:59:00-06:00"
+  },
+  {
+    "id": "r-0104-0935-vuelo-vb3068",
+    "urg": "verde",
+    "dia": "lun 4 ene · 9:35–11:53 AM",
+    "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2027-01-04T12:00:00-06:00"
+  },
+  {
+    "id": "r-1231-marigabys-after",
+    "urg": "amarillo",
+    "dia": "jue 31 dic · hora no mencionada",
+    "txt": "Jue 31 dic: after de Año Nuevo en Marigabys. Invitaste el dom 27 (12:29–12:30 PM) a Ruben Aldana, Geraldine Gracia y Jose Sabido. Ruben dijo que su hermana ya compró boletos para un evento familiar y que, si termina temprano, con gusto va. Jose Sabido dijo que sí, que no tiene planes (1:36 PM); le contestaste «Escríbeles». Geraldine Gracia contestó a las 5:06 PM: «Hola beba» y «Ya tengo plan chance y llego»; ya tiene plan, pero quizá llegue, y tú no le has contestado.",
+    "det": "wa-hourly-2026-12-27-1723.md (ronda 5:23 PM, hora de Mérida): Geraldine contestó a las 5:06 PM",
+    "hasta": "2026-12-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-1228-instalacion-veronica",
+    "fecha": "2026-12-28",
+    "hora": "Sin hora",
+    "cat": "recordatorio",
+    "titulo": "Instalación (lun 28 al jue 31 dic · solo faltarían mamparas de los baños)",
+    "detalle": "Confirmado en chat Match Veronica Mendicuti (sáb 26 dic 2:45 PM): el lunes 28 entran a instalar, debe quedar todo el jueves 31 y solo faltarían las mamparas de los baños.",
+    "fuente": "WhatsApp · Match Veronica Mendicuti (confirmado por Mauricio)"
+  },
+  {
+    "id": "r-0114-1300-ana-paola-alaciado",
+    "urg": "verde",
+    "dia": "jue 14 ene 2027 1:00 PM",
+    "txt": "Cita con Ana Paola — Brazilian Blowout (alaciado), jueves 14 de enero de 2027 de 1:00 a 2:00 PM (hora de Mérida). Confirmada el sáb 26 dic en WhatsApp y agendada en Google Calendar.",
+    "det": "WhatsApp Ana Paola + Google Calendar (vía Chief sáb 26 dic 12:23 PM, confirmado por Mauricio 2:05 PM, hora de Mérida)",
+    "hasta": "2027-01-14T14:30:00-06:00"
+  },
+  {
+    "id": "r-0114-ana-paola-alaciado",
+    "urg": "amarillo",
+    "dia": "mié 14 ene 2027 · hora por definir",
+    "txt": "Alaciado (Brazilian) con Ana Paola: miércoles 14 de enero de 2027, hora por definir. Acordaron ese día (mínimo 30 días después del tratamiento previo) y queda pendiente escribirse para agendar la hora.",
+    "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)",
+    "hasta": "2027-01-14T23:59:00-06:00"
+  },
+  {
+    "id": "r-1231-1400-arely-ahorro",
+    "urg": "amarillo",
+    "dia": "jue 31 dic 2:00 PM",
+    "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2026-12-31T14:15:00-06:00"
+  },
+  {
+    "id": "r-0112-1800-plinio-erika",
+    "urg": "verde",
+    "dia": "mar 12 ene 2027 6:00 PM",
+    "txt": "Cita confirmada con Plinio Lavin y Erika: martes 12 de enero de 2027 a las 6:00 PM. Plinio confirmó («Hermana adorada fantasticooooo / Me encanta / Muchas gracias»).",
+    "det": "WhatsApp chat «Plinio Lavin», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
+    "hasta": "2027-01-12T18:30:00-06:00"
+  },
+  {
+    "id": "r-0112-1930-saul-erika",
+    "urg": "verde",
+    "dia": "mar 12 ene 2027 7:30 PM (confirmada)",
+    "txt": "Cita confirmada con Saul Cervera Merca y Erika: martes 12 de enero de 2027 a las 7:30 PM. Saul confirmó el jue 24 dic a las 11:42 AM («está perfecto Mau / muchas gracias!»).",
+    "det": "WhatsApp chat «Saul Cervera Merca», ronda wa-hourly-2026-12-24-1233.md (jue 24 dic, hora de Mérida)",
+    "hasta": "2027-01-12T20:00:00-06:00"
+  },
+  {
+    "id": "r-1227-nacho-dzitya",
+    "urg": "amarillo",
+    "dia": "después del dom 27 dic (por definir)",
+    "txt": "Visita o cita con Nacho en Dzityá, por definir: después de llegar el domingo 27 de diciembre de 2026. Fecha y hora exactas pendientes; Nacho mandó notas de voz y espera respuesta.",
+    "det": "WhatsApp chat «Nacho», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
+    "hasta": "2027-01-05T23:59:00-06:00"
+  },
+  {
+    "id": "r-1230-0900-tc-volaris-j",
+    "urg": "verde",
+    "dia": "mié 30 dic 9:00 AM",
+    "txt": "Calendario: aviso Pagar TC — Volaris J (aviso 2 días antes).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2026-12-30T10:00:00-06:00"
+  },
+  {
+    "id": "r-1230-0900-tc-hsbc-juan",
+    "urg": "verde",
+    "dia": "mié 30 dic 9:00 AM",
+    "txt": "Calendario: aviso Pagar TC — HSBC Juan (aviso 2 días antes).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2026-12-30T10:00:00-06:00"
+  },
+  {
+    "id": "r-1230-0900-tc-volaris",
+    "urg": "verde",
+    "dia": "mié 30 dic 9:00 AM",
+    "txt": "Calendario: aviso Pagar TC — Volaris (aviso 2 días antes).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2026-12-30T10:00:00-06:00"
+  },
+  {
+    "id": "r-0101-0900-tc-costco",
+    "urg": "verde",
+    "dia": "vie 1 ene 2027 9:00 AM",
+    "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
+    "det": "Google Calendar (principal) leído mar 29 dic 10:51 PM (hora de Mérida)",
+    "hasta": "2027-01-01T10:00:00-06:00"
+  },
+  {
+    "id": "r-0104-erika-visita-merida",
+    "urg": "verde",
+    "dia": "dom 10 ene 2027 10:54 PM – vie 15 ene 2027 5:35 PM",
+    "txt": "Visita de Erika Lopez Gener a Mérida: se movió del 4–9 de enero al domingo 10 al viernes 15 de enero de 2027. El jue 24 dic, entre 10:10 y 10:12 AM, ella propuso el cambio y tú confirmaste «Del 10 al 15 está perfecto amiga». Los vuelos quedaron confirmados entre 10:46 y 10:48 AM: VivaAerobus clave MJ4L3X. Llega el domingo 10 de enero, sale de GDL a las 8:30 PM y llega a MID a las 10:54 PM. Regresa el viernes 15 de enero, sale de MID a las 5:35 PM y llega a GDL a las 8:10 PM. Le mandaste la captura preguntando «Amiga así?» y contestó «Si así Mau / Está perfecto».",
+    "det": "WhatsApp chat «Erika Lopez Gener», rondas wa-hourly-2026-12-24-1028.md y wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
+    "hasta": "2027-01-15T23:59:00-06:00"
+  },
+  {
+    "id": "r-1216-2251-amazon-efectivo",
+    "urg": "amarillo",
+    "dia": "mié 16 dic, antes de las 10:51 PM",
+    "txt": "Pagar en efectivo el pedido de Amazon reservado (cargador inalámbrico 3 en 1, pedido 701-1663287-1435405): $399.98 MXN con PayNet ref. 425-005-282 en Oxxo, 7-Eleven o Circle K. Si no lo pagas, se cancela solo.",
+    "det": "Correo Amazon (Hotmail) dom 13 dic 10:51 PM + captura en chat Tia Gaby Nuevo (ronda WhatsApp de Chief lun 14 dic 8:30 AM)",
+    "link": "https://outlook.live.com/mail/0/inbox"
+  },
+  {
+    "id": "r-cena-jose-sabido",
+    "urg": "verde",
+    "dia": "sin fecha ni lugar",
+    "txt": "Cena con Jose Sabido («la Josa») en un restaurante, llevando pastel (sugiere pistache); fecha, hora y lugar por definir.",
+    "det": "WhatsApp Jose Sabido y Nacho (ronda jue 17 dic 2:28 PM, hora de Mérida; vía Chief 2:43 PM)",
+    "hasta": "2027-01-15T23:59:00-06:00",
+    "prio": true
+  },
+  {
+    "id": "r-1224-vac-nomina-instaladores",
+    "urg": "amarillo",
+    "dia": "desde jue 24 dic (antes de 2:00 PM)",
+    "txt": "En VAC, la nómina de los instaladores se hace antes de las 2:00 PM a partir del jueves 24 de diciembre.",
+    "det": "WhatsApp Manufactura VAC (jue 17 dic 12:20 PM, hora de Mérida; vía Chief 12:46 PM)",
+    "hasta": "2026-12-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-etelvina-merida",
+    "urg": "amarillo",
+    "dia": "sin fecha",
+    "txt": "Etelvina se va a quedar contigo en Mérida (fecha pendiente de confirmar).",
+    "det": "WhatsApp Etelvina / Mau y Juan (ronda jue 17 dic 9:27 AM, hora de Mérida; vía Chief 9:34 AM)",
+    "hasta": "2027-01-31T23:59:00-06:00"
+  },
+  {
+    "id": "r-1202-walmart",
+    "pendiente": false,
+    "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+    "urg": "rojo",
+    "dia": "HOY mié 2 dic",
+    "txt": "Pagar Walmart INVEX Clásica ••••5072 $2,525.76 (vence hoy; Control de Gastos diciembre).",
+    "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
+    "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
+  },
+  {
+    "id": "r-1202-unani",
+    "urg": "amarillo",
+    "dia": "hoy mié 2 dic 12:00–2:00 PM",
+    "txt": "Unani, clase en vivo con David Duarte, de 12:00 p.m. a 2:00 p.m.",
+    "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento 4guiucqgp2eu9jo20953pd7bms)",
+    "link": "https://www.google.com/calendar/event?eid=NGd1aXVjcWdwMmV1OWpvMjA5NTNwZDdibXMgbWF1NTU4OEBt&ctz=America/Merida"
+  },
+  {
+    "id": "r-1202-nrfinance",
+    "urg": "rojo",
+    "dia": "ayer 7:51 PM (reintento pendiente)",
+    "txt": "NR Finance no pudo cobrar la mensualidad del contrato 992025061824014 ($4,182.23) por falta de fondos. Van a reintentar; deja saldo en la cuenta domiciliada o paga por sus medios oficiales.",
+    "det": "Hotmail, Información Cobranza NRFM, 1 dic 7:51 PM"
+  },
+  {
+    "id": "r-1203-aeromex",
+    "urg": "amarillo",
+    "dia": "mañana jue 3 dic",
+    "txt": "Pagar Aeroméxico Horizon ••••6603 (Juan) $41,747.46 (vence 3 dic; Control de Gastos diciembre).",
+    "det": "Control_Gastos_Diciembre_2026 re-chequeado 10:21 AM",
+    "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
+  },
+  {
+    "id": "r-1202-princesa",
+    "urg": "amarillo",
+    "dia": "HOY mié 2 dic",
+    "txt": "Amazon.com.mx #701-1235249-3197837 (Ropa de Vestir de Princesa para Niñas) estaba para llegar hoy; aún no hay correo de entrega.",
+    "det": "paquetes.json + correos 10:21 AM",
+    "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-1235249-3197837"
+  },
+  {
+    "id": "r-1204-inbursa",
+    "pendiente": false,
+    "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+    "urg": "rojo",
+    "dia": "VENCIDO vie 4 dic",
+    "txt": "Pagar Inbursa Clásica ••••9142 $2,587.44 (venció 4 dic; Inbursa avisó por WhatsApp sáb 5 dic 12:19 PM que el pago mínimo $2,485.00 no se ha reflejado).",
+    "det": "Control_Gastos_Diciembre_2026 + WhatsApp Inbursa sáb 5 dic 12:19 PM",
+    "link": "https://drive.google.com/file/d/17crYPO5_wmoBlJvI2CsiwoKh6mne-HGA/view"
+  },
+  {
+    "id": "r-1203-arely",
+    "urg": "amarillo",
+    "dia": "jue 3 dic 2:00 PM",
+    "txt": "Arely: pedirle cuánto ahorra y cuánto se le paga, y la foto de cada hora (jueves).",
+    "det": "Google Calendar re-leído mié 2 dic 10:22 AM",
+    "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjEyMDNUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
+  },
+  {
+    "id": "r-1201-usps-iphone",
+    "urg": "rojo",
+    "dia": "desde vie 27 nov 9:45 PM",
+    "txt": "USPS 9438308106245810620280 (eBay iPhone 18 Pro Max a Laredo) sigue en Awaiting Delivery Scan. Solicitud eBay 5391597727 (artículo no recibido); el vendedor dice que USPS Laredo está investigando. eBay puede intervenir desde el sáb 5 dic.",
+    "det": "Correo eBay mié 2 dic 8:42 AM; último evento USPS vie 27 nov 9:45 PM",
+    "link": "https://tools.usps.com/go/TrackConfirmAction?tLabels=9438308106245810620280"
+  },
+  {
+    "id": "r-1207-chatgpt",
+    "urg": "verde",
+    "dia": "lun 7 dic (renovación automática)",
+    "txt": "ChatGPT Pro (Apple) se renueva el 7 dic por $1,989.00/mes. Cancela un día antes si no lo quieres conservar.",
+    "det": "Apple / Hotmail mar 1 dic 12:46 PM",
+    "link": "https://mail.google.com/mail/u/0/#inbox/1a232ee0b4e68049",
+    "gmail": {
+      "cuenta": "mau5588@gmail.com",
+      "conector": "user-Gmail",
+      "threadId": "1a232ee0b4e68049",
+      "messageId": "1a232ee0b4e68049"
+    }
+  },
+  {
+    "id": "r-1201-renta",
+    "urg": "amarillo",
+    "dia": "venció ayer 1 dic",
+    "txt": "Pagar la renta (la hoja TC la tiene para el 1 dic, sin monto en saldo ni corte).",
+    "det": "Hoja TC Sheet1; vencimiento 1 dic, sigue pendiente el 2 dic 10:22 AM",
+    "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+    "id": "r-1202-erika-etel",
+    "urg": "amarillo",
+    "dia": "hoy mié 2 dic 10:00–11:00 AM",
+    "txt": "Cita con Etel (Erika) hoy 10:00–11:00 AM. Sigue en el calendario.",
+    "det": "Google Calendar re-leído mié 2 dic 10:22 AM (evento u39578lqhci64akeiipstebhsk)",
+    "link": "https://www.google.com/calendar/event?eid=dTM5NTc4bHFoY2k2NGFrZWlpcHN0ZWJoc2sgbWF1NTU4OEBt&ctz=America/Merida"
+  },
+  {
+    "id": "r-1205-vogue",
+    "urg": "verde",
+    "dia": "sáb 5 dic (renovación automática)",
+    "txt": "Vogue – Yearly Subscription (Apple) se renueva automáticamente el 5 dic por $399.00/año. Cancela un día antes si no la quieres conservar.",
+    "det": "Apple / Hotmail lun 30 nov 12:46 PM",
+    "outlook": {
+      "cuenta": "mau5588@hotmail.com",
+      "conector": "user-Outlook-xai",
+      "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA"
+    }
+  },
+  {
+    "id": "r-1126-1400-arely-ahorro",
+    "urg": "amarillo",
+    "dia": "HOY jue 26 nov (pendiente foto y monto de pago)",
+    "txt": "Arely ya contestó a las 3:57 PM que esta semana no va a ahorrar. Todavía faltan la foto de la libreta y que escriba cuánto se le va a pagar esta semana.",
+    "det": "WhatsApp Ahorro Areli / Google Calendar",
+    "link": "https://www.google.com/calendar/event?eid=ZDRuaW1rdDBtajFocjA3YjZpZjFmYW03ZGdfMjAyNjExMjZUMjAwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
+  },
+  {
+    "id": "r-1126-tc-sab28",
+    "pendiente": false,
+    "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+    "urg": "amarillo",
+    "dia": "hoja TC sáb 28 nov 10:40 AM",
+    "txt": "AMEX ••••6007: la hoja TC ya la marca saldo $0 y el límite pasó al 28 dic (corte $71,200.29). Siguen con saldo en la hoja, fecha 28 nov: Volaris INVEX $56,856.12, Inbursa Juan $41,747.46, Volaris J $21,798.56, Signature SC $9,500, Rappi $7,233.03 y Scotia Juan $1,530.69. WALMART $2,587.44 aparece al 29 nov. Mauricio confirmó (dom 29 nov ~11:10 PM) que ya pagó AMEX ••••6007 $71,200.29; sale del 30 nov y del pendiente.",
+    "det": "Hoja TC Sheet1 re-leída dom 29 nov ~11:15 PM: AMEX Due 28 dic, Corte $71,200.29, Saldo $0. Pago confirmado por Mauricio.",
+    "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+    "id": "r-1126-arely-compras",
+    "urg": "amarillo",
+    "dia": "HOY jue 26 nov (pendiente de ayer 5:10 PM)",
+    "txt": "Compras de Arely: detergente para ropa blanca, Fabuloso y fibra para trastes.",
+    "det": "WhatsApp Sweet home"
+  },
+  {
+    "id": "r-1126-izzi-vegas",
+    "urg": "amarillo",
+    "dia": "HOY (desde ayer 7:33 PM)",
+    "txt": "Pasarle a Mauricio Izzi lo de los boletos del show de Las Vegas.",
+    "det": "WhatsApp Mau y Juan"
+  },
+  {
+    "id": "r-1127-m365",
+    "urg": "amarillo",
+    "dia": "vie 27 nov (renovación); cancelar a más tardar HOY",
+    "txt": "Microsoft 365 Family se renueva mañana por $169/mes. Si no lo quieres conservar, cancélalo hoy en el enlace de Apple.",
+    "det": "Apple / correo 21 nov"
+  },
+  {
+    "id": "r-1127-walmart",
+    "pendiente": false,
+    "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+    "urg": "amarillo",
+    "dia": "dom 29 nov (aviso mañana vie 27)",
+    "txt": "Pagar TC WALMART $2,587.44 (vence domingo 29).",
+    "det": "Hoja TC Sheet1 leída 3:55 PM (texto previo decía 9:06 AM; la frescura de tarjetas es 3:55 PM)",
+    "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+    "id": "r-1127-kix",
+    "pendiente": false,
+    "nota_oculto": "29 dic: vencimiento de nov/dic ya pasado (los pagos 5072 2-dic y 9142 4-dic están marcados Hecho); el pago vigente vive en Pagos de tarjeta",
+    "urg": "amarillo",
+    "dia": "dom 29 nov (aviso mañana vie 27)",
+    "txt": "Pagar TC Coche Kix Nr (vence domingo 29; la hoja de las 3:55 PM no traía monto).",
+    "det": "Google Calendar / Hoja TC",
+    "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+    "id": "r-1128-carol",
+    "urg": "amarillo",
+    "dia": "sáb 28 nov 7:00–10:00 PM",
+    "txt": "Cumpleaños 39 de Carol en Sushi Sama, Francisco de Montejo.",
+    "det": "Google Calendar",
+    "link": "https://www.google.com/calendar/event?eid=cDQ3ODdidGFtZHFibTZtdDg5cnN2Z21yZHMgbWF1NTU4OEBt&ctz=America/Merida"
+  },
+  {
+    "id": "r-1130-1200-unani",
+    "urg": "amarillo",
+    "dia": "HOY lun 30 nov 12:00–14:00",
+    "txt": "Unani – Clase dinámica con asesores (calendario). La descripción del evento nota que la imagen del calendario Unani pone las clases en miércoles; confirma que sí es hoy.",
+    "det": "Google Calendar · event 9ioafla7l3u7v503lh73ggirj0",
+    "link": "https://www.google.com/calendar/event?eid=OWlvYWZsYTdsM3U3djUwM2xoNzNnZ2lyajAgbWF1NTU4OEBt&ctz=America/Merida"
+  },
+  {
+    "id": "r-1130-gema",
+    "urg": "amarillo",
+    "dia": "lun 30 nov (límite)",
+    "txt": "Pago Gema Celeste (compromiso de pago a más tardar el 30 de noviembre).",
+    "det": "Google Calendar / WhatsApp",
+    "link": "https://www.google.com/calendar/event?eid=MnBsNXR0b2wwNjJhc3JhNTFqcWRqaXVsOG8gbWF1NTU4OEBt&ctz=America/Merida"
+  },
+  {
+    "id": "r-1206-oura",
+    "urg": "verde",
+    "dia": "dom 6 dic (renovación)",
+    "txt": "La suscripción a Oura se renueva el 6 de diciembre (aviso de Oura hoy en Hotmail).",
+    "det": "Hotmail"
+  },
+  {
+    "id": "r-1123-1200-unani",
+    "urg": "amarillo",
+    "dia": "lun 23 nov 12:00–14:00 (ya pasó)",
+    "txt": "Unani – Clase dinámica con asesores (calendario, lun 23 nov). March la marcaba dudosa (las clases son los miércoles).",
+    "det": "Google Calendar · March"
+  },
+  {
+    "id": "r-1124-0900-gabri",
+    "urg": "amarillo",
+    "dia": "mañana mar 24 nov 9:00 AM",
+    "txt": "Darle las carteras a Gabri",
+    "det": "Google Calendar"
+  },
+  {
+    "id": "r-1127-pavo-macarrones",
+    "urg": "amarillo",
+    "dia": "vie 27 nov (Thanksgiving)",
+    "txt": "Club privee: a Mau y Juan les tocan los macarrones. Tía Gaby confirmó que la comida es el viernes.",
+    "det": "WhatsApp Club privee"
+  },
+  {
+    "id": "r-1128-signature",
+    "urg": "amarillo",
+    "dia": "sáb 28 nov",
+    "txt": "Pagar Signature SC $9,500 (hoja TC, vence 28 nov). No está en el recuento de March de los pagos del 26.",
+    "det": "Hoja TC Sheet1 leída 5:32 AM"
+  },
+  {
+    "id": "r-1211-telmex-infinitum",
+    "urg": "amarillo",
+    "dia": "vie 11 dic (límite)",
+    "txt": "Pagar recibo Telmex Infinitum noviembre $899 (número 9999446330; corte 18 nov). El aviso llegó a spam el dom 22 a las 3:42 PM.",
+    "det": "Gmail mau5588 spam"
+  },
+  {
+    "id": "r-1111-1240-armadora-placita",
+    "urg": "amarillo",
+    "dia": "mié 11 nov 12:40 PM (pendiente)",
+    "txt": "Armadora Placita: autorizar plano especial (bomberos/protección civil) y $2,000 que pide Jurídico (Alan Puc)",
+    "det": "Gmail mau5588"
+  },
+  {
+    "id": "r-1109-1204-va-material",
+    "urg": "rojo",
+    "dia": "lun 9 nov (pendiente)",
+    "txt": "VA CIRCUITO: confirmar a Ángeles si ya se pagó el material (pregunta 12:04 PM)",
+    "det": "VA CIRCUITO"
+  },
+  {
+    "id": "r-1109-1000-calidad-herramax",
+    "urg": "rojo",
+    "dia": "lun 9 nov 10:00 AM (pendiente)",
+    "txt": "Calidad urgente: ir a Herramax y pararte ahí 1 hora",
+    "det": "Recordatorio WhatsApp / pantalla"
+  },
+  {
+    "id": "r-1109-0931-scotia-consultorio",
+    "urg": "rojo",
+    "dia": "lun 9 nov (pendiente)",
+    "txt": "Pasar al consultorio la Scotiabank ••••5074 de Juan (Mau y Juan 9:13)",
+    "det": "Mau y Juan"
+  },
+  {
+    "id": "r-1109-0931-gio-stock",
+    "urg": "rojo",
+    "dia": "lun 9 nov (pendiente)",
+    "txt": "Mandar stock de la semana a Giovanni (re-pedido 9:14; sáb «sip»)",
+    "det": "Giovanni Herramax"
+  },
+  {
+    "id": "r-1109-0828-jorge-audio",
+    "urg": "amarillo",
+    "dia": "lun 9 nov (pendiente)",
+    "txt": "Escuchar nota de voz 19 s de jorge lavador (7:33 AM)",
+    "det": "jorge nuevo lavador Ultimo"
+  },
+  {
+    "id": "r-1107-1025-gio-stock",
+    "urg": "rojo",
+    "dia": "sáb 7 (pendiente)",
+    "txt": "Mandar stock de la semana a Giovanni (pidió 10:02; Mau dijo «sip» 10:23)",
+    "det": "Giovanni Herramax"
+  },
+  {
+    "id": "r-1107-1025-mejora-hora",
+    "urg": "amarillo",
+    "dia": "venció jue 12 nov (pendiente)",
+    "txt": "Confirmar hora de junta Mejora continua (era jueves 12 nov; los 5 ya confirmaron fecha)",
+    "det": "Herramax Mejora continua"
+  },
+  {
+    "id": "r-1106-2255-danny",
+    "urg": "rojo",
+    "dia": "sáb 7 (pendiente)",
+    "txt": "Danny Poot iba a pasar ayer por cobro/ajuste telas (reconfirmó WA vie ~14:35; sin mensaje nuevo 10:25)",
+    "det": "O. Danny Poot"
+  },
+  {
+    "id": "r-1106-2255-amex",
+    "urg": "rojo",
+    "dia": "vencía sáb 7 (pendiente)",
+    "txt": "Pagar PLATINUM AMEX $32,700 (hoja TC 10:58 AM Corte/Saldo $0 Due 7 dic; se mantiene hasta Hecho)",
+    "det": "≠ AMEX ••••6007",
+    "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+    "id": "r-1107-1126-gina",
+    "urg": "amarillo",
+    "dia": "esta semana",
+    "txt": "O. Gina: indicar plan para Antonio Cinta; casa tentativamente lista la próxima semana",
+    "det": "O. Gina"
+  },
+  {
+    "id": "r-1107-0855-manuf-material",
+    "urg": "rojo",
+    "dia": "sáb 7 ~8:18 AM (pendiente)",
+    "txt": "Manufactura: Ángeles solicita el material para pagarlo",
+    "det": "Manufactura VAC"
+  },
+  {
+    "id": "r-1106-2255-material-pago",
+    "urg": "rojo",
+    "dia": "vie 6 nov",
+    "txt": "VA: Ángeles pide pagar lista de material (~16:03; sin «ya pagué»; tapa 2\" ya llegó)",
+    "det": "VA CIRCUITO"
+  },
+  {
+    "id": "r-1106-2255-puerto",
+    "urg": "amarillo",
+    "dia": "vie 6 nov",
+    "txt": "VA Puerto pendiente — días del cliente ya pasaron (Ángeles ~15:38; sin update)",
+    "det": "VA CIRCUITO"
+  },
+  {
+    "id": "r-1107-1155-ytm-cobro",
+    "urg": "verde",
+    "dia": "sáb 7 ~11:02 AM",
+    "txt": "YouTube Music Premium (Apple) renovó: PayPal $169 a Apple Services LATAM · Id. 3V2232889H986533X · próxima 7 dic",
+    "det": "Suscripciones"
+  },
+  {
+    "id": "r-1107-0435-chatgpt-cobro",
+    "urg": "verde",
+    "dia": "sáb 7 ~4:35 AM",
+    "txt": "ChatGPT Pro (Apple) renovó: PayPal $1,989 a Apple Services LATAM · próxima 7 dic",
+    "det": "Suscripciones"
+  },
+  {
+    "id": "r-1107-1155-imprint",
+    "pendiente": false,
+    "nota_oculto": "29 dic: aviso del 7 nov ya viejo; el cobro y el método de pago viven en Suscripciones",
+    "urg": "amarillo",
+    "dia": "sáb 7",
+    "txt": "Imprint Learn Visually (Google Play) cobrado ayer sáb 7 $229 (recibo 4:41 PM) · Google Play avisó 4:43 PM que Amex-1008 está vencida: actualiza el método de pago",
+    "det": "Suscripciones"
+  },
+  {
+    "id": "r-1106-2255-substack",
+    "urg": "amarillo",
+    "dia": "jue 12 nov",
+    "txt": "Substack Predictive History (Apple) renueva $135/mes",
+    "det": "Suscripciones"
+  },
+  {
+    "id": "r-1108-0954-telcel",
+    "urg": "verde",
+    "dia": "ya no está en la hoja",
+    "txt": "La fila de Telcel que vencía el 10 nov ya no aparece en la hoja TC (actualizada vie 20 nov 9:34 AM). Quedan Telcel el 28 nov y el 10 dic, sin monto de corte. El 19 nov se vio un pago de $1,399.99 en htech.com/telcel con TDC Scotia **1586.",
+    "det": "Drive TC",
+    "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+    "id": "r-1108-0900-jefit",
+    "urg": "verde",
+    "dia": "dom 8 nov ~9:00 AM",
+    "txt": "JEFIT Elite (Google Play) renovó HOY: $299.00 MXN vía PayPal (GPA.3366-6745-7951-40273..47) · próxima 8 dic",
+    "det": "Suscripciones"
+  },
+  {
+    "id": "r-1108-1257-claude",
+    "urg": "verde",
+    "dia": "dom 8 nov 12:57 PM",
+    "txt": "Claude Max renovó HOY: $100.00 USD = $1,862.97 MXN con TDC Scotiabank 1586 (antes $200 USD) · próxima 8 dic",
+    "det": "Suscripciones"
+  },
+  {
+    "id": "r-1115-1000-tia-imper",
+    "urg": "amarillo",
+    "dia": "dom 15 nov 10:00 AM (ya pasó; pendiente)",
+    "txt": "Urgente (calendario): decirle a la tía que ves lo de la impermeabilización",
+    "det": "Google Calendar",
+    "link": "https://www.google.com/calendar/event?eid=MW44cnRlOXJyZ2hoZHJoYm9sMTVjY3A3NjggbWF1NTU4OEBt&ctz=America/Merida"
+  },
+  {
+    "id": "r-1119-0900-scotia",
+    "urg": "verde",
+    "dia": "jue 19 nov 9:00 AM (ya pasó; pendiente)",
+    "txt": "Calendario: aviso Pagar TC Scotiabank (vence ~21)",
+    "det": "Google Calendar"
+  },
+  {
+    "id": "r-1120-0900-santj",
+    "urg": "verde",
+    "dia": "vie 20 nov 9:00 AM",
+    "txt": "Calendario: aviso Pagar TC Santander J (vence ~22)",
+    "det": "Google Calendar"
+  },
+  {
+    "id": "r-1106-2255-igome",
+    "urg": "verde",
+    "dia": "jue 3 dic 6:30 PM",
+    "txt": "IGOME Encuentro Comunidad 2026 — Rodium Business Center (registro previo)",
+    "det": "correo Esther Rodríguez"
+  },
+  {
+    "id": "r-1107-1923-festejos",
+    "urg": "verde",
+    "dia": "27 nov / 13, 20 y 24 dic",
+    "txt": "Familia: 27 nov Thanksgiving · 13 dic desayuno López y Enseñat · 20 dic posada con intercambio · 24 dic cena de Navidad (Tía Gaby 18:37; todos invitados)",
+    "det": "WhatsApp FAMILIA"
+  }
 ];;
 
 
@@ -12905,46 +12905,46 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-{
- "id": "s-1229-2151-faustos",
- "urg": "rojo",
- "txt": "Haz esta noche o mañana temprano el pedido de Faustos para 5 personas, con cheesecake de fresa. La cena de Carteras credimotors es mañana mié 30 dic a las 8:30 PM y todavía no hay confirmación del pedido."
-},
-{
- "id": "s-1229-2151-pagos-pendientes",
- "urg": "rojo",
- "txt": "Confirma antes de terminar el día los pagos de Walmart y Coche Kix, que vencían hoy mar 29 dic. Revisa también Scotiabank Infinite ••••1586: $59,785.38, venció el lun 28 dic y no tiene marca de pago en Control de Gastos."
-},
-{
- "id": "s-1229-2151-pagos-30",
- "urg": "rojo",
- "txt": "Mañana mié 30 dic vencen RappiCard ••••7806 ($9,332.67 para no generar intereses) y BBVA Casa. Revisa además la fecha de Amex: un aviso en la Mac indicaba el 30 dic, mientras Control de Gastos marca AmEx Platinum ••••6007 para el 31 dic."
-},
-{
- "id": "s-1229-2151-agenda-vac",
- "urg": "amarillo",
- "txt": "Mañana mié 30 dic, la agenda de VAC tiene a Carlos Molina con Josue a la 1:00 PM; a esa misma hora Armando pasa por un recibo en Calle 64 con Calle 87. A las 4:30 PM revisas las publicaciones del mes con Saul Cervera Merca."
-},
-{
- "id": "s-1229-2151-trabajo",
- "urg": "amarillo",
- "txt": "Antes de mañana, decide y responde a March sobre las correcciones del cruce de nóminas. Mañana temprano se espera respuesta de Herrajes Administración sobre el pedido de Ciudad del Carmen."
-},
-{
- "id": "s-1229-2151-inbursa",
- "urg": "amarillo",
- "txt": "Considera recoger mañana mié 30 dic tu tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida: el límite es el jue 31 dic y, si no la recoges, se cancela la Inbursa Sam’s Club."
-},
-{
- "id": "s-1229-2151-descanso",
- "urg": "verde",
- "txt": "Prioriza el descanso esta noche: Ultrahuman registró 5 h 17 min de sueño y ahora marca recuperación 71 (Whoop 62%, Oura 60). March te recordó acostarte a las 9:45 PM para dormir a las 10:00 PM."
-},
-{
- "id": "s-1229-2151-mary-amazon",
- "urg": "verde",
- "txt": "Mañana mié 30 dic llega, según lo estimado, el pedido de Amazon con las 6 horquillas. Pregúntale a Mary a dónde irá después de la comida y recuérdale decirte cuánto le debes de Costco."
-}
+  {
+    "id": "s-1229-2253-dormir",
+    "urg": "rojo",
+    "txt": "Apaga las pantallas y vete a dormir esta noche: Ultrahuman registró solo 5 h 17 min de sueño (Oura 4.47 h). Procura acostarte antes de la 1:00 AM para levantarte descansado mañana."
+  },
+  {
+    "id": "s-1230-2253-pedido-faustos",
+    "urg": "rojo",
+    "txt": "Confirma mañana temprano el pedido de comida italiana de Faustos para 5 personas, más el cheesecake de fresa. La cena es mañana mié 30 dic a las 8:30 PM y en la última ronda de WhatsApp no había confirmación del pedido."
+  },
+  {
+    "id": "s-1230-2253-rappi-bbva",
+    "urg": "rojo",
+    "txt": "Mañana mié 30 dic paga RappiCard ••••7806 ($9,332.67 para no generar intereses; mínimo $963) y revisa BBVA Casa, que también vence ese día según WhatsApp."
+  },
+  {
+    "id": "s-1230-2253-confirmar-pagos",
+    "urg": "rojo",
+    "txt": "Mañana confirma y marca los pagos de Walmart y Coche Kix, que vencían hoy 29 dic, y el de Scotiabank Infinite ••••1586 ($59,785.38, venció el 28 dic), que sigue sin marca de pago."
+  },
+  {
+    "id": "s-1230-2253-amex",
+    "urg": "amarillo",
+    "txt": "Resuelve cuál es la fecha correcta de pago de Amex: un recordatorio de la Mac decía 30 dic y Control de Gastos marca AmEx Platinum ••••6007 para el jue 31 dic, con $28,304.04 para no generar intereses."
+  },
+  {
+    "id": "s-1230-2253-agenda-vac",
+    "urg": "amarillo",
+    "txt": "Organiza mañana la 1:00 PM de VAC: Carlos Molina se reúne con Josue y Armando pasa por un recibo en Calle 64 con Calle 87. Después tienes a las 4:30 PM la revisión de publicaciones con Saul Cervera Merca."
+  },
+  {
+    "id": "s-1230-2253-trabajo",
+    "urg": "amarillo",
+    "txt": "Mañana responde a March sobre el cruce de nóminas y a Giovanni de Herramax, y pregunta por el pedido de Ciudad del Carmen, del que se esperaba respuesta mañana temprano."
+  },
+  {
+    "id": "s-1230-2253-movimiento",
+    "urg": "verde",
+    "txt": "Mañana haz actividad moderada: hoy llevas 9,864 pasos según Ultrahuman, y Oura marca preparación 60 con sueño de 53 puntos. Puedes aprovechar la salida para recoger tu tarjeta de Inbursa, con límite el jue 31 dic."
+  }
 ];
 const SALUD = {
   avisos: [
