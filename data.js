@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 10:05 AM (hora de Mérida)",
+  "updated": "Actualizado 11:05 AM (hora de Mérida)",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5354,18 +5354,60 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
 {
- "id": "w-1230-0907-va-cheque-bastarrachea",
- "urg": "amarillo",
+ "id": "w-1230-1025-giovanni-oscar-imss",
+ "urg": "rojo",
  "fecha": "2026-12-30",
  "whatsapp": {
-  "chat": "VA CIRCUITO",
+  "chat": "Giovanni Herramax",
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 9:07 AM",
- "txt": "Cheque del despacho Bastarrachea: hoy va Jonathan por él (calle 38 #130-C x 29 y 31, Buenavista; preguntar por Betty). Antes se le había pedido a Ángeles.",
- "det": "wa-hourly-2026-12-30-0923.md (terminó 9:33 AM, hora de Mérida)",
+ "dia": "hoy mié 30 dic · 10:25 AM",
+ "txt": "Oscar faltó ayer por tercera vez sin justificación; Giovanni lo suspendió hoy 30 dic y mar 5 ene, y avisa que Oscar no cuenta con seguro social. Ya preguntaste su edad (10:26); falta su respuesta. Revisar alta en el IMSS.",
+ "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
+ "hasta": "2027-01-05T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1024-manuel-alberto-visita",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Manuel Alberto Mendicuti Enseñat",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 10:24 AM",
+ "txt": "Le preguntaste si puedes pasar a su casa después de la comida (1:30 PM) para ver las cosas de la abuelita; falta que confirme.",
+ "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1010-fredy-alpina",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Fredy Castillo",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 10:10 AM",
+ "txt": "Preguntó si doña Fátima ya liberó la cotización del material de Alpina; tiene el documento y le dijiste «voy». En curso.",
+ "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1230-0952-herrajes-entregas",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Herrajes Administración",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 9:52 AM",
+ "txt": "Primo Mario Ek retrasará la entrega del viaje a Cd. del Carmen hasta aprox. mar 5 ene; Valladolid, Tizimín, Oxkutzcab y Ticul se entregan lun 4 ene. Falta confirmar si ya se pasó Motul.",
+ "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
+ "hasta": "2027-01-05T23:59:00-06:00"
 },
 {
  "id": "w-1230-0655-manufactura-pendientes",
@@ -12984,44 +13026,39 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1230-1005-rappi-bbva",
+  "id": "s-1230-1105-rappi-bbva",
   "urg": "rojo",
-  "txt": "Hoy mié 30 dic revisa RappiCard ••••7806: Control de Gastos marca $9,332.67 para no generar intereses. Confirma también si ya pagaste BBVA Casa, que según March vence hoy, para contestarle si necesita juntar lo que falta."
+  "txt": "Hoy mié 30 dic liquida RappiCard ••••7806 ($9,332.67 para no generar intereses según Control de Gastos) y confirma a March si ya pagaste BBVA Casa (vence hoy) y Amex ••••6007."
  },
  {
-  "id": "s-1230-1005-pagos-jueves",
+  "id": "s-1230-1105-oscar-imss",
   "urg": "rojo",
-  "txt": "Deja preparados los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+  "txt": "Revisa hoy el alta en el IMSS de Oscar (Herramax): Giovanni lo suspendió hoy 30 dic y mar 5 ene por tercera falta injustificada y reportó que no tiene seguro social; falta que te conteste su edad."
  },
  {
-  "id": "s-1230-1005-spark-duet",
+  "id": "s-1230-1105-pagos-jueves",
+  "urg": "rojo",
+  "txt": "Deja listos los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+ },
+ {
+  "id": "s-1230-1105-mediodia",
   "urg": "amarillo",
-  "txt": "Termina hoy la verificación del Spark que señaló Claude Duet y confirma si llegó el material del cliente que ya pagó y lo quiere antes del jueves 31 dic."
+  "txt": "Atiende la cotización de Alpina con Fredy Castillo y ten listo el recibo de Armando para la 1:00 PM; a la 1:30 PM comes con Mary y Candy en Winfa y después (si confirma Manuel Alberto) pasan a ver las cosas de la abuelita."
  },
  {
-  "id": "s-1230-1005-mediodia",
-  "urg": "amarillo",
-  "txt": "Ten listo el recibo de Armando para la 1:00 PM; a la 1:30 PM comes con Mary y Candy en Winfa y después van a casa de la abuelita."
- },
- {
-  "id": "s-1230-1005-tarde",
+  "id": "s-1230-1105-tarde",
   "urg": "amarillo",
   "txt": "A las 4:30 PM tienes la reunión con Saul Cervera Merca para revisar las publicaciones del mes. Antes de las 8:30 PM confirma el pedido de Faustos para 5 personas en casa de Gabriel."
  },
  {
-  "id": "s-1230-1005-inbursa-arely",
+  "id": "s-1230-1105-inbursa-arely",
   "urg": "amarillo",
-  "txt": "Mañana jue 31 dic recoge la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida; es el último plazo para que no se cancele la Inbursa Sam’s Club. A las 2:00 PM, pide a Arely su ahorro y pago."
+  "txt": "Mañana jue 31 dic recoge la tarjeta Súper Crédito Inbursa en sucursal Yucatán Mérida (último plazo para no cancelar Inbursa Sam’s Club) y a las 2:00 PM pide a Arely cuánto ahorra y cuánto se le paga."
  },
  {
-  "id": "s-1230-1005-postre",
+  "id": "s-1230-1105-cena-sueno",
   "urg": "verde",
-  "txt": "Para la cena de Año Nuevo de mañana jue 31 dic con el grupo «Viaje a San Francisco», les toca llevar el postre; confirma la hora, que todavía no estaba definida."
- },
- {
-  "id": "s-1230-1005-sueno",
-  "urg": "verde",
-  "txt": "Hoy Ultrahuman marca recuperación 88, movimiento 98 y 1,644 pasos (10:05 AM). Procura acostarte antes de la 1:00 AM esta noche y después de la cena de mañana."
+  "txt": "Confirma la hora de la cena de Año Nuevo de mañana jue 31 dic («Viaje a San Francisco», les toca llevar el postre). Hoy traes buena disposición (Oura 81, Whoop 87%, Ultrahuman 88; 1,644–1,652 pasos): procura acostarte antes de la 1:00 AM."
  }
 ];
 
