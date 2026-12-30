@@ -70,6 +70,31 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-1230-visita-manuel-alberto",
+  "urg": "verde",
+  "dia": "hoy mié 30 dic · después de la comida de la 1:30 PM",
+  "txt": "Posible visita a casa de Manuel Alberto Mendicuti para ver las cosas de la abuelita; falta que confirme.",
+  "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "r-1230-oscar-imss",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "hoy mié 30 dic",
+  "txt": "Oscar (Herramax) está suspendido hoy 30 dic y el mar 5 ene; no tiene seguro social: revisar su alta en el IMSS.",
+  "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
+  "hasta": "2027-01-05T23:59:00-06:00"
+ },
+ {
+  "id": "r-0104-herramax-entregas",
+  "urg": "verde",
+  "dia": "lun 4 ene 2027",
+  "txt": "Entregas de Herramax a Valladolid, Tizimín, Oxkutzcab y Ticul. Alrededor del mar 5 ene, el viaje a Cd. del Carmen.",
+  "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
+  "hasta": "2027-01-05T23:59:00-06:00"
+ },
+ {
   "id": "r-0105-local-gaby-castillo",
   "urg": "verde",
   "dia": "alrededor del mar 5 ene 2027",
@@ -5338,7 +5363,7 @@ const WHATSAPP = [
   "nota": "nombre exacto según Chief"
  },
  "dia": "hoy mié 30 dic · 9:07 AM",
- "txt": "VAC pidió a Ángeles apoyo para ir a buscar un cheque al despacho Bastarrachea; espera respuesta de Ángeles.",
+ "txt": "Cheque del despacho Bastarrachea: hoy va Jonathan por él (calle 38 #130-C x 29 y 31, Buenavista; preguntar por Betty). Antes se le había pedido a Ángeles.",
  "det": "wa-hourly-2026-12-30-0923.md (terminó 9:33 AM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
 },
