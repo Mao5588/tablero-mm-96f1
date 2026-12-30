@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 12:12 PM",
+  "updated": "Actualizado 1:07 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -17,11 +17,11 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek mié 30 dic 10:05 AM (inversor 53423E0096, deviceTime 2026-12-30 10:05:02): PV 7,687 W, casa 491 W, exportando a la red 7,038 W · batería 0 W, SOC 100%, 53.4 V · hoy 12.2/6.3/10.4 (gen/cons/exp), descarga 0, de red 4.8, carga 0.5",
-  leido: "Chess · Luxpowertek mié 30 dic 10:05 AM (Dic oficial vista Año 1261.8/839.5/1024.5/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 12.2, consumido: 6.3, exportada: 10.4, descargada: 0, nota: "Chess · Luxpowertek mié 30 dic 10:05 AM: hoy 12.2/6.3/10.4 (gen/cons/exp), descarga 0, de red 4.8, carga 0.5 · PV 7,687 W, casa 491 W, exportando 7,038 W, SOC 100%, 53.4 V." },
+  fuente: "Chess · Luxpowertek mié 30 dic 1:07 PM (inversor 53423E0096, deviceTime 2026-12-30 13:07:48): PV 9,339 W, casa 891 W, exportando a la red 8,157 W · batería 0 W, SOC 100%, 54.1 V · hoy 36.9/8.0/32.5 (gen/cons/exp), descarga 0, de red 4.8, carga 0.6",
+  leido: "Chess · Luxpowertek mié 30 dic 1:07 PM (Dic oficial vista Año 1287.0/841.2/1047.1/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
+  hoy:  { generado: 36.9, consumido: 8.0, exportada: 32.5, descargada: 0, nota: "Chess · Luxpowertek mié 30 dic 1:07 PM: hoy 36.9/8.0/32.5 (gen/cons/exp), descarga 0, de red 4.8, carga 0.6 · PV 9,339 W, casa 891 W, exportando 8,157 W, SOC 100%, 54.1 V." },
   ayer: { generado: 31.0, consumido: 16.5, exportada: 26.5, descargada: 0, nota: "mar 29 dic, día cerrado (vista MES): gen 31.0 / cons 16.5 / exp 26.5 / descarga 0, de red 12.0, carga 1.2." },
-  mesActual:   { nombre: "Diciembre", dias: "1–30", gen: 1261.8, cons: 839.5, exportada: 1024.5, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 12), leídos por Chess mié 30 dic 10:05 AM: producción 1261.8 / consumo 839.5 / exportada 1024.5 / descarga 1.1; Datos → Energía días 1–30 importado 631.6 / batería cargada 36.5. No se suman los días." },
+  mesActual:   { nombre: "Diciembre", dias: "1–30", gen: 1287.0, cons: 841.2, exportada: 1047.1, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 12), leídos por Chess mié 30 dic 1:07 PM: producción 1287.0 / consumo 841.2 / exportada 1047.1 / descarga 1.1; Datos → Energía días 1–30 importado 631.6 / batería cargada 36.6. No se suman los días." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
   porDia: [
     { dia: 1, gen: 30.9, cons: 24.6 },
@@ -53,7 +53,7 @@ const SOLAR = {
     { dia: 27, gen: 45.0, cons: 12.0, exportada: 40.2, descargada: 0 },
     { dia: 28, gen: 55.3, cons: 27.6, exportada: 49.0, descargada: 0 },
     { dia: 29, gen: 31.0, cons: 16.5, exportada: 26.5, descargada: 0 },
-    { dia: 30, gen: 12.2, cons: 6.3, exportada: 10.4, descargada: 0, enCurso: true },
+    { dia: 30, gen: 36.9, cons: 8.0, exportada: 32.5, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
@@ -132,7 +132,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído mié 30 dic 10:04 AM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -140,7 +140,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído mié 30 dic 10:04 AM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -264,7 +264,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído mié 30 dic 10:04 AM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
  {
@@ -272,7 +272,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído mié 30 dic 10:04 AM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -302,15 +302,6 @@ const RECORDATORIOS = [
   "hasta": "2026-12-31T23:59:00-06:00"
  },
  {
-  "id": "r-1229-nevera-noemi",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "ayer mar 29 dic",
-  "txt": "Recoger nevera con Noemi (RH).",
-  "det": "WhatsApp de ayer mar 29 dic (vía Chief 10:02 AM, hora de Mérida)",
-  "hasta": "2026-12-29T23:59:00-06:00"
- },
- {
   "id": "r-1230-1630-saul-publicaciones",
   "prio": true,
   "urg": "amarillo",
@@ -322,8 +313,8 @@ const RECORDATORIOS = [
  {
   "id": "r-1229-pagos-march",
   "urg": "rojo",
-  "dia": "ayer mar 29 dic",
-  "txt": "Ayer mar 29 dic vencieron Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; hoy mié 30 dic vence BBVA Casa.",
+  "dia": "hoy mié 30 dic",
+  "txt": "El mar 29 dic vencieron Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; hoy mié 30 dic vence BBVA Casa.",
   "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
@@ -331,7 +322,7 @@ const RECORDATORIOS = [
   "id": "r-1229-costco-cena-31",
   "prio": true,
   "urg": "amarillo",
-  "dia": "ayer mar 29 dic",
+  "dia": "hoy mié 30 dic (aviso del mar 29 dic)",
   "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
   "det": "WhatsApp de ayer mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
   "hasta": "2026-12-30T23:59:00-06:00"
@@ -367,7 +358,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído mié 30 dic 10:04 AM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -408,7 +399,7 @@ const RECORDATORIOS = [
   "urg": "amarillo",
   "dia": "mañana jue 31 dic 2:00 PM",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído mié 30 dic 10:04 AM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
   "hasta": "2026-12-31T14:15:00-06:00"
  },
  {
@@ -440,7 +431,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído mié 30 dic 10:04 AM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
  },
  {
@@ -5379,6 +5370,62 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
 {
+ "id": "w-1230-1155-va-pdf-lunes",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 11:55 AM–12:20 PM",
+ "txt": "VAC mandó el PDF «DOC-20261228-WA0004.pdf» y preguntó cuándo se puede realizar el trabajo. Ángeles propuso el lunes 4 de enero a las 10:00 AM; falta confirmar y no se indicó el lugar.",
+ "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
+ "hasta": "2027-01-04T10:00:00-06:00"
+},
+{
+ "id": "w-1230-1100-recordatorio-dany-stock",
+ "urg": "rojo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Recordatorio Mac (home's pro)",
+  "verificado": false,
+  "nota": "recordatorio de la Mac reportado por Chief; no es un chat verificado"
+ },
+ "dia": "hoy mié 30 dic · 11:00 AM",
+ "txt": "Recordatorio visible en la Mac: «URGENTE: Mandar a Dany Stock — hoy 11:00 am».",
+ "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1128-fernando-ruiz-deposito",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Fernando Ruiz Santa Fe",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 11:28 AM",
+ "txt": "Fernando espera el depósito a Banamex, a nombre de Fernando Ruiz López.",
+ "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1133-armando-borges-nomina",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Armando Borges Aluminiero",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 11:33 AM",
+ "txt": "Pendiente revisar con Freddy los $200 que a Armando le faltarían en su nómina. Le dijiste a las 11:33 AM que lo checas y le preguntaste cuánto recibió; aún no contesta.",
+ "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
+{
  "id": "w-1230-1025-giovanni-oscar-imss",
  "urg": "rojo",
  "fecha": "2026-12-30",
@@ -5402,7 +5449,7 @@ const WHATSAPP = [
   "nota": "nombre exacto según Chief"
  },
  "dia": "hoy mié 30 dic · 10:24 AM",
- "txt": "Le preguntaste si puedes pasar a su casa después de la comida (1:30 PM) para ver las cosas de la abuelita; falta que confirme.",
+ "txt": "Manuel dijo entre las 12:18 y las 12:28 PM que su casa está muy desordenada y que no todo está para verse; por él no hay problema. Decidir si pasas hoy después de la comida para ver las cosas de la abuelita.",
  "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00"
 },
@@ -13051,39 +13098,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1230-1212-rappi-bbva",
+  "id": "s-1230-1305-rappi-hoy",
   "urg": "rojo",
-  "txt": "Hoy mié 30 dic liquida RappiCard ••••7806 ($9,332.67 para no generar intereses según Control de Gastos) y confirma si ya pagaste BBVA Casa, que vence hoy."
+  "txt": "Revisa hoy mismo el pago de RappiCard ••••7806: vence hoy y Control de Gastos marca $9,332.67 para no generar intereses. Confirma también si ya quedó BBVA Casa, que vence hoy."
  },
  {
-  "id": "s-1230-1212-fernando-armando",
+  "id": "s-1230-1305-deposito-fernando",
   "urg": "amarillo",
-  "txt": "Haz el depósito a Fernando Ruiz Santa Fe (Banamex, a nombre de Fernando Ruiz López; los datos pueden estar en su foto de las 11:28 AM) y revisa con Freddy los $200 que Armando Borges cree que le faltan en su nómina."
+  "txt": "Haz esta tarde el depósito pendiente a Fernando Ruiz Santa Fe en Banamex (a nombre de Fernando Ruiz López); en la ronda de WhatsApp de las 12:28 PM seguía esperándolo."
  },
  {
-  "id": "s-1230-1212-oscar-imss",
+  "id": "s-1230-1305-saul-faustos",
+  "urg": "amarillo",
+  "txt": "Antes de la reunión de las 4:30 PM con Saul Cervera, deja hecho el pedido de Faustos para 5 personas de la cena de hoy a las 8:30 PM en casa de Gabriel, si todavía no lo hiciste."
+ },
+ {
+  "id": "s-1230-1305-equipo-acuerdos",
+  "urg": "amarillo",
+  "txt": "Hoy revisa con Freddy los $200 que Armando Borges cree que le faltan en su nómina, y termina hoy o mañana la pasta de Fernando Puc. También queda pendiente mandar al equipo los siete acuerdos de enero y completar la verificación del Spark, que vence hoy 30 dic."
+ },
+ {
+  "id": "s-1230-1305-tarjetas-jueves",
   "urg": "rojo",
-  "txt": "Revisa hoy el alta en el IMSS de Oscar (Herramax, 22 años, hijo de Enrique): Giovanni lo suspendió hoy 30 dic y el mar 5 ene por tercera falta injustificada y reportó que no tiene seguro social."
+  "txt": "Prepara los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y el segundo pago de Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-1230-1212-pagos-jueves",
-  "urg": "rojo",
-  "txt": "Deja listos los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
- },
- {
-  "id": "s-1230-1212-mediodia",
+  "id": "s-1230-1305-jueves-tramites",
   "urg": "amarillo",
-  "txt": "A la 1:00 PM está la visita de Armando para pasar por el recibo; a la 1:30 PM comes con Mary y Candy en Winfa y después, si confirma Manuel Alberto, pasan a ver las cosas de la abuelita. Sigue pendiente la cotización de Alpina con Fredy Castillo."
+  "txt": "Mañana jue 31 dic es el último día para recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida. A las 2:00 PM pídele a Arely su ahorro y su pago, y confirma con Mary la compra para la cena del 31 y el postre para «Viaje a San Francisco»."
  },
  {
-  "id": "s-1230-1212-tarde",
-  "urg": "amarillo",
-  "txt": "A las 4:30 PM tienes la reunión con Saul Cervera. Antes de las 8:30 PM confirma el pedido de Faustos para 5 personas."
+  "id": "s-1230-1305-descanso",
+  "urg": "verde",
+  "txt": "Hoy dormiste 9 h 41 min según Ultrahuman y traes buena recuperación (88). Para mantenerla, después de la cena intenta acostarte antes de la 1:00 AM; el horario sugerido del tablero es levantarse a las 7:30 AM."
  },
  {
-  "id": "s-1230-1212-manana",
+  "id": "s-1230-1305-vac-lunes",
   "urg": "amarillo",
-  "txt": "Mañana jue 31 dic recoge la tarjeta Súper Crédito Inbursa en sucursal Yucatán Mérida y a las 2:00 PM pide a Arely cuánto ahorra y cuánto se le paga. Hoy traes buena disposición (Oura 81, Whoop 87%, Ultrahuman 88): procura acostarte antes de la 1:00 AM."
+  "txt": "Hoy o mañana confirma con VA CIRCUITO el trabajo del PDF que Ángeles propuso para el lunes 4 de enero a las 10:00 AM: ese día tu calendario marca un vuelo de Guadalajara a Mérida de 9:35 a 11:53 AM."
  }
 ];
 
@@ -13114,9 +13166,9 @@ const SALUD = {
       ayer:[ ["Presión previa","149/89","pulso 82 · 7 oct, 10:35 AM","Withings"],["Presión anterior","147/87","pulso 100/96 · 5 oct, 3:38–3:40 PM","Withings"] ],
       nota:"Lectura nueva hoy lun 12: 126/79 (el 7 oct fue 149/89). Bien controlada; sigue tomando tus pastillas." },
     { key:"peso", emo:"⚖️", titulo:"Peso y composición",
-      lblHoy:"mar 17 nov, 11:44 AM", lblAyer:"Previo · jue 12 nov, 9:32 PM",
-      hoy:[ ["Peso","129.2 kg","mar 17 nov, 11:44 AM (app.withings.com)","Withings"],["Masa grasa","44.0 kg","magra 85.2 kg · IMC 34.7","Withings"],["IMC","34.7","según Withings",""] ],
-      ayer:[ ["Peso","130.8 kg","jue 12 nov, 9:32 PM","Withings"],["Masa grasa","42.1 kg","magra 88.7 kg · IMC 35.1","Withings"] ] }
+      lblHoy:"lun 28 dic, 6:48 PM", lblAyer:"Previo · lun 14 dic",
+      hoy:[ ["Peso","128.5 kg","lun 28 dic, 6:48 PM (app.withings.com)","Withings"],["Masa grasa","40.6 kg","magra 87.9 kg · IMC 34.5","Withings"],["IMC","34.5","según Withings",""] ],
+      ayer:[ ["Peso","130.4 kg","lun 14 dic","Withings"] ] }
   ],
   /* Ultrahuman (anillo) — leído jue 5 nov 2026, 8:00 AM Mérida (Day View; salud_hoy.json). */
   ultrahuman: {
@@ -13135,7 +13187,7 @@ const SALUD = {
   tendencias: {
     recuperacion: [ ["4 oct",70],["5 oct",82],["6 oct",74],["7 oct",57],["8 oct",62] ],          // Whoop %
     hrv:          [ ["4 oct",43,"43"],["5 oct",49,"49"],["6 oct",45,"45"],["7 oct",38,"38"],["8 oct",41,"41"] ], // ms
-    peso:   { de:"133.9 kg (16 oct, 5:12 PM)", a:"129.2 kg (17 nov, 11:44 AM)", delta:"−4.7 kg", periodo:"en 32 días", baja:true },
+    peso:   { de:"130.1 kg (2 dic, 3:09 PM)", a:"128.5 kg (28 dic, 6:48 PM)", delta:"−1.6 kg", periodo:"en 26 días", baja:true },
     presion:{ de:"135/87 (2 sep)", a:"126/79 (12 oct)" }
   },
   /* Tendencia 3 meses — báscula Withings. fecha "YYYY-MM-DD"; null si falta el dato.
@@ -13178,11 +13230,14 @@ const SALUD = {
     { fecha:"2026-11-06", peso:131.2, grasa:43.6, grasaPct:33.2, nota:"1:34 PM" },
     { fecha:"2026-11-10", peso:132.0, grasa:44.1, grasaPct:33.4, nota:"8:21 PM" },
     { fecha:"2026-11-12", peso:130.8, grasa:42.1, grasaPct:32.2, nota:"9:32 PM" },
-    { fecha:"2026-11-17", peso:129.2, grasa:44.0, grasaPct:34.1, nota:"11:44 AM" }
+    { fecha:"2026-11-17", peso:129.2, grasa:44.0, grasaPct:34.1, nota:"11:44 AM" },
+    { fecha:"2026-12-02", peso:130.1, grasa:null, grasaPct:null, nota:"3:09 PM" },
+    { fecha:"2026-12-14", peso:130.4, grasa:null, grasaPct:null },
+    { fecha:"2026-12-28", peso:128.5, grasa:40.6, grasaPct:31.6, nota:"6:48 PM" }
   ],
   tendencia3mGapDias: 10,
-  tendencia3mResumen: "Peso: 134.5–138.5 kg en julio → 129.2 kg (17 nov, el más bajo de la serie) · Grasa: ~42.1–45 kg",
-  tendencia3mNota: "Fuente: báscula Withings (app.withings.com), 12 jul–17 nov 2026. Días sin medición no se muestran.",
+  tendencia3mResumen: "Peso: 134.5–138.5 kg en julio → 128.5 kg (28 dic, el más bajo de la serie) · Grasa: ~40.6–45 kg",
+  tendencia3mNota: "Fuente: báscula Withings (app.withings.com), 12 jul–28 dic 2026. Días sin medición no se muestran.",
   labs: { fecha:"2 dic 2026",
     nota:"Biomédicos Circuito · sin ayuno. Cambio vs 13 jul: TG 482→220.9 · colesterol 279→224.3 · HDL 35→38.0 · LDL 152→155.0 · ALT 56→68.9 · vitamina D 16.9→24.1 · glucosa 97→88.2.",
     items:[
