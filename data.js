@@ -69,6 +69,24 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
+  "id": "r-1230-agenda-vac",
+  "prio": true,
+  "urg": "verde",
+  "dia": "mañana mié 30 dic",
+  "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
+  "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
+  "hasta": "2026-12-30T23:59:00-06:00"
+ },
+ {
+  "id": "r-0101-reunion-amigos",
+  "prio": true,
+  "urg": "verde",
+  "dia": "vie 1 o sáb 2 ene · hora por definir",
+  "txt": "Reunión con los amigos (Saúl propuso «1 o 2» y un cafecito con pan). Jose Sabido no puede el sábado porque tiene boda.",
+  "det": "WhatsApp «Ya no corremos ni leemos» 6:06–8:30 PM (vía Chief 8:41 PM, hora de Mérida)",
+  "hasta": "2027-01-02T23:59:00-06:00"
+ },
+ {
   "id": "r-1230-pedro-alejandro-cumple",
   "urg": "verde",
   "dia": "mañana mié 30 dic · todo el día",
@@ -78,6 +96,7 @@ const RECORDATORIOS = [
  },
  {
   "id": "r-1229-1800-mejora-junta",
+  "pendiente": false,
   "prio": true,
   "urg": "rojo",
   "dia": "hoy mar 29 dic · 6:00 PM",
@@ -223,10 +242,11 @@ const RECORDATORIOS = [
  },
  {
   "id": "r-1230-posada-credimotors",
-  "urg": "verde",
-  "dia": "mañana mié 30 dic · hora y lugar por definir",
-  "txt": "Confirmado mié 30 dic: reunión/posada de Carteras credimotors. Confirmaron Fatima Mendicuti (1:16 PM) y Gabriel Canto («Ok», 1:58 PM); todavía faltan hora y lugar.",
-  "det": "WhatsApp chat «Carteras credimotors» (1:16 y 1:58 PM, vía Chief 2:35 PM, hora de Mérida)",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "mañana mié 30 dic, 8:30 PM · en casa de Gabriel",
+  "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
+  "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
  {
