@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 2:12 PM",
+  "updated": "Actualizado 3:12 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -70,7 +70,7 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
-  "id": "r-1231-alumineros-horario",
+  "id": "r-1231-alumineros-horario", "prio": true,
   "urg": "verde",
   "dia": "jue 31 dic, hasta las 2:00 PM",
   "txt": "Los alumineros trabajan el jueves 31 dic hasta las 2:00 PM; el vie 1 ene 2027 es día inhábil.",
@@ -136,21 +136,21 @@ const RECORDATORIOS = [
   "hasta": "2027-01-06T23:59:00-06:00"
  },
  {
-  "id": "r-0106-0900-tc-juan-citibanamex",
-  "urg": "verde",
-  "dia": "mié 6 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
-  "hasta": "2027-01-06T09:30:00-06:00"
- },
+ "id": "r-0106-0900-tc-juan-citibanamex",
+ "urg": "verde",
+ "dia": "mié 6 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
+ "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "hasta": "2027-01-06T09:30:00-06:00"
+},
  {
-  "id": "r-0106-0900-tc-telmex",
-  "urg": "verde",
-  "dia": "mié 6 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
-  "hasta": "2027-01-06T09:30:00-06:00"
- },
+ "id": "r-0106-0900-tc-telmex",
+ "urg": "verde",
+ "dia": "mié 6 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
+ "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "hasta": "2027-01-06T09:30:00-06:00"
+},
  {
   "id": "r-1230-almuerzo-mary",
   "prio": true,
@@ -234,14 +234,7 @@ const RECORDATORIOS = [
   "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
- {
-  "id": "r-1230-1300-va-armando-recibo",
-  "urg": "amarillo",
-  "dia": "hoy mié 30 dic · 1:00 PM",
-  "txt": "Visita de Armando para pasar por recibo (zona Calle 64 / Calle 87, confirmada por Ángeles y VAC).",
-  "det": "wa-hourly-2026-12-29-1426.md · VA CIRCUITO, 2:00 PM (hora de Mérida)",
-  "hasta": "2026-12-30T14:00:00-06:00"
- },
+ 
  {
   "id": "r-1230-pasta-fernando-puc",
   "prio": true,
@@ -268,21 +261,21 @@ const RECORDATORIOS = [
   "hasta": "2026-12-30T23:59:00-06:00"
  },
  {
-  "id": "r-0105-0900-tc-platinum-amex",
-  "urg": "verde",
-  "dia": "mar 5 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
-  "hasta": "2027-01-05T09:30:00-06:00"
- },
+ "id": "r-0105-0900-tc-platinum-amex",
+ "urg": "verde",
+ "dia": "mar 5 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
+ "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "hasta": "2027-01-05T09:30:00-06:00"
+},
  {
-  "id": "r-1229-unani-vacaciones",
-  "urg": "verde",
-  "dia": "14 dic 2026 – 12 ene 2027",
-  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
-  "hasta": "2027-01-13T00:00:00-06:00"
- },
+ "id": "r-1229-unani-vacaciones",
+ "urg": "verde",
+ "dia": "14 dic 2026 – 12 ene 2027",
+ "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
+ "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "hasta": "2027-01-13T00:00:00-06:00"
+},
  {
   "id": "r-1229-renta-maria-perera",
   "prio": true,
@@ -362,13 +355,13 @@ const RECORDATORIOS = [
   "hasta": "2026-12-30T23:59:00-06:00"
  },
  {
-  "id": "r-0104-0935-vuelo-vb3068",
-  "urg": "verde",
-  "dia": "lun 4 ene · 9:35–11:53 AM",
-  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
-  "hasta": "2027-01-04T12:00:00-06:00"
- },
+ "id": "r-0104-0935-vuelo-vb3068",
+ "urg": "verde",
+ "dia": "lun 4 ene · 9:35–11:53 AM",
+ "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
+ "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "hasta": "2027-01-04T12:00:00-06:00"
+},
  {
   "id": "r-1231-marigabys-after",
   "urg": "amarillo",
@@ -403,13 +396,13 @@ const RECORDATORIOS = [
   "hasta": "2027-01-14T23:59:00-06:00"
  },
  {
-  "id": "r-1231-1400-arely-ahorro",
-  "urg": "amarillo",
-  "dia": "mañana jue 31 dic 2:00 PM",
-  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
-  "hasta": "2026-12-31T14:15:00-06:00"
- },
+ "id": "r-1231-1400-arely-ahorro",
+ "urg": "amarillo",
+ "dia": "mañana jue 31 dic 2:00 PM",
+ "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
+ "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "hasta": "2026-12-31T14:15:00-06:00"
+},
  {
   "id": "r-0112-1800-plinio-erika",
   "urg": "verde",
@@ -435,13 +428,13 @@ const RECORDATORIOS = [
   "hasta": "2027-01-05T23:59:00-06:00"
  },
  {
-  "id": "r-0101-0900-tc-costco",
-  "urg": "verde",
-  "dia": "vie 1 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído mié 30 dic 1:06 PM (hora de Mérida)",
-  "hasta": "2027-01-01T10:00:00-06:00"
- },
+ "id": "r-0101-0900-tc-costco",
+ "urg": "verde",
+ "dia": "vie 1 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
+ "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "hasta": "2027-01-01T10:00:00-06:00"
+},
  {
   "id": "r-0104-erika-visita-merida",
   "urg": "verde",
@@ -5394,6 +5387,49 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
 {
+ "id": "w-1230-1452-waldemar-semilujo",
+ "urg": "rojo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Waldemar Cedis",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 2:52 PM",
+ "txt": "Waldemar avisó a las 2:52 PM que no tiene semilujo bronce oscuro dañado para la pizarra de CORAH. Falta decidir cómo conseguir el material y responderle a Waldemar o avisar a Ángeles (Angeles Vidrios y Aluminios Circuito).",
+ "det": "wa-hourly-2026-12-30-1430.md (terminó 2:55 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00",
+ "prio": true
+},
+{
+ "id": "w-1230-1451-va-pendientes-manana",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 2:51 PM",
+ "txt": "VAC pidió: «Me pasas tus pendientes de mañana por favor». No mencionó a nadie en específico; si te corresponde, envía tus pendientes para mañana jueves 31 dic.",
+ "det": "wa-hourly-2026-12-30-1430.md (terminó 2:55 PM, hora de Mérida)",
+ "hasta": "2026-12-31T14:00:00-06:00"
+},
+{
+ "id": "w-1230-1449-herramax-pcp405",
+ "urg": "verde",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Urgencias herramax",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 2:49 PM",
+ "txt": "Gretty Herramax informó que hay 12 postes cuadrados PCP405 (Poste Cuadrado Con Placa De 40cm Satin Jackson), ya pagados, para solicitar cuando regrese el proveedor de vacaciones. No se dirigió específicamente a ti.",
+ "det": "wa-hourly-2026-12-30-1430.md (terminó 2:55 PM, hora de Mérida)",
+ "hasta": "2027-01-06T23:59:00-06:00"
+},
+{
  "id": "w-1230-1300-mary-sentadas",
  "urg": "amarillo",
  "fecha": "2026-12-30",
@@ -5407,20 +5443,7 @@ const WHATSAPP = [
  "det": "wa-hourly-2026-12-30-1329.md (terminó 1:38 PM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00"
 },
-{
- "id": "w-1230-1251-redes-publicidad",
- "urg": "amarillo",
- "fecha": "2026-12-30",
- "whatsapp": {
-  "chat": "REDES VA PRIVADO",
-  "verificado": true,
-  "nota": "nombre exacto según Chief"
- },
- "dia": "hoy mié 30 dic · 12:51–12:53 PM",
- "txt": "Saul Cervera envió los gastos de publicidad de diciembre (VA $5,524.00, Herramax $5,450.00, VDS $4,110.00; suma $15,084.00) y pidió ayuda para enviarlos con las chicas. Recuerda que el 2 es la fecha de pago de la tarjeta. Nadie ha respondido; puedes reenviarlo o tratarlo en la reunión de hoy a las 4:30 PM con Saul.",
- "det": "wa-hourly-2026-12-30-1329.md (terminó 1:38 PM, hora de Mérida)",
- "hasta": "2026-12-30T23:59:00-06:00"
-},
+
 {
  "id": "w-1230-1155-va-pdf-lunes",
  "urg": "amarillo",
@@ -13149,46 +13172,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {
-  "id": "s-1230-1412-rappi-hoy",
-  "urg": "rojo",
-  "txt": "Revisa hoy el pago de RappiCard ••••7806: vence hoy y Control de Gastos marca $9,332.67 para no generar intereses. Confirma también si ya quedó BBVA Casa, que vence hoy."
- },
- {
-  "id": "s-1230-1412-saul-publicidad",
-  "urg": "amarillo",
-  "txt": "Antes de la reunión de las 4:30 PM con Saul, decide si le ayudas a enviar a las chicas los gastos de publicidad de diciembre de REDES VA PRIVADO (suma $15,084.00); él recuerda que el 2 se paga la tarjeta."
- },
- {
-  "id": "s-1230-1412-mary-comida",
-  "urg": "amarillo",
-  "txt": "Mary escribió a la 1:30 PM «Ya sentadas» y sigue sin respuesta tuya; si todavía estás en camino, avísale a ella y a Candy."
- },
- {
-  "id": "s-1230-1412-deposito-fernando",
-  "urg": "amarillo",
-  "txt": "Haz hoy el depósito pendiente a Fernando Ruiz Santa Fe en Banamex, a nombre de Fernando Ruiz López; en la ronda de WhatsApp de la 1:29 PM seguía esperándolo."
- },
- {
-  "id": "s-1230-1412-alumayab-horarios",
-  "urg": "amarillo",
-  "txt": "Alumayab avisó a la 1:12 PM los horarios: mañana jue 31 dic de 8:00 AM a 2:00 PM y el viernes 1 ene inhábil. Informa al personal a tu cargo."
- },
- {
-  "id": "s-1230-1412-faustos",
-  "urg": "amarillo",
-  "txt": "Si todavía no lo hiciste, deja hecho el pedido de Faustos para 5 personas de la cena de hoy a las 8:30 PM en casa de Gabriel."
- },
- {
-  "id": "s-1230-1412-tarjetas-manana",
-  "urg": "rojo",
-  "txt": "Prepara los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y el segundo pago de Scotia Travel Oro ••••9387 ($1,615.00). Mañana también es el último día para recoger la tarjeta Súper Crédito Inbursa."
- },
- {
-  "id": "s-1230-1412-descanso",
-  "urg": "verde",
-  "txt": "Hoy dormiste 9 h 41 min según Ultrahuman y la recuperación está en 88. Después de la cena de las 8:30 PM, intenta acostarte antes de la 1:00 AM."
- }
+ {"id": "s-1230-1510-pagos-hoy", "urg": "rojo", "txt": "Antes de que termine hoy, revisa el pago de RappiCard ••••7806 ($9,332.67 según Control de Gastos) y confirma si ya quedó BBVA Casa; los dos vencen hoy."},
+ {"id": "s-1230-1510-pizarron", "urg": "rojo", "txt": "Responde a Waldemar Cedis con otra opción para la pizarra de CORAH: a las 2:52 PM dijo que no tiene semilujo bronce oscuro dañado. Avísale también a Ángeles qué se hará."},
+ {"id": "s-1230-1510-nomina", "urg": "amarillo", "txt": "Contesta hoy a March si le pide a Freddy aclarar los 7 días en $0 de Irving y Brayan, y revisa los $200 que Armando Borges cree que le faltan en su nómina."},
+ {"id": "s-1230-1510-fernando", "urg": "amarillo", "txt": "Haz hoy el depósito a Fernando Ruiz Santa Fe en Banamex, a nombre de Fernando Ruiz López; en la ronda de WhatsApp de las 2:55 PM seguía pendiente."},
+ {"id": "s-1230-1510-saul", "urg": "amarillo", "txt": "En tu reunión de las 4:30 PM con Saul Cervera, mencionen que los gastos de publicidad de diciembre ($15,084.00) ya se reenviaron a Liz y Miriam, y que a las 2:55 PM Miriam aún no había respondido."},
+ {"id": "s-1230-1510-faustos", "urg": "amarillo", "txt": "Si aún no lo pediste, encarga la comida de Faustos para 5 personas para la cena de hoy a las 8:30 PM en casa de Gabriel; después, intenta acostarte antes de la 1:00 AM."},
+ {"id": "s-1230-1510-pagos-manana", "urg": "rojo", "txt": "Deja preparados los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."},
+ {"id": "s-1230-1510-pendientes-manana", "urg": "amarillo", "txt": "Antes de las 2:00 PM de mañana, cuando terminan los alumineros, informa a tu personal del horario de Alumayab y del día inhábil del viernes 1 ene. Si te corresponde, manda a VA CIRCUITO tus pendientes de mañana."}
 ];
 
 const SALUD = {
@@ -14314,6 +14305,26 @@ const SEGURIDAD = [
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
 {
+ "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
+ "txt": "🤖 Revisar y mandar al equipo hoy o mañana temprano los siete acuerdos de enero; el mensaje ya se ajustó a la junta del 29 dic, y cuatro puntos van como propuesta porque la grabación no los aclara. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (mié 30 dic 2026, 1:23 PM Mérida; act. 1:25 PM).",
+ "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-30 · actualizado 30 dic 2026, 1:25 PM Mérida",
+ "fecha": "2026-12-30",
+ "sec": "urgente",
+ "urg": "rojo",
+ "src": "Trabajin · Claude Duet",
+ "link": "https://drive.google.com/file/d/1OiXYuMSCiha6bd2YrxfJZ77EhOdT35B7/view"
+},
+{
+ "id": "cd-Avisos del día-20261230",
+ "txt": "🤖 Mandar al equipo los acuerdos de enero hoy o mañana temprano; el mensaje ya coincide con lo que se dijo en la junta del 29. — Claude Duet · Avisos del día · Entregado (mié 30 dic 2026, 1:24 PM Mérida; act. 1:25 PM).",
+ "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-30 · lectura 30 dic 2026, 3:11 PM Mérida",
+ "fecha": "2026-12-30",
+ "sec": "urgente",
+ "urg": "rojo",
+ "src": "Trabajin · Claude Duet",
+ "link": null
+},
+{
  "id": "cd-Resumen-matutino-20261230",
  "txt": "🤖 Mandar al equipo los siete acuerdos de enero, confirmar si llegó el material de un cliente que ya pagó y lo quiere antes del 31, y revisar los pagos de hoy 30 y mañana 31 dic y la verificación del Spark, que termina hoy 30 dic. — Claude Duet · Resumen de la mañana · Entregado (mié 30 dic 2026, 8:04 AM Mérida; act. 8:05 AM).",
  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-30 · lectura 30 dic 2026, 9:10 AM Mérida",
@@ -14323,16 +14334,7 @@ const URGENTES = [
  "src": "Trabajin · Claude Duet",
  "link": null
 },
-{
- "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
- "txt": "🤖 Revisar y mandar al equipo el mensaje con los siete acuerdos de enero, con responsables y fechas propuestos; todavía no se ha mandado. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (mié 30 dic 2026, 8:02 AM Mérida; act. 8:05 AM).",
- "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-30 · actualizado 30 dic 2026, 8:05 AM Mérida",
- "fecha": "2026-12-30",
- "sec": "urgente",
- "urg": "rojo",
- "src": "Trabajin · Claude Duet",
- "link": "https://drive.google.com/file/d/1OiXYuMSCiha6bd2YrxfJZ77EhOdT35B7/view"
-},
+
   {
     "id": "cd-1229-1654-mac-device",
     "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on Mac» (Mexico City) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (mar 29 dic 2026, 4:54 PM Mérida).",
