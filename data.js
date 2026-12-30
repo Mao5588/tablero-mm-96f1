@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 1:07 PM",
+  "updated": "Actualizado 2:12 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -901,6 +901,22 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+ {
+  "id": "c-1230-1312-alumayab-horarios",
+  "urg": "amarillo",
+  "de": "Fatima Vargas (Alumayab)",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy mié 30 dic, 1:12 PM · sin leer",
+  "asunto": "Horarios 31 de diciembre de 2026 y 01 de enero de 2027",
+  "porque": "Alumayab informa horarios: jue 31 dic 8:00 AM–2:00 PM, vie 1 ene inhábil, y se reincorporan el sáb 2 ene en horario normal. Pide informar al personal a cargo.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2c85ecb444526c",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2c85ecb444526c",
+   "messageId": "1a2c85ecb444526c"
+  }
+ },
  {
   "id": "c-1229-1438-hsbc-9904",
   "urg": "rojo",
@@ -5369,6 +5385,34 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+{
+ "id": "w-1230-1300-mary-sentadas",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Mary Llamadas",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 1:30 PM",
+ "txt": "Mary escribió a la 1:30 PM «Ya sentadas». No has respondido a ese último mensaje; Mary y Candy te esperan en la comida.",
+ "det": "wa-hourly-2026-12-30-1329.md (terminó 1:38 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1251-redes-publicidad",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "REDES VA PRIVADO",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 12:51–12:53 PM",
+ "txt": "Saul Cervera envió los gastos de publicidad de diciembre (VA $5,524.00, Herramax $5,450.00, VDS $4,110.00; suma $15,084.00) y pidió ayuda para enviarlos con las chicas. Recuerda que el 2 es la fecha de pago de la tarjeta. Nadie ha respondido; puedes reenviarlo o tratarlo en la reunión de hoy a las 4:30 PM con Saul.",
+ "det": "wa-hourly-2026-12-30-1329.md (terminó 1:38 PM, hora de Mérida)",
+ "hasta": "2026-12-30T23:59:00-06:00"
+},
 {
  "id": "w-1230-1155-va-pdf-lunes",
  "urg": "amarillo",
@@ -13098,44 +13142,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1230-1305-rappi-hoy",
+  "id": "s-1230-1412-rappi-hoy",
   "urg": "rojo",
-  "txt": "Revisa hoy mismo el pago de RappiCard ••••7806: vence hoy y Control de Gastos marca $9,332.67 para no generar intereses. Confirma también si ya quedó BBVA Casa, que vence hoy."
+  "txt": "Revisa hoy el pago de RappiCard ••••7806: vence hoy y Control de Gastos marca $9,332.67 para no generar intereses. Confirma también si ya quedó BBVA Casa, que vence hoy."
  },
  {
-  "id": "s-1230-1305-deposito-fernando",
+  "id": "s-1230-1412-saul-publicidad",
   "urg": "amarillo",
-  "txt": "Haz esta tarde el depósito pendiente a Fernando Ruiz Santa Fe en Banamex (a nombre de Fernando Ruiz López); en la ronda de WhatsApp de las 12:28 PM seguía esperándolo."
+  "txt": "Antes de la reunión de las 4:30 PM con Saul, decide si le ayudas a enviar a las chicas los gastos de publicidad de diciembre de REDES VA PRIVADO (suma $15,084.00); él recuerda que el 2 se paga la tarjeta."
  },
  {
-  "id": "s-1230-1305-saul-faustos",
+  "id": "s-1230-1412-mary-comida",
   "urg": "amarillo",
-  "txt": "Antes de la reunión de las 4:30 PM con Saul Cervera, deja hecho el pedido de Faustos para 5 personas de la cena de hoy a las 8:30 PM en casa de Gabriel, si todavía no lo hiciste."
+  "txt": "Mary escribió a la 1:30 PM «Ya sentadas» y sigue sin respuesta tuya; si todavía estás en camino, avísale a ella y a Candy."
  },
  {
-  "id": "s-1230-1305-equipo-acuerdos",
+  "id": "s-1230-1412-deposito-fernando",
   "urg": "amarillo",
-  "txt": "Hoy revisa con Freddy los $200 que Armando Borges cree que le faltan en su nómina, y termina hoy o mañana la pasta de Fernando Puc. También queda pendiente mandar al equipo los siete acuerdos de enero y completar la verificación del Spark, que vence hoy 30 dic."
+  "txt": "Haz hoy el depósito pendiente a Fernando Ruiz Santa Fe en Banamex, a nombre de Fernando Ruiz López; en la ronda de WhatsApp de la 1:29 PM seguía esperándolo."
  },
  {
-  "id": "s-1230-1305-tarjetas-jueves",
+  "id": "s-1230-1412-alumayab-horarios",
+  "urg": "amarillo",
+  "txt": "Alumayab avisó a la 1:12 PM los horarios: mañana jue 31 dic de 8:00 AM a 2:00 PM y el viernes 1 ene inhábil. Informa al personal a tu cargo."
+ },
+ {
+  "id": "s-1230-1412-faustos",
+  "urg": "amarillo",
+  "txt": "Si todavía no lo hiciste, deja hecho el pedido de Faustos para 5 personas de la cena de hoy a las 8:30 PM en casa de Gabriel."
+ },
+ {
+  "id": "s-1230-1412-tarjetas-manana",
   "urg": "rojo",
-  "txt": "Prepara los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y el segundo pago de Scotia Travel Oro ••••9387 ($1,615.00)."
+  "txt": "Prepara los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y el segundo pago de Scotia Travel Oro ••••9387 ($1,615.00). Mañana también es el último día para recoger la tarjeta Súper Crédito Inbursa."
  },
  {
-  "id": "s-1230-1305-jueves-tramites",
-  "urg": "amarillo",
-  "txt": "Mañana jue 31 dic es el último día para recoger la tarjeta Súper Crédito Inbursa en la sucursal Yucatán Mérida. A las 2:00 PM pídele a Arely su ahorro y su pago, y confirma con Mary la compra para la cena del 31 y el postre para «Viaje a San Francisco»."
- },
- {
-  "id": "s-1230-1305-descanso",
+  "id": "s-1230-1412-descanso",
   "urg": "verde",
-  "txt": "Hoy dormiste 9 h 41 min según Ultrahuman y traes buena recuperación (88). Para mantenerla, después de la cena intenta acostarte antes de la 1:00 AM; el horario sugerido del tablero es levantarse a las 7:30 AM."
- },
- {
-  "id": "s-1230-1305-vac-lunes",
-  "urg": "amarillo",
-  "txt": "Hoy o mañana confirma con VA CIRCUITO el trabajo del PDF que Ángeles propuso para el lunes 4 de enero a las 10:00 AM: ese día tu calendario marca un vuelo de Guadalajara a Mérida de 9:35 a 11:53 AM."
+  "txt": "Hoy dormiste 9 h 41 min según Ultrahuman y la recuperación está en 88. Después de la cena de las 8:30 PM, intenta acostarte antes de la 1:00 AM."
  }
 ];
 
