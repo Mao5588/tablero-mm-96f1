@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 11:14 AM (hora de Mérida)",
+  "updated": "Actualizado 12:12 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13043,39 +13043,39 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1230-1105-rappi-bbva",
+  "id": "s-1230-1212-rappi-bbva",
   "urg": "rojo",
-  "txt": "Hoy mié 30 dic liquida RappiCard ••••7806 ($9,332.67 para no generar intereses según Control de Gastos) y confirma a March si ya pagaste BBVA Casa (vence hoy) y Amex ••••6007."
+  "txt": "Hoy mié 30 dic liquida RappiCard ••••7806 ($9,332.67 para no generar intereses según Control de Gastos) y confirma si ya pagaste BBVA Casa, que vence hoy."
  },
  {
-  "id": "s-1230-1105-oscar-imss",
-  "urg": "rojo",
-  "txt": "Revisa hoy el alta en el IMSS de Oscar (Herramax): Giovanni lo suspendió hoy 30 dic y mar 5 ene por tercera falta injustificada y reportó que no tiene seguro social; falta que te conteste su edad."
+  "id": "s-1230-1212-fernando-armando",
+  "urg": "amarillo",
+  "txt": "Haz el depósito a Fernando Ruiz Santa Fe (Banamex, a nombre de Fernando Ruiz López; los datos pueden estar en su foto de las 11:28 AM) y revisa con Freddy los $200 que Armando Borges cree que le faltan en su nómina."
  },
  {
-  "id": "s-1230-1105-pagos-jueves",
+  "id": "s-1230-1212-oscar-imss",
+  "urg": "rojo",
+  "txt": "Revisa hoy el alta en el IMSS de Oscar (Herramax, 22 años, hijo de Enrique): Giovanni lo suspendió hoy 30 dic y el mar 5 ene por tercera falta injustificada y reportó que no tiene seguro social."
+ },
+ {
+  "id": "s-1230-1212-pagos-jueves",
   "urg": "rojo",
   "txt": "Deja listos los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-1230-1105-mediodia",
+  "id": "s-1230-1212-mediodia",
   "urg": "amarillo",
-  "txt": "Atiende la cotización de Alpina con Fredy Castillo y ten listo el recibo de Armando para la 1:00 PM; a la 1:30 PM comes con Mary y Candy en Winfa y después (si confirma Manuel Alberto) pasan a ver las cosas de la abuelita."
+  "txt": "A la 1:00 PM está la visita de Armando para pasar por el recibo; a la 1:30 PM comes con Mary y Candy en Winfa y después, si confirma Manuel Alberto, pasan a ver las cosas de la abuelita. Sigue pendiente la cotización de Alpina con Fredy Castillo."
  },
  {
-  "id": "s-1230-1105-tarde",
+  "id": "s-1230-1212-tarde",
   "urg": "amarillo",
-  "txt": "A las 4:30 PM tienes la reunión con Saul Cervera Merca para revisar las publicaciones del mes. Antes de las 8:30 PM confirma el pedido de Faustos para 5 personas en casa de Gabriel."
+  "txt": "A las 4:30 PM tienes la reunión con Saul Cervera. Antes de las 8:30 PM confirma el pedido de Faustos para 5 personas."
  },
  {
-  "id": "s-1230-1105-inbursa-arely",
+  "id": "s-1230-1212-manana",
   "urg": "amarillo",
-  "txt": "Mañana jue 31 dic recoge la tarjeta Súper Crédito Inbursa en sucursal Yucatán Mérida (último plazo para no cancelar Inbursa Sam’s Club) y a las 2:00 PM pide a Arely cuánto ahorra y cuánto se le paga."
- },
- {
-  "id": "s-1230-1105-cena-sueno",
-  "urg": "verde",
-  "txt": "Confirma la hora de la cena de Año Nuevo de mañana jue 31 dic («Viaje a San Francisco», les toca llevar el postre). Hoy traes buena disposición (Oura 81, Whoop 87%, Ultrahuman 88; 1,644–1,652 pasos): procura acostarte antes de la 1:00 AM."
+  "txt": "Mañana jue 31 dic recoge la tarjeta Súper Crédito Inbursa en sucursal Yucatán Mérida y a las 2:00 PM pide a Arely cuánto ahorra y cuánto se le paga. Hoy traes buena disposición (Oura 81, Whoop 87%, Ultrahuman 88): procura acostarte antes de la 1:00 AM."
  }
 ];
 
