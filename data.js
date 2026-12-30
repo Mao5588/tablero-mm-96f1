@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 11:05 AM (hora de Mérida)",
+  "updated": "Actualizado 11:14 AM (hora de Mérida)",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
