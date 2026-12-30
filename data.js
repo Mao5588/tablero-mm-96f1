@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 3:12 PM",
+  "updated": "Actualizado 4:06 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -140,7 +140,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -148,7 +148,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -180,7 +180,7 @@ const RECORDATORIOS = [
   "id": "r-0104-nrfm-cobro",
   "urg": "verde",
   "dia": "lun 4 ene 2027",
-  "txt": "Se cobra NRFM por $4,182.23.",
+  "txt": "Se cobra NRFM por $4,182.23. La mensualidad vence el vie 1 ene, pero NRFM la cobrará el lun 4 ene sin afectación; se necesitan fondos desde primera hora.",
   "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
   "hasta": "2027-01-04T23:59:00-06:00"
  },
@@ -265,7 +265,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mar 5 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
- "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
  "hasta": "2027-01-05T09:30:00-06:00"
 },
  {
@@ -273,7 +273,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "14 dic 2026 – 12 ene 2027",
  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
- "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
  "hasta": "2027-01-13T00:00:00-06:00"
 },
  {
@@ -359,7 +359,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "lun 4 ene · 9:35–11:53 AM",
  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
- "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
  "hasta": "2027-01-04T12:00:00-06:00"
 },
  {
@@ -400,7 +400,7 @@ const RECORDATORIOS = [
  "urg": "amarillo",
  "dia": "mañana jue 31 dic 2:00 PM",
  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
  "hasta": "2026-12-31T14:15:00-06:00"
 },
  {
@@ -432,7 +432,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "vie 1 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
- "det": "Google Calendar (principal) leído mié 30 dic 3:10 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
  "hasta": "2027-01-01T10:00:00-06:00"
 },
  {
@@ -902,12 +902,28 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+{
+ "id": "c-1230-1531-nrfm-mensualidad",
+ "urg": "amarillo",
+ "de": "Información Cobranza NRFM",
+ "cuenta": "Gmail mau5588",
+ "cuando": "hoy mié 30 dic, 3:31 PM · leído",
+ "asunto": "Próximos días inhábiles: Consulta la fecha de tu mensualidad",
+ "porque": "NRFM informa que tu pago de $4,182.23 vence el 1 de enero, pero como es día inhábil bancario lo cobrará el lunes 4 de enero de 2027 sin afectación. Pide tener fondos suficientes desde primera hora.",
+ "link": "https://mail.google.com/mail/u/0/#inbox/1a2c8dd7e80b96dc",
+ "gmail": {
+  "cuenta": "mau5588@gmail.com",
+  "conector": "user-Gmail",
+  "threadId": "1a2c8dd7e80b96dc",
+  "messageId": "1a2c8dd7e80b96dc"
+ }
+},
  {
   "id": "c-1230-1312-alumayab-horarios",
   "urg": "amarillo",
   "de": "Fatima Vargas (Alumayab)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 30 dic, 1:12 PM · sin leer",
+  "cuando": "hoy mié 30 dic, 1:12 PM · leído",
   "asunto": "Horarios 31 de diciembre de 2026 y 01 de enero de 2027",
   "porque": "Alumayab informa horarios: jue 31 dic 8:00 AM–2:00 PM, vie 1 ene inhábil, y se reincorporan el sáb 2 ene en horario normal. Pide informar al personal a cargo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c85ecb444526c",
@@ -923,7 +939,7 @@ const CORREOS = [
   "urg": "rojo",
   "de": "HSBC México (HSBC_ClientesMX@hsbc.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 29 dic, 2:38 PM · sin leer",
+  "cuando": "ayer mar 29 dic, 2:38 PM · leído",
   "asunto": "No olvides realizar tu pago. (HSBC Juan ••••9904)",
   "porque": "Recordatorio de pago HSBC para tarjeta ••••9904 (Juan Zamorano Felix): monto $7,297.73, fecha límite 2 ene 2027.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c386de7533891",
@@ -955,7 +971,7 @@ const CORREOS = [
   "urg": "rojo",
   "de": "HSBC México (HSBC_ClientesMX@hsbc.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 29 dic, 1:57 PM · sin leer",
+  "cuando": "ayer mar 29 dic, 1:57 PM · leído",
   "asunto": "No olvides realizar tu pago. (HSBC ••••5670)",
   "porque": "Recordatorio de pago HSBC para tarjeta ••••5670 (Mauricio): monto $3,345.62, fecha límite 3 ene 2027.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c36144818d71c",
@@ -5386,6 +5402,63 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+{
+ "id": "w-1230-1534-nrfinance-credito",
+ "urg": "rojo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "NR Finance México",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 3:34–3:37 PM",
+ "txt": "Consultaste tu crédito y NR Finance México respondió que los datos no coincidían o que el pago ya había sido procesado y estabas al corriente. Te remitió a atención a clientes: atencion.cliente@nrfm.com.mx o WhatsApp 55 4909 0094.",
+ "det": "wa-hourly-2026-12-30-1529.md (terminó 4:02 PM, hora de Mérida)",
+ "hasta": "2027-01-04T23:59:00-06:00",
+ "prio": true
+},
+{
+ "id": "w-1230-1537-nrfinance-pago",
+ "urg": "rojo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "NR Finance Soluciones",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 3:34–3:37 PM",
+ "txt": "Elegiste realizar el pago y ver otros medios; el asistente te dio un enlace para solicitar una liga de pago con tarjeta. No se ve confirmación de pago. NRFM informó que cobrará $4,182.23 el lunes 4 de enero.",
+ "det": "wa-hourly-2026-12-30-1529.md (terminó 4:02 PM, hora de Mérida)",
+ "hasta": "2027-01-04T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1540-va-presupuesto-18546",
+ "urg": "verde",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 3:40 PM",
+ "txt": "Yatziri Citlaly compartió el presupuesto 18546 para la Sra. Lía Quintal (Col. Chuburná Hidalgo): ventana corrediza de aluminio bronce oscuro con mosquitero, total $2,300.00; indica «LLEVAR ESCALERA». Revisa si corresponde darle seguimiento; no hizo una pregunta directa.",
+ "det": "wa-hourly-2026-12-30-1529.md (terminó 4:02 PM, hora de Mérida)",
+ "hasta": "2027-01-04T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1458-erika-llamar",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Erika Lopez Gener",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 2:58 PM",
+ "txt": "Le preguntaste a Erika si podías llamarla y respondió «Si». Si todavía no la llamaste, queda pendiente esa llamada.",
+ "det": "wa-hourly-2026-12-30-1529.md (terminó 4:02 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
 {
  "id": "w-1230-1452-waldemar-semilujo",
  "urg": "rojo",
@@ -13172,14 +13245,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id": "s-1230-1510-pagos-hoy", "urg": "rojo", "txt": "Antes de que termine hoy, revisa el pago de RappiCard ••••7806 ($9,332.67 según Control de Gastos) y confirma si ya quedó BBVA Casa; los dos vencen hoy."},
- {"id": "s-1230-1510-pizarron", "urg": "rojo", "txt": "Responde a Waldemar Cedis con otra opción para la pizarra de CORAH: a las 2:52 PM dijo que no tiene semilujo bronce oscuro dañado. Avísale también a Ángeles qué se hará."},
- {"id": "s-1230-1510-nomina", "urg": "amarillo", "txt": "Contesta hoy a March si le pide a Freddy aclarar los 7 días en $0 de Irving y Brayan, y revisa los $200 que Armando Borges cree que le faltan en su nómina."},
- {"id": "s-1230-1510-fernando", "urg": "amarillo", "txt": "Haz hoy el depósito a Fernando Ruiz Santa Fe en Banamex, a nombre de Fernando Ruiz López; en la ronda de WhatsApp de las 2:55 PM seguía pendiente."},
- {"id": "s-1230-1510-saul", "urg": "amarillo", "txt": "En tu reunión de las 4:30 PM con Saul Cervera, mencionen que los gastos de publicidad de diciembre ($15,084.00) ya se reenviaron a Liz y Miriam, y que a las 2:55 PM Miriam aún no había respondido."},
- {"id": "s-1230-1510-faustos", "urg": "amarillo", "txt": "Si aún no lo pediste, encarga la comida de Faustos para 5 personas para la cena de hoy a las 8:30 PM en casa de Gabriel; después, intenta acostarte antes de la 1:00 AM."},
- {"id": "s-1230-1510-pagos-manana", "urg": "rojo", "txt": "Deja preparados los pagos de mañana jue 31 dic según Control de Gastos: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."},
- {"id": "s-1230-1510-pendientes-manana", "urg": "amarillo", "txt": "Antes de las 2:00 PM de mañana, cuando terminan los alumineros, informa a tu personal del horario de Alumayab y del día inhábil del viernes 1 ene. Si te corresponde, manda a VA CIRCUITO tus pendientes de mañana."}
+ {"id":"s-1230-1608-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, paga o confirma el pago de RappiCard ••••7806 ($9,332.67, vence hoy) y de BBVA Casa. Revisa también Scotiabank Infinite ••••1586 ($59,785.38), que aparece sin marca de pago desde el 28 dic."},
+ {"id":"s-1230-1608-nrfm","urg":"rojo","txt":"Aclara con NR Finance tu mensualidad de $4,182.23: en WhatsApp no quedó confirmado el pago y su correo dice que la cobrará el lunes 4 de enero porque el viernes 1 es inhábil bancario. Escribe a atencion.cliente@nrfm.com.mx o al 55 4909 0094."},
+ {"id":"s-1230-1608-saul-acuerdos","urg":"amarillo","txt":"En la reunión de las 4:30 PM con Saul Cervera, menciona que Liz confirmó Publicidad VA a las 3:19 PM y que Miriam aún no responde sobre las demás tablas. Hoy o mañana temprano, revisa y manda al equipo los siete acuerdos de enero."},
+ {"id":"s-1230-1608-waldemar-nomina","urg":"amarillo","txt":"Responde hoy a Waldemar Cedis qué material usar para la pizarra y avísale a Ángeles. Contesta también a March si Freddy debe aclarar los días en $0 de Irving y Brayan."},
+ {"id":"s-1230-1608-fernando-erika","urg":"amarillo","txt":"Haz el depósito pendiente a Fernando Ruiz Santa Fe en Banamex (Fernando Ruiz López) y, si aún no lo hiciste, llama a Erika Lopez Gener: a las 2:58 PM te dijo que podías marcarle."},
+ {"id":"s-1230-1608-cena","urg":"verde","txt":"Si todavía no encargaste la comida de Faustos para 5 personas, hazlo para la cena de hoy a las 8:30 PM. Hoy tu recuperación de Ultrahuman es 87; después de la cena, intenta acostarte antes de la 1:00 AM."},
+ {"id":"s-1230-1608-pagos-manana","urg":"rojo","txt":"Deja listos los pagos de mañana jueves 31 dic: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Mañana también termina el plazo para recoger la tarjeta Súper Crédito Inbursa."},
+ {"id":"s-1230-1608-personal-manana","urg":"amarillo","txt":"Antes de las 2:00 PM de mañana, informa a tu personal que Alumayab trabaja de 8:00 AM a 2:00 PM y que el viernes 1 de enero es inhábil. Si te corresponde, manda tus pendientes a VA CIRCUITO; a las 2:00 PM tienes el aviso del calendario sobre el ahorro y pago de Arely."}
 ];
 
 const SALUD = {
