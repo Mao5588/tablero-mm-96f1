@@ -322,6 +322,7 @@ const RECORDATORIOS = [
  },
  {
   "id": "r-1230-posada-credimotors",
+  "pendiente": false,
   "prio": true,
   "urg": "amarillo",
   "dia": "hoy mié 30 dic, 8:30 PM · en casa de Gabriel",
