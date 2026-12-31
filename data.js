@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 8:13 AM",
+  "updated": "Actualizado 9:07 AM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5412,6 +5412,65 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+
+{
+ "id": "w-1231-0816-march-resumen",
+ "urg": "rojo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 8:16 AM",
+ "txt": "March envió el resumen del día: Amex tenía que pagarse antes de hoy, mínimo $8,750, y no tiene confirmación de pago. HSBC e Inbursa vencen mañana viernes 1 de enero. Pide verificar si hiciste ayer los movimientos de Santander por $4,541.66 y Openbank por $10,075.81, ambos a la terminación 3706, y la compra de Scotiabank por $917.40. RappiCard sí recibió $9,500 ayer. Sin respuesta tuya.",
+ "det": "wa-hourly-2026-12-31-0825.md (terminó 8:49 AM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00",
+ "prio": true
+},
+{
+ "id": "w-1231-0640-va-resumen-pendientes",
+ "urg": "amarillo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 6:40 AM",
+ "txt": "Desde tu cuenta se envió al grupo un resumen de 13 pendientes abiertos, pidiendo avisar si alguien ya cerró alguno. Siguen sin cotización ni autorización el cambio de la puerta del sauna de Deportivo Bancarios, y sin confirmación el trabajo propuesto para el lunes 4 de enero a las 10:00 AM. Tampoco hay confirmación de la rectificación y el recibo del Centro, de la recogida del cheque de Bastarrachea por $1,140.75, ni de la lista de pendientes de hoy que Ángeles iba a compartir. Nadie ha contestado.",
+ "det": "wa-hourly-2026-12-31-0825.md (terminó 8:49 AM, hora de Mérida)",
+ "hasta": "2027-01-04T23:59:00-06:00"
+},
+{
+ "id": "w-1231-0641-manufactura-asador",
+ "urg": "verde",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 6:41 AM",
+ "txt": "Fredy Castillo recordó al grupo no olvidar el asador para el sábado 2 de enero. A las 6:41 AM se envió desde tu cuenta el resumen de pendientes: la agenda de hoy (Alpina — Armando, Cumbres — José, Lía Quintal 10:00 AM–12:00 PM — Josué) y el asador del sábado. Nadie ha contestado después.",
+ "det": "wa-hourly-2026-12-31-0825.md (terminó 8:49 AM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
+{
+ "id": "w-1231-0829-angeles-avance1",
+ "urg": "amarillo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "Angeles Vidrios y Aluminios Circuito",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 8:29 AM",
+ "txt": "Desde tu cuenta se envió a Ángeles la lista de 16 clientes abiertos del archivo Avance1 (10 en proceso, 3 pendientes y 3 en pausa o esperando al cliente) y se le pidió actualizar el archivo cuando alguno quede listo. El mensaje aparece leído; Ángeles aún no ha respondido.",
+ "det": "wa-hourly-2026-12-31-0825.md (terminó 8:49 AM, hora de Mérida)",
+ "hasta": "2027-01-03T23:59:00-06:00"
+},
+
 {
  "id": "w-1230-1720-va-sauna-deportivo",
  "urg": "amarillo",
