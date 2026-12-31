@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 8:04 PM",
+  "updated": "Actualizado 9:11 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -878,6 +878,20 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+{
+ "id": "c-1230-1856-rappi-pago",
+ "urg": "amarillo",
+ "de": "RappiCard (no-reply@mailing.rappicard.com.mx)",
+ "cuenta": "Hotmail",
+ "cuando": "hoy mié 30 dic, 6:56 PM",
+ "asunto": "Recibimos el pago de tu Rappicard",
+ "porque": "RappiCard confirmó un pago por SPEI de $9,500.00 a las 6:56 PM (tarjeta RappiCard ••••3313). En Control de Gastos, RappiCard ••••7806 sigue «por pagar» ($9,332.67, vence hoy). A las 8:32 PM WhatsApp de RappiCard volvió a pedir el mínimo de $963 si aún no se había pagado. Conviene confirmar si ese SPEI cubre la tarjeta ••••7806.",
+ "outlook": {
+  "cuenta": "mau5588@hotmail.com",
+  "conector": "user-Outlook-xai",
+  "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACcIDQTEAAAA="
+ }
+},
 {
  "id": "c-1230-1917-cfe-aviso",
  "urg": "amarillo",
@@ -5826,7 +5840,7 @@ const WHATSAPP = [
   "nota": "nombre exacto según Chief"
  },
  "dia": "ayer mar 29 dic · 12:33 PM",
- "txt": "RappiCard pidió pagar desde la app al menos $963 ayer martes 29 dic; según RappiCard, la fecha límite es hoy miércoles 30 dic. Sigue sin confirmación en WhatsApp.",
+ "txt": "RappiCard pidió pagar desde la app al menos $963 ayer martes 29 dic; según RappiCard, la fecha límite es hoy miércoles 30 dic. A las 8:32 PM de hoy volvió a recordar: «Si aún no lo has hecho», pagar $963. Control de Gastos sigue marcando RappiCard ••••7806 por pagar.",
  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00",
  "prio": true
@@ -13238,14 +13252,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id":"s-1230-2004-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, confirma si ya cubriste BBVA Casa y RappiCard ••••7806 ($9,332.67), que Control de Gastos sigue marcando por pagar. Abre la lista de vencimientos al inicio de Recordatorios."},
- {"id":"s-1230-2004-pagos-manana","urg":"rojo","txt":"Prepara hoy los vencimientos de mañana jueves 31 dic: AmEx Platinum ••••6007 ($28,304.04), Scotia Travel Oro ••••9387 ($1,615.00), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Volaris INVEX ••••3189 ($54,269.16)."},
- {"id":"s-1230-2004-nomina-nrfm","urg":"rojo","txt":"Decide hoy si le pides a Freddy aclarar los días en $0 de Irving y Brayan o si dejas la nómina como está. La mensualidad de NR Finance ($4,182.23) se cobrará el lunes 4 de enero porque el 1 es inhábil."},
- {"id":"s-1230-2004-cena","urg":"amarillo","txt":"La cena de Faustos para 5 es hoy a las 8:30 PM. Si el depósito a Fernando Ruiz Santa Fe en Banamex sigue pendiente, hazlo antes o mañana."},
- {"id":"s-1230-2004-vac","urg":"amarillo","txt":"Revisa la solicitud de Deportivo Bancarios para cambiar el cerco, el pivote y el cierrapuertas de la puerta del área de sauna. Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres."},
- {"id":"s-1230-2004-redes","urg":"amarillo","txt":"Revisa hoy o mañana los calendarios de enero 2027 de VA Circuito y Herramax que envió Saul Cervera: las publicaciones empiezan el viernes 1 de enero. Mañana los alumineros y Alumayab trabajan solo hasta las 2:00 PM."},
- {"id":"s-1230-2004-cfe","urg":"amarillo","txt":"CFE avisó hoy a las 7:17 PM que ya está disponible tu aviso-recibo. Revísalo en la app CFE Contigo; el correo no trae monto ni fecha límite."},
- {"id":"s-1230-2004-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
+ {"id":"s-1230-2111-pagos-hoy","urg":"rojo","txt":"Hoy mié 30 dic siguen por pagar en Control de Gastos: BBVA Casa y RappiCard ••••7806 ($9,332.67, mínimo $962.50). RappiCard volvió a recordar a las 8:32 PM el mínimo de $963. Revisa la lista de vencimientos al inicio de Recordatorios."},
+ {"id":"s-1230-2111-pagos-manana","urg":"rojo","txt":"Mañana jueves 31 dic vencen AmEx Platinum ••••6007 ($28,304.04), Scotia Travel Oro ••••9387 ($1,615.00), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Volaris INVEX ••••3189 ($54,269.16)."},
+ {"id":"s-1230-2111-microsoft","urg":"rojo","txt":"March pregunta desde las 8:39 PM si fuiste tú quien conectó Apple Internet Accounts a tu cuenta Hotmail hoy a las 3:33 PM, o si lo revisan para quitar el acceso."},
+ {"id":"s-1230-2111-nomina","urg":"amarillo","txt":"Decide si le pides a Freddy aclarar los días en $0 de Irving y Brayan en la nómina de alumineros, o si la dejas así. Mañana jueves 31 trabajan hasta las 2:00 PM y el viernes 1 de enero es inhábil."},
+ {"id":"s-1230-2111-arely","urg":"amarillo","txt":"Mañana jueves 31 a las 2:00 PM el calendario tiene: Arely, pedir cuánto ahorra y cuánto se le paga, más la foto de cada hora."},
+ {"id":"s-1230-2111-vac","urg":"amarillo","txt":"Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres. Sigue pendiente revisar el cambio de la puerta del área de sauna que pidió Deportivo Bancarios."},
+ {"id":"s-1230-2111-cfe","urg":"amarillo","txt":"CFE avisó hoy a las 7:17 PM que ya está disponible tu aviso-recibo. Revísalo en la app CFE Contigo. El recibo de CFE de Green Station Terranova por $15,720 tiene fecha límite el sábado 9 de enero."},
+ {"id":"s-1230-2111-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
 ]
 
 const SALUD = {
