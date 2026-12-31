@@ -13252,14 +13252,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id":"s-1230-2111-pagos-hoy","urg":"rojo","txt":"Hoy mié 30 dic siguen por pagar en Control de Gastos: BBVA Casa y RappiCard ••••7806 ($9,332.67, mínimo $962.50). RappiCard volvió a recordar a las 8:32 PM el mínimo de $963. Revisa la lista de vencimientos al inicio de Recordatorios."},
- {"id":"s-1230-2111-pagos-manana","urg":"rojo","txt":"Mañana jueves 31 dic vencen AmEx Platinum ••••6007 ($28,304.04), Scotia Travel Oro ••••9387 ($1,615.00), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Volaris INVEX ••••3189 ($54,269.16)."},
- {"id":"s-1230-2111-microsoft","urg":"rojo","txt":"March pregunta desde las 8:39 PM si fuiste tú quien conectó Apple Internet Accounts a tu cuenta Hotmail hoy a las 3:33 PM, o si lo revisan para quitar el acceso."},
- {"id":"s-1230-2111-nomina","urg":"amarillo","txt":"Decide si le pides a Freddy aclarar los días en $0 de Irving y Brayan en la nómina de alumineros, o si la dejas así. Mañana jueves 31 trabajan hasta las 2:00 PM y el viernes 1 de enero es inhábil."},
- {"id":"s-1230-2111-arely","urg":"amarillo","txt":"Mañana jueves 31 a las 2:00 PM el calendario tiene: Arely, pedir cuánto ahorra y cuánto se le paga, más la foto de cada hora."},
- {"id":"s-1230-2111-vac","urg":"amarillo","txt":"Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres. Sigue pendiente revisar el cambio de la puerta del área de sauna que pidió Deportivo Bancarios."},
- {"id":"s-1230-2111-cfe","urg":"amarillo","txt":"CFE avisó hoy a las 7:17 PM que ya está disponible tu aviso-recibo. Revísalo en la app CFE Contigo. El recibo de CFE de Green Station Terranova por $15,720 tiene fecha límite el sábado 9 de enero."},
- {"id":"s-1230-2111-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
+ {"id":"s-1230-2206-pagos-hoy","urg":"rojo","txt":"Hoy mié 30 dic siguen por pagar RappiCard ••••7806 ($9,332.67, mínimo $962.50) y BBVA Casa ($18,030.00, hoja TC, vencía el 28 dic). RappiCard recordó a las 8:32 PM el mínimo de $963. Revisa la lista de vencimientos al inicio de Recordatorios."},
+ {"id":"s-1230-2206-pagos-manana","urg":"rojo","txt":"Mañana jueves 31 dic vencen AmEx Platinum ••••6007 ($28,304.04), Scotia Travel Oro ••••9387 ($1,615.00), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Volaris INVEX ••••3189 ($54,269.16)."},
+ {"id":"s-1230-2206-microsoft","urg":"rojo","txt":"March pregunta desde las 8:39 PM si fuiste tú quien conectó Apple Internet Accounts a tu cuenta Hotmail hoy a las 3:33 PM, o si lo revisan para quitar el acceso."},
+ {"id":"s-1230-2206-nomina","urg":"amarillo","txt":"Decide si le pides a Freddy aclarar los días en $0 de Irving y Brayan en la nómina de alumineros, o si la dejas así. Mañana jueves 31 trabajan hasta las 2:00 PM y el viernes 1 de enero es inhábil."},
+ {"id":"s-1230-2206-arely","urg":"amarillo","txt":"Mañana jueves 31 a las 2:00 PM el calendario tiene: Arely, pedir cuánto ahorra y cuánto se le paga, más la foto de cada hora."},
+ {"id":"s-1230-2206-vac","urg":"amarillo","txt":"Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres. Sigue pendiente revisar el cambio de la puerta del área de sauna que pidió Deportivo Bancarios."},
+ {"id":"s-1230-2206-cfe","urg":"amarillo","txt":"CFE avisó hoy a las 7:17 PM que ya está disponible tu aviso-recibo. Revísalo en la app CFE Contigo. El recibo de CFE de Green Station Terranova por $15,720 tiene fecha límite el sábado 9 de enero."},
+ {"id":"s-1230-2206-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
 ]
 
 const SALUD = {
