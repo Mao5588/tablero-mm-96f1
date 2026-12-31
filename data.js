@@ -70,6 +70,9 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {"id": "r-1231-cajas-regalo-gabriel", "prio": true, "urg": "amarillo", "dia": "hoy jue 31 dic", "txt": "Gabriel Canto trae las cajas de regalo (Carteras credimotors).", "det": "WhatsApp «Carteras credimotors» (vía Chief 31 dic 8:25 AM, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
+ {"id": "r-1231-verificar-movs-30dic", "urg": "amarillo", "dia": "hoy jue 31 dic", "txt": "Verificar movimientos del 30 dic: Santander $4,541.66 y Openbank $10,075.81 (ambos a ****3706) y compra Scotiabank $917.40.", "det": "March en WhatsApp (vía Chief 31 dic 8:25 AM, hora de Mérida)", "hasta": "2027-01-02T23:59:00-06:00"},
+ {"id": "r-0102-parrilla-fredy", "urg": "verde", "dia": "sáb 2 ene 2027 · hora y lugar por confirmar", "txt": "Parrilla: recordar (sin hora ni lugar todavía).", "det": "WhatsApp «Manufactura VAC», Fredy Castillo (vía Chief 31 dic 8:25 AM, hora de Mérida)", "hasta": "2027-01-02T23:59:00-06:00"},
  {
   "id": "r-0102-1000-respuesta-cotizaciones",
   "prio": true,
