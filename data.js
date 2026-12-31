@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 7:05 PM",
+  "updated": "Actualizado 8:04 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -877,6 +877,22 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+{
+ "id": "c-1230-1917-cfe-aviso",
+ "urg": "amarillo",
+ "de": "CFE (cfecontigo@cfe.mx)",
+ "cuenta": "Gmail mau5588",
+ "cuando": "hoy mié 30 dic, 7:17 PM · leído",
+ "asunto": "¡Ya está disponible tu aviso recibo!",
+ "porque": "CFE avisa que ya está disponible tu aviso-recibo. El correo no trae monto ni fecha límite en el texto (solo la imagen Facturacion-lista.jpg). Revísalo en la app CFE Contigo.",
+ "link": "https://mail.google.com/mail/u/0/#inbox/1a2c9ac7b5e95a1e",
+ "gmail": {
+  "cuenta": "mau5588@gmail.com",
+  "conector": "user-Gmail",
+  "threadId": "1a2c9ac7b5e95a1e",
+  "messageId": "1a2c9ac7b5e95a1e"
+ }
+},
 {
  "id": "c-1230-1531-nrfm-mensualidad",
  "urg": "amarillo",
@@ -13221,14 +13237,15 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id":"s-1230-1905-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, confirma si ya cubriste BBVA Casa; en el chat de March sigue sin confirmarse. Abre la lista de vencimientos al inicio de Recordatorios para revisar las cuentas atrasadas."},
- {"id":"s-1230-1905-nomina-nrfm","urg":"rojo","txt":"Decide hoy si le pides a Freddy aclarar los días en $0 de Irving y Brayan o si dejas la nómina como está; March espera tu respuesta desde las 2:40 PM. También define la mensualidad de NR Finance ($4,182.23), que se cobrará el lunes 4 de enero."},
- {"id":"s-1230-1905-pagos-manana","urg":"rojo","txt":"Prepara hoy los cuatro vencimientos de mañana jueves 31 dic, que suman $87,800.70 según Control de Gastos; el detalle está al inicio de Recordatorios."},
- {"id":"s-1230-1905-cena","urg":"amarillo","txt":"Haz el depósito pendiente a Fernando Ruiz Santa Fe en Banamex antes de la cena de Faustos para 5 personas, hoy a las 8:30 PM. Si todavía no llamaste a Erika Lopez Gener, hazlo hoy o mañana."},
- {"id":"s-1230-1905-vac","urg":"amarillo","txt":"Revisa la solicitud de Deportivo Bancarios para cambiar el cerco, el pivote y el cierrapuertas de la puerta del área de sauna. Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres."},
- {"id":"s-1230-1905-redes","urg":"amarillo","txt":"Revisa hoy o mañana los calendarios de enero 2027 de VA Circuito y Herramax que envió Saul Cervera: las publicaciones empiezan el viernes 1 de enero. Mañana los alumineros y Alumayab trabajan solo hasta las 2:00 PM."},
- {"id":"s-1230-1905-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
-];
+ {"id":"s-1230-2004-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, confirma si ya cubriste BBVA Casa y RappiCard ••••7806 ($9,332.67), que Control de Gastos sigue marcando por pagar. Abre la lista de vencimientos al inicio de Recordatorios."},
+ {"id":"s-1230-2004-pagos-manana","urg":"rojo","txt":"Prepara hoy los vencimientos de mañana jueves 31 dic: AmEx Platinum ••••6007 ($28,304.04), Scotia Travel Oro ••••9387 ($1,615.00), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Volaris INVEX ••••3189 ($54,269.16)."},
+ {"id":"s-1230-2004-nomina-nrfm","urg":"rojo","txt":"Decide hoy si le pides a Freddy aclarar los días en $0 de Irving y Brayan o si dejas la nómina como está. La mensualidad de NR Finance ($4,182.23) se cobrará el lunes 4 de enero porque el 1 es inhábil."},
+ {"id":"s-1230-2004-cena","urg":"amarillo","txt":"La cena de Faustos para 5 es hoy a las 8:30 PM. Si el depósito a Fernando Ruiz Santa Fe en Banamex sigue pendiente, hazlo antes o mañana."},
+ {"id":"s-1230-2004-vac","urg":"amarillo","txt":"Revisa la solicitud de Deportivo Bancarios para cambiar el cerco, el pivote y el cierrapuertas de la puerta del área de sauna. Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres."},
+ {"id":"s-1230-2004-redes","urg":"amarillo","txt":"Revisa hoy o mañana los calendarios de enero 2027 de VA Circuito y Herramax que envió Saul Cervera: las publicaciones empiezan el viernes 1 de enero. Mañana los alumineros y Alumayab trabajan solo hasta las 2:00 PM."},
+ {"id":"s-1230-2004-cfe","urg":"amarillo","txt":"CFE avisó hoy a las 7:17 PM que ya está disponible tu aviso-recibo. Revísalo en la app CFE Contigo; el correo no trae monto ni fecha límite."},
+ {"id":"s-1230-2004-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
+]
 
 const SALUD = {
   avisos: [
