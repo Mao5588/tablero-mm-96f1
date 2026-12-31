@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 6:06 PM",
+  "updated": "Actualizado 7:05 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -149,7 +149,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -157,7 +157,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -249,7 +249,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mar 5 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
- "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
  "hasta": "2027-01-05T09:30:00-06:00"
 },
  {
@@ -257,7 +257,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "14 dic 2026 – 12 ene 2027",
  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
- "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
  "hasta": "2027-01-13T00:00:00-06:00"
 },
  {
@@ -334,7 +334,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "lun 4 ene · 9:35–11:53 AM",
  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
- "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
  "hasta": "2027-01-04T12:00:00-06:00"
 },
  {
@@ -375,7 +375,7 @@ const RECORDATORIOS = [
  "urg": "amarillo",
  "dia": "mañana jue 31 dic 2:00 PM",
  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
  "hasta": "2026-12-31T14:15:00-06:00"
 },
  {
@@ -407,7 +407,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "vie 1 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
- "det": "Google Calendar (principal) leído mié 30 dic 4:05 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
  "hasta": "2027-01-01T10:00:00-06:00"
 },
  {
@@ -7101,7 +7101,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "chat"
  },
- "dia": "ayer dom 20 dic",
+ "dia": "dom 20 dic",
  "txt": "8:24 AM: Athletedata avisó que tus check-ins diarios están en pausa por ahora y que puedes responder en ese chat cuando quieras retomarlos.",
  "det": "wa-hourly-2026-12-20-0835.md"
 },
@@ -7175,7 +7175,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "chat"
  },
- "dia": "ayer dom 20 dic",
+ "dia": "dom 20 dic",
  "txt": "11:04 AM: Banco Plata recuerda que quedan 2 días para cuidar tu historial crediticio: si el pago de $3,330.35 no se aplica antes del 22 de diciembre, el atraso puede reflejarse en tu historial. Para no generar intereses: $5,331.66. (Ayer sáb 19, 12:03 PM, el mismo aviso decía que faltaban 3 días.)",
  "det": "wa-hourly-2026-12-20-1128.md"
 },
@@ -13221,14 +13221,13 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id":"s-1230-1806-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, paga o confirma RappiCard ••••7806 ($9,332.67, vence hoy) y BBVA Casa. Revisa también Scotiabank Infinite ••••1586 ($59,785.38, sin marca desde 28 dic) y Mercado Pago ••••9992 ($2,266.02, sin marca desde 23 dic)."},
- {"id":"s-1230-1806-nrfm","urg":"rojo","txt":"Define hoy tu mensualidad de NR Finance ($4,182.23): a las 4:37 PM un agente confirmó que no estás en despacho de cobranza y puedes reportar el pago por WhatsApp o generar promesa de pago; por correo avisaron que la cobrarán el lunes 4 de enero porque el viernes 1 es inhábil."},
- {"id":"s-1230-1806-sauna-agenda","urg":"amarillo","txt":"Revisa si corresponde cotizar o autorizar el cambio de puerta del área de sauna que Deportivo Bancarios pidió y Ángeles reenvió a las 5:20 PM en VA CIRCUITO. Toma en cuenta la agenda de Manufactura VAC para mañana jueves 31: Alpina — Armando, Cumbres — José y Lía Quintal de 10:00 AM a 12:00 PM con Josué."},
- {"id":"s-1230-1806-redes-acuerdos","urg":"amarillo","txt":"Revisa entre hoy y mañana los calendarios de enero 2027 de VA Circuito y Herramax y las 2 carpetas de reels que mandó Saul Cervera a las 4:35–4:40 PM, porque la primera publicación sale el 1 de enero. También falta revisar y enviar al equipo los siete acuerdos de enero."},
- {"id":"s-1230-1806-fernando-cena","urg":"amarillo","txt":"Haz el depósito pendiente a Fernando Ruiz Santa Fe en Banamex (Fernando Ruiz López) y, si aún no lo hiciste, llama a Erika Lopez Gener. Hoy a las 8:30 PM es la cena de Faustos para 5."},
- {"id":"s-1230-1806-descanso","urg":"verde","txt":"Con Oura Readiness 81 y Ultrahuman Recovery 87 (9 h 41 m de sueño), intenta acostarte hoy antes de la 1:00 AM."},
- {"id":"s-1230-1806-pagos-manana","urg":"rojo","txt":"Deja listos los pagos de mañana jueves 31 dic: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."},
- {"id":"s-1230-1806-manana-jue31","urg":"amarillo","txt":"Mañana jueves 31 dic los alumineros y Alumayab trabajan hasta las 2:00 PM, y el viernes 1 de enero es inhábil. A las 2:00 PM tienes el aviso de calendario sobre el ahorro y el pago de Arely."}
+ {"id":"s-1230-1905-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, confirma si ya cubriste BBVA Casa; en el chat de March sigue sin confirmarse. Abre la lista de vencimientos al inicio de Recordatorios para revisar las cuentas atrasadas."},
+ {"id":"s-1230-1905-nomina-nrfm","urg":"rojo","txt":"Decide hoy si le pides a Freddy aclarar los días en $0 de Irving y Brayan o si dejas la nómina como está; March espera tu respuesta desde las 2:40 PM. También define la mensualidad de NR Finance ($4,182.23), que se cobrará el lunes 4 de enero."},
+ {"id":"s-1230-1905-pagos-manana","urg":"rojo","txt":"Prepara hoy los cuatro vencimientos de mañana jueves 31 dic, que suman $87,800.70 según Control de Gastos; el detalle está al inicio de Recordatorios."},
+ {"id":"s-1230-1905-cena","urg":"amarillo","txt":"Haz el depósito pendiente a Fernando Ruiz Santa Fe en Banamex antes de la cena de Faustos para 5 personas, hoy a las 8:30 PM. Si todavía no llamaste a Erika Lopez Gener, hazlo hoy o mañana."},
+ {"id":"s-1230-1905-vac","urg":"amarillo","txt":"Revisa la solicitud de Deportivo Bancarios para cambiar el cerco, el pivote y el cierrapuertas de la puerta del área de sauna. Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres."},
+ {"id":"s-1230-1905-redes","urg":"amarillo","txt":"Revisa hoy o mañana los calendarios de enero 2027 de VA Circuito y Herramax que envió Saul Cervera: las publicaciones empiezan el viernes 1 de enero. Mañana los alumineros y Alumayab trabajan solo hasta las 2:00 PM."},
+ {"id":"s-1230-1905-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
 ];
 
 const SALUD = {
