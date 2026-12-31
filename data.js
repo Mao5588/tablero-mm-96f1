@@ -70,6 +70,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {"id": "r-1231-pastillas-tomadas", "prio": true, "urg": "verde", "dia": "hoy jue 31 dic · 1:47 PM", "txt": "✅ Ya tomé mis pastillas (jue 31 dic, 1:47 PM).", "det": "Avisado por Mauricio en llamada con Grok Bot, jue 31 dic 1:47 PM (hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
   {
     "id": "r-0102-domo-cucul",
     "prio": true,
