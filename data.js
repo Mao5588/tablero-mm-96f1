@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 1:06 PM",
+  "updated": "Actualizado 2:12 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5363,6 +5363,33 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+{
+ "id": "w-1231-1235-diego-prestamo",
+ "prio": true,
+ "urg": "amarillo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "Diego Herramax",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 12:09–12:35 PM",
+ "txt": "Diego Herramax pidió un préstamo de hasta $3,500 para completar la colegiatura de su esposa. A las 12:14 PM respondiste «Si» a si se lo darían la próxima semana, y a las 12:32 PM «Sip». Propusiste 6 meses, unos 189 a la semana, o 3 meses, 325; a las 12:35 PM Diego eligió «A 6 Mau si se puede xfa». No hay respuesta posterior: falta confirmar el acuerdo y entregar el préstamo si se mantiene.",
+ "det": "wa-hourly-2026-12-31-1328.md (terminó 2:06 PM, hora de Mérida)"
+},
+{
+ "id": "w-1231-1143-plata-codigos",
+ "urg": "amarillo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "Banco Plata",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 11:38–11:43 AM",
+ "txt": "Banco Plata mandó cuatro avisos de código de acceso de un solo uso, a las 11:38, 11:41, 11:42 y 11:43 AM. Los códigos solo se pueden ver en el dispositivo principal. Conviene verificar que tú los solicitaste.",
+ "det": "wa-hourly-2026-12-31-1328.md (terminó 2:06 PM, hora de Mérida)"
+},
 {
  "id": "w-1231-1110-va-lia-medicion",
  "prio": true,
@@ -13308,41 +13335,42 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-13h-pagos-hoy",
+  "id": "s-1231-14h-pagos-hoy",
   "urg": "rojo",
-  "txt": "Hoy jueves 31, Control de Gastos diciembre sigue marcando por pagar Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). A las 11:42 AM INVEX confirmó por correo el pago de ••••3189: revisa que quede aplicado y no lo dupliques."
+  "txt": "Hoy jueves 31, Control de Gastos diciembre sigue marcando por pagar Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Revisa que el pago de ••••3189 que INVEX confirmó a las 11:42 AM quede aplicado y no lo dupliques."
  },
  {
-  "id": "s-1231-13h-banks",
+  "id": "s-1231-14h-diego",
+  "urg": "amarillo",
+  "txt": "Diego Herramax eligió a las 12:35 PM pagar en 6 meses el préstamo de hasta $3,500 para la colegiatura de su esposa (unos 189 a la semana). Dijiste que se lo darían la próxima semana; falta confirmar el acuerdo."
+ },
+ {
+  "id": "s-1231-14h-banks",
   "urg": "rojo",
-  "txt": "Antes de que termine hoy, confirma que reconoces los movimientos del 30 dic que señaló March: Santander $4,541.66, Openbank $10,075.81 y compra Scotiabank $917.40. También falta confirmar si fuiste tú quien conectó Apple Internet Accounts a Hotmail el 30 dic."
+  "txt": "Confirma que reconoces los movimientos del 30 dic que señaló March: Santander $4,541.66, Openbank $10,075.81 y compra Scotiabank $917.40. También falta confirmar si fuiste tú quien conectó Apple Internet Accounts a Hotmail el 30 dic, y si pediste los cuatro códigos de Banco Plata de hoy entre 11:38 y 11:43 AM."
  },
  {
-  "id": "s-1231-13h-arely",
+  "id": "s-1231-14h-manana",
   "urg": "amarillo",
-  "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora. Hoy también Gabriel Canto lleva las cajas de regalo, y los alumineros trabajan hasta las 2:00 PM."
+  "txt": "Mañana viernes 1 de enero es inhábil. HSBC ••••5670 recordó hoy el pago de $3,345.62 con límite el 3 de enero, y March dijo que HSBC e Inbursa vencen mañana. El FIX de hoy es 20.0343."
  },
  {
-  "id": "s-1231-13h-trabajo",
+  "id": "s-1231-14h-sabado",
   "urg": "amarillo",
-  "txt": "Antes de las 2:00 PM, pide el resultado de la medición con la señora Lía: Ángeles informó a las 11:10 AM que Josué ya fue a medir. En Herrajes Administración sigue abierta la duda de Moises sobre las notas de crédito de estados de cuenta de Herralum."
+  "txt": "Para el sábado 2 de enero, Ángeles reportó solo a Armando en Alpina y a Cochito, Enrique y Emmanuel en el seminario mayor; Yatziri escribió José en lugar de Cochito. La visita para revisar el domo en C. 43 216, San Antonio Cucul, sigue sin confirmación de VAC."
  },
  {
-  "id": "s-1231-13h-duet",
+  "id": "s-1231-14h-duet",
   "urg": "amarillo",
-  "txt": "Antes de mañana, 1 de enero, revisa los dos mensajes de Claude Duet para el equipo: los acuerdos de enero y la solicitud de la venta final de diciembre. Confirma además si llegó el resto del pedido pagado que un cliente quiere hoy."
+  "txt": "Antes de mañana, 1 de enero, revisa los dos mensajes de Claude Duet para el equipo: los acuerdos de enero y la solicitud de la venta final de diciembre."
  },
  {
-  "id": "s-1231-13h-manana",
-  "urg": "amarillo",
-  "txt": "Mañana viernes 1 de enero es inhábil. HSBC ••••5670 recordó hoy a las 12:57 PM el pago de $3,345.62 con límite el 3 de enero, y March dijo que HSBC e Inbursa vencen mañana. El FIX de hoy es 20.0343."
- },
- {
-  "id": "s-1231-13h-salud",
+  "id": "s-1231-14h-salud",
   "urg": "verde",
-  "txt": "Esta madrugada dormiste de 02:36 a 09:51 según Ultrahuman (5 h 46 min) y tu recuperación es 52. Procura acostarte hoy antes de la 1:00 AM aunque sea fin de año."
+  "txt": "Esta madrugada dormiste de 02:36 a 09:51 según Ultrahuman (5 h 46 min) y tu recuperación de hoy es 57. Procura acostarte hoy antes de la 1:00 AM aunque sea fin de año."
  }
 ];
+
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
