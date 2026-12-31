@@ -7,8 +7,8 @@
 (function(){
 const META = {
   "nombre": "Mau",
-  "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 11:04 PM",
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "updated": "Actualizado 7:07 AM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -99,7 +99,7 @@ const RECORDATORIOS = [
   "id": "r-1230-deposito-fernando-ruiz",
   "prio": true,
   "urg": "amarillo",
-  "dia": "hoy mié 30 dic",
+  "dia": "ayer mié 30 dic",
   "txt": "Hacer el depósito a Fernando Ruiz Santa Fe (Banamex, a nombre de Fernando Ruiz López); los datos probablemente están en su foto de las 11:28 AM.",
   "det": "WhatsApp, ronda mié 30 dic 11:24 AM (vía Chief 11:31 AM, hora de Mérida)",
   "hasta": "2026-12-31T23:59:00-06:00"
@@ -107,7 +107,7 @@ const RECORDATORIOS = [
  {
   "id": "r-1230-nomina-armando-borges",
   "urg": "amarillo",
-  "dia": "hoy mié 30 dic",
+  "dia": "ayer mié 30 dic",
   "txt": "Revisar la nómina de Armando Borges: cree que le faltan $200. El descuento de la pintura empezaría la próxima semana.",
   "det": "WhatsApp, ronda mié 30 dic 11:24 AM (vía Chief 11:31 AM, hora de Mérida)",
   "hasta": "2027-01-02T23:59:00-06:00"
@@ -115,7 +115,7 @@ const RECORDATORIOS = [
  {
   "id": "r-1230-visita-manuel-alberto",
   "urg": "verde",
-  "dia": "hoy mié 30 dic · después de la comida de la 1:00 PM",
+  "dia": "ayer mié 30 dic · después de la comida de la 1:00 PM",
   "txt": "Posible visita a casa de Manuel Alberto Mendicuti para ver las cosas de la abuelita; queda dudosa porque avisó que la casa está desordenada.",
   "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
@@ -124,7 +124,7 @@ const RECORDATORIOS = [
   "id": "r-1230-oscar-imss",
   "prio": true,
   "urg": "amarillo",
-  "dia": "hoy mié 30 dic",
+  "dia": "ayer mié 30 dic",
   "txt": "Oscar (Herramax, 22 años, hijo de Enrique) está suspendido hoy 30 dic y el mar 5 ene; no llevó justificante y no tiene seguro social: revisar su alta en el IMSS.",
   "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
   "hasta": "2027-01-05T23:59:00-06:00"
@@ -150,7 +150,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -158,13 +158,13 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
   "id": "r-1230-herramax-hojas-piso",
   "urg": "verde",
-  "dia": "hoy mié 30 dic",
+  "dia": "ayer mié 30 dic",
   "txt": "Surtido tienda Herramax: ya terminaron las hojas de piso de venta; solo falta entregarlas.",
   "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
@@ -196,7 +196,7 @@ const RECORDATORIOS = [
  {
   "id": "r-1230-mary-salida",
   "urg": "verde",
-  "dia": "hoy mié 30 dic · después de la comida",
+  "dia": "ayer mié 30 dic · después de la comida",
   "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
   "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
@@ -205,7 +205,7 @@ const RECORDATORIOS = [
   "id": "r-1230-agenda-vac",
   "prio": true,
   "urg": "verde",
-  "dia": "hoy mié 30 dic",
+  "dia": "ayer mié 30 dic",
   "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
   "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
@@ -222,7 +222,7 @@ const RECORDATORIOS = [
  {
   "id": "r-1230-pedro-alejandro-cumple",
   "urg": "verde",
-  "dia": "hoy mié 30 dic · todo el día",
+  "dia": "ayer mié 30 dic · todo el día",
   "txt": "Cumpleaños de Pedro Alejandro.",
   "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
@@ -250,7 +250,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mar 5 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
- "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2027-01-05T09:30:00-06:00"
 },
  {
@@ -258,7 +258,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "14 dic 2026 – 12 ene 2027",
  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
- "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2027-01-13T00:00:00-06:00"
 },
  {
@@ -267,7 +267,7 @@ const RECORDATORIOS = [
   "urg": "amarillo",
   "dia": "sin fecha",
   "txt": "Llevarle la renta de diciembre a Maria Perera y revisar con ella los préstamos.",
-  "det": "WhatsApp de ayer mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
+  "det": "WhatsApp de anteayer mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
  },
  {
   "id": "r-1230-1300-armando-recibo",
@@ -290,8 +290,8 @@ const RECORDATORIOS = [
  {
   "id": "r-1229-pagos-march",
   "urg": "rojo",
-  "dia": "hoy mié 30 dic",
-  "txt": "El mar 29 dic vencieron Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; hoy mié 30 dic vence BBVA Casa.",
+  "dia": "ayer mié 30 dic",
+  "txt": "El mar 29 dic vencieron Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; ayer mié 30 dic vence BBVA Casa.",
   "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
@@ -299,9 +299,9 @@ const RECORDATORIOS = [
   "id": "r-1229-costco-cena-31",
   "prio": true,
   "urg": "amarillo",
-  "dia": "hoy mié 30 dic (aviso del mar 29 dic)",
+  "dia": "ayer mié 30 dic (aviso del mar 29 dic)",
   "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
-  "det": "WhatsApp de ayer mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
+  "det": "WhatsApp de anteayer mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
   "hasta": "2026-12-30T23:59:00-06:00"
  },
  {
@@ -326,7 +326,7 @@ const RECORDATORIOS = [
   "pendiente": false,
   "prio": true,
   "urg": "amarillo",
-  "dia": "hoy mié 30 dic, 8:30 PM · en casa de Gabriel",
+  "dia": "ayer mié 30 dic, 8:30 PM · en casa de Gabriel",
   "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
   "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
   "hasta": "2026-12-30T23:59:00-06:00"
@@ -336,7 +336,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "lun 4 ene · 9:35–11:53 AM",
  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
- "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2027-01-04T12:00:00-06:00"
 },
  {
@@ -375,9 +375,9 @@ const RECORDATORIOS = [
  {
  "id": "r-1231-1400-arely-ahorro",
  "urg": "amarillo",
- "dia": "mañana jue 31 dic 2:00 PM",
+ "dia": "hoy jue 31 dic 2:00 PM",
  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2026-12-31T14:15:00-06:00"
 },
  {
@@ -409,7 +409,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "vie 1 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
- "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2027-01-01T10:00:00-06:00"
 },
  {
@@ -884,7 +884,7 @@ const CORREOS = [
  "urg": "amarillo",
  "de": "RappiCard (no-reply@mailing.rappicard.com.mx)",
  "cuenta": "Hotmail",
- "cuando": "hoy mié 30 dic, 6:56 PM",
+ "cuando": "ayer mié 30 dic, 6:56 PM",
  "asunto": "Recibimos el pago de tu Rappicard",
  "porque": "RappiCard confirmó un pago por SPEI de $9,500.00 a las 6:56 PM (tarjeta RappiCard ••••3313). En Control de Gastos, RappiCard ••••7806 sigue «por pagar» ($9,332.67, vence hoy). A las 8:32 PM WhatsApp de RappiCard volvió a pedir el mínimo de $963 si aún no se había pagado. Conviene confirmar si ese SPEI cubre la tarjeta ••••7806.",
  "outlook": {
@@ -898,7 +898,7 @@ const CORREOS = [
  "urg": "amarillo",
  "de": "CFE (cfecontigo@cfe.mx)",
  "cuenta": "Gmail mau5588",
- "cuando": "hoy mié 30 dic, 7:17 PM · leído",
+ "cuando": "ayer mié 30 dic, 7:17 PM · leído",
  "asunto": "¡Ya está disponible tu aviso recibo!",
  "porque": "CFE avisa que ya está disponible tu aviso-recibo. El correo no trae monto ni fecha límite en el texto (solo la imagen Facturacion-lista.jpg). Revísalo en la app CFE Contigo.",
  "link": "https://mail.google.com/mail/u/0/#inbox/1a2c9ac7b5e95a1e",
@@ -914,7 +914,7 @@ const CORREOS = [
  "urg": "amarillo",
  "de": "Información Cobranza NRFM",
  "cuenta": "Gmail mau5588",
- "cuando": "hoy mié 30 dic, 3:31 PM · leído",
+ "cuando": "ayer mié 30 dic, 3:31 PM · leído",
  "asunto": "Próximos días inhábiles: Consulta la fecha de tu mensualidad",
  "porque": "NRFM informa que tu pago de $4,182.23 vence el 1 de enero, pero como es día inhábil bancario lo cobrará el lunes 4 de enero de 2027 sin afectación. Pide tener fondos suficientes desde primera hora.",
  "link": "https://mail.google.com/mail/u/0/#inbox/1a2c8dd7e80b96dc",
@@ -930,7 +930,7 @@ const CORREOS = [
   "urg": "amarillo",
   "de": "Fatima Vargas (Alumayab)",
   "cuenta": "Gmail mau5588",
-  "cuando": "hoy mié 30 dic, 1:12 PM · leído",
+  "cuando": "ayer mié 30 dic, 1:12 PM · leído",
   "asunto": "Horarios 31 de diciembre de 2026 y 01 de enero de 2027",
   "porque": "Alumayab informa horarios: jue 31 dic 8:00 AM–2:00 PM, vie 1 ene inhábil, y se reincorporan el sáb 2 ene en horario normal. Pide informar al personal a cargo.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c85ecb444526c",
@@ -946,7 +946,7 @@ const CORREOS = [
   "urg": "rojo",
   "de": "HSBC México (HSBC_ClientesMX@hsbc.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 29 dic, 2:38 PM · leído",
+  "cuando": "anteayer mar 29 dic, 2:38 PM · leído",
   "asunto": "No olvides realizar tu pago. (HSBC Juan ••••9904)",
   "porque": "Recordatorio de pago HSBC para tarjeta ••••9904 (Juan Zamorano Felix): monto $7,297.73, fecha límite 2 ene 2027.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c386de7533891",
@@ -962,7 +962,7 @@ const CORREOS = [
   "urg": "amarillo",
   "de": "Suc. Leandro Valle Alumik (Didier Ramirez) / Bodega Circuito Herramax",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 29 dic, 2:12 PM · sin leer",
+  "cuando": "anteayer mar 29 dic, 2:12 PM · sin leer",
   "asunto": "RE: solicitud de selladores",
   "porque": "Bodega Herramax pidió surtir 50 pzas de ACRYRUB Sellador Acrílico Blanco 300ml SOUDAL para Herramax-tienda (pasa el chofer); Didier (Alumik) pide apoyo con la reposición del producto.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c36efaef7c357",
@@ -978,7 +978,7 @@ const CORREOS = [
   "urg": "rojo",
   "de": "HSBC México (HSBC_ClientesMX@hsbc.com.mx)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 29 dic, 1:57 PM · leído",
+  "cuando": "anteayer mar 29 dic, 1:57 PM · leído",
   "asunto": "No olvides realizar tu pago. (HSBC ••••5670)",
   "porque": "Recordatorio de pago HSBC para tarjeta ••••5670 (Mauricio): monto $3,345.62, fecha límite 3 ene 2027.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c36144818d71c",
@@ -994,7 +994,7 @@ const CORREOS = [
   "urg": "amarillo",
   "de": "RH Corah (Lizeth N. Gonzalez Segura)",
   "cuenta": "Gmail mau5588",
-  "cuando": "ayer mar 29 dic, 8:25 AM · leído",
+  "cuando": "anteayer mar 29 dic, 8:25 AM · leído",
   "asunto": "RE: Incidencias Herramax tienda, semana 21 al 27 dic",
   "porque": "Lizeth contestó «Claro» a tu pedido del domingo 27 y adjuntó «NOMINA SEM 01 DEL 21 AL 27 DE DICIEMBRE DE 2026 - Herramax tienda.xlsx». Es la nómina de la tienda de esa semana; March pidió cruzarla con la lista de faltas que mandó Daniel.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2c23100a0e3ce7",
@@ -1010,7 +1010,7 @@ const CORREOS = [
   "urg": "amarillo",
   "de": "Daniel Poot (CORAH)",
   "cuenta": "Gmail mau5588",
-  "cuando": "anteayer lun 28 dic, 6:35 PM · sin leer",
+  "cuando": "lun 28 dic, 6:35 PM · sin leer",
   "asunto": "LISTA DE FALTA DE LOS EMPLEADOS DE HERRAMAX TIENDA",
   "porque": "Daniel Poot le envió a Lizeth Gonzalez (RH) la lista de faltas de Herramax tienda: Valentina Bersabe Guevara, miércoles 23 (se reportó enferma del estómago y mandó receta); Grety Gisela Itza, miércoles 23 (2 días de vacaciones) y sábado 26; Nabile Margarita Mangas, jueves 24 (1 día de vacaciones); Daniel Alejandro Puc y Samuel Can, sábado 26 (1 día de vacaciones); Manuel Alejandro Cabralez, lunes 28 (permiso/falta); Catalina Marrufo, lunes 28 (1 día de vacaciones, si ya le corresponde). Tú vas como destinatario, junto con René Mejía.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2bf39851aacfb2",
@@ -1026,7 +1026,7 @@ const CORREOS = [
   "urg": "amarillo",
   "de": "RH Corah (Lizeth N. Gonzalez Segura)",
   "cuenta": "Gmail mau5588",
-  "cuando": "anteayer lun 28 dic, 4:14 PM · leído",
+  "cuando": "lun 28 dic, 4:14 PM · leído",
   "asunto": "Herramax bodega",
   "porque": "Lizeth mandó el Excel «Herramax bodega información de nomina.xlsx». Para Mejía Campos Widelbardo Rene: sueldo semanal $3,612 y no tiene bono. El archivo lista sueldos y bonos de la bodega.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2beb71c1f33f64",
@@ -1042,7 +1042,7 @@ const CORREOS = [
   "urg": "amarillo",
   "de": "Bodega Circuito Herramax (Carlos Dominguez) / Argentum Suc. Tanlum (Montse Chan)",
   "cuenta": "Gmail mau5588",
-  "cuando": "anteayer lun 28 dic, 1:43 PM; seguimiento 5:06–5:43 PM · sin leer",
+  "cuando": "lun 28 dic, 1:43 PM; seguimiento 5:06–5:43 PM · sin leer",
   "asunto": "solicitud de herraje / RV: solicitud de herraje",
   "porque": "A la 1:43 PM Samuel Can Can pidió 23 pzas de JALA552. A las 5:06 PM pidió surtir a Herramax-tienda 27 pzas de JALA552 y 2 kg de vinil VINI66 (567-4.4). A las 5:31 PM aclaró que la JALA552 del CEDIS no se envíe (estaba comprometida y la pasan a piso de venta) y que los 35 kg de vinil que marca Raygoza son faltante; sí necesita que Argentum apoye con 2 kg de vinil para completar una venta confirmada. A las 5:43 PM Montse Chan (Argentum Tanlum) contestó: «CLARO QUE PASE EL CHOFER». Tú vas en copia.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a2be2d7e72f7310",
@@ -5418,7 +5418,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 5:20 PM",
+ "dia": "ayer mié 30 dic · 5:20 PM",
  "txt": "Ángeles reenvió un mensaje de Deportivo Bancarios: cambiar el cerco ranurado 1750 natural por una puerta de 80x210, con cambio de pivote descentrado y cierrapuertas natural. La puerta del área de sauna se colgó porque la corrosión ensanchó los barrenos del pivote. Sin precio ni pregunta directa; si corresponde, revisar si se cotiza o autoriza.",
  "det": "wa-hourly-2026-12-30-1730.md (terminó 5:39 PM, hora de Mérida)",
  "hasta": "2027-01-02T23:59:00-06:00"
@@ -5432,7 +5432,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 5:19 PM",
+ "dia": "ayer mié 30 dic · 5:19 PM",
  "txt": "Yatziri Citlaly envió la agenda manuscrita «Pendientes de mañana» para el jueves 31 dic: Alpina — Armando; Cumbres (lectura aproximada) — José; Lía Quintal — 10:00 AM a 12:00 PM — Josué. No pide confirmación.",
  "det": "wa-hourly-2026-12-30-1730.md (terminó 5:39 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5446,7 +5446,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 4:37 PM",
+ "dia": "ayer mié 30 dic · 4:37 PM",
  "txt": "Un agente de NR Finance respondió que en este momento no estás asignado a despacho de cobranza. Puedes reportar tu pago en el chat (se refleja en 24–48 h hábiles), pagar con tarjeta o generar promesa de pago en el enlace, o acudir a atencion.cliente@nrfm.com.mx / WhatsApp 55 4909 0094. Aún sin pago confirmado.",
  "det": "wa-hourly-2026-12-30-1626.md (terminó 4:44 PM, hora de Mérida)",
  "hasta": "2027-01-04T23:59:00-06:00",
@@ -5461,7 +5461,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 4:35–4:40 PM",
+ "dia": "ayer mié 30 dic · 4:35–4:40 PM",
  "txt": "Tras la reunión de las 4:30 PM, Saul Cervera compartió los calendarios de contenido de enero 2027 de VA Circuito (1–28 ene) y Herramax (3–29 ene) y 2 carpetas de Drive con reels. Conviene revisarlos antes de que empiece a publicarse el 1 de enero.",
  "det": "wa-hourly-2026-12-30-1626.md (terminó 4:44 PM, hora de Mérida)",
  "hasta": "2027-01-02T23:59:00-06:00"
@@ -5475,7 +5475,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 3:34–3:37 PM",
+ "dia": "ayer mié 30 dic · 3:34–3:37 PM",
  "txt": "Consultaste tu crédito y NR Finance México respondió que los datos no coincidían o que el pago ya había sido procesado y estabas al corriente. Te remitió a atención a clientes: atencion.cliente@nrfm.com.mx o WhatsApp 55 4909 0094.",
  "det": "wa-hourly-2026-12-30-1529.md (terminó 4:02 PM, hora de Mérida)",
  "hasta": "2027-01-04T23:59:00-06:00",
@@ -5490,7 +5490,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 3:40 PM",
+ "dia": "ayer mié 30 dic · 3:40 PM",
  "txt": "Yatziri Citlaly compartió el presupuesto 18546 para la Sra. Lía Quintal (Col. Chuburná Hidalgo): ventana corrediza de aluminio bronce oscuro con mosquitero, total $2,300.00; indica «LLEVAR ESCALERA». Revisa si corresponde darle seguimiento; no hizo una pregunta directa.",
  "det": "wa-hourly-2026-12-30-1529.md (terminó 4:02 PM, hora de Mérida)",
  "hasta": "2027-01-04T23:59:00-06:00"
@@ -5504,7 +5504,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 2:58 PM",
+ "dia": "ayer mié 30 dic · 2:58 PM",
  "txt": "Le preguntaste a Erika si podías llamarla y respondió «Si». Si todavía no la llamaste, queda pendiente esa llamada.",
  "det": "wa-hourly-2026-12-30-1529.md (terminó 4:02 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5518,7 +5518,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 2:52 PM",
+ "dia": "ayer mié 30 dic · 2:52 PM",
  "txt": "Waldemar avisó a las 2:52 PM que no tiene semilujo bronce oscuro dañado para la pizarra de CORAH. Falta decidir cómo conseguir el material y responderle a Waldemar o avisar a Ángeles (Angeles Vidrios y Aluminios Circuito).",
  "det": "wa-hourly-2026-12-30-1430.md (terminó 2:55 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00",
@@ -5533,7 +5533,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 2:49 PM",
+ "dia": "ayer mié 30 dic · 2:49 PM",
  "txt": "Gretty Herramax informó que hay 12 postes cuadrados PCP405 (Poste Cuadrado Con Placa De 40cm Satin Jackson), ya pagados, para solicitar cuando regrese el proveedor de vacaciones. No se dirigió específicamente a ti.",
  "det": "wa-hourly-2026-12-30-1430.md (terminó 2:55 PM, hora de Mérida)",
  "hasta": "2027-01-06T23:59:00-06:00"
@@ -5548,7 +5548,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 11:55 AM–12:20 PM",
+ "dia": "ayer mié 30 dic · 11:55 AM–12:20 PM",
  "txt": "VAC mandó el PDF «DOC-20261228-WA0004.pdf» y preguntó cuándo se puede realizar el trabajo. Ángeles propuso el lunes 4 de enero a las 10:00 AM; falta confirmar y no se indicó el lugar.",
  "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
  "hasta": "2027-01-04T10:00:00-06:00"
@@ -5562,7 +5562,7 @@ const WHATSAPP = [
   "verificado": false,
   "nota": "recordatorio de la Mac reportado por Chief; no es un chat verificado"
  },
- "dia": "hoy mié 30 dic · 11:00 AM",
+ "dia": "ayer mié 30 dic · 11:00 AM",
  "txt": "Recordatorio visible en la Mac: «URGENTE: Mandar a Dany Stock — hoy 11:00 am».",
  "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00"
@@ -5576,7 +5576,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 11:28 AM",
+ "dia": "ayer mié 30 dic · 11:28 AM",
  "txt": "Fernando espera el depósito a Banamex, a nombre de Fernando Ruiz López.",
  "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5590,7 +5590,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 11:33 AM",
+ "dia": "ayer mié 30 dic · 11:33 AM",
  "txt": "Pendiente revisar con Freddy los $200 que a Armando le faltarían en su nómina. Le dijiste a las 11:33 AM que lo checas y le preguntaste cuánto recibió; aún no contesta.",
  "det": "wa-hourly-2026-12-30-1228.md (terminó 12:48 PM, hora de Mérida)",
  "hasta": "2027-01-02T23:59:00-06:00"
@@ -5604,7 +5604,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 10:25 AM",
+ "dia": "ayer mié 30 dic · 10:25 AM",
  "txt": "Oscar faltó ayer por tercera vez sin justificación; Giovanni lo suspendió hoy 30 dic y mar 5 ene, y avisa que Oscar no cuenta con seguro social. Ya preguntaste su edad (10:26); falta su respuesta. Revisar alta en el IMSS.",
  "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2027-01-05T23:59:00-06:00"
@@ -5618,7 +5618,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 10:24 AM",
+ "dia": "ayer mié 30 dic · 10:24 AM",
  "txt": "Manuel dijo entre las 12:18 y las 12:28 PM que su casa está muy desordenada y que no todo está para verse; por él no hay problema. Decidir si pasas hoy después de la comida para ver las cosas de la abuelita.",
  "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00"
@@ -5632,7 +5632,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 10:10 AM",
+ "dia": "ayer mié 30 dic · 10:10 AM",
  "txt": "Preguntó si doña Fátima ya liberó la cotización del material de Alpina; tiene el documento y le dijiste «voy». En curso.",
  "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5646,7 +5646,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "hoy mié 30 dic · 9:52 AM",
+ "dia": "ayer mié 30 dic · 9:52 AM",
  "txt": "Primo Mario Ek retrasará la entrega del viaje a Cd. del Carmen hasta aprox. mar 5 ene; Valladolid, Tizimín, Oxkutzcab y Ticul se entregan lun 4 ene. Motul ya se envió (Herrajes Administración, 11:24 AM).",
  "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2027-01-05T23:59:00-06:00"
@@ -5659,7 +5659,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 9:13–9:18 PM",
+ "dia": "anteayer mar 29 dic · 9:13–9:18 PM",
  "txt": "Mary dijo que ya habló con Manuel; cuando le preguntaste qué pasó, respondió «Mañana después de la comida voy a ir». No indicó a dónde irá.",
  "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00"
@@ -5672,7 +5672,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 9:13 PM",
+ "dia": "anteayer mar 29 dic · 9:13 PM",
  "txt": "March recordó la rutina de esta noche: apagar pantallas a las 9:15 PM, acostarse a las 9:45 PM y dormir a las 10:00 PM.",
  "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida)",
  "hasta": "2026-12-29T23:59:00-06:00"
@@ -5685,7 +5685,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 6:14 PM",
+ "dia": "anteayer mar 29 dic · 6:14 PM",
  "txt": "Nabile preguntó «Donde es?» después de tu aviso sobre la cena de hoy. No hay respuesta en ese chat; pudo resolverse por otra vía.",
  "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida)",
  "hasta": "2026-12-29T23:59:00-06:00"
@@ -5698,7 +5698,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 5:23–5:37 PM",
+ "dia": "anteayer mar 29 dic · 5:23–5:37 PM",
  "txt": "Dany avisó de una venta sin factura de motores («te lo llevo») y preguntó si te lo lleva o pasas por él. A las 5:37 PM le respondiste «Dame un momento / Si no a las 6». Falta confirmar que recibiste el efectivo de la venta.",
  "det": "wa-hourly-2026-12-29-2025.md (terminó 8:40 PM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00"
@@ -5711,7 +5711,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 4:37–4:41 PM",
+ "dia": "anteayer mar 29 dic · 4:37–4:41 PM",
  "txt": "Giovanni envió foto de una empleada frente a la computadora de mostrador de Herramax con una pantalla de juego o dibujo: «No se si un juego o este asiendo su tarea de la escuela pero así desaprovechar su tiempo envés de contar remache o tornillos» (4:37 PM). Reaccionaste con 😕 (4:39 PM) y Giovanni preguntó a las 4:41 PM: «Le comento a Daniel». Sigue sin respuesta.",
  "det": "wa-hourly-2026-12-29-1726.md (terminó 5:37 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5724,7 +5724,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief; Giovanni avisó por privado"
  },
- "dia": "ayer mar 29 dic · 4:28–4:35 PM",
+ "dia": "anteayer mar 29 dic · 4:28–4:35 PM",
  "txt": "Junta de Herramax Mejora continua del mar 29 dic a las 6:00 PM. Preguntaste «Nos vemos a las 6 vdd?»; Nabile respondió «hola / 🔜» (4:35 PM). Giovanni avisó por privado que Samuel faltará porque pidió permiso (4:32 PM). A las 4:41 PM Don Charlie Dominguez avisó que por una urgencia pidió permiso a Daniel y tampoco podrá asistir.",
  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
  "hasta": "2026-12-29T19:00:00-06:00"
@@ -5737,7 +5737,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 4:21–4:24 PM",
+ "dia": "anteayer mar 29 dic · 4:21–4:24 PM",
  "txt": "Le reenviaste a Darío la lista del material para el pizarrón de la sala de juntas nueva, para ver si hay material raspado rescatable. Respondió «Oki / Lo reviso y te digo» (4:22 PM). Sigues esperando su respuesta.",
  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5750,8 +5750,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 4:29 PM",
- "txt": "Sobre el pedido de Ciudad del Carmen, Stocks CORAH respondió: «Solo este quedó pendiente / Ya contacte a Simion probablemente mañana temprano yo les pase respuesta». Se espera respuesta hoy miércoles 30 temprano.",
+ "dia": "anteayer mar 29 dic · 4:29 PM",
+ "txt": "Sobre el pedido de Ciudad del Carmen, Stocks CORAH respondió: «Solo este quedó pendiente / Ya contacte a Simion probablemente mañana temprano yo les pase respuesta». Se espera respuesta ayer miércoles 30 temprano.",
  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00"
 },
@@ -5763,7 +5763,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 2:43 PM",
+ "dia": "anteayer mar 29 dic · 2:43 PM",
  "txt": "March espera tu decisión sobre el cruce de nóminas del mar 29 dic («¿Pido que corrijan estos puntos o las dejas así?»): Herramax tienda 21–27 dic (neto $27,309.85) paga semana completa sin reflejar incidencias; en Alumineros 28 dic–3 ene ($47,812.22), Irving y Brayan traen 7 días en $0 y Ana María sigue en $0 por incapacidad.",
  "det": "wa-hourly-2026-12-29-1530.md (terminó 3:37 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5776,7 +5776,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 3:55 PM",
+ "dia": "anteayer mar 29 dic · 3:55 PM",
  "txt": "A las 3:55 PM Primo Mario Ek preguntó a Armando si ya acabó las dos hojas de piso de venta que le faltaban desde la mañana. Sigue sin respuesta de Armando ni de Alfredo.",
  "det": "wa-hourly-2026-12-29-1629.md (terminó 4:37 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00"
@@ -5789,8 +5789,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 2:00 PM",
- "txt": "Ángeles y VAC confirmaron visita para Armando hoy mié 30 dic a la 1:00 PM (ubicación zona Calle 64 / Calle 87) para pasar por un recibo.",
+ "dia": "anteayer mar 29 dic · 2:00 PM",
+ "txt": "Ángeles y VAC confirmaron visita para Armando ayer mié 30 dic a la 1:00 PM (ubicación zona Calle 64 / Calle 87) para pasar por un recibo.",
  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)"
 },
 {
@@ -5801,7 +5801,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 1:22 PM",
+ "dia": "anteayer mar 29 dic · 1:22 PM",
  "txt": "Fredy envió foto de la cotización impresa de Alumayab; queda pendiente recabar la firma de tu tía para darle salida (sigue sin confirmar si aplica el mismo descuento a las 3 puertas adicionales).",
  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
  "prio": true
@@ -5814,8 +5814,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 1:18 PM",
- "txt": "Segundo aviso del día: recuerda pagar antes de la fecha límite (hoy mié 30 dic; mínimo $963, según ese aviso del 29 dic) para evitar intereses adicionales y comisión por pago tardío de hasta $400 + IVA.",
+ "dia": "anteayer mar 29 dic · 1:18 PM",
+ "txt": "Segundo aviso del día: recuerda pagar antes de la fecha límite (ayer mié 30 dic; mínimo $963, según ese aviso del 29 dic) para evitar intereses adicionales y comisión por pago tardío de hasta $400 + IVA.",
  "det": "wa-hourly-2026-12-29-1426.md (terminó 2:39 PM, hora de Mérida)",
  "prio": true
 },
@@ -5827,7 +5827,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 1:07 PM",
+ "dia": "anteayer mar 29 dic · 1:07 PM",
  "txt": "Fredy Castillo ya tiene la cotización del aluminio de las 3 puertas adicionales y pregunta si aplica el mismo descuento. Sigue sin respuesta; la cotización no apareció adjunta.",
  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
  "prio": true
@@ -5840,8 +5840,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 12:33 PM",
- "txt": "RappiCard pidió pagar desde la app al menos $963 ayer martes 29 dic; según RappiCard, la fecha límite es hoy miércoles 30 dic. A las 8:32 PM de hoy volvió a recordar: «Si aún no lo has hecho», pagar $963. Control de Gastos sigue marcando RappiCard ••••7806 por pagar.",
+ "dia": "anteayer mar 29 dic · 12:33 PM",
+ "txt": "RappiCard pidió pagar desde la app al menos $963 anteayer martes 29 dic; según RappiCard, la fecha límite es ayer miércoles 30 dic. A las 8:32 PM de hoy volvió a recordar: «Si aún no lo has hecho», pagar $963. Control de Gastos sigue marcando RappiCard ••••7806 por pagar.",
  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
  "hasta": "2026-12-30T23:59:00-06:00",
  "prio": true
@@ -5854,7 +5854,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 11:01 AM",
+ "dia": "anteayer mar 29 dic · 11:01 AM",
  "txt": "Esperas desde las 11:01 AM que Mary diga cuánto le debes para transferirle.",
  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)"
 },
@@ -5866,7 +5866,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 11:11 AM",
+ "dia": "anteayer mar 29 dic · 11:11 AM",
  "txt": "Maria Perera pidió revisar los préstamos y que le lleves la renta de diciembre si la tienes. Respondiste «sip»; no hay día ni hora acordados.",
  "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"
 },
@@ -5878,7 +5878,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 11:44 AM",
+ "dia": "anteayer mar 29 dic · 11:44 AM",
  "txt": "Propusiste una llamada; a las 11:44 AM avisaron que te marcarían al terminar un corte en el taller de maquila. A las 12:01 PM propusiste reunirse en equipos de 3, sin fecha. La llamada y la reunión siguen sin confirmar. Pendiente: retomar el tema de Andrea Luna; a las 12:06–12:08 PM la otra persona no pudo ver su estado y dijiste «a ver esperame».",
  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
  "prio": true
@@ -5891,7 +5891,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 11:59 AM",
+ "dia": "anteayer mar 29 dic · 11:59 AM",
  "txt": "Quieres que Gabriel vea algo del número de la empresa, aparentemente una oferta de seguros; no hay confirmación de que lo haya revisado. A las 12:43 PM Match escribió «Vamos» y pidió que, si vas a su lugar, no hables porque Jenny está grabando. El plan de Sears sigue sin hora.",
  "det": "wa-hourly-2026-12-29-1231.md (terminó 1:17 PM, hora de Mérida)",
  "hasta": "2026-12-29T23:59:00-06:00"
@@ -5904,7 +5904,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 11:08 AM",
+ "dia": "anteayer mar 29 dic · 11:08 AM",
  "txt": "Klar pide completar en la app los pasos pendientes de activación del crédito para que envíen la tarjeta física.",
  "det": "wa-hourly-2026-12-29-1127.md (terminó 12:11 PM, hora de Mérida)"
 },
@@ -5916,7 +5916,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 10:39 AM",
+ "dia": "anteayer mar 29 dic · 10:39 AM",
  "txt": "Ángeles mandó la lista de materiales del pizarrón para CORAH (sala nueva atrás de RH). No tienen cristal de 1.00 × 2.15; sería prácticamente una hoja completa de 1.20 × 2.60. Falta conseguir el material.",
  "det": "wa-hourly-2026-12-29-1025.md",
  "fijo": true
@@ -5929,7 +5929,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 9:45 AM",
+ "dia": "anteayer mar 29 dic · 9:45 AM",
  "txt": "Fredy pidió a las 9:45 AM $12,000 en efectivo para pagar el material de Fernando Puc; respondiste «Enseguida». Sigue sin confirmación la entrega del dinero a Fredy (VA CIRCUITO, 10:37 AM: a Fernando Puc le falta la pasta y debería quedar entre el miércoles 30 y el jueves 31). Pendiente desde la 1:07 PM: Fredy pregunta si aplica el mismo descuento al aluminio de las 3 puertas adicionales; espera tu respuesta.",
  "det": "wa-hourly-2026-12-29-1025.md",
  "fijo": true
@@ -5942,7 +5942,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 10:37 AM",
+ "dia": "anteayer mar 29 dic · 10:37 AM",
  "txt": "Ángeles informó que a Fernando Puc le falta la pasta y debería quedar entre mañana miércoles 30 y el jueves 31.",
  "det": "wa-hourly-2026-12-29-1025.md",
  "hasta": "2026-12-31T23:59:00-06:00",
@@ -5956,8 +5956,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 8:15 AM",
- "txt": "Urgente: siguen sin confirmación los pagos de ayer mar 29 dic: Walmart, Coche Kix y Rappi, mínimo $963. Mañana miércoles 30 vence BBVA Casa. March también sigue esperando desde las 9:28 AM tu respuesta si conviertes hoy en Wise, a 1 USD = 19.8644 MXN.",
+ "dia": "anteayer mar 29 dic · 8:15 AM",
+ "txt": "Urgente: siguen sin confirmación los pagos de anteayer mar 29 dic: Walmart, Coche Kix y Rappi, mínimo $963. Mañana miércoles 30 vence BBVA Casa. March también sigue esperando desde las 9:28 AM tu respuesta si conviertes hoy en Wise, a 1 USD = 19.8644 MXN.",
  "det": "wa-hourly-2026-12-29-1025.md",
  "hasta": "2026-12-30T23:59:00-06:00",
  "fijo": true
@@ -5970,8 +5970,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 10:09 AM",
- "txt": "Banco Plata avisó de un código de un solo uso ayer mar 29 dic a las 10:09 AM y de otros dos anteayer lunes 28 dic a las 5:19 PM. Los códigos solo se ven en el dispositivo principal; confirma que reconoces estas solicitudes.",
+ "dia": "anteayer mar 29 dic · 10:09 AM",
+ "txt": "Banco Plata avisó de un código de un solo uso anteayer mar 29 dic a las 10:09 AM y de otros dos anteayer lunes 28 dic a las 5:19 PM. Los códigos solo se ven en el dispositivo principal; confirma que reconoces estas solicitudes.",
  "det": "wa-hourly-2026-12-29-1025.md",
  "fijo": true
 },
@@ -5983,8 +5983,8 @@ const WHATSAPP = [
   "verificado": false,
   "nota": "nombre probable según Chief"
  },
- "dia": "ayer mar 29 dic · 10:00 AM",
- "txt": "Pendiente: Recordatorio de macOS visible en pantalla: «Calidad urgente ir a Herramax a pararme ahí 1 hora», ayer mar 29 dic 10:00 AM.",
+ "dia": "anteayer mar 29 dic · 10:00 AM",
+ "txt": "Pendiente: Recordatorio de macOS visible en pantalla: «Calidad urgente ir a Herramax a pararme ahí 1 hora», anteayer mar 29 dic 10:00 AM.",
  "det": "wa-hourly-2026-12-29-1025.md",
  "hasta": "2026-12-29T23:59:00-06:00",
  "fijo": true
@@ -5997,8 +5997,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 9:50–9:51 AM",
- "txt": "Liz iba a entregar ayer mar 29 dic el dinero del taller junto con los pagarés de enero 2027; preguntó el concepto a las 9:50 AM y no se ve una respuesta directa. Le dijiste a las 9:51 AM que le pasabas su pago en un momento; no se ve confirmación.",
+ "dia": "anteayer mar 29 dic · 9:50–9:51 AM",
+ "txt": "Liz iba a entregar anteayer mar 29 dic el dinero del taller junto con los pagarés de enero 2027; preguntó el concepto a las 9:50 AM y no se ve una respuesta directa. Le dijiste a las 9:51 AM que le pasabas su pago en un momento; no se ve confirmación.",
  "det": "wa-hourly-2026-12-29-1025.md"
 },
 {
@@ -6009,7 +6009,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 10:06 AM",
+ "dia": "anteayer mar 29 dic · 10:06 AM",
  "txt": "Fatima dijo que tiene una cartera de $280 mil menos el 2. Le preguntaste «te llevo 28?»; sigue sin respuesta.",
  "det": "wa-hourly-2026-12-29-1025.md"
 },
@@ -6021,7 +6021,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "ayer mar 29 dic · 9:44–9:54 AM",
+ "dia": "anteayer mar 29 dic · 9:44–9:54 AM",
  "txt": "Falta respuesta sobre los pedidos de Valladolid, Tizimín y Ciudad del Carmen. Primo Mario Ek preguntó a las 9:44 AM; Stocks CORAH respondió que seguían sin respuesta.",
  "det": "wa-hourly-2026-12-29-1025.md"
 },
@@ -6032,7 +6032,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "ayer mar 29 dic · 8:29–8:34 AM",
+ "dia": "anteayer mar 29 dic · 8:29–8:34 AM",
  "txt": "El Atascon espera respuesta: a las 8:29 AM pediste 3 tacos y dijiste «ahora voy». A las 8:34 AM preguntaron «Será para comer acá» y «?». En la ronda de las 8:28 AM no hay respuesta tuya.",
  "det": "wa-hourly-2026-12-29-0828.md",
  "urg": "rojo"
@@ -6044,7 +6044,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "ayer mar 29 dic · 8:26 AM",
+ "dia": "anteayer mar 29 dic · 8:26 AM",
  "txt": "Desde tu cuenta se envió a Ángeles la lista de 16 clientes pendientes para que actualice su estado en Avance1 (10 en proceso, 3 pendientes, 3 en pausa). En la ronda de las 8:28 AM Ángeles todavía no había contestado.",
  "det": "wa-hourly-2026-12-29-0828.md",
  "urg": "amarillo"
@@ -6056,7 +6056,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto según Chief"
  },
- "dia": "anteayer lun 28 dic · 7:29–7:40 PM",
+ "dia": "lun 28 dic · 7:29–7:40 PM",
  "txt": "Viaje a San Francisco: la cena del 31 dic ya quedó definida (7:29–7:40 PM). Serán 6 personas y Diana pide no llevar nada; ella encargó jamón con Schirp y hará espagueti, arrachera de Costco y una ensalada. De botana habrá jamón serrano. A ustedes les toca llevar el postre. Todavía falta la hora.",
  "det": "wa-hourly-2026-12-28-2024.md",
  "urg": "amarillo",
@@ -6070,7 +6070,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 5:14 PM",
+ "dia": "lun 28 dic · 5:14 PM",
  "txt": "VA CIRCUITO: don Enrique va hoy martes 29 con el cochito a Cumbres ~10 AM. En la lista se ve «Fredy: Ok» (5:14 PM), parece confirmado.",
  "det": "wa-hourly-2026-12-28-1823.md",
  "hasta": "2026-12-29T12:00:00-06:00"
@@ -6083,8 +6083,8 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 3:59 PM",
- "txt": "Resuelto: Match Veronica Mendicuti te pidió un recibo de CFE de casa de abuelito y ya se lo mandaste ayer mar 29 dic a las 9:43–9:45 AM.",
+ "dia": "lun 28 dic · 3:59 PM",
+ "txt": "Resuelto: Match Veronica Mendicuti te pidió un recibo de CFE de casa de abuelito y ya se lo mandaste anteayer mar 29 dic a las 9:43–9:45 AM.",
  "pendiente": false,
  "det": "wa-hourly-2026-12-28-1622.md"
 },
@@ -6096,7 +6096,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 4:00–4:13 PM",
+ "dia": "lun 28 dic · 4:00–4:13 PM",
  "txt": "Le pediste a Lizzeth RH los datos de nómina de René Mejía (cuánto recibe de nómina y bonos). Contestó «Listo» a las 4:13 PM. A las 4:14 PM llegó el correo «Herramax bodega» con el Excel: Mejía Campos Widelbardo Rene, sueldo semanal $3,612, no tiene bono.",
  "det": "wa-hourly-2026-12-28-1622.md"
 },
@@ -6108,7 +6108,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 12:32–12:33 PM",
+ "dia": "lun 28 dic · 12:32–12:33 PM",
  "txt": "Liz Caja Chica avisó que ya está informada con las escrituras y rentas, mandó foto de que las puso en orden y ya captura el control, y pregunta: «Solo tengo 2 de Cancún, ¿esas igual las resguardo?». Espera tu respuesta.",
  "det": "wa-hourly-2026-12-28-1228.md"
 },
@@ -6120,7 +6120,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 11:51 AM",
+ "dia": "lun 28 dic · 11:51 AM",
  "txt": "Ángeles avisó trabajo autorizado por Alexander Tejero: pizarrón 2.15 × 1.00 m, sala nueva, aluminio bronce, marco semilujo («Ya es para hacer»).",
  "det": "wa-hourly-2026-12-28-1228.md"
 },
@@ -6132,7 +6132,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 11:58 AM–12:01 PM",
+ "dia": "lun 28 dic · 11:58 AM–12:01 PM",
  "txt": "Juan ya escribió por su coche; le dijeron que van a checar y le avisan más tarde. Esperan respuesta del taller/agencia.",
  "det": "wa-hourly-2026-12-28-1228.md"
 },
@@ -6144,7 +6144,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 11:25 AM",
+ "dia": "lun 28 dic · 11:25 AM",
  "txt": "Le preguntaste a Fatima Vargas por Ana María Manzanilla. A las 11:23 AM dijo que supuestamente ya tiene su documentación de dos años de incapacidad temporal, pero aún no la manda, y a las 11:25 AM quedó en avisarte («Claro»). Esperas a Fatima.",
  "det": "wa-hourly-2026-12-28-1129.md"
 },
@@ -6156,7 +6156,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 11:07 AM",
+ "dia": "lun 28 dic · 11:07 AM",
  "txt": "Primo Mario Ek reenvió una foto (11:04–11:07 AM): Argentum Palenque regresa una cerradura defectuosa del envío pasado. No hay correo con la indicación de si se trae el material, y pide a Stocks CORAH y a Moises Serrano que lo validen. No va dirigido a ti.",
  "det": "wa-hourly-2026-12-28-1129.md"
 },
@@ -6168,7 +6168,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "nombre exacto en la ronda de Chief"
  },
- "dia": "anteayer lun 28 dic · 11:02 AM",
+ "dia": "lun 28 dic · 11:02 AM",
  "txt": "Yasmin Herramax avisó a las 11:02 AM que ya no hay sellador Soudal blanco y que lo venden seguido; pide que lo soliciten. Moises Serrano contestó «Enterado» a las 11:09 AM.",
  "det": "wa-hourly-2026-12-28-1129.md"
 },
@@ -6205,7 +6205,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "chat"
  },
- "dia": "anteayer lun 28 dic · 9:13 AM",
+ "dia": "lun 28 dic · 9:13 AM",
  "txt": "9:13 AM: March aclara que ayer lunes 28 vencen Rappi, Scotia Juan, Home Depot y Telcel; AMEX es antes del 31 (mínimo $8,750) y BBVA Casa vence el 30. Pregunta: «¿Ya quedaron pagadas las cuatro de hoy o te junto los montos?» Hoy martes 29 vencen Walmart y Coche Kix.",
  "det": "wa-hourly-2026-12-27-0828.md"
 },
@@ -6217,7 +6217,7 @@ const WHATSAPP = [
   "verificado": true,
   "nota": "chat"
  },
- "dia": "anteayer lun 28 dic · 8:14 AM",
+ "dia": "lun 28 dic · 8:14 AM",
  "txt": "March pide verificar los cargos del dom 27 dic: Scotia Priority Pass $921.09, Google $20 y PASE Tlalpan $159. También avisa que entró un depósito Banamex de $7,525.",
  "det": "wa-hourly-2026-12-28-0822.md"
 },
@@ -13253,14 +13253,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id": "s-1230-2300-rappicard", "urg": "rojo", "txt": "Antes de terminar hoy miércoles 30, revisa si ya pagaste RappiCard ••••7806: vence hoy, con $9,332.67 para no generar intereses y un mínimo de $962.50. En Control de Gastos sigue sin marca de pago."},
- {"id": "s-1230-2300-vencidos", "urg": "rojo", "txt": "Confirma los pagos anteriores que siguen sin marca: Scotiabank Infinite ••••1586 por $59,785.38 (28 dic) y Mercado Pago por $2,266.02 (23 dic). Si ya los pagaste, márcalos en el tablero."},
- {"id": "s-1230-2300-pagos-31", "urg": "rojo", "txt": "Prepara para mañana jueves 31 los cuatro pagos del día: AmEx Platinum ••••6007, $28,304.04; Volaris INVEX ••••3189, $54,269.16; Volaris INVEX 2.0 ••••4110, $3,612.50; y Scotia Travel Oro ••••9387, $1,615.00."},
- {"id": "s-1230-2300-hotmail", "urg": "rojo", "txt": "Responde a March si reconoces la conexión de Apple Internet Accounts a tu Hotmail de hoy a las 3:33 PM. Si no fuiste tú, pide que se revise y se quite ese acceso."},
- {"id": "s-1230-2300-nomina-31", "urg": "amarillo", "txt": "Mañana jueves 31 los alumineros solo trabajan hasta las 2:00 PM. Antes de esa hora, decide si Freddy debe aclarar los días en $0 de Irving y Brayan y revisa con él los $200 que Armando Borges cree que le faltan."},
- {"id": "s-1230-2300-deposito-vac", "urg": "amarillo", "txt": "Mañana haz el depósito a Fernando Ruiz Santa Fe en Banamex, si aún no lo hiciste. También queda para mañana jueves 31 terminar la pasta de Fernando Puc y revisar el presupuesto 18546 de Lía Quintal por $2,300.00 antes de su trabajo de 10:00 AM a 12:00 PM."},
- {"id": "s-1230-2300-arely-31", "urg": "amarillo", "txt": "Mañana jueves 31 a las 2:00 PM, pide a Arely cuánto ahorra y cuánto se le paga, además de la foto de cada hora."},
- {"id": "s-1230-2300-sueno", "urg": "verde", "txt": "Procura acostarte antes de la 1:00 AM. Hoy Ultrahuman marcó recuperación de 85 y sueño de 87, con 9 h 41 min dormidas."}
+  {"id":"s-1231-pagos-hoy","urg":"rojo","txt":"Hoy jueves 31 vencen cuatro tarjetas: AmEx Platinum ••••6007 por $28,304.04, Volaris INVEX ••••3189 por $54,269.16, Volaris INVEX 2.0 ••••4110 por $3,612.50 y Scotia Travel Oro ••••9387 por $1,615.00. En Control de Gastos siguen sin marca de pago."},
+  {"id":"s-1231-rappi-scotia","urg":"rojo","txt":"Siguen sin marca de pago Scotiabank Infinite ••••1586 por $59,785.38 (venció el 28 dic) y RappiCard ••••7806 por $9,332.67 (venció ayer 30 dic). RappiCard confirmó un SPEI de $9,500.00 a la tarjeta ••••3313; confirma si ese pago cubre la ••••7806."},
+  {"id":"s-1231-alumineros","urg":"amarillo","txt":"Hoy jueves 31 los alumineros trabajan solo hasta las 2:00 PM; el viernes 1 de enero es inhábil. Antes de las 2:00 PM, decide si Freddy aclara los días en $0 de Irving y Brayan y revisa con él los $200 que Armando Borges cree que le faltan."},
+  {"id":"s-1231-arely","urg":"amarillo","txt":"Hoy jueves 31 a las 2:00 PM, pide a Arely cuánto ahorra y cuánto se le paga, además de la foto de cada hora."},
+  {"id":"s-1231-deposito","urg":"amarillo","txt":"Hoy haz el depósito a Fernando Ruiz Santa Fe en Banamex, a nombre de Fernando Ruiz López, si aún no lo hiciste. También queda para hoy terminar la pasta de Fernando Puc y revisar el presupuesto 18546 de Lía Quintal por $2,300.00 antes de su trabajo de 10:00 AM a 12:00 PM."},
+  {"id":"s-1231-nrfm","urg":"amarillo","txt":"Mañana viernes 1 de enero vence la mensualidad de NRFM por $4,182.23, pero como es día inhábil la cobrará el lunes 4 de enero. Deja fondos desde primera hora."},
+  {"id":"s-1231-march","urg":"amarillo","txt":"Sigue pendiente responder a March si reconoces la conexión de Apple Internet Accounts a tu Hotmail del miércoles 30 a las 3:33 PM. Si no fuiste tú, pide que se revise y se quite ese acceso."},
+  {"id":"s-1231-sueno","urg":"verde","txt":"Procura acostarte antes de la 1:00 AM. A esta hora Ultrahuman todavía no publicó la recuperación ni el sueño de hoy; ayer marcó recuperación 85 y sueño 87, con 9 h 41 min."}
 ]
 
 const SALUD = {
