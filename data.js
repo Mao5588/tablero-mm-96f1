@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 11:09 AM",
+  "updated": "Actualizado 12:11 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -75,7 +75,7 @@ const RECORDATORIOS = [
     "prio": true,
     "urg": "amarillo",
     "dia": "sáb 2 ene 2027 · sin hora",
-    "txt": "Propuesta de Ángeles para revisar un domo que está prácticamente en el techo, en C. 43 216, San Antonio Cucul; falta confirmación de VAC. Yatziri pidió que le avisen antes de medir con la señora Lía.",
+    "txt": "Propuesta de Ángeles para revisar un domo que está prácticamente en el techo, en C. 43 216, San Antonio Cucul; falta confirmación de VAC. Sobre la medición con la señora Lía, Ángeles informó a las 11:10 AM que Josué ya fue a medir; el aviso previo ya no aplica.",
     "det": "WhatsApp «VA CIRCUITO», 9:57–10:06 AM (ronda wa-hourly-2026-12-31-1023.md, terminó 10:40 AM, hora de Mérida)",
     "hasta": "2027-01-02T23:59:00-06:00"
   },
@@ -133,20 +133,13 @@ const RECORDATORIOS = [
   "det": "WhatsApp, ronda mié 30 dic 11:24 AM (vía Chief 11:31 AM, hora de Mérida)",
   "hasta": "2027-01-02T23:59:00-06:00"
  },
- {
-  "id": "r-1230-visita-manuel-alberto",
-  "urg": "verde",
-  "dia": "ayer mié 30 dic · después de la comida de la 1:00 PM",
-  "txt": "Posible visita a casa de Manuel Alberto Mendicuti para ver las cosas de la abuelita; queda dudosa porque avisó que la casa está desordenada.",
-  "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ 
  {
   "id": "r-1230-oscar-imss",
   "prio": true,
   "urg": "amarillo",
   "dia": "ayer mié 30 dic",
-  "txt": "Oscar (Herramax, 22 años, hijo de Enrique) está suspendido hoy 30 dic y el mar 5 ene; no llevó justificante y no tiene seguro social: revisar su alta en el IMSS.",
+  "txt": "Oscar (Herramax, 22 años, hijo de Enrique) está suspendido el mié 30 dic y el mar 5 ene; no llevó justificante y no tiene seguro social: revisar su alta en el IMSS.",
   "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
   "hasta": "2027-01-05T23:59:00-06:00"
  },
@@ -182,14 +175,7 @@ const RECORDATORIOS = [
  "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
- {
-  "id": "r-1230-herramax-hojas-piso",
-  "urg": "verde",
-  "dia": "ayer mié 30 dic",
-  "txt": "Surtido tienda Herramax: ya terminaron las hojas de piso de venta; solo falta entregarlas.",
-  "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ 
  {
   "id": "r-0101-hsbc-inbursa",
   "urg": "amarillo",
@@ -214,23 +200,8 @@ const RECORDATORIOS = [
   "det": "wa-hourly-2026-12-29-2124.md (terminó 9:32 PM, hora de Mérida) + Control_Gastos_Diciembre_2026.xlsx",
   "hasta": "2026-12-31T23:59:00-06:00"
  },
- {
-  "id": "r-1230-mary-salida",
-  "urg": "verde",
-  "dia": "ayer mié 30 dic · después de la comida",
-  "txt": "Mary Llamadas va a salir a un lugar que no dijo; antes avisó que ya había hablado con Manuel.",
-  "det": "WhatsApp Mary Llamadas (vía Chief 9:33 PM mar 29 dic, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1230-agenda-vac",
-  "prio": true,
-  "urg": "verde",
-  "dia": "ayer mié 30 dic",
-  "txt": "Agenda de VAC: Carlos Molina a la 1:00 PM con Josue; Armando en Alpina; Jess (incapacidad, según la nota de Ángeles).",
-  "det": "WhatsApp VA CIRCUITO, imagen de Ángeles 5:52 PM (vía Chief 8:41 PM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ 
+ 
  {
   "id": "r-0101-reunion-amigos",
   "prio": true,
@@ -240,14 +211,7 @@ const RECORDATORIOS = [
   "det": "WhatsApp «Ya no corremos ni leemos» 6:06–8:30 PM (vía Chief 8:41 PM, hora de Mérida)",
   "hasta": "2027-01-02T23:59:00-06:00"
  },
- {
-  "id": "r-1230-pedro-alejandro-cumple",
-  "urg": "verde",
-  "dia": "ayer mié 30 dic · todo el día",
-  "txt": "Cumpleaños de Pedro Alejandro.",
-  "det": "Hotmail mau5588 · Recordatorio: Pedro Alejandro's birthday · 29 dic 2:00 PM (hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ 
  
  {
   "id": "r-1230-pasta-fernando-puc",
@@ -290,15 +254,7 @@ const RECORDATORIOS = [
   "txt": "Llevarle la renta de diciembre a Maria Perera y revisar con ella los préstamos.",
   "det": "WhatsApp de anteayer mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
  },
- {
-  "id": "r-1230-1300-armando-recibo",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "mié 30 dic, 1:00 PM",
-  "txt": "Armando pasa por un recibo en Calle 64 con Calle 87 (VA CIRCUITO).",
-  "det": "WhatsApp VA CIRCUITO (vía Chief 2:40 PM mar 29 dic, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ 
  {
   "id": "r-1231-liz-reporte-credimotors",
   "prio": true,
@@ -308,23 +264,8 @@ const RECORDATORIOS = [
   "det": "WhatsApp (vía Chief 5:38 PM mar 29 dic, hora de Mérida)",
   "hasta": "2026-12-31T23:59:00-06:00"
  },
- {
-  "id": "r-1229-pagos-march",
-  "urg": "rojo",
-  "dia": "ayer mié 30 dic",
-  "txt": "El mar 29 dic vencieron Walmart y Coche Kix; RappiCard tiene un mínimo de $963 sin confirmación de pago; ayer mié 30 dic vence BBVA Casa.",
-  "det": "Según March, WhatsApp 8:15 AM; sigue sin confirmación en wa-hourly-2026-12-29-1025.md (terminó 10:47 AM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
- {
-  "id": "r-1229-costco-cena-31",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "ayer mié 30 dic (aviso del mar 29 dic)",
-  "txt": "Mary compra en Costco ~2.5 kg de arrachera + 2 salsas (roja y verde) para la cena del 31; confirmar compra.",
-  "det": "WhatsApp de anteayer mar 29 dic (vía Chief 10:02 AM, hora de Mérida); ronda WA 10:47 AM: elegiste la arrachera a las 10:04 AM; Mary dijo a las 10:32 AM que ya pagó en Costco, sin detallar los artículos.",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ 
+ 
  {
   "id": "r-1231-cena-viaje-sf",
   "urg": "amarillo",
@@ -342,16 +283,7 @@ const RECORDATORIOS = [
   "det": "WhatsApp chat «Inbursa» (28 dic 5:24 PM, vía Chief 5:48 PM, hora de Mérida)",
   "hasta": "2026-12-31T23:59:00-06:00"
  },
- {
-  "id": "r-1230-posada-credimotors",
-  "pendiente": false,
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "ayer mié 30 dic, 8:30 PM · en casa de Gabriel",
-  "txt": "Cena de Carteras credimotors con comida italiana de Faustos para 5 personas: te tocó hacer el pedido y todavía no se ve que lo hayas hecho. Propusiste cheesecake de fresa y Gabriel pone las bebidas. Ojo: ese mismo día tienes fiesta con los del trabajo (hora por definir); revisa que no se crucen.",
-  "det": "WhatsApp «Carteras credimotors» 7:29–8:08 PM (ronda 8:27–8:39 PM, vía Chief 8:41 PM, hora de Mérida)",
-  "hasta": "2026-12-30T23:59:00-06:00"
- },
+ 
  {
  "id": "r-0104-0935-vuelo-vb3068",
  "urg": "verde",
@@ -5430,6 +5362,21 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+{
+ "id": "w-1231-1110-va-lia-medicion",
+ "prio": true,
+ "urg": "amarillo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 11:10 AM",
+ "txt": "VA CIRCUITO: a las 11:10 AM Ángeles respondió a Yatziri Citlaly sobre la medición con la señora Lía: «Me comenta josue que ya fue a medirlo». No se ve si avisaron antes a Yatziri; puedes dar seguimiento al resultado de la medición si corresponde. La visita del sábado 2 de enero para revisar el domo sigue sin confirmarse.",
+ "det": "wa-hourly-2026-12-31-1127.md (terminó 11:38 AM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
   {
     "id": "w-1231-1003-va-domo",
     "prio": true,
@@ -5441,7 +5388,7 @@ const WHATSAPP = [
       "nota": "nombre exacto en la ronda de Chief"
     },
     "dia": "hoy jue 31 dic · 9:57–10:06 AM",
-    "txt": "VA CIRCUITO: VAC pidió a Ángeles apoyar la visita a C. 43 216, San Antonio Cucul, para revisar un domo que está prácticamente en el techo. Ángeles propuso el sábado 2 de enero, cuando tenga disponible a algún aluminerio; no se ve confirmación posterior de VAC. Yatziri Citlaly pidió que le avisen antes de ir a medir con la señora Lía; Ángeles respondió «Ok». Nadie mencionó directamente a Mauricio.",
+    "txt": "VA CIRCUITO: VAC pidió a Ángeles apoyar la visita a C. 43 216, San Antonio Cucul, para revisar un domo que está prácticamente en el techo. Ángeles propuso el sábado 2 de enero, cuando tenga disponible a algún aluminerio; no se ve confirmación posterior de VAC. Nadie mencionó directamente a Mauricio.",
     "det": "wa-hourly-2026-12-31-1023.md (terminó 10:40 AM, hora de Mérida)",
     "hasta": "2027-01-02T23:59:00-06:00"
   },
@@ -13359,41 +13306,41 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {
-    "id": "s-1231-11h-pagos-hoy",
-    "txt": "Hoy jueves 31 siguen por pagar Volaris INVEX Platino ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 Platino ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). March avisó que el mínimo de Amex era $8,750 y no tiene confirmación de pago.",
-    "urg": "rojo"
-  },
-  {
-    "id": "s-1231-11h-rappi-scotia",
-    "txt": "Siguen sin marca de pago Scotiabank Infinite ••••1586 ($59,785.38, venció 28 dic) y RappiCard ••••7806 ($9,332.67, venció 30 dic; el correo de pago recibido llegó ayer 6:56 PM). Marca «Pagada» si ya salieron.",
-    "urg": "rojo"
-  },
-  {
-    "id": "s-1231-11h-domo-lia",
-    "txt": "En VA CIRCUITO, Ángeles propuso el sábado 2 de enero para revisar el domo de C. 43 216, San Antonio Cucul; no hay confirmación de VAC. Yatziri pidió que le avisen antes de medir con la señora Lía.",
-    "urg": "amarillo"
-  },
-  {
-    "id": "s-1231-11h-alumineros-herralum",
-    "txt": "Antes de las 2:00 PM de hoy (cierre de alumineros; mañana 1 ene es inhábil): confirma en Herrajes Administración que las notas de crédito de estados de cuenta de Herralum queden aplicadas hoy por cierre fiscal 2026, y recibe las cajas de regalo que trae Gabriel Canto.",
-    "urg": "amarillo"
-  },
-  {
-    "id": "s-1231-11h-duet-acuerdos",
-    "txt": "Revisa los dos mensajes listos de Claude Duet (siete acuerdos de enero para el equipo y venta final de diciembre de Herramax) y confirma si llegó el resto del pedido pagado que un cliente necesita hoy.",
-    "urg": "amarillo"
-  },
-  {
-    "id": "s-1231-11h-arely-manana",
-    "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora. Mañana viernes 1 de enero (inhábil) vencen HSBC e Inbursa: prográmalos hoy.",
-    "urg": "amarillo"
-  },
-  {
-    "id": "s-1231-11h-sueno",
-    "txt": "Ultrahuman marcó hoy 5h 46m de sueño (02:36–09:51) y Recovery 52 (HRV 78 ms, FC reposo 71 bpm). Dosifica la carga de hoy y apunta a acostarte antes de la 1:00 AM.",
-    "urg": "verde"
-  }
+ {
+  "id": "s-1231-12h-pagos-hoy",
+  "urg": "rojo",
+  "txt": "Hoy jueves 31, Control de Gastos diciembre sigue marcando por pagar Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). A las 11:42 AM INVEX confirmó por correo el pago de ••••3189: revisa que quede aplicado y no lo dupliques."
+ },
+ {
+  "id": "s-1231-12h-banks",
+  "urg": "rojo",
+  "txt": "Antes de que termine hoy, confirma que reconoces los movimientos del 30 dic que señaló March: Santander $4,541.66, Openbank $10,075.81 y compra Scotiabank $917.40. También falta confirmar si fuiste tú quien conectó Apple Internet Accounts a Hotmail el 30 dic."
+ },
+ {
+  "id": "s-1231-12h-trabajo-cierre",
+  "urg": "amarillo",
+  "txt": "Antes de las 2:00 PM de hoy, cuando terminan los alumineros, confirma en Herrajes Administración las notas de crédito de estados de cuenta de Herralum para el cierre fiscal y pide el resultado de la medición con la señora Lía: Ángeles informó a las 11:10 AM que Josué ya fue a medir."
+ },
+ {
+  "id": "s-1231-12h-arely",
+  "urg": "amarillo",
+  "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora. Hoy también Gabriel Canto lleva las tres cajas de regalo."
+ },
+ {
+  "id": "s-1231-12h-duet",
+  "urg": "amarillo",
+  "txt": "Antes de mañana, 1 de enero, revisa los dos mensajes de Claude Duet para el equipo: los acuerdos de enero y la solicitud de la venta final de diciembre. Confirma además si llegó el resto del pedido pagado que un cliente quiere hoy."
+ },
+ {
+  "id": "s-1231-12h-manana",
+  "urg": "amarillo",
+  "txt": "Mañana viernes 1 de enero es inhábil, vencen HSBC e Inbursa según March y comienzan las publicaciones de enero de VA Circuito. Prepara esos pagos hoy y revisa los calendarios de contenido que Saul compartió en REDES VA PRIVADO."
+ },
+ {
+  "id": "s-1231-12h-salud",
+  "urg": "verde",
+  "txt": "Esta madrugada dormiste de 02:36 a 09:51 según Ultrahuman (5 h 46 min) y tu recuperación es 52. Procura descansar esta tarde y acostarte hoy antes de la 1:00 AM aunque sea fin de año."
+ }
 ];
 
 const SALUD = {
