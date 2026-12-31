@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 12:13 PM",
+  "updated": "Actualizado 1:06 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13307,42 +13307,41 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-12h-pagos-hoy",
+  "id": "s-1231-13h-pagos-hoy",
   "urg": "rojo",
   "txt": "Hoy jueves 31, Control de Gastos diciembre sigue marcando por pagar Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). A las 11:42 AM INVEX confirmó por correo el pago de ••••3189: revisa que quede aplicado y no lo dupliques."
  },
  {
-  "id": "s-1231-12h-banks",
+  "id": "s-1231-13h-banks",
   "urg": "rojo",
   "txt": "Antes de que termine hoy, confirma que reconoces los movimientos del 30 dic que señaló March: Santander $4,541.66, Openbank $10,075.81 y compra Scotiabank $917.40. También falta confirmar si fuiste tú quien conectó Apple Internet Accounts a Hotmail el 30 dic."
  },
  {
-  "id": "s-1231-12h-trabajo-cierre",
+  "id": "s-1231-13h-arely",
   "urg": "amarillo",
-  "txt": "Antes de las 2:00 PM de hoy, cuando terminan los alumineros, confirma en Herrajes Administración las notas de crédito de estados de cuenta de Herralum para el cierre fiscal y pide el resultado de la medición con la señora Lía: Ángeles informó a las 11:10 AM que Josué ya fue a medir."
+  "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora. Hoy también Gabriel Canto lleva las cajas de regalo, y los alumineros trabajan hasta las 2:00 PM."
  },
  {
-  "id": "s-1231-12h-arely",
+  "id": "s-1231-13h-trabajo",
   "urg": "amarillo",
-  "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora. Hoy también Gabriel Canto lleva las tres cajas de regalo."
+  "txt": "Antes de las 2:00 PM, pide el resultado de la medición con la señora Lía: Ángeles informó a las 11:10 AM que Josué ya fue a medir. En Herrajes Administración sigue abierta la duda de Moises sobre las notas de crédito de estados de cuenta de Herralum."
  },
  {
-  "id": "s-1231-12h-duet",
+  "id": "s-1231-13h-duet",
   "urg": "amarillo",
   "txt": "Antes de mañana, 1 de enero, revisa los dos mensajes de Claude Duet para el equipo: los acuerdos de enero y la solicitud de la venta final de diciembre. Confirma además si llegó el resto del pedido pagado que un cliente quiere hoy."
  },
  {
-  "id": "s-1231-12h-manana",
+  "id": "s-1231-13h-manana",
   "urg": "amarillo",
-  "txt": "Mañana viernes 1 de enero es inhábil, vencen HSBC e Inbursa según March y comienzan las publicaciones de enero de VA Circuito. Prepara esos pagos hoy y revisa los calendarios de contenido que Saul compartió en REDES VA PRIVADO."
+  "txt": "Mañana viernes 1 de enero es inhábil. HSBC ••••5670 recordó hoy a las 12:57 PM el pago de $3,345.62 con límite el 3 de enero, y March dijo que HSBC e Inbursa vencen mañana. El FIX de hoy es 20.0343."
  },
  {
-  "id": "s-1231-12h-salud",
+  "id": "s-1231-13h-salud",
   "urg": "verde",
-  "txt": "Esta madrugada dormiste de 02:36 a 09:51 según Ultrahuman (5 h 46 min) y tu recuperación es 52. Procura descansar esta tarde y acostarte hoy antes de la 1:00 AM aunque sea fin de año."
+  "txt": "Esta madrugada dormiste de 02:36 a 09:51 según Ultrahuman (5 h 46 min) y tu recuperación es 52. Procura acostarte hoy antes de la 1:00 AM aunque sea fin de año."
  }
 ];
-
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
