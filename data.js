@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 12:11 PM",
+  "updated": "Actualizado 12:13 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -85,7 +85,7 @@ const RECORDATORIOS = [
     "cuando": "jue 7 ene · 2:00 PM",
     "hasta": "2027-01-07T14:15:00-06:00",
     "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-    "det": "Google Calendar (principal) leído jue 31 dic 10:08 AM Mérida · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+    "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
     "urg": "verde"
   },
  {"id": "r-1231-cajas-regalo-gabriel", "prio": true, "urg": "amarillo", "dia": "hoy jue 31 dic", "txt": "Gabriel Canto trae las cajas de regalo (Carteras credimotors).", "det": "WhatsApp «Carteras credimotors» (vía Chief 31 dic 8:25 AM, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
@@ -164,7 +164,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -172,7 +172,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  
@@ -235,7 +235,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mar 5 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
- "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
  "hasta": "2027-01-05T09:30:00-06:00"
 },
  {
@@ -243,7 +243,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "14 dic 2026 – 12 ene 2027",
  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
- "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
  "hasta": "2027-01-13T00:00:00-06:00"
 },
  {
@@ -289,7 +289,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "lun 4 ene · 9:35–11:53 AM",
  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
- "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
  "hasta": "2027-01-04T12:00:00-06:00"
 },
  {
@@ -330,7 +330,7 @@ const RECORDATORIOS = [
  "urg": "amarillo",
  "dia": "hoy jue 31 dic 2:00 PM",
  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
  "hasta": "2026-12-31T14:15:00-06:00"
 },
  {
@@ -362,7 +362,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "vie 1 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
- "det": "Google Calendar (principal) leído jue 31 dic 7:07 AM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
  "hasta": "2027-01-01T10:00:00-06:00"
 },
  {
