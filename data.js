@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 9:11 PM",
+  "updated": "Actualizado 11:04 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -149,7 +149,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -157,7 +157,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mié 6 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
  "hasta": "2027-01-06T09:30:00-06:00"
 },
  {
@@ -249,7 +249,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "mar 5 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
- "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
  "hasta": "2027-01-05T09:30:00-06:00"
 },
  {
@@ -257,7 +257,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "14 dic 2026 – 12 ene 2027",
  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
- "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
  "hasta": "2027-01-13T00:00:00-06:00"
 },
  {
@@ -335,7 +335,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "lun 4 ene · 9:35–11:53 AM",
  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
- "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
  "hasta": "2027-01-04T12:00:00-06:00"
 },
  {
@@ -376,7 +376,7 @@ const RECORDATORIOS = [
  "urg": "amarillo",
  "dia": "mañana jue 31 dic 2:00 PM",
  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
  "hasta": "2026-12-31T14:15:00-06:00"
 },
  {
@@ -408,7 +408,7 @@ const RECORDATORIOS = [
  "urg": "verde",
  "dia": "vie 1 ene 2027 9:00 AM",
  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
- "det": "Google Calendar (principal) leído mié 30 dic 7:04 PM (hora de Mérida)",
+ "det": "Google Calendar (principal) leído mié 30 dic 11:03 PM (hora de Mérida)",
  "hasta": "2027-01-01T10:00:00-06:00"
 },
  {
@@ -13252,14 +13252,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id":"s-1230-2206-pagos-hoy","urg":"rojo","txt":"Hoy mié 30 dic siguen por pagar RappiCard ••••7806 ($9,332.67, mínimo $962.50) y BBVA Casa ($18,030.00, hoja TC, vencía el 28 dic). RappiCard recordó a las 8:32 PM el mínimo de $963. Revisa la lista de vencimientos al inicio de Recordatorios."},
- {"id":"s-1230-2206-pagos-manana","urg":"rojo","txt":"Mañana jueves 31 dic vencen AmEx Platinum ••••6007 ($28,304.04), Scotia Travel Oro ••••9387 ($1,615.00), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Volaris INVEX ••••3189 ($54,269.16)."},
- {"id":"s-1230-2206-microsoft","urg":"rojo","txt":"March pregunta desde las 8:39 PM si fuiste tú quien conectó Apple Internet Accounts a tu cuenta Hotmail hoy a las 3:33 PM, o si lo revisan para quitar el acceso."},
- {"id":"s-1230-2206-nomina","urg":"amarillo","txt":"Decide si le pides a Freddy aclarar los días en $0 de Irving y Brayan en la nómina de alumineros, o si la dejas así. Mañana jueves 31 trabajan hasta las 2:00 PM y el viernes 1 de enero es inhábil."},
- {"id":"s-1230-2206-arely","urg":"amarillo","txt":"Mañana jueves 31 a las 2:00 PM el calendario tiene: Arely, pedir cuánto ahorra y cuánto se le paga, más la foto de cada hora."},
- {"id":"s-1230-2206-vac","urg":"amarillo","txt":"Mañana jueves 31, Manufactura VAC tiene a Lía Quintal de 10:00 AM a 12:00 PM con Josué, además de Alpina y Cumbres. Sigue pendiente revisar el cambio de la puerta del área de sauna que pidió Deportivo Bancarios."},
- {"id":"s-1230-2206-cfe","urg":"amarillo","txt":"CFE avisó hoy a las 7:17 PM que ya está disponible tu aviso-recibo. Revísalo en la app CFE Contigo. El recibo de CFE de Green Station Terranova por $15,720 tiene fecha límite el sábado 9 de enero."},
- {"id":"s-1230-2206-descanso","urg":"verde","txt":"Esta noche procura acostarte antes de la 1:00 AM. Whoop registró hoy 10 h 6 min de sueño y una recuperación de 87 %."}
+ {"id": "s-1230-2300-rappicard", "urg": "rojo", "txt": "Antes de terminar hoy miércoles 30, revisa si ya pagaste RappiCard ••••7806: vence hoy, con $9,332.67 para no generar intereses y un mínimo de $962.50. En Control de Gastos sigue sin marca de pago."},
+ {"id": "s-1230-2300-vencidos", "urg": "rojo", "txt": "Confirma los pagos anteriores que siguen sin marca: Scotiabank Infinite ••••1586 por $59,785.38 (28 dic) y Mercado Pago por $2,266.02 (23 dic). Si ya los pagaste, márcalos en el tablero."},
+ {"id": "s-1230-2300-pagos-31", "urg": "rojo", "txt": "Prepara para mañana jueves 31 los cuatro pagos del día: AmEx Platinum ••••6007, $28,304.04; Volaris INVEX ••••3189, $54,269.16; Volaris INVEX 2.0 ••••4110, $3,612.50; y Scotia Travel Oro ••••9387, $1,615.00."},
+ {"id": "s-1230-2300-hotmail", "urg": "rojo", "txt": "Responde a March si reconoces la conexión de Apple Internet Accounts a tu Hotmail de hoy a las 3:33 PM. Si no fuiste tú, pide que se revise y se quite ese acceso."},
+ {"id": "s-1230-2300-nomina-31", "urg": "amarillo", "txt": "Mañana jueves 31 los alumineros solo trabajan hasta las 2:00 PM. Antes de esa hora, decide si Freddy debe aclarar los días en $0 de Irving y Brayan y revisa con él los $200 que Armando Borges cree que le faltan."},
+ {"id": "s-1230-2300-deposito-vac", "urg": "amarillo", "txt": "Mañana haz el depósito a Fernando Ruiz Santa Fe en Banamex, si aún no lo hiciste. También queda para mañana jueves 31 terminar la pasta de Fernando Puc y revisar el presupuesto 18546 de Lía Quintal por $2,300.00 antes de su trabajo de 10:00 AM a 12:00 PM."},
+ {"id": "s-1230-2300-arely-31", "urg": "amarillo", "txt": "Mañana jueves 31 a las 2:00 PM, pide a Arely cuánto ahorra y cuánto se le paga, además de la foto de cada hora."},
+ {"id": "s-1230-2300-sueno", "urg": "verde", "txt": "Procura acostarte antes de la 1:00 AM. Hoy Ultrahuman marcó recuperación de 85 y sueño de 87, con 9 h 41 min dormidas."}
 ]
 
 const SALUD = {
