@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Miércoles 30 de diciembre de 2026",
-  "updated": "Actualizado 5:08 PM",
+  "updated": "Actualizado 6:06 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5378,6 +5378,34 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
 {
+ "id": "w-1230-1720-va-sauna-deportivo",
+ "urg": "amarillo",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "VA CIRCUITO",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 5:20 PM",
+ "txt": "Ángeles reenvió un mensaje de Deportivo Bancarios: cambiar el cerco ranurado 1750 natural por una puerta de 80x210, con cambio de pivote descentrado y cierrapuertas natural. La puerta del área de sauna se colgó porque la corrosión ensanchó los barrenos del pivote. Sin precio ni pregunta directa; si corresponde, revisar si se cotiza o autoriza.",
+ "det": "wa-hourly-2026-12-30-1730.md (terminó 5:39 PM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
+{
+ "id": "w-1230-1719-manufactura-agenda-31",
+ "urg": "verde",
+ "fecha": "2026-12-30",
+ "whatsapp": {
+  "chat": "Manufactura VAC",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy mié 30 dic · 5:19 PM",
+ "txt": "Yatziri Citlaly envió la agenda manuscrita «Pendientes de mañana» para el jueves 31 dic: Alpina — Armando; Cumbres (lectura aproximada) — José; Lía Quintal — 10:00 AM a 12:00 PM — Josué. No pide confirmación.",
+ "det": "wa-hourly-2026-12-30-1730.md (terminó 5:39 PM, hora de Mérida)",
+ "hasta": "2026-12-31T23:59:00-06:00"
+},
+{
  "id": "w-1230-1637-nrfinance-agente",
  "urg": "rojo",
  "fecha": "2026-12-30",
@@ -5463,20 +5491,6 @@ const WHATSAPP = [
  "det": "wa-hourly-2026-12-30-1430.md (terminó 2:55 PM, hora de Mérida)",
  "hasta": "2026-12-31T23:59:00-06:00",
  "prio": true
-},
-{
- "id": "w-1230-1451-va-pendientes-manana",
- "urg": "amarillo",
- "fecha": "2026-12-30",
- "whatsapp": {
-  "chat": "VA CIRCUITO",
-  "verificado": true,
-  "nota": "nombre exacto según Chief"
- },
- "dia": "hoy mié 30 dic · 2:51 PM",
- "txt": "VAC pidió: «Me pasas tus pendientes de mañana por favor». No mencionó a nadie en específico; si te corresponde, envía tus pendientes para mañana jueves 31 dic.",
- "det": "wa-hourly-2026-12-30-1430.md (terminó 2:55 PM, hora de Mérida)",
- "hasta": "2026-12-31T14:00:00-06:00"
 },
 {
  "id": "w-1230-1449-herramax-pcp405",
@@ -5604,20 +5618,6 @@ const WHATSAPP = [
  "txt": "Primo Mario Ek retrasará la entrega del viaje a Cd. del Carmen hasta aprox. mar 5 ene; Valladolid, Tizimín, Oxkutzcab y Ticul se entregan lun 4 ene. Motul ya se envió (Herrajes Administración, 11:24 AM).",
  "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
  "hasta": "2027-01-05T23:59:00-06:00"
-},
-{
- "id": "w-1230-0655-manufactura-pendientes",
- "urg": "amarillo",
- "fecha": "2026-12-30",
- "whatsapp": {
-  "chat": "Manufactura VAC",
-  "verificado": true,
-  "nota": "nombre exacto según Chief"
- },
- "dia": "hoy mié 30 dic · 6:55 AM",
- "txt": "Manufactura VAC todavía no respondía al mensaje de pendientes enviado entre las 6:55 y las 7:00 AM; tampoco se reportó respuesta en VA CIRCUITO.",
- "det": "wa-hourly-2026-12-30-0826.md (terminó 8:39 AM, hora de Mérida)",
- "hasta": "2027-01-01T23:59:00-06:00"
 },
 {
  "id": "w-1229-1918-mary-salida",
@@ -13221,14 +13221,14 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {"id":"s-1230-1708-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, paga o confirma RappiCard ••••7806 ($9,332.67, vence hoy) y BBVA Casa. Revisa también Scotiabank Infinite ••••1586 ($59,785.38, sin marca desde 28 dic) y Mercado Pago ••••9992 ($2,266.02, sin marca desde 23 dic)."},
- {"id":"s-1230-1708-nrfm","urg":"rojo","txt":"Define hoy tu mensualidad de NR Finance ($4,182.23): a las 4:37 PM un agente confirmó que no estás en despacho de cobranza y puedes reportar el pago por WhatsApp o generar promesa de pago; por correo avisaron que la cobrarán el lunes 4 de enero por ser inhábil el viernes 1."},
- {"id":"s-1230-1708-redes-ene2027","urg":"amarillo","txt":"Revisa entre hoy y mañana los calendarios de enero 2027 de VA Circuito y Herramax y las 2 carpetas de reels que mandó Saul Cervera a las 4:35–4:40 PM, porque la primera publicación sale el 1 de enero. También falta revisar y enviar al equipo los siete acuerdos de enero."},
- {"id":"s-1230-1708-waldemar-nomina","urg":"amarillo","txt":"Responde hoy a Waldemar Cedis y Ángeles qué material usar para la pizarra, y contesta a March si Freddy debe aclarar los días en $0 de Irving y Brayan en la nómina de alumineros."},
- {"id":"s-1230-1708-fernando-erika","urg":"amarillo","txt":"Haz el depósito pendiente a Fernando Ruiz Santa Fe en Banamex (Fernando Ruiz López) y, si aún no lo hiciste, llama a Erika Lopez Gener: a las 2:58 PM te dijo que podías marcarle."},
- {"id":"s-1230-1708-cena-descanso","urg":"verde","txt":"Confirma la comida de Faustos para 5 personas para la cena de hoy a las 8:30 PM. Con Oura Readiness 81 y Ultrahuman Recovery 87 (9h 41m de sueño), intenta acostarte hoy antes de la 1:00 AM."},
- {"id":"s-1230-1708-pagos-manana","urg":"rojo","txt":"Deja listos los pagos de mañana jueves 31 dic: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Mañana también termina el plazo para recoger la tarjeta Súper Crédito Inbursa."},
- {"id":"s-1230-1708-manana-jue31","urg":"amarillo","txt":"Mañana jueves 31 dic antes de las 2:00 PM avisa al personal que Alumayab y los alumineros trabajan hasta las 2:00 PM y que el viernes 1 de enero es inhábil. Si te corresponde, manda tus pendientes a VA CIRCUITO; a las 2:00 PM tienes el aviso de calendario sobre el ahorro y pago de Arely."}
+ {"id":"s-1230-1806-pagos-hoy","urg":"rojo","txt":"Antes de que termine hoy, paga o confirma RappiCard ••••7806 ($9,332.67, vence hoy) y BBVA Casa. Revisa también Scotiabank Infinite ••••1586 ($59,785.38, sin marca desde 28 dic) y Mercado Pago ••••9992 ($2,266.02, sin marca desde 23 dic)."},
+ {"id":"s-1230-1806-nrfm","urg":"rojo","txt":"Define hoy tu mensualidad de NR Finance ($4,182.23): a las 4:37 PM un agente confirmó que no estás en despacho de cobranza y puedes reportar el pago por WhatsApp o generar promesa de pago; por correo avisaron que la cobrarán el lunes 4 de enero porque el viernes 1 es inhábil."},
+ {"id":"s-1230-1806-sauna-agenda","urg":"amarillo","txt":"Revisa si corresponde cotizar o autorizar el cambio de puerta del área de sauna que Deportivo Bancarios pidió y Ángeles reenvió a las 5:20 PM en VA CIRCUITO. Toma en cuenta la agenda de Manufactura VAC para mañana jueves 31: Alpina — Armando, Cumbres — José y Lía Quintal de 10:00 AM a 12:00 PM con Josué."},
+ {"id":"s-1230-1806-redes-acuerdos","urg":"amarillo","txt":"Revisa entre hoy y mañana los calendarios de enero 2027 de VA Circuito y Herramax y las 2 carpetas de reels que mandó Saul Cervera a las 4:35–4:40 PM, porque la primera publicación sale el 1 de enero. También falta revisar y enviar al equipo los siete acuerdos de enero."},
+ {"id":"s-1230-1806-fernando-cena","urg":"amarillo","txt":"Haz el depósito pendiente a Fernando Ruiz Santa Fe en Banamex (Fernando Ruiz López) y, si aún no lo hiciste, llama a Erika Lopez Gener. Hoy a las 8:30 PM es la cena de Faustos para 5."},
+ {"id":"s-1230-1806-descanso","urg":"verde","txt":"Con Oura Readiness 81 y Ultrahuman Recovery 87 (9 h 41 m de sueño), intenta acostarte hoy antes de la 1:00 AM."},
+ {"id":"s-1230-1806-pagos-manana","urg":"rojo","txt":"Deja listos los pagos de mañana jueves 31 dic: Volaris ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."},
+ {"id":"s-1230-1806-manana-jue31","urg":"amarillo","txt":"Mañana jueves 31 dic los alumineros y Alumayab trabajan hasta las 2:00 PM, y el viernes 1 de enero es inhábil. A las 2:00 PM tienes el aviso de calendario sobre el ahorro y el pago de Arely."}
 ];
 
 const SALUD = {
