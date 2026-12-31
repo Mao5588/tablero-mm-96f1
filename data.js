@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 10:08 AM",
+  "updated": "Actualizado 11:09 AM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -70,6 +70,16 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {
+    "id": "r-0102-domo-cucul",
+    "prio": true,
+    "urg": "amarillo",
+    "dia": "sáb 2 ene 2027 · sin hora",
+    "txt": "Propuesta de Ángeles para revisar un domo que está prácticamente en el techo, en C. 43 216, San Antonio Cucul; falta confirmación de VAC. Yatziri pidió que le avisen antes de medir con la señora Lía.",
+    "det": "WhatsApp «VA CIRCUITO», 9:57–10:06 AM (ronda wa-hourly-2026-12-31-1023.md, terminó 10:40 AM, hora de Mérida)",
+    "hasta": "2027-01-02T23:59:00-06:00"
+  },
+
   {
     "id": "r-0107-1400-arely-ahorro",
     "cuando": "jue 7 ene · 2:00 PM",
@@ -5420,6 +5430,22 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {
+    "id": "w-1231-1003-va-domo",
+    "prio": true,
+    "urg": "amarillo",
+    "fecha": "2026-12-31",
+    "whatsapp": {
+      "chat": "VA CIRCUITO",
+      "verificado": true,
+      "nota": "nombre exacto en la ronda de Chief"
+    },
+    "dia": "hoy jue 31 dic · 9:57–10:06 AM",
+    "txt": "VA CIRCUITO: VAC pidió a Ángeles apoyar la visita a C. 43 216, San Antonio Cucul, para revisar un domo que está prácticamente en el techo. Ángeles propuso el sábado 2 de enero, cuando tenga disponible a algún aluminerio; no se ve confirmación posterior de VAC. Yatziri Citlaly pidió que le avisen antes de ir a medir con la señora Lía; Ángeles respondió «Ok». Nadie mencionó directamente a Mauricio.",
+    "det": "wa-hourly-2026-12-31-1023.md (terminó 10:40 AM, hora de Mérida)",
+    "hasta": "2027-01-02T23:59:00-06:00"
+  },
+
   {
     "id": "w-1231-0925-herrajes-herralum-nc",
     "txt": "Herrajes Administración (9:05–9:25 AM): Moises Serrano pidió aplicar hoy las notas de crédito de Herralum antes de pagarle (cierre fiscal 2026, con Ileana). René (bodega/Almacén 3DV) y Carlos dijeron que ya quedaron aplicadas; Moises aclaró «Los de Estados de cuenta me refiero» (sin respuesta posterior).",
@@ -13334,38 +13360,38 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-    "id": "s-1231-10h-pagos-hoy",
-    "txt": "Hoy jueves 31 vencen cuatro tarjetas en Control de Gastos: Volaris INVEX Platino ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 Platino ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), más el aviso de March sobre el mínimo de $8,750 en Amex. Liquídalas antes del corte bancario de fin de año.",
+    "id": "s-1231-11h-pagos-hoy",
+    "txt": "Hoy jueves 31 siguen por pagar Volaris INVEX Platino ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 Platino ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). March avisó que el mínimo de Amex era $8,750 y no tiene confirmación de pago.",
     "urg": "rojo"
   },
   {
-    "id": "s-1231-10h-rappi-scotia",
-    "txt": "Siguen sin marca de pago Scotiabank Infinite ••••1586 ($59,785.38, venció 28 dic) y RappiCard ••••7806 ($9,332.67, venció 30 dic; ya llegó correo de pago recibido ayer 6:56 PM). Marca «Pagada» si ya salieron.",
+    "id": "s-1231-11h-rappi-scotia",
+    "txt": "Siguen sin marca de pago Scotiabank Infinite ••••1586 ($59,785.38, venció 28 dic) y RappiCard ••••7806 ($9,332.67, venció 30 dic; el correo de pago recibido llegó ayer 6:56 PM). Marca «Pagada» si ya salieron.",
     "urg": "rojo"
   },
   {
-    "id": "s-1231-10h-alumineros-herralum",
+    "id": "s-1231-11h-domo-lia",
+    "txt": "En VA CIRCUITO, Ángeles propuso el sábado 2 de enero para revisar el domo de C. 43 216, San Antonio Cucul; no hay confirmación de VAC. Yatziri pidió que le avisen antes de medir con la señora Lía.",
+    "urg": "amarillo"
+  },
+  {
+    "id": "s-1231-11h-alumineros-herralum",
     "txt": "Antes de las 2:00 PM de hoy (cierre de alumineros; mañana 1 ene es inhábil): confirma en Herrajes Administración que las notas de crédito de estados de cuenta de Herralum queden aplicadas hoy por cierre fiscal 2026, y recibe las cajas de regalo que trae Gabriel Canto.",
     "urg": "amarillo"
   },
   {
-    "id": "s-1231-10h-duet-acuerdos",
+    "id": "s-1231-11h-duet-acuerdos",
     "txt": "Revisa los dos mensajes listos de Claude Duet (siete acuerdos de enero para el equipo y venta final de diciembre de Herramax) y confirma si llegó el resto del pedido pagado que un cliente necesita hoy.",
     "urg": "amarillo"
   },
   {
-    "id": "s-1231-10h-arely-deposito",
-    "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora; si sigue pendiente, haz hoy el depósito a Fernando Ruiz Santa Fe (Banamex, a nombre de Fernando Ruiz López).",
+    "id": "s-1231-11h-arely-manana",
+    "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora. Mañana viernes 1 de enero (inhábil) vencen HSBC e Inbursa: prográmalos hoy.",
     "urg": "amarillo"
   },
   {
-    "id": "s-1231-10h-manana-pagos",
-    "txt": "Mañana viernes 1 de enero (inhábil) vencen HSBC e Inbursa y la mensualidad de NRFM ($4,182.23, que NRFM cobrará el lunes 4 sin recargo); programa HSBC e Inbursa hoy para evitar retrasos por festivo.",
-    "urg": "amarillo"
-  },
-  {
-    "id": "s-1231-10h-sueno-recuperacion",
-    "txt": "Ultrahuman marcó hoy 5h 34m de sueño (02:36–09:39) y Recovery 52 (HRV 78 ms, FC reposo 71 bpm): dosifica carga hoy y apunta a acostarte antes de la 1:00 AM; responde también a March sobre la conexión de Apple Internet Accounts en Hotmail y los movimientos del 30 dic.",
+    "id": "s-1231-11h-sueno",
+    "txt": "Ultrahuman marcó hoy 5h 46m de sueño (02:36–09:51) y Recovery 52 (HRV 78 ms, FC reposo 71 bpm). Dosifica la carga de hoy y apunta a acostarte antes de la 1:00 AM.",
     "urg": "verde"
   }
 ];
