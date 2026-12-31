@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 7:07 AM",
+  "updated": "Actualizado 8:13 AM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13255,12 +13255,12 @@ const WHATSAPP = [
 const SUGERENCIAS = [
   {"id":"s-1231-pagos-hoy","urg":"rojo","txt":"Hoy jueves 31 vencen cuatro tarjetas: AmEx Platinum ••••6007 por $28,304.04, Volaris INVEX ••••3189 por $54,269.16, Volaris INVEX 2.0 ••••4110 por $3,612.50 y Scotia Travel Oro ••••9387 por $1,615.00. En Control de Gastos siguen sin marca de pago."},
   {"id":"s-1231-rappi-scotia","urg":"rojo","txt":"Siguen sin marca de pago Scotiabank Infinite ••••1586 por $59,785.38 (venció el 28 dic) y RappiCard ••••7806 por $9,332.67 (venció ayer 30 dic). RappiCard confirmó un SPEI de $9,500.00 a la tarjeta ••••3313; confirma si ese pago cubre la ••••7806."},
+  {"id":"s-1231-duet-acuerdos","urg":"rojo","txt":"Claude Duet dejó listos dos mensajes: uno corto al equipo con los siete acuerdos de enero y otro para pedir la venta final de diciembre. Revísalos y mándalos; con esa cifra se recalculan las metas 2027 para el lunes 4 de enero."},
   {"id":"s-1231-alumineros","urg":"amarillo","txt":"Hoy jueves 31 los alumineros trabajan solo hasta las 2:00 PM; el viernes 1 de enero es inhábil. Antes de las 2:00 PM, decide si Freddy aclara los días en $0 de Irving y Brayan y revisa con él los $200 que Armando Borges cree que le faltan."},
   {"id":"s-1231-arely","urg":"amarillo","txt":"Hoy jueves 31 a las 2:00 PM, pide a Arely cuánto ahorra y cuánto se le paga, además de la foto de cada hora."},
   {"id":"s-1231-deposito","urg":"amarillo","txt":"Hoy haz el depósito a Fernando Ruiz Santa Fe en Banamex, a nombre de Fernando Ruiz López, si aún no lo hiciste. También queda para hoy terminar la pasta de Fernando Puc y revisar el presupuesto 18546 de Lía Quintal por $2,300.00 antes de su trabajo de 10:00 AM a 12:00 PM."},
   {"id":"s-1231-nrfm","urg":"amarillo","txt":"Mañana viernes 1 de enero vence la mensualidad de NRFM por $4,182.23, pero como es día inhábil la cobrará el lunes 4 de enero. Deja fondos desde primera hora."},
-  {"id":"s-1231-march","urg":"amarillo","txt":"Sigue pendiente responder a March si reconoces la conexión de Apple Internet Accounts a tu Hotmail del miércoles 30 a las 3:33 PM. Si no fuiste tú, pide que se revise y se quite ese acceso."},
-  {"id":"s-1231-sueno","urg":"verde","txt":"Procura acostarte antes de la 1:00 AM. A esta hora Ultrahuman todavía no publicó la recuperación ni el sueño de hoy; ayer marcó recuperación 85 y sueño 87, con 9 h 41 min."}
+  {"id":"s-1231-march","urg":"amarillo","txt":"Sigue pendiente responder a March si reconoces la conexión de Apple Internet Accounts a tu Hotmail del miércoles 30 a las 3:33 PM. Si no fuiste tú, pide que se revise y se quite ese acceso."}
 ]
 
 const SALUD = {
@@ -14386,9 +14386,19 @@ const SEGURIDAD = [
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
 {
+ "id": "cd-Resumen-matutino-20261231",
+ "txt": "🤖 Confirmar si llegó el resto de un pedido pagado que un cliente quiere hoy, mandar al equipo los acuerdos de enero y pedir la venta final de diciembre, y revisar en las apps de los bancos un pago de hoy y un dato por actualizar antes de fin de año. Alumayab cierra hoy a las 2 y mañana no abre. — Claude Duet · Resumen de la mañana · Entregado (jue 31 dic 2026, 8:02 AM Mérida; act. 8:04 AM).",
+ "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-31 · lectura 31 dic 2026, 8:13 AM Mérida",
+ "fecha": "2026-12-31",
+ "sec": "urgente",
+ "urg": "rojo",
+ "src": "Trabajin · Claude Duet",
+ "link": null
+},
+{
  "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
- "txt": "🤖 Revisar y mandar al equipo hoy o mañana temprano los siete acuerdos de enero; el mensaje ya se ajustó a la junta del 29 dic, y cuatro puntos van como propuesta porque la grabación no los aclara. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (mié 30 dic 2026, 1:23 PM Mérida; act. 1:25 PM).",
- "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-30 · actualizado 30 dic 2026, 1:25 PM Mérida",
+ "txt": "🤖 Revisar y mandar los dos mensajes listos: uno corto al equipo con los siete acuerdos de enero, y otro para pedir la venta final de diciembre, neta y solo de la tienda; no se ve que se hayan mandado, y con esa cifra se recalculan las metas 2027 para el lunes 4 de enero. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (jue 31 dic 2026, 8:01 AM Mérida; act. 8:04 AM).",
+ "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-31 · actualizado 31 dic 2026, 8:04 AM Mérida",
  "fecha": "2026-12-30",
  "sec": "urgente",
  "urg": "rojo",
