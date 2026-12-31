@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 4:02 PM",
+  "updated": "Actualizado 5:04 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -93,7 +93,7 @@ const RECORDATORIOS = [
   "cuando": "jue 7 ene · 2:00 PM",
   "hasta": "2027-01-07T14:15:00-06:00",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído jue 31 dic 4:02 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
   "urg": "verde"
  },
  {
@@ -194,7 +194,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 4:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -202,7 +202,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 4:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -260,7 +260,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído jue 31 dic 4:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
  {
@@ -268,7 +268,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído jue 31 dic 4:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -292,8 +292,8 @@ const RECORDATORIOS = [
   "id": "r-1231-cena-viaje-sf",
   "urg": "amarillo",
   "dia": "jue 31 dic · hora por definir",
-  "txt": "Jue 31 dic: cena de Año Nuevo con el grupo «Viaje a San Francisco» (6 personas), organizada por Diana Arjona. A ustedes les toca llevar el postre; todavía falta la hora.",
-  "det": "WhatsApp chat «Viaje a San Francisco» (28 dic 7:29–7:40 PM, vía Chief 8:30 PM, hora de Mérida)",
+  "txt": "Jue 31 dic: cena de Año Nuevo con el grupo «Viaje a San Francisco» (6 personas), organizada por Diana Arjona. A las 4:10 PM Diana dijo que no compraran más postre porque ya hay varias cosas; respondiste que ya habían comprado 2. Todavía falta la hora.",
+  "det": "WhatsApp chat «Viaje a San Francisco» (28 dic 7:29–7:40 PM; actualizado con wa-hourly-2026-12-31-1625.md, terminó 4:51 PM, hora de Mérida)",
   "hasta": "2026-12-31T23:59:00-06:00"
  },
  {
@@ -310,7 +310,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído jue 31 dic 4:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -375,7 +375,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído jue 31 dic 4:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
  },
  {
@@ -5360,29 +5360,45 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
  {
+  "id": "w-1231-1645-fredy-encuentro",
+  "urg": "rojo",
+  "prio": true,
+  "fecha": "2026-12-31",
+  "whatsapp": {
+   "chat": "Fredy Castillo",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy jue 31 dic · 4:45 PM",
+  "txt": "Fredy Castillo confirmó que tiene llaves de la oficina y a las 4:45 PM preguntó «Dónde te veo». Propuso la Farmacia Guadalajara sobre la calle 60 o el Walmart de la 60 (donde antes estaba Costco); falta que le indiques el lugar.",
+  "det": "wa-hourly-2026-12-31-1625.md (terminó 4:51 PM, hora de Mérida)",
+  "hasta": "2026-12-31T23:59:00-06:00"
+ },
+ {
+  "id": "w-1231-1629-mauyjuan-rh-reja",
+  "urg": "amarillo",
+  "prio": true,
+  "fecha": "2026-12-31",
+  "whatsapp": {
+   "chat": "Mau y Juan",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy jue 31 dic · 4:29 PM",
+  "txt": "En Mau y Juan, Vidrios Y Aluminios Circuito Mauricio IZZI preguntó a las 4:29 PM si hay alguien en RH y avisó sobre la reja abierta. Puedes responder si sabes si hay alguien en RH y revisar lo de la reja.",
+  "det": "wa-hourly-2026-12-31-1625.md (terminó 4:51 PM, hora de Mérida)"
+ },
+ {
   "id": "w-1231-1532-mary-audio",
   "urg": "amarillo",
   "fecha": "2026-12-31",
   "whatsapp": {
    "chat": "Mary Llamadas",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 3:28–3:32 PM",
   "txt": "Mary Llamadas comentó que el fin de año en Berel estuvo intenso y a las 3:32 PM envió un mensaje de voz de 24 segundos. Falta escucharlo y decidir si respondes.",
-  "det": "wa-hourly-2026-12-31-1522.md (terminó 3:41 PM, hora de Mérida)"
- },
- {
-  "id": "w-1231-1517-fredy-llaves",
-  "urg": "amarillo",
-  "fecha": "2026-12-31",
-  "whatsapp": {
-   "chat": "Fredy Castillo",
-   "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
-  },
-  "dia": "hoy jue 31 dic · 3:17 PM",
-  "txt": "A las 3:17 PM le preguntaste a Fredy Castillo «Tienes llaves de la oficina?» y le enviaste «:/». Ambos mensajes se entregaron; Fredy no ha respondido.",
   "det": "wa-hourly-2026-12-31-1522.md (terminó 3:41 PM, hora de Mérida)"
  },
  {
@@ -5393,7 +5409,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "March",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 2:39 PM",
   "txt": "March informó que hoy a las 11:41 AM entró un depósito de $28,400 a Banamex ••••772 y a las 11:46 AM salió el mismo monto. Pregunta: «¿Fue tu pago de Amex (saldo $28,304.04) o lo revisamos?». Falta responderle.",
@@ -5406,7 +5422,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "Tia Gaby Nuevo",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 2:13 PM",
   "txt": "Llamada perdida de Tía Gaby a las 2:13 PM (sin mensajes nuevos). Conviene devolverle la llamada.",
@@ -5420,7 +5436,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "Diego Herramax",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 12:09–12:35 PM",
   "txt": "Diego Herramax pidió un préstamo de hasta $3,500 para la colegiatura de su esposa a 6 meses (~$189/sem). A las 2:28 PM respondiste «Perfecto» y a las 2:33 PM enviaste la autorización a Lizeth (RH); queda entregar el préstamo la próxima semana.",
@@ -5433,7 +5449,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "Banco Plata",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 11:38–11:43 AM",
   "txt": "Banco Plata mandó cuatro avisos de código de acceso de un solo uso, a las 11:38, 11:41, 11:42 y 11:43 AM. Los códigos solo se pueden ver en el dispositivo principal. Conviene verificar que tú los solicitaste.",
@@ -5447,7 +5463,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "VA CIRCUITO",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 9:57–10:06 AM",
   "txt": "VA CIRCUITO: VAC pidió a Ángeles apoyar la visita a C. 43 216, San Antonio Cucul, para revisar un domo que está prácticamente en el techo. Ángeles propuso el sábado 2 de enero, cuando tenga disponible a algún aluminerio; no se ve confirmación posterior de VAC. Nadie mencionó directamente a Mauricio.",
@@ -5471,7 +5487,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "March",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 8:16 AM",
   "txt": "March envió el resumen del día: Amex tenía que pagarse antes de hoy, mínimo $8,750, y no tiene confirmación de pago. HSBC e Inbursa vencen mañana viernes 1 de enero. Pide verificar si hiciste ayer los movimientos de Santander por $4,541.66 y Openbank por $10,075.81, ambos a la terminación 3706, y la compra de Scotiabank por $917.40. RappiCard sí recibió $9,500 ayer. Sin respuesta tuya.",
@@ -5500,7 +5516,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "Manufactura VAC",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 6:41 AM",
   "txt": "Fredy Castillo recordó al grupo no olvidar el asador para el sábado 2 de enero. A las 6:41 AM se envió desde tu cuenta el resumen de pendientes: la agenda de hoy (Alpina — Armando, Cumbres — José, Lía Quintal 10:00 AM–12:00 PM — Josué) y el asador del sábado. Nadie ha contestado después.",
@@ -5514,7 +5530,7 @@ const WHATSAPP = [
   "whatsapp": {
    "chat": "Angeles Vidrios y Aluminios Circuito",
    "verificado": true,
-   "nota": "nombre exacto en la ronda de Chief"
+   "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 8:29 AM",
   "txt": "Desde tu cuenta se envió a Ángeles la lista de 16 clientes abiertos del archivo Avance1 (10 en proceso, 3 pendientes y 3 en pausa o esperando al cliente) y se le pidió actualizar el archivo cuando alguno quede listo. El mensaje aparece leído; Ángeles aún no ha respondido.",
@@ -13365,39 +13381,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-16h-pagos-hoy",
+  "id": "s-1231-fredy-encuentro-17h",
   "urg": "rojo",
-  "txt": "Antes de terminar hoy jueves 31, confirma los pagos de Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00): vencen hoy y Control de Gastos aún los muestra por pagar."
+  "txt": "Respóndele hoy a Fredy Castillo, que a las 4:45 PM preguntó dónde se ven: elige entre la Farmacia Guadalajara sobre la calle 60 y el Walmart de la 60, y revisa también la pregunta sobre RH y la reja en Mau y Juan."
  },
  {
-  "id": "s-1231-16h-march-amex",
+  "id": "s-1231-pagos-hoy-17h",
   "urg": "rojo",
-  "txt": "Responde a March si los $28,400 que salieron de Banamex ••••772 hoy a las 11:46 AM fueron el pago de Amex, o si debe revisarlo, antes de hacer cualquier otro pago a esa tarjeta."
+  "txt": "Antes de cerrar hoy jueves 31, confirma los pagos de Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), que Control de Gastos muestra venciendo hoy y sin marca de pago."
  },
  {
-  "id": "s-1231-16h-cierre-laboral",
+  "id": "s-1231-amex-march-17h",
+  "urg": "rojo",
+  "txt": "Antes de pagar otra vez AmEx Platinum ••••6007 ($28,304.04, vence hoy), revisa por qué salieron $28,400 de Banamex ••••772 a las 11:46 AM y respóndele a March."
+ },
+ {
+  "id": "s-1231-inbursa-recogida-17h",
   "urg": "amarillo",
-  "txt": "Hoy es el último día del año: confirma con Herrajes Administración que todas las notas de crédito de Herralum quedaron aplicadas y revisa que no quede pendiente el cierre fiscal con Ileana."
+  "txt": "Si aún no recogiste la tarjeta Súper Crédito Inbursa, recuerda que hoy 31 de diciembre es el último día para recogerla en la sucursal Yucatán Mérida; de lo contrario se cancela la Inbursa Sam’s Club."
  },
  {
-  "id": "s-1231-16h-manana-pagos",
+  "id": "s-1231-cierre-herralum-17h",
   "urg": "amarillo",
-  "txt": "Prepara hoy los pagos de HSBC e Inbursa, que vencen mañana viernes 1 de enero (día inhábil). Mañana a las 9:00 AM también tienes el aviso del calendario para pagar la tarjeta Costco, que vence el día 3."
+  "txt": "Cierra hoy el tema fiscal de Herralum: confirma con Moises Serrano o Ileana que todas las notas de crédito quedaron aplicadas antes del pago, porque Carlos solo confirmó explícitamente las de herraje europeo."
  },
  {
-  "id": "s-1231-16h-whatsapp",
+  "id": "s-1231-cena-manana-17h",
   "urg": "amarillo",
-  "txt": "Escucha el audio de 24 segundos que Mary Llamadas te envió hoy a las 3:32 PM y devuelve la llamada perdida de Tía Gaby de las 2:13 PM."
+  "txt": "Para la cena de hoy con «Viaje a San Francisco», no compres más postre: Diana dijo que ya hay varias cosas. Mañana viernes 1 de enero es inhábil y empiezan las publicaciones de enero de VA Circuito; revisa hoy el calendario de contenido que compartió Saul en REDES VA PRIVADO."
  },
  {
-  "id": "s-1231-16h-cena",
+  "id": "s-1231-llamadas-17h",
   "urg": "amarillo",
-  "txt": "Confirma la hora de la cena de Año Nuevo de hoy con el grupo «Viaje a San Francisco» y prepara el postre, que les toca llevar a ustedes."
+  "txt": "Escucha hoy el audio de 24 segundos de Mary Llamadas (3:32 PM) o devuélvele la llamada perdida a Tía Gaby (2:13 PM); los dos pendientes siguen sin respuesta."
  },
  {
-  "id": "s-1231-16h-salud",
+  "id": "s-1231-salud-17h",
   "urg": "verde",
-  "txt": "Según Ultrahuman dormiste 5 h 46 min y tu recuperación es 57: procura acostarte antes de la 1:00 AM. También abre la app de Oura para sincronizar, porque todavía no ha calculado la noche del 31 dic."
+  "txt": "Ultrahuman registró 5 h 46 min de sueño y recuperación 57 hoy: en Año Nuevo intenta recuperarte y el 1 de enero abre Oura para sincronizar, porque Oura todavía no ha calculado los datos del 31 de diciembre."
  }
 ];
 
