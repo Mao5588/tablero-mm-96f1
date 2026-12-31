@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 9:07 AM",
+  "updated": "Actualizado 10:08 AM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -70,6 +70,14 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {
+    "id": "r-0107-1400-arely-ahorro",
+    "cuando": "jue 7 ene · 2:00 PM",
+    "hasta": "2027-01-07T14:15:00-06:00",
+    "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
+    "det": "Google Calendar (principal) leído jue 31 dic 10:08 AM Mérida · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+    "urg": "verde"
+  },
  {"id": "r-1231-cajas-regalo-gabriel", "prio": true, "urg": "amarillo", "dia": "hoy jue 31 dic", "txt": "Gabriel Canto trae las cajas de regalo (Carteras credimotors).", "det": "WhatsApp «Carteras credimotors» (vía Chief 31 dic 8:25 AM, hora de Mérida)", "hasta": "2026-12-31T23:59:00-06:00"},
  {"id": "r-1231-verificar-movs-30dic", "urg": "amarillo", "dia": "hoy jue 31 dic", "txt": "Verificar movimientos del 30 dic: Santander $4,541.66 y Openbank $10,075.81 (ambos a ****3706) y compra Scotiabank $917.40.", "det": "March en WhatsApp (vía Chief 31 dic 8:25 AM, hora de Mérida)", "hasta": "2027-01-02T23:59:00-06:00"},
  {"id": "r-0102-parrilla-fredy", "urg": "verde", "dia": "sáb 2 ene 2027 · hora y lugar por confirmar", "txt": "Parrilla: recordar (sin hora ni lugar todavía).", "det": "WhatsApp «Manufactura VAC», Fredy Castillo (vía Chief 31 dic 8:25 AM, hora de Mérida)", "hasta": "2027-01-02T23:59:00-06:00"},
@@ -5412,6 +5420,16 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+  {
+    "id": "w-1231-0925-herrajes-herralum-nc",
+    "txt": "Herrajes Administración (9:05–9:25 AM): Moises Serrano pidió aplicar hoy las notas de crédito de Herralum antes de pagarle (cierre fiscal 2026, con Ileana). René (bodega/Almacén 3DV) y Carlos dijeron que ya quedaron aplicadas; Moises aclaró «Los de Estados de cuenta me refiero» (sin respuesta posterior).",
+    "det": "wa-hourly-2026-12-31-0928.md",
+    "urg": "amarillo",
+    "whatsapp": {
+      "chat": "Herrajes Administración",
+      "verificado": true
+    }
+  },
 
 {
  "id": "w-1231-0816-march-resumen",
@@ -13315,15 +13333,42 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {"id":"s-1231-pagos-hoy","urg":"rojo","txt":"Hoy jueves 31 vencen cuatro tarjetas: AmEx Platinum ••••6007 por $28,304.04, Volaris INVEX ••••3189 por $54,269.16, Volaris INVEX 2.0 ••••4110 por $3,612.50 y Scotia Travel Oro ••••9387 por $1,615.00. En Control de Gastos siguen sin marca de pago."},
-  {"id":"s-1231-rappi-scotia","urg":"rojo","txt":"Siguen sin marca de pago Scotiabank Infinite ••••1586 por $59,785.38 (venció el 28 dic) y RappiCard ••••7806 por $9,332.67 (venció ayer 30 dic). RappiCard confirmó un SPEI de $9,500.00 a la tarjeta ••••3313; confirma si ese pago cubre la ••••7806."},
-  {"id":"s-1231-duet-acuerdos","urg":"rojo","txt":"Claude Duet dejó listos dos mensajes: uno corto al equipo con los siete acuerdos de enero y otro para pedir la venta final de diciembre. Revísalos y mándalos; con esa cifra se recalculan las metas 2027 para el lunes 4 de enero."},
-  {"id":"s-1231-alumineros","urg":"amarillo","txt":"Hoy jueves 31 los alumineros trabajan solo hasta las 2:00 PM; el viernes 1 de enero es inhábil. Antes de las 2:00 PM, decide si Freddy aclara los días en $0 de Irving y Brayan y revisa con él los $200 que Armando Borges cree que le faltan."},
-  {"id":"s-1231-arely","urg":"amarillo","txt":"Hoy jueves 31 a las 2:00 PM, pide a Arely cuánto ahorra y cuánto se le paga, además de la foto de cada hora."},
-  {"id":"s-1231-deposito","urg":"amarillo","txt":"Hoy haz el depósito a Fernando Ruiz Santa Fe en Banamex, a nombre de Fernando Ruiz López, si aún no lo hiciste. También queda para hoy terminar la pasta de Fernando Puc y revisar el presupuesto 18546 de Lía Quintal por $2,300.00 antes de su trabajo de 10:00 AM a 12:00 PM."},
-  {"id":"s-1231-nrfm","urg":"amarillo","txt":"Mañana viernes 1 de enero vence la mensualidad de NRFM por $4,182.23, pero como es día inhábil la cobrará el lunes 4 de enero. Deja fondos desde primera hora."},
-  {"id":"s-1231-march","urg":"amarillo","txt":"Sigue pendiente responder a March si reconoces la conexión de Apple Internet Accounts a tu Hotmail del miércoles 30 a las 3:33 PM. Si no fuiste tú, pide que se revise y se quite ese acceso."}
-]
+  {
+    "id": "s-1231-10h-pagos-hoy",
+    "txt": "Hoy jueves 31 vencen cuatro tarjetas en Control de Gastos: Volaris INVEX Platino ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 Platino ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), más el aviso de March sobre el mínimo de $8,750 en Amex. Liquídalas antes del corte bancario de fin de año.",
+    "urg": "rojo"
+  },
+  {
+    "id": "s-1231-10h-rappi-scotia",
+    "txt": "Siguen sin marca de pago Scotiabank Infinite ••••1586 ($59,785.38, venció 28 dic) y RappiCard ••••7806 ($9,332.67, venció 30 dic; ya llegó correo de pago recibido ayer 6:56 PM). Marca «Pagada» si ya salieron.",
+    "urg": "rojo"
+  },
+  {
+    "id": "s-1231-10h-alumineros-herralum",
+    "txt": "Antes de las 2:00 PM de hoy (cierre de alumineros; mañana 1 ene es inhábil): confirma en Herrajes Administración que las notas de crédito de estados de cuenta de Herralum queden aplicadas hoy por cierre fiscal 2026, y recibe las cajas de regalo que trae Gabriel Canto.",
+    "urg": "amarillo"
+  },
+  {
+    "id": "s-1231-10h-duet-acuerdos",
+    "txt": "Revisa los dos mensajes listos de Claude Duet (siete acuerdos de enero para el equipo y venta final de diciembre de Herramax) y confirma si llegó el resto del pedido pagado que un cliente necesita hoy.",
+    "urg": "amarillo"
+  },
+  {
+    "id": "s-1231-10h-arely-deposito",
+    "txt": "Hoy a las 2:00 PM pide a Arely cuánto ahorra, cuánto se le paga y la foto de cada hora; si sigue pendiente, haz hoy el depósito a Fernando Ruiz Santa Fe (Banamex, a nombre de Fernando Ruiz López).",
+    "urg": "amarillo"
+  },
+  {
+    "id": "s-1231-10h-manana-pagos",
+    "txt": "Mañana viernes 1 de enero (inhábil) vencen HSBC e Inbursa y la mensualidad de NRFM ($4,182.23, que NRFM cobrará el lunes 4 sin recargo); programa HSBC e Inbursa hoy para evitar retrasos por festivo.",
+    "urg": "amarillo"
+  },
+  {
+    "id": "s-1231-10h-sueno-recuperacion",
+    "txt": "Ultrahuman marcó hoy 5h 34m de sueño (02:36–09:39) y Recovery 52 (HRV 78 ms, FC reposo 71 bpm): dosifica carga hoy y apunta a acostarte antes de la 1:00 AM; responde también a March sobre la conexión de Apple Internet Accounts en Hotmail y los movimientos del 30 dic.",
+    "urg": "verde"
+  }
+];
 
 const SALUD = {
   avisos: [
