@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 2:12 PM",
+  "updated": "Actualizado 3:05 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -326,14 +326,6 @@ const RECORDATORIOS = [
   "det": "WhatsApp chat «Ana Paola», ronda wa-hourly-2026-12-26-1235.md (sáb 26 dic 12:35 PM, hora de Mérida)",
   "hasta": "2027-01-14T23:59:00-06:00"
  },
- {
- "id": "r-1231-1400-arely-ahorro",
- "urg": "amarillo",
- "dia": "hoy jue 31 dic 2:00 PM",
- "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído jue 31 dic 12:13 PM (hora de Mérida)",
- "hasta": "2026-12-31T14:15:00-06:00"
-},
  {
   "id": "r-0112-1800-plinio-erika",
   "urg": "verde",
@@ -5364,6 +5356,33 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
 {
+ "id": "w-1231-1439-march-banamex-amex",
+ "prio": true,
+ "urg": "rojo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "March",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 2:39 PM",
+ "txt": "March informó que hoy a las 11:41 AM entró un depósito de $28,400 a Banamex ••••772 y a las 11:46 AM salió el mismo monto. Pregunta: «¿Fue tu pago de Amex (saldo $28,304.04) o lo revisamos?». Falta responderle.",
+ "det": "wa-hourly-2026-12-31-1428.md (terminó 2:49 PM, hora de Mérida)"
+},
+{
+ "id": "w-1231-1413-tia-gaby-llamada",
+ "urg": "amarillo",
+ "fecha": "2026-12-31",
+ "whatsapp": {
+  "chat": "Tia Gaby Nuevo",
+  "verificado": true,
+  "nota": "nombre exacto en la ronda de Chief"
+ },
+ "dia": "hoy jue 31 dic · 2:13 PM",
+ "txt": "Llamada perdida de Tía Gaby a las 2:13 PM (sin mensajes nuevos). Conviene devolverle la llamada.",
+ "det": "wa-hourly-2026-12-31-1428.md (terminó 2:49 PM, hora de Mérida)"
+},
+{
  "id": "w-1231-1235-diego-prestamo",
  "prio": true,
  "urg": "amarillo",
@@ -5374,8 +5393,8 @@ const WHATSAPP = [
   "nota": "nombre exacto en la ronda de Chief"
  },
  "dia": "hoy jue 31 dic · 12:09–12:35 PM",
- "txt": "Diego Herramax pidió un préstamo de hasta $3,500 para completar la colegiatura de su esposa. A las 12:14 PM respondiste «Si» a si se lo darían la próxima semana, y a las 12:32 PM «Sip». Propusiste 6 meses, unos 189 a la semana, o 3 meses, 325; a las 12:35 PM Diego eligió «A 6 Mau si se puede xfa». No hay respuesta posterior: falta confirmar el acuerdo y entregar el préstamo si se mantiene.",
- "det": "wa-hourly-2026-12-31-1328.md (terminó 2:06 PM, hora de Mérida)"
+ "txt": "Diego Herramax pidió un préstamo de hasta $3,500 para la colegiatura de su esposa a 6 meses (~$189/sem). A las 2:28 PM respondiste «Perfecto» y a las 2:33 PM enviaste la autorización a Lizeth (RH); queda entregar el préstamo la próxima semana.",
+ "det": "wa-hourly-2026-12-31-1428.md (terminó 2:49 PM, hora de Mérida)"
 },
 {
  "id": "w-1231-1143-plata-codigos",
@@ -13335,39 +13354,34 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-14h-pagos-hoy",
+  "id": "s-1231-15h-march-amex",
   "urg": "rojo",
-  "txt": "Hoy jueves 31, Control de Gastos diciembre sigue marcando por pagar Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Revisa que el pago de ••••3189 que INVEX confirmó a las 11:42 AM quede aplicado y no lo dupliques."
+  "txt": "Responde a March (2:39 PM) si la salida de $28,400 de Banamex ••••772 a las 11:46 AM corresponde al pago de AmEx Platinum ••••6007 ($28,304.04) o si debe revisarlo."
  },
  {
-  "id": "s-1231-14h-diego",
-  "urg": "amarillo",
-  "txt": "Diego Herramax eligió a las 12:35 PM pagar en 6 meses el préstamo de hasta $3,500 para la colegiatura de su esposa (unos 189 a la semana). Dijiste que se lo darían la próxima semana; falta confirmar el acuerdo."
- },
- {
-  "id": "s-1231-14h-banks",
+  "id": "s-1231-15h-pagos-hoy",
   "urg": "rojo",
-  "txt": "Confirma que reconoces los movimientos del 30 dic que señaló March: Santander $4,541.66, Openbank $10,075.81 y compra Scotiabank $917.40. También falta confirmar si fuiste tú quien conectó Apple Internet Accounts a Hotmail el 30 dic, y si pediste los cuatro códigos de Banco Plata de hoy entre 11:38 y 11:43 AM."
+  "txt": "Hoy jueves 31, Control de Gastos diciembre sigue marcando por pagar Volaris INVEX ••••3189 ($54,269.16 — confirma aplicación del pago avisado a las 11:42 AM), AmEx ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-1231-14h-manana",
+  "id": "s-1231-15h-seguridad",
+  "urg": "rojo",
+  "txt": "Confirma que reconoces los movimientos del 30 dic señalados por March (Santander $4,541.66, Openbank $10,075.81 a ••••3706 y compra Scotiabank $917.40), el acceso de Apple Internet Accounts en Hotmail (30 dic 3:33 PM) y los 4 códigos de Banco Plata de hoy (11:38–11:43 AM)."
+ },
+ {
+  "id": "s-1231-15h-tia-gaby",
   "urg": "amarillo",
-  "txt": "Mañana viernes 1 de enero es inhábil. HSBC ••••5670 recordó hoy el pago de $3,345.62 con límite el 3 de enero, y March dijo que HSBC e Inbursa vencen mañana. El FIX de hoy es 20.0343."
+  "txt": "Devuelve la llamada perdida a Tía Gaby (2:13 PM en WhatsApp)."
  },
  {
-  "id": "s-1231-14h-sabado",
+  "id": "s-1231-15h-manana-pagos",
   "urg": "amarillo",
-  "txt": "Para el sábado 2 de enero, Ángeles reportó solo a Armando en Alpina y a Cochito, Enrique y Emmanuel en el seminario mayor; Yatziri escribió José en lugar de Cochito. La visita para revisar el domo en C. 43 216, San Antonio Cucul, sigue sin confirmación de VAC."
+  "txt": "Mañana viernes 1 de enero es inhábil y vencen HSBC ••••5670 ($3,345.62), Inbursa y el recordatorio de TC Costco (9:00 AM en calendario); conviene dejarlos programados hoy."
  },
  {
-  "id": "s-1231-14h-duet",
-  "urg": "amarillo",
-  "txt": "Antes de mañana, 1 de enero, revisa los dos mensajes de Claude Duet para el equipo: los acuerdos de enero y la solicitud de la venta final de diciembre."
- },
- {
-  "id": "s-1231-14h-salud",
+  "id": "s-1231-15h-salud",
   "urg": "verde",
-  "txt": "Esta madrugada dormiste de 02:36 a 09:51 según Ultrahuman (5 h 46 min) y tu recuperación de hoy es 57. Procura acostarte hoy antes de la 1:00 AM aunque sea fin de año."
+  "txt": "Whoop marca 78% de recuperación (6h 52m), pero Ultrahuman sigue en 57 (5h 46m, acostado 2:36 AM) y Oura aún no calcula el 31 dic: abre la app de Oura para sincronizar y procura acostarte antes de la 1:00 AM."
  }
 ];
 
