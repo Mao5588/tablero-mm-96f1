@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 8:06 AM",
+ "updated": "Actualizado 9:10 AM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -801,6 +801,37 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+{
+ "id": "c-0101-0840-cfe-cfemail",
+ "urg": "amarillo",
+ "de": "CFE (cfecontigo@cfe.mx)",
+ "cuenta": "Hotmail",
+ "cuando": "hoy vie 1 ene, 8:40 AM · sin leer",
+ "asunto": "Confirmación de Alta en CFEMail",
+ "porque": "CFE pide confirmar el registro del servicio CFEMail para recibir avisos de facturación y vencimiento; si tú no lo solicitaste, basta con no confirmarlo.",
+ "link": "https://outlook.live.com/mail/0/inbox",
+ "outlook": {
+  "cuenta": "mau5588@hotmail.com",
+  "conector": "user-Outlook",
+  "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgV0ggAA"
+ }
+},
+{
+ "id": "c-0101-0832-whoop-login",
+ "urg": "amarillo",
+ "de": "WHOOP (support@whoop.com)",
+ "cuenta": "Gmail mau5588 (+ Hotmail)",
+ "cuando": "hoy vie 1 ene, 8:32 AM · sin leer",
+ "asunto": "Alerta de inicio de sesión, ¿Fuiste tú?",
+ "porque": "Aviso de inicio de sesión en tu cuenta de WHOOP a las 8:32 AM (justo tras el código de verificación; probablemente fue Chess/Personal reconectando sesión, pero conviene verificar si lo reconoces).",
+ "link": "https://mail.google.com/mail/u/0/#inbox/1a2d1ab0ce84a540",
+ "gmail": {
+  "cuenta": "mau5588@gmail.com",
+  "conector": "user-Gmail",
+  "threadId": "1a2d1ab0ce84a540",
+  "messageId": "1a2d1ab0ce84a540"
+ }
+},
 {
  "id": "c-0101-0502-amex-recordatorio",
  "urg": "amarillo",
@@ -13412,32 +13443,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-0806-venta-final",
-  "txt": "Hoy viernes 1 de enero Claude Duet pide la venta final de diciembre, neta y solo de la tienda: de esa cifra salen las metas 2027 del lunes 4. Los siete acuerdos al equipo quedan para mañana sábado 2."
+  "id": "s-0101-0910-ver-mary",
+  "txt": "Hoy al levantarte quedaste de ir a ver a Mary (chat Mary Llamadas, 1:18 AM); también tienes un audio suyo de 24 s del 31 dic sin escuchar."
  },
  {
-  "id": "s-0101-0806-vencidos-31",
-  "txt": "Hoy revisa si ya quedaron pagadas las tarjetas que vencían ayer 31 dic: AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Siguen «por pagar» en Control de Gastos."
+  "id": "s-0101-0910-venta-final",
+  "txt": "Hoy viernes 1 de enero Claude Duet pide la venta final de diciembre para sacar las metas 2027 del lunes 4; el mensaje de los siete acuerdos al equipo queda para mañana sábado 2."
  },
  {
-  "id": "s-0101-0806-costco",
-  "txt": "Hoy a las 9:00 AM el calendario tiene «Pagar TC — Costco». En enero, Costco Banamex ••••4862 vence el martes 5 ($2,665.85)."
+  "id": "s-0101-0910-vencidos-31",
+  "txt": "Hoy confirma si ya se pagaron las tarjetas que vencían ayer 31 dic: AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), que siguen «por pagar» en Control de Gastos."
  },
  {
-  "id": "s-0101-0806-hsbc-9904",
-  "txt": "Mañana sábado 2 de enero vence HSBC Viva Plus ••••9904 de Juan ($3,090.57). Conviene dejarla pagada antes del sábado."
+  "id": "s-0101-0910-hsbc-9904",
+  "txt": "Mañana sábado 2 de enero vence HSBC Viva Plus ••••9904 de Juan ($3,090.57); conviene dejarla pagada desde hoy."
  },
  {
-  "id": "s-0101-0806-domingo-3",
-  "txt": "El domingo 3 de enero vencen HSBC Viva Plus ••••5670 ($1,475.93) y Aeroméxico Horizon ••••6603 ($22,607.46). Conviene dejarlas pagadas antes del fin de semana."
+  "id": "s-0101-0910-cfemail",
+  "txt": "Hoy a las 8:40 AM llegó a Hotmail el correo «Confirmación de Alta en CFEMail» de CFE pidiendo confirmar tu registro si tú lo solicitaste."
  },
  {
-  "id": "s-0101-0806-cotizaciones",
-  "txt": "Mañana sábado 2 de enero a las 10:00 AM está el pendiente urgente de hacer una respuesta guardada con la información para las cotizaciones y revisarla con Yatz y Lizeth."
+  "id": "s-0101-0910-cotizaciones",
+  "txt": "Mañana sábado 2 de enero a las 10:00 AM tienes el pendiente de crear la respuesta guardada con información para cotizaciones y revisarla con Yatz y Lizeth."
  },
  {
-  "id": "s-0101-0806-nrfm",
-  "txt": "La mensualidad NRFM de $4,182.23 vencía hoy 1 de enero; como es día inhábil bancario, NRFM avisó que la cobrará el lunes 4 de enero. Ten fondos desde primera hora de ese día."
+  "id": "s-0101-0910-sueter-veronica",
+  "txt": "Pendiente recoger tu suéter rojo con Verónica (confirmó hoy 1:38 AM en el chat Wi que ella lo agarró)."
  }
 ];
 const SALUD = {
