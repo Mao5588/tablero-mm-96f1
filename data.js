@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 11:10 PM",
+ "updated": "Actualizado 8:06 AM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13410,31 +13410,31 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-0715-vencidos-31",
-  "txt": "Hoy viernes 1 de enero revisa si ya quedaron pagadas las tarjetas que vencían ayer 31 dic: AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Siguen «por pagar» en Control de Gastos."
+  "id": "s-0101-0806-venta-final",
+  "txt": "Hoy viernes 1 de enero Claude Duet pide la venta final de diciembre, neta y solo de la tienda: de esa cifra salen las metas 2027 del lunes 4. Los siete acuerdos al equipo quedan para mañana sábado 2."
  },
  {
-  "id": "s-0101-0715-confirmar-amex",
-  "txt": "Antes de pagar otra vez AmEx Platinum ••••6007, confirma a March si la salida de $28,400 de Banamex terminación 772 del jueves 31 fue ese pago. Hoy a las 5:02 AM AmEx mandó otro recordatorio de pago de la terminación 446007."
+  "id": "s-0101-0806-vencidos-31",
+  "txt": "Hoy revisa si ya quedaron pagadas las tarjetas que vencían ayer 31 dic: AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Siguen «por pagar» en Control de Gastos."
  },
  {
-  "id": "s-0101-0715-hsbc-9904",
-  "txt": "Mañana sábado 2 de enero vence HSBC Viva Plus ••••9904 de Juan ($3,090.57). El archivo de enero pide pagarla antes porque cae en sábado."
- },
- {
-  "id": "s-0101-0715-domingo-3",
-  "txt": "El domingo 3 de enero vencen HSBC Viva Plus ••••5670 ($1,475.93) y Aeroméxico Horizon ••••6603 ($22,607.46). Conviene dejarlas pagadas antes del fin de semana."
- },
- {
-  "id": "s-0101-0715-costco",
+  "id": "s-0101-0806-costco",
   "txt": "Hoy a las 9:00 AM el calendario tiene «Pagar TC — Costco». En enero, Costco Banamex ••••4862 vence el martes 5 ($2,665.85)."
  },
  {
-  "id": "s-0101-0715-llamadas",
-  "txt": "Hoy puedes devolver las llamadas perdidas del jueves 31 de Jose Sabido, Mary Llamadas y Tía Gaby, y escuchar el audio de 24 segundos que Mary envió ese día a las 3:32 PM."
+  "id": "s-0101-0806-hsbc-9904",
+  "txt": "Mañana sábado 2 de enero vence HSBC Viva Plus ••••9904 de Juan ($3,090.57). Conviene dejarla pagada antes del sábado."
  },
  {
-  "id": "s-0101-0715-nrfm",
+  "id": "s-0101-0806-domingo-3",
+  "txt": "El domingo 3 de enero vencen HSBC Viva Plus ••••5670 ($1,475.93) y Aeroméxico Horizon ••••6603 ($22,607.46). Conviene dejarlas pagadas antes del fin de semana."
+ },
+ {
+  "id": "s-0101-0806-cotizaciones",
+  "txt": "Mañana sábado 2 de enero a las 10:00 AM está el pendiente urgente de hacer una respuesta guardada con la información para las cotizaciones y revisarla con Yatz y Lizeth."
+ },
+ {
+  "id": "s-0101-0806-nrfm",
   "txt": "La mensualidad NRFM de $4,182.23 vencía hoy 1 de enero; como es día inhábil bancario, NRFM avisó que la cobrará el lunes 4 de enero. Ten fondos desde primera hora de ese día."
  }
 ];
@@ -14563,6 +14563,16 @@ const SEGURIDAD = [
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
 {
+ "id": "cd-Resumen-matutino-20270101",
+ "txt": "🤖 Pedir hoy la venta final de diciembre, de la que salen las metas 2027 del lunes 4, y mandar los acuerdos al equipo mañana sábado 2; confirmar si llegó el material que falta de un pedido pagado de diciembre, y revisar asuntos personales con fecha del 2 al 4 de enero. — Claude Duet · Resumen de la mañana · Entregado (vie 1 ene 2027, 8:01 AM Mérida; act. 8:03 AM).",
+ "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-01 · lectura vie 1 ene 2027, 8:06 AM Mérida",
+ "fecha": "2027-01-01",
+ "sec": "urgente",
+ "urg": "rojo",
+ "src": "Trabajin · Claude Duet",
+ "link": null
+},
+{
  "id": "cd-Avisos-del-dia-20261231",
  "txt": "🤖 Revisar en la app de Plaud el aviso de acceso sin permiso a su nube, que tocó algunos archivos de tu espacio; no uses el enlace del correo. — Claude Duet · Avisos del día · Entregado (jue 31 dic 2026, 7:22 PM Mérida; act. 7:24 PM).",
  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-31 · lectura 31 dic 2026, 8:04 PM Mérida",
@@ -14584,8 +14594,8 @@ const URGENTES = [
 },
 {
  "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
- "txt": "🤖 Revisar y mandar los dos mensajes listos: uno corto al equipo con los siete acuerdos de enero, y otro para pedir la venta final de diciembre, neta y solo de la tienda; no se ve que se hayan mandado, y con esa cifra se recalculan las metas 2027 para el lunes 4 de enero. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (jue 31 dic 2026, 8:01 AM Mérida; act. 8:04 AM).",
- "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-31 · actualizado 31 dic 2026, 8:04 AM Mérida",
+ "txt": "🤖 Revisar y mandar los dos mensajes: el que pide la venta final de diciembre es para hoy viernes 1, y el de los siete acuerdos para el equipo es para el sábado 2. No se ve que se hayan mandado. Las metas 2027 del lunes 4 dependen de esa cifra. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (vie 1 ene 2027, 7:59 AM Mérida; act. 8:03 AM).",
+ "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-01 · actualizado vie 1 ene 2027, 8:03 AM Mérida",
  "fecha": "2026-12-30",
  "sec": "urgente",
  "urg": "rojo",
