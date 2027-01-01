@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 12:13 PM",
+ "updated": "Actualizado 1:07 PM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -56,8 +56,8 @@ const RECORDATORIOS = [
  "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
  "hasta": "2027-01-08T09:30:00-06:00"
 },
- {"id":"r-0101-ver-mary","prio":true,"urg":"rojo","dia":"Vie 1 ene","txt":"Al levantarte: ir a ver a Mary","det":"Mary Llamadas, WhatsApp 1:18 AM (vía Chief)","hasta":"2027-01-01T23:59:00-06:00"},
- {"id":"r-0101-sueter-rojo-veronica","prio":true,"urg":"amarillo","dia":"Vie 1 ene","txt":"Recoger el suéter rojo con Verónica","det":"Chat Wi, 1:38 AM (vía Chief)","hasta":"2027-01-03T23:59:00-06:00"},
+ {"id":"r-0101-ver-mary","prio":true,"urg":"rojo","dia":"Vie 1 ene","txt":"Ir a ver a Mary hoy (respondió a las 12:35 PM «Acabo de despertar»; falta acordar hora y lugar)","det":"Mary Llamadas, WhatsApp 12:35 PM (wa-hourly-2027-01-01-1229.md)","hasta":"2027-01-01T23:59:00-06:00"},
+ {"id":"r-0101-sueter-rojo-veronica","prio":true,"urg":"rojo","dia":"Vie 1 ene · 12:00 PM","txt":"Pasar por tu suéter rojo a casa de tu papá (recordatorio urgente de hoy 12:00 PM; Verónica lo guardó)","det":"Recordatorios + chat Wi (wa-hourly-2027-01-01-1229.md)","hasta":"2027-01-03T23:59:00-06:00"},
  {
   "id": "r-1231-pastillas-tomadas",
   "prio": true,
@@ -5402,6 +5402,35 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+{
+ "id": "w-0101-1235-mary-desperto",
+ "prio": true,
+ "urg": "rojo",
+ "fecha": "2027-01-01",
+ "whatsapp": {
+  "chat": "Mary Llamadas",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy vie 1 ene · 12:35 PM",
+ "txt": "Mary Llamadas (12:35 PM): respondió «Acabo de despertar» a tus mensajes de las 12:03 PM («Hello», «Stas?»). Sigue abierto el plan de ir a verla hoy (y su audio anterior de 24 s del 31 dic).",
+ "det": "wa-hourly-2027-01-01-1229.md (terminó 12:39 PM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
+{
+ "id": "w-0101-1148-rayo-mcqueen",
+ "urg": "amarillo",
+ "fecha": "2027-01-01",
+ "whatsapp": {
+  "chat": "Mendicuti Enseñat Arjona",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy vie 1 ene · 11:48 AM",
+ "txt": "Mendicuti Enseñat Arjona (11:48 AM): Eddie Manuel escribió «Cuando quieran que vengan por el rayo McQueen ☺️» (invitación abierta al grupo, sin hora ni destinatario específico).",
+ "det": "wa-hourly-2027-01-01-1229.md (terminó 12:39 PM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
 {
  "id": "w-0101-1028-edy-smol-borrador",
  "prio": true,
@@ -13466,36 +13495,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-1213-mary",
-  "txt": "Hoy viernes 1 de enero ve a ver a Mary, como le dijiste a la 1:18 AM, y escucha su audio de 24 segundos del 31 dic."
+  "id": "s-0101-1307-mary",
+  "txt": "Hoy viernes 1 de enero coordina con Mary para ir a verla: respondió «Acabo de despertar» a las 12:35 PM (y sigue pendiente escuchar su audio de 24 s del 31 dic)."
  },
  {
-  "id": "s-0101-1213-venta-final",
-  "txt": "Hoy revisa el mensaje de Claude Duet que pide la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca mandar los acuerdos al equipo."
+  "id": "s-0101-1307-sueter",
+  "txt": "Hoy viernes 1 de enero pasa por tu suéter rojo a casa de tu papá (tenías recordatorio urgente a las 12:00 PM; Verónica lo guardó)."
  },
  {
-  "id": "s-0101-1213-pagos-ayer",
-  "txt": "Hoy confirma en tus bancos los pagos que vencieron ayer 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50), Scotia Travel Oro ••••9387 ($1,615.00) y AmEx Platinum ••••6007 ($28,304.04). American Express avisó a las 10:44 AM de un pago de $28,400.00 en proceso de débito."
+  "id": "s-0101-1307-venta-final",
+  "txt": "Hoy revisa el pendiente de Claude Duet para pedir la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca mandar los acuerdos al equipo."
  },
  {
-  "id": "s-0101-1213-hsbc",
-  "txt": "Deja pagada hoy o mañana la HSBC Viva Plus ••••9904 de Juan ($3,090.57), que vence mañana sábado 2 de enero."
+  "id": "s-0101-1307-pagos-ayer",
+  "txt": "Hoy confirma en tus bancos los pagos que vencieron el 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50), Scotia Travel Oro ••••9387 ($1,615.00) y AmEx Platinum ••••6007 ($28,304.04; AmEx avisó pago de $28,400.00 en proceso)."
  },
  {
-  "id": "s-0101-1213-domingo",
-  "txt": "El domingo 3 de enero vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
+  "id": "s-0101-1307-hsbc",
+  "txt": "Deja pagada hoy o mañana la HSBC Viva Plus ••••9904 ($3,090.57), que vence mañana sábado 2 de enero."
  },
  {
-  "id": "s-0101-1213-borrador-edy",
-  "txt": "Revisa hoy el chat «Mauricio USA»: el aviso del video de Edy Smol sigue como borrador sin enviar, según la ronda de WhatsApp de las 11:28 AM."
+  "id": "s-0101-1307-cotizaciones",
+  "txt": "Mañana sábado 2 de enero a las 10:00 AM crea y revisa la respuesta guardada con información para cotizaciones, y confirma la logística del asador (Fredy Castillo) y el domo en San Antonio Cucul."
  },
  {
-  "id": "s-0101-1213-cotizaciones",
-  "txt": "Mañana sábado 2 de enero a las 10:00 AM crea la respuesta guardada con información para cotizaciones y revísala con Yatz y Lizeth."
- },
- {
-  "id": "s-0101-1213-sueno",
-  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Oura, anoche te acostaste a la 1:42 AM y despertaste a las 11:53 AM (8.6 horas de sueño)."
+  "id": "s-0101-1307-sueno",
+  "txt": "Esta noche procura acostarte antes de la 1:00 AM (anoche te dormiste ~1:45 AM según Oura y Ultrahuman) y aprovecha tu recuperación alta de hoy (Ultrahuman 88, Oura 83, Whoop 81%) para sumar actividad."
  }
 ]
 const SALUD = {
