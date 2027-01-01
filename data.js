@@ -40,6 +40,9 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {"id":"r-0101-comida-tia","prio":true,"urg":"amarillo","dia":"Vie 1 ene","txt":"Comida en casa de tía (sin hora exacta)","det":"Grupo Club privee, Verónica 1:31 PM (vía Chief)","hasta":"2027-01-01T23:59:00-06:00"},
+ {"id":"r-0101-1700-playa-cena","prio":true,"urg":"amarillo","dia":"Vie 1 ene, 5–6 PM","txt":"Playa a cenar","det":"Grupo Club privee, Mary 1:17 PM (vía Chief)","hasta":"2027-01-01T23:59:00-06:00"},
+ {"id":"r-0102-playa-dia","prio":true,"urg":"verde","dia":"Sáb 2 ene","txt":"Playa todo el día","det":"Grupo Club privee, Mary 1:17 PM (vía Chief)","hasta":"2027-01-02T23:59:00-06:00"},
 {
  "id": "r-0108-0900-tc-inbursa-juan",
  "urg": "verde",
