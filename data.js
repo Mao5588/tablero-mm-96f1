@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 9:10 AM",
+ "updated": "Actualizado 10:10 AM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -17,14 +17,14 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek vie 1 ene 9:20 AM (inversor 53423E0096, deviceTime 2027-01-01 09:20:37): PV 6719 W, casa 318 W, exportando a la red 6,267 W · batería 0 W, SOC 100%, 54.4 V · hoy 7.4/6.4/6.2 (gen/cons/exp), descarga 0, de red 5.4, carga 0.5",
-  leido: "Chess · Luxpowertek vie 1 ene 9:20 AM (Ene oficial vista Año 7.0/6.4/5.8/0)",
-  hoy:  { generado: 7.4, consumido: 6.4, exportada: 6.2, descargada: 0, nota: "Chess · Luxpowertek vie 1 ene 9:20 AM: hoy 7.4/6.4/6.2 (gen/cons/exp), descarga 0, de red 5.4, carga 0.5 · PV 6719 W, casa 318 W, exportando a la red 6,267 W, SOC 100%, 54.4 V." },
+  fuente: "Chess · Luxpowertek vie 1 ene 10:09 AM (inversor 53423E0096, deviceTime 2027-01-01 10:09:00): PV 8320 W, casa 384 W, exportando a la red 7,732 W · batería 0 W, SOC 100%, 53.7 V · hoy 13.5/6.7/11.8 (gen/cons/exp), descarga 0, de red 5.4, carga 0.5",
+  leido: "Chess · Luxpowertek vie 1 ene 10:09 AM (Ene oficial vista Año 12.8/6.7/11.3/0)",
+  hoy:  { generado: 13.5, consumido: 6.7, exportada: 11.8, descargada: 0, nota: "Chess · Luxpowertek vie 1 ene 10:09 AM: hoy 13.5/6.7/11.8 (gen/cons/exp), descarga 0, de red 5.4, carga 0.5 · PV 8320 W, casa 384 W, exportando a la red 7,732 W, SOC 100%, 53.7 V." },
   ayer: { generado: 48.6, consumido: 16.0, exportada: 42.7, descargada: 0, nota: "jue 31 dic, día cerrado (Chess, lectura 1 ene 6:40 AM): gen 48.6 / cons 16.0 / exp 42.7 / descarga 0, de red 11.3, carga 1.2." },
-  mesActual:   { nombre: "Enero", dias: "1–1", gen: 7.0, cons: 6.4, exportada: 5.8, bateriaDescargada: 0, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess vie 1 ene 9:20 AM: producción 7.0 / consumo 6.4 / exportada 5.8 / descarga 0; Datos → Energía días 1–1 importado 5.4 / batería cargada 0.5. No se suman los días." },
+  mesActual:   { nombre: "Enero", dias: "1–1", gen: 12.8, cons: 6.7, exportada: 11.3, bateriaDescargada: 0, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess vie 1 ene 10:09 AM: producción 12.8 / consumo 6.7 / exportada 11.3 / descarga 0; Datos → Energía días 1–1 importado 5.4 / batería cargada 0.5. No se suman los días." },
   mesAnterior: { nombre: "Diciembre", dias: "1–31", gen: 1352.2, cons: 866.5, exportada: 1103.7, bateriaDescargada: 1.1, nota: "totales oficiales finales Luxpowertek vista Año (mes 12), leídos por Chess vie 1 ene 6:40 AM: producción 1352.2 / consumo 866.5 / exportada 1103.7 / descarga 1.1; de la red 649.8 / carga 38.3 (suma diaria de Energía). Diciembre cerrado." },
   porDia: [
-    { dia: 1, gen: 7.4, cons: 6.4, exportada: 6.2, descargada: 0, enCurso: true },
+    { dia: 1, gen: 13.5, cons: 6.7, exportada: 11.8, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
@@ -180,7 +180,7 @@ const RECORDATORIOS = [
  {
   "id": "r-0101-hsbc-inbursa",
   "urg": "amarillo",
-  "dia": "mañana vie 1 ene 2027",
+  "dia": "hoy vie 1 ene 2027",
   "txt": "Vencen las tarjetas HSBC e Inbursa.",
   "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
   "hasta": "2027-01-01T23:59:00-06:00"
@@ -345,7 +345,7 @@ const RECORDATORIOS = [
  {
   "id": "r-0101-0900-tc-costco",
   "urg": "verde",
-  "dia": "mañana vie 1 ene 2027 9:00 AM",
+  "dia": "hoy vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
   "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
@@ -13443,32 +13443,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-0910-ver-mary",
-  "txt": "Hoy al levantarte quedaste de ir a ver a Mary (chat Mary Llamadas, 1:18 AM); también tienes un audio suyo de 24 s del 31 dic sin escuchar."
+  "id": "s-0101-1010-ver-mary",
+  "txt": "Hoy viernes 1 de enero quedaste de ir a ver a Mary al levantarte (chat Mary Llamadas, 1:18 AM); también sigue sin escucharse su audio de 24 s del 31 dic."
  },
  {
-  "id": "s-0101-0910-venta-final",
-  "txt": "Hoy viernes 1 de enero Claude Duet pide la venta final de diciembre para sacar las metas 2027 del lunes 4; el mensaje de los siete acuerdos al equipo queda para mañana sábado 2."
+  "id": "s-0101-1010-venta-final",
+  "txt": "Hoy Claude Duet pide la venta final de diciembre, de la que salen las metas 2027 del lunes 4; el mensaje de los siete acuerdos al equipo queda para mañana sábado 2."
  },
  {
-  "id": "s-0101-0910-vencidos-31",
+  "id": "s-0101-1010-vencidos-31",
   "txt": "Hoy confirma si ya se pagaron las tarjetas que vencían ayer 31 dic: AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), que siguen «por pagar» en Control de Gastos."
  },
  {
-  "id": "s-0101-0910-hsbc-9904",
+  "id": "s-0101-1010-hsbc-9904",
   "txt": "Mañana sábado 2 de enero vence HSBC Viva Plus ••••9904 de Juan ($3,090.57); conviene dejarla pagada desde hoy."
  },
  {
-  "id": "s-0101-0910-cfemail",
-  "txt": "Hoy a las 8:40 AM llegó a Hotmail el correo «Confirmación de Alta en CFEMail» de CFE pidiendo confirmar tu registro si tú lo solicitaste."
+  "id": "s-0101-1010-costco",
+  "txt": "El domingo 3 de enero vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93). El aviso de calendario de Costco era hoy a las 9:00 AM, dos días antes del vencimiento."
  },
  {
-  "id": "s-0101-0910-cotizaciones",
+  "id": "s-0101-1010-cotizaciones",
   "txt": "Mañana sábado 2 de enero a las 10:00 AM tienes el pendiente de crear la respuesta guardada con información para cotizaciones y revisarla con Yatz y Lizeth."
  },
  {
-  "id": "s-0101-0910-sueter-veronica",
-  "txt": "Pendiente recoger tu suéter rojo con Verónica (confirmó hoy 1:38 AM en el chat Wi que ella lo agarró)."
+  "id": "s-0101-1010-sueter-veronica",
+  "txt": "Sigue pendiente recoger tu suéter rojo con Verónica (ella confirmó que lo agarró, chat Wi, 1:38 AM)."
  }
 ];
 const SALUD = {
