@@ -40,6 +40,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {"id": "r-0101-pastillas-tomadas", "prio": true, "urg": "verde", "dia": "hoy vie 1 ene · 2:57 PM", "txt": "✅ Ya tomé mis pastillas (vie 1 ene, 2:57 PM).", "det": "Avisado por Mauricio en Grok Bot, vie 1 ene 2:57 PM (hora de Mérida)", "hasta": "2027-01-01T23:59:00-06:00"},
  {
   "id": "r-0102-cumple-cinthia-lopez",
   "urg": "verde",
