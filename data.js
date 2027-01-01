@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 5:04 PM",
+  "updated": "Actualizado 6:03 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5360,19 +5360,18 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
  {
-  "id": "w-1231-1645-fredy-encuentro",
-  "urg": "rojo",
+  "id": "w-1231-1726-veronica-llaves",
+  "urg": "amarillo",
   "prio": true,
   "fecha": "2026-12-31",
   "whatsapp": {
-   "chat": "Fredy Castillo",
+   "chat": "Match Veronica Mendicuti",
    "verificado": true,
    "nota": "nombre exacto según Chief"
   },
-  "dia": "hoy jue 31 dic · 4:45 PM",
-  "txt": "Fredy Castillo confirmó que tiene llaves de la oficina y a las 4:45 PM preguntó «Dónde te veo». Propuso la Farmacia Guadalajara sobre la calle 60 o el Walmart de la 60 (donde antes estaba Costco); falta que le indiques el lugar.",
-  "det": "wa-hourly-2026-12-31-1625.md (terminó 4:51 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
+  "dia": "hoy jue 31 dic · 5:00–5:26 PM",
+  "txt": "A las 5:00 PM le escribiste «Stas?» a Verónica; a las 5:01 PM le mandaste una foto de varias llaves y «Fui a casa de tía», y a las 5:02 PM «Solo te pasé a dejar eso». A las 5:26 PM ella respondió «??». No hay respuesta tuya después: falta contestarle.",
+  "det": "wa-hourly-2026-12-31-1731.md (terminó 5:49 PM, hora de Mérida)"
  },
  {
   "id": "w-1231-1629-mauyjuan-rh-reja",
@@ -5397,9 +5396,9 @@ const WHATSAPP = [
    "verificado": true,
    "nota": "nombre exacto según Chief"
   },
-  "dia": "hoy jue 31 dic · 3:28–3:32 PM",
-  "txt": "Mary Llamadas comentó que el fin de año en Berel estuvo intenso y a las 3:32 PM envió un mensaje de voz de 24 segundos. Falta escucharlo y decidir si respondes.",
-  "det": "wa-hourly-2026-12-31-1522.md (terminó 3:41 PM, hora de Mérida)"
+  "dia": "hoy jue 31 dic · 3:32 PM y llamada perdida 5:41 PM",
+  "txt": "Mary Llamadas envió a las 3:32 PM un mensaje de voz de 24 segundos, que sigue sin escucharse (el micrófono sigue verde). A las 5:41 PM hubo una llamada perdida suya. Puedes escuchar el audio y devolverle la llamada.",
+  "det": "wa-hourly-2026-12-31-1731.md (terminó 5:49 PM, hora de Mérida)"
  },
  {
   "id": "w-1231-1439-march-banamex-amex",
@@ -13381,44 +13380,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-fredy-encuentro-17h",
-  "urg": "rojo",
-  "txt": "Respóndele hoy a Fredy Castillo, que a las 4:45 PM preguntó dónde se ven: elige entre la Farmacia Guadalajara sobre la calle 60 y el Walmart de la 60, y revisa también la pregunta sobre RH y la reja en Mau y Juan."
- },
- {
-  "id": "s-1231-pagos-hoy-17h",
+  "id": "s-1231-pagos-hoy-18h",
   "urg": "rojo",
   "txt": "Antes de cerrar hoy jueves 31, confirma los pagos de Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), que Control de Gastos muestra venciendo hoy y sin marca de pago."
  },
  {
-  "id": "s-1231-amex-march-17h",
+  "id": "s-1231-amex-march-18h",
   "urg": "rojo",
   "txt": "Antes de pagar otra vez AmEx Platinum ••••6007 ($28,304.04, vence hoy), revisa por qué salieron $28,400 de Banamex ••••772 a las 11:46 AM y respóndele a March."
  },
  {
-  "id": "s-1231-inbursa-recogida-17h",
+  "id": "s-1231-veronica-18h",
   "urg": "amarillo",
-  "txt": "Si aún no recogiste la tarjeta Súper Crédito Inbursa, recuerda que hoy 31 de diciembre es el último día para recogerla en la sucursal Yucatán Mérida; de lo contrario se cancela la Inbursa Sam’s Club."
+  "txt": "Contéstale hoy a Verónica: a las 5:26 PM respondió «??» después de que le dejaste las llaves en casa de tu tía."
  },
  {
-  "id": "s-1231-cierre-herralum-17h",
+  "id": "s-1231-mary-llamada-18h",
   "urg": "amarillo",
-  "txt": "Cierra hoy el tema fiscal de Herralum: confirma con Moises Serrano o Ileana que todas las notas de crédito quedaron aplicadas antes del pago, porque Carlos solo confirmó explícitamente las de herraje europeo."
+  "txt": "Escucha el audio de 24 segundos de Mary Llamadas (3:32 PM) y devuélvele la llamada perdida de las 5:41 PM; también sigue pendiente la llamada perdida de Tía Gaby (2:13 PM)."
  },
  {
-  "id": "s-1231-cena-manana-17h",
+  "id": "s-1231-rh-reja-18h",
   "urg": "amarillo",
-  "txt": "Para la cena de hoy con «Viaje a San Francisco», no compres más postre: Diana dijo que ya hay varias cosas. Mañana viernes 1 de enero es inhábil y empiezan las publicaciones de enero de VA Circuito; revisa hoy el calendario de contenido que compartió Saul en REDES VA PRIVADO."
+  "txt": "En Mau y Juan sigue sin respuesta la pregunta de las 4:29 PM sobre si hay alguien en RH y el aviso de la reja abierta."
  },
  {
-  "id": "s-1231-llamadas-17h",
+  "id": "s-1231-inbursa-recogida-18h",
   "urg": "amarillo",
-  "txt": "Escucha hoy el audio de 24 segundos de Mary Llamadas (3:32 PM) o devuélvele la llamada perdida a Tía Gaby (2:13 PM); los dos pendientes siguen sin respuesta."
+  "txt": "Si aún no recogiste la tarjeta Súper Crédito Inbursa, hoy 31 de diciembre es el último día para recogerla en la sucursal Yucatán Mérida; de lo contrario se cancela la Inbursa Sam’s Club."
  },
  {
-  "id": "s-1231-salud-17h",
+  "id": "s-1231-manana-pagos-18h",
+  "urg": "amarillo",
+  "txt": "Mañana viernes 1 de enero vencen HSBC e Inbursa, y es día inhábil. El calendario tiene a las 9:00 AM el aviso de pagar la TC Costco."
+ },
+ {
+  "id": "s-1231-salud-18h",
   "urg": "verde",
-  "txt": "Ultrahuman registró 5 h 46 min de sueño y recuperación 57 hoy: en Año Nuevo intenta recuperarte y el 1 de enero abre Oura para sincronizar, porque Oura todavía no ha calculado los datos del 31 de diciembre."
+  "txt": "Ultrahuman registró hoy 5 h 46 min de sueño y recuperación 57. Oura todavía no calcula la noche del 31 de diciembre: se calcula al abrir la app y sincronizar."
  }
 ];
 
@@ -14491,6 +14490,7 @@ const DOCUMENTOS = [
 
 /* 🔐 SEGURIDAD Y CUENTAS (se ignoró phishing: casinos, préstamos, MyChart falso, MyCloudStorage, Mercadona) */
 const SEGURIDAD = [
+  {"id": "x-1231-1755-plaud-incidente", "urg": "amarillo", "txt": "Plaud avisó el jue 31 dic a las 5:55 PM que ciertos archivos de tu espacio personal de Plaud se vieron afectados por un incidente de ciberseguridad: el 15 dic detectaron actividad no autorizada en una parte limitada de su almacenamiento AWS. Dicen que no hay evidencia de uso indebido y que los dispositivos siguen seguros.", "det": "jue 31 dic, 5:55 PM Mérida (Hotmail, sin leer) · revisa el aviso en https://security.plaud.ai/notice", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook", "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACcIDQUAAAAA="}, "src": "Hotmail"},
   {"id": "x-1226-1024-hsbc-banca", "urg": "amarillo", "txt": "HSBC: el sáb 26 dic, entre 10:24 y 10:26 AM, la Banca por Internet se bloqueó por varios intentos fallidos, luego se cambió la contraseña, hubo un inicio de sesión en un navegador no verificado y ese navegador quedó verificado como de confianza.", "det": "sáb 26 dic, 10:24–10:26 AM Mérida (Gmail mau5588, sin leer) · si no fuiste tú, llama a HSBC al 55 5721 1753", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b32b2d21d965a", "messageId": "1a2b32b2d21d965a"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b32b2d21d965a", "src": "Gmail mau5588"},
   { id:"x-1208-2114-findmy-amex", urg:"rojo", txt:"Anoche mar 8 dic 9:14 PM: Find My se desactivó en «Iphone Mendi 2» y «Apple Watch de Mauricio», y en el mismo minuto AMEX terminación 6007 fue eliminada de Apple Pay. Sin Find My, el iPhone pierde la cobertura de robo y pérdida de AppleCare.", det:"mar 8 dic, 9:14 PM Mérida (Gmail mau5588, sin leer) · antes, 3:33 PM, tu cuenta de Apple inició sesión en iCloud en un iPhone 18 Pro Max · si no fuiste tú, revisa tus dispositivos y reactiva Find My; AMEX 800-504-0400", gmail:GM("1a258cb7e4d8b661","1a258cb9f29bb099"), link:G("1a258cb7e4d8b661"), src:"Gmail mau5588" },
   { id:"x-1208-1707-telcel-sim", urg:"amarillo", txt:"Telcel: el cambio de SIM del celular 9994495540 se realizó exitosamente (orden 100022304824628).", det:"mar 8 dic, 5:07 PM Mérida (Gmail mau5588, leído) · si no pediste ese cambio de SIM, llama a Telcel *111", gmail:GM("1a257ea562eec823","1a257ea562eec823"), link:G("1a257ea562eec823"), src:"Gmail mau5588" },
