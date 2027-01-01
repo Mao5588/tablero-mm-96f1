@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 9:05 PM",
+  "updated": "Actualizado 10:10 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -71,15 +71,6 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {
-  "id": "r-1231-2000-mau-a-las-8",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "hoy jue 31 dic · 8:00 PM",
-  "txt": "Hoy a las 8:00 PM te esperan («Mau a las 8»). En el grupo Wi, Verónica preguntó a qué hora iban y se confirmó las 8:00 PM; no se indica el lugar.",
-  "det": "WhatsApp «Wi», 6:47–7:03 PM (ronda wa-hourly-2026-12-31-1931.md, terminó 7:58 PM, hora de Mérida)",
-  "hasta": "2026-12-31T23:59:00-06:00"
- },
- {
   "id": "r-1231-pastillas-tomadas",
   "prio": true,
   "urg": "verde",
@@ -102,7 +93,7 @@ const RECORDATORIOS = [
   "cuando": "jue 7 ene · 2:00 PM",
   "hasta": "2027-01-07T14:15:00-06:00",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
   "urg": "verde"
  },
  {
@@ -203,7 +194,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -211,7 +202,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -269,7 +260,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
  {
@@ -277,7 +268,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -319,7 +310,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -384,7 +375,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mañana vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
  },
  {
@@ -1400,7 +1391,7 @@ const CORREOS = [
   "urg": "amarillo",
   "de": "Paramount+ (contact@email.paramountplus.com)",
   "cuenta": "Gmail mau5588 + Hotmail",
-  "cuando": "jue 17 dic, 6:51 PM · sin leer",
+  "cuando": "jue 17 dic, 6:51 PM · leído",
   "asunto": "New device signed into your Paramount+ account",
   "porque": "Paramount+ avisa de un inicio de sesión nuevo desde un Android TV con ubicación aproximada BRONX, NY. Si no fue una TV tuya o de la familia, cambia la contraseña de Paramount+ y cierra sesiones.",
   "link": "https://mail.google.com/mail/u/0/#inbox/1a286a25237b1607",
@@ -5784,7 +5775,7 @@ const WHATSAPP = [
    "nota": "nombre exacto según Chief"
   },
   "dia": "ayer mié 30 dic · 10:25 AM",
-  "txt": "Oscar faltó ayer por tercera vez sin justificación; Giovanni lo suspendió hoy 30 dic y mar 5 ene, y avisa que Oscar no cuenta con seguro social. Ya preguntaste su edad (10:26); falta su respuesta. Revisar alta en el IMSS.",
+  "txt": "Oscar faltó el mar 29 dic por tercera vez sin justificación; Giovanni lo suspendió el mié 30 dic y mar 5 ene, y avisa que Oscar no cuenta con seguro social. Ya preguntaste su edad (10:26); falta su respuesta. Revisar alta en el IMSS.",
   "det": "wa-hourly-2026-12-30-1022.md (terminó 10:41 AM, hora de Mérida)",
   "hasta": "2027-01-05T23:59:00-06:00"
  },
@@ -6122,7 +6113,7 @@ const WHATSAPP = [
    "nota": "nombre exacto según Chief"
   },
   "dia": "anteayer mar 29 dic · 10:37 AM",
-  "txt": "Ángeles informó que a Fernando Puc le falta la pasta y debería quedar entre mañana miércoles 30 y el jueves 31.",
+  "txt": "Ángeles informó que a Fernando Puc le falta la pasta y debería quedar entre el miércoles 30 y el jueves 31.",
   "det": "wa-hourly-2026-12-29-1025.md",
   "hasta": "2026-12-31T23:59:00-06:00",
   "fijo": true
@@ -6360,7 +6351,7 @@ const WHATSAPP = [
    "nota": "nombre exacto en la ronda de Chief"
   },
   "dia": "lun 28 dic · avisa su plan",
-  "txt": "Saul Cervera Merca quedó en decirte anteayer lunes 28 dic su plan; decide a más tardar el martes 29. El domingo 27, entre 1:30 y 2:10 PM, estaba esperando a que regrese «la mujer de Campeche»; su papá quiere ir a Telchac.",
+  "txt": "Saul Cervera Merca quedó en decirte el lunes 28 dic su plan; decide a más tardar el martes 29. El domingo 27, entre 1:30 y 2:10 PM, estaba esperando a que regrese «la mujer de Campeche»; su papá quiere ir a Telchac.",
   "det": "wa-hourly-2026-12-27-1723.md"
  },
  {
@@ -13433,36 +13424,36 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-2105-pagos-hoy",
-  "txt": "Esta noche jueves 31, confirma los pagos que vencen hoy: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+  "id": "s-1231-2210-pagos-hoy",
+  "txt": "Antes de que termine hoy jueves 31, revisa los pagos sin marca de pagado en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-1231-2105-amex-march",
-  "txt": "Antes de hacer otro pago a AmEx Platinum ••••6007 ($28,304.04, vencía hoy), aclara con March si los $28,400 que salieron de Banamex ••••772 a las 11:46 AM fueron ese pago."
+  "id": "s-1231-2210-amex-march",
+  "txt": "Confirma con March si la salida de $28,400 de Banamex ••••772 de hoy a las 11:46 AM correspondió al pago de AmEx Platinum ••••6007 ($28,304.04) antes de volver a pagarla."
  },
  {
-  "id": "s-1231-2105-veronica",
-  "txt": "Verónica escribió a las 8:28 PM «Ya andamos aquí», sin decir el lugar, y todavía no le contestas. También sigue sin respuesta su «Cómo te fue ?» de las 6:15 PM."
+  "id": "s-1231-2210-veronica",
+  "txt": "Si aún no le has contestado a Verónica, pregúntale dónde están: a las 8:28 PM escribió «Ya andamos aquí» y no indicó el lugar."
  },
  {
-  "id": "s-1231-2105-jose",
-  "txt": "Jose Sabido tuvo una llamada de voz perdida a las 7:58 PM, después de avisarte a las 6:18 PM que te llamaba. Puedes devolverle la llamada."
+  "id": "s-1231-2210-llamadas",
+  "txt": "Tienes llamadas perdidas de Jose Sabido (7:58 PM), Mary Llamadas (5:41 PM) y Tía Gaby (2:13 PM). Devuélvelas esta noche o mañana viernes 1 de enero y escucha el audio de 24 segundos de Mary."
  },
  {
-  "id": "s-1231-2105-llamadas",
-  "txt": "Escucha el audio de Mary Llamadas de las 3:32 PM y devuélvele la llamada perdida de las 5:41 PM; también tienes pendiente devolverle la llamada a Tía Gaby."
+  "id": "s-1231-2210-manana",
+  "txt": "Mañana viernes 1 de enero es día inhábil. A las 9:00 AM tienes el aviso del calendario para pagar la TC Costco, y ese mismo día vencen HSBC e Inbursa."
  },
  {
-  "id": "s-1231-2105-plaud",
-  "txt": "Claude Duet pidió a las 7:22 PM que revises en la app de Plaud el aviso de acceso sin permiso, sin usar el enlace del correo."
+  "id": "s-1231-2210-publicaciones",
+  "txt": "Mañana viernes 1 de enero empiezan las publicaciones de enero de VA Circuito. Revisa esta noche el calendario de contenido que Saul compartió en REDES VA PRIVADO."
  },
  {
-  "id": "s-1231-2105-manana",
-  "txt": "Mañana viernes 1 de enero es inhábil y vencen HSBC e Inbursa. A las 9:00 AM tu calendario recuerda pagar la TC Costco."
+  "id": "s-1231-2210-spotify",
+  "txt": "Hoy a las 10:08 PM PayPal confirmó un cobro de $239.00 MXN de Spotify AB. Si no reconoces el cargo, revísalo en tu cuenta de PayPal."
  },
  {
-  "id": "s-1231-2105-salud",
-  "txt": "Oura todavía muestra la noche del 30 de diciembre, no la del 31. Ultrahuman de hoy registró 5 h 46 min de sueño y recuperación 57; intenta acostarte antes de la 1 AM."
+  "id": "s-1231-2210-salud",
+  "txt": "Hoy Ultrahuman registró 5 h 46 min de sueño y recuperación 57, y Oura aún no tiene calculada la noche del 31. Intenta acostarte antes de la 1:00 AM y abre Oura mañana para sincronizarla."
  }
 ]
 
@@ -13835,7 +13826,7 @@ const SUSCRIPCIONES = [
 { id:"u-substack-ultra", servicio:"Substack Ultra Successful (Apple · Hotmail)", monto:265, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"22 ene 2027", nota:"RENOVÓ mar 22 dic: alerta ScotiaWeb 3:58 PM, cargo automático $265.00 en APPLE.COM/BILL con TDC terminación 1586 (la renovación prevista para el 22/12/2026). Recibo de Apple mar 22 dic 9:42 PM: Substack Ultra Successful (mensual) $265.00, Visa ••••1586, pedido MVS3JTJ5GS; se renueva el 22/01/2027. Cobro anterior: dom 22 nov, recibo Apple 10:57 PM por $265.00, pedido MVS3G0TYBH. Próxima renovación mensual: 22 ene 2027.", gmail:GM("1a206c46029314df","1a206c46029314df"), link:G("1a206c46029314df") },
 { id:"u-casa-paramount", servicio:"Paramount+ Premium (Google Play · casamendicutiensenat)", monto:278, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"25 ene", nota:"RENOVÓ vie 25 dic 10:50 PM Mérida (11:50 PM EST): recibo Google Play, Paramount+ Premium $13.99 USD/mes ≈ $278 MXN (FIX Banxico 24 dic $19.851), Amex-2005 · casamendicutiensenat@gmail.com · antes renovó 26 sep", gmail:GMCASA("1a2b0afe393a4f6b","1a2b0afe393a4f6b"), link:GCASA("1a2b0afe393a4f6b") },
 { id:"u-starlink", servicio:"Starlink (Hotmail)", monto:255, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"13 dic", nota:"Starlink avisó jue 12 nov 9:39 PM: pago automático programado 13 nov, saldo MXN 255.00 (periodo 13 nov – 12 dic)", link:"https://outlook.live.com/mail/0/inbox" },
-{ id:"u-spotify", servicio:"Spotify (PayPal)",             monto:239,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"último cobro sáb 31 oct, 10:07 PM vía PayPal (antes 30 sep)", gmail:GM("1a1954aebc049684","1a1954aebc049684"), link:G("1a1954aebc049684") },
+{ id:"u-spotify", servicio:"Spotify (PayPal)",             monto:239,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"último cobro jue 31 dic 2026, 10:08 PM vía PayPal: $239.00 MXN (antes sáb 31 oct)", gmail:GM("1a2cf6f2cef0e19e","1a2cf6f2cef0e19e"), link:G("1a2cf6f2cef0e19e") },
 { id:"u-hbomax", servicio:"HBO Max Estándar (Prime Video Channels · Hotmail)", monto:239, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"22 nov", nota:"NUEVA · aviso Prime Video dom 15 nov 9:22 PM: renueva automático dom 22 nov 2026 por $239.00 MXN/mes; cancelable en primevideo.com/settings/channels antes de esa fecha", gmail:GM("1a1e26123d678968","1a1e26123d678968"), link:G("1a1e26123d678968") },
 { id:"u-imprint", servicio:"Imprint: Learn Visually (Google Play · Polywise)", monto:229, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"cobrado sáb 7 nov ~4:41 PM EST Google Play $229/mes (GPA.3352-9941-8051-31002..33, IVA $31.59, Amex-1008) · ACTUALIZA pago: Google Play avisó 4:43 PM Amex-1008 vencida — actualizar método o se interrumpe", gmail:GM("1a1b82c7c431a8c1","1a1b82c7c431a8c1"), link:G("1a1b82c7c431a8c1") },
 { id:"u-msgp",    servicio:"Microsoft 365 Family vía Google Play (PayPal)", monto:224.99, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"15 dic", nota:"RENOVÓ dom 15 nov 7:26 PM: recibo Google Play GPA.3348-6292-3729-73699..59 por $224.99/mes (incluye IVA $31.03), pagado con PayPal mau5588@gmail.com; PayPal a Google Payment $224.99 MXN (7:26 PM). Antes figuraba como $38.99 (promo/trial).", gmail:GM("1a1e1f675ecdbf56","1a1e1f675ecdbf56"), link:G("1a1e1f675ecdbf56") },
