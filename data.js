@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 11:04 AM",
+ "updated": "Actualizado 12:13 PM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13466,38 +13466,38 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-1100-mary",
+  "id": "s-0101-1213-mary",
   "txt": "Hoy viernes 1 de enero ve a ver a Mary, como le dijiste a la 1:18 AM, y escucha su audio de 24 segundos del 31 dic."
  },
  {
-  "id": "s-0101-1100-venta-final",
-  "txt": "Hoy revisa el mensaje de Claude Duet que pide la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca el mensaje con los siete acuerdos al equipo."
+  "id": "s-0101-1213-venta-final",
+  "txt": "Hoy revisa el mensaje de Claude Duet que pide la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca mandar los acuerdos al equipo."
  },
  {
-  "id": "s-0101-1100-pagos-ayer",
-  "txt": "Hoy confirma en tus bancos los pagos que vencieron ayer 31 dic y siguen pendientes en el tablero: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+  "id": "s-0101-1213-pagos-ayer",
+  "txt": "Hoy confirma en tus bancos los pagos que vencieron ayer 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50), Scotia Travel Oro ••••9387 ($1,615.00) y AmEx Platinum ••••6007 ($28,304.04). American Express avisó a las 10:44 AM de un pago de $28,400.00 en proceso de débito."
  },
  {
-  "id": "s-0101-1100-amex",
-  "txt": "American Express avisó hoy a las 10:44 AM de un pago de $28,400.00 del 31 dic a la Platinum, en proceso de débito; ese monto coincide con el movimiento de $28,400 por el que preguntó March. Revisa hoy en la app el saldo de Amex antes de hacer otro pago."
+  "id": "s-0101-1213-hsbc",
+  "txt": "Deja pagada hoy o mañana la HSBC Viva Plus ••••9904 de Juan ($3,090.57), que vence mañana sábado 2 de enero."
  },
  {
-  "id": "s-0101-1100-hsbc",
-  "txt": "Deja pagada hoy la HSBC Viva Plus ••••9904 de Juan ($3,090.57), que vence mañana sábado 2 de enero."
+  "id": "s-0101-1213-domingo",
+  "txt": "El domingo 3 de enero vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
-  "id": "s-0101-1100-borrador-edy",
-  "txt": "Revisa hoy el chat «Mauricio USA»: el aviso del video de Edy Smol quedó como borrador sin enviar, según la ronda de WhatsApp que terminó a las 10:32 AM."
+  "id": "s-0101-1213-borrador-edy",
+  "txt": "Revisa hoy el chat «Mauricio USA»: el aviso del video de Edy Smol sigue como borrador sin enviar, según la ronda de WhatsApp de las 11:28 AM."
  },
  {
-  "id": "s-0101-1100-cotizaciones",
+  "id": "s-0101-1213-cotizaciones",
   "txt": "Mañana sábado 2 de enero a las 10:00 AM crea la respuesta guardada con información para cotizaciones y revísala con Yatz y Lizeth."
  },
  {
-  "id": "s-0101-1100-sueno",
-  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Oura, anoche dormiste de 1:42 AM a 8:45 AM (5.9 horas), menos de las 8 horas sugeridas."
+  "id": "s-0101-1213-sueno",
+  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Oura, anoche te acostaste a la 1:42 AM y despertaste a las 11:53 AM (8.6 horas de sueño)."
  }
-];
+]
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
