@@ -6,12 +6,12 @@
    ===================================================================== */
 (function(){
 const META = {
-  "nombre": "Mau",
-  "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 10:10 PM",
-  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
-  "ciudad": "Mérida",
-  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
+ "nombre": "Mau",
+ "fecha": "Jueves 31 de diciembre de 2026",
+ "updated": "Actualizado 11:10 PM",
+ "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
+ "ciudad": "Mérida",
+ "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
 };
 
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
@@ -93,7 +93,7 @@ const RECORDATORIOS = [
   "cuando": "jue 7 ene · 2:00 PM",
   "hasta": "2027-01-07T14:15:00-06:00",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
   "urg": "verde"
  },
  {
@@ -194,7 +194,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -202,7 +202,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -260,7 +260,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
  {
@@ -268,7 +268,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -310,7 +310,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -375,7 +375,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mañana vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído jue 31 dic 10:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
  },
  {
@@ -13424,36 +13424,36 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-2210-pagos-hoy",
-  "txt": "Antes de que termine hoy jueves 31, revisa los pagos sin marca de pagado en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+  "id": "s-1231-2311-pagos-hoy",
+  "txt": "Queda menos de una hora para terminar el jueves 31. Revisa si ya pagaste Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), que vencen hoy."
  },
  {
-  "id": "s-1231-2210-amex-march",
-  "txt": "Confirma con March si la salida de $28,400 de Banamex ••••772 de hoy a las 11:46 AM correspondió al pago de AmEx Platinum ••••6007 ($28,304.04) antes de volver a pagarla."
+  "id": "s-1231-2311-confirmar-amex",
+  "txt": "Antes de pagar de nuevo AmEx Platinum ••••6007 ($28,304.04, vencimiento hoy 31 dic), confirma a March si la salida de $28,400 de Banamex terminación 772 de hoy fue ese pago."
  },
  {
-  "id": "s-1231-2210-veronica",
-  "txt": "Si aún no le has contestado a Verónica, pregúntale dónde están: a las 8:28 PM escribió «Ya andamos aquí» y no indicó el lugar."
+  "id": "s-1231-2311-veronica",
+  "txt": "Si todavía no estás con Verónica, contéstale para saber dónde se encuentran: a las 8:28 PM de hoy escribió «Ya andamos aquí», sin indicar el lugar."
  },
  {
-  "id": "s-1231-2210-llamadas",
-  "txt": "Tienes llamadas perdidas de Jose Sabido (7:58 PM), Mary Llamadas (5:41 PM) y Tía Gaby (2:13 PM). Devuélvelas esta noche o mañana viernes 1 de enero y escucha el audio de 24 segundos de Mary."
+  "id": "s-1231-2311-manana-vencimientos",
+  "txt": "Mañana viernes 1 de enero vencen HSBC e Inbursa y a las 9:00 AM tienes el aviso de calendario para la TC Costco. Deja revisados esos pagos antes de que empiece el día."
  },
  {
-  "id": "s-1231-2210-manana",
-  "txt": "Mañana viernes 1 de enero es día inhábil. A las 9:00 AM tienes el aviso del calendario para pagar la TC Costco, y ese mismo día vencen HSBC e Inbursa."
+  "id": "s-1231-2311-publicaciones-enero",
+  "txt": "Mañana 1 de enero es inhábil y comienzan las publicaciones de enero de VA Circuito. Revisa antes de mañana el calendario que Saul compartió ayer en REDES VA PRIVADO."
  },
  {
-  "id": "s-1231-2210-publicaciones",
-  "txt": "Mañana viernes 1 de enero empiezan las publicaciones de enero de VA Circuito. Revisa esta noche el calendario de contenido que Saul compartió en REDES VA PRIVADO."
+  "id": "s-1231-2311-llamadas",
+  "txt": "Mañana viernes puedes devolver las llamadas perdidas de hoy de Jose Sabido, Mary Llamadas y Tía Gaby. Escucha también el audio de 24 segundos que Mary envió hoy a las 3:32 PM."
  },
  {
-  "id": "s-1231-2210-spotify",
-  "txt": "Hoy a las 10:08 PM PayPal confirmó un cobro de $239.00 MXN de Spotify AB. Si no reconoces el cargo, revísalo en tu cuenta de PayPal."
+  "id": "s-1231-2311-reja-rh",
+  "txt": "Responde en «Mau y Juan» a las preguntas sobre si hay alguien en RH y revisa el aviso de la reja abierta, pendientes desde hoy a las 4:29 PM."
  },
  {
-  "id": "s-1231-2210-salud",
-  "txt": "Hoy Ultrahuman registró 5 h 46 min de sueño y recuperación 57, y Oura aún no tiene calculada la noche del 31. Intenta acostarte antes de la 1:00 AM y abre Oura mañana para sincronizarla."
+  "id": "s-1231-2311-descanso",
+  "txt": "Ultrahuman registró hoy 5 h 46 min de sueño, recuperación 57 y 4,458 pasos. Procura descansar temprano esta noche y abre Oura mañana para sincronizar la lectura que todavía falta."
  }
 ]
 
