@@ -813,7 +813,7 @@ const CORREOS = [
  "cuenta": "Gmail mau5588 (+ Hotmail)",
  "cuando": "hoy vie 1 ene, 5:02 AM · sin leer",
  "asunto": "Recordatorio de pago",
- "porque": "AmEx recuerda el pago de la tarjeta terminación 446007 (Platinum ••••6007): el estado de cuenta ya está disponible y pide pagar a más tardar en la fecha límite. El aviso no trae monto ni fecha. En Control de Gastos, AmEx Platinum ••••46007 sigue «por pagar» ($28,304.04, vencía el 31 dic). American Express avisó hoy 1 ene a las 10:44 AM que recibió un pago de $28,400.00 MXN del 31 dic a The Platinum Credit Card; el pago estaba en proceso de ser debitado. Revisa el saldo restante en la app.",
+ "porque": "AmEx recuerda el pago de la tarjeta terminación 446007 (Platinum ••••6007): el estado de cuenta ya está disponible y pide pagar a más tardar en la fecha límite. El aviso no trae monto ni fecha. En Control de Gastos, AmEx Platinum ••••46007 sigue «por pagar» ($28,304.04, vencía el 31 dic). American Express avisó hoy 1 ene a las 10:44 AM de un pago de $28,400.00 en proceso, pero para la tarjeta terminación 441008, no la Platinum 446007; falta confirmar que la 6007 quedó pagada. Revisa el saldo restante en la app.",
  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d0eab2cf9349f",
  "gmail": {
   "cuenta": "mau5588@gmail.com",
