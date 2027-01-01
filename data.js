@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 3:07 PM",
+ "updated": "Actualizado 4:05 PM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -17,14 +17,14 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek vie 1 ene 3:09 PM (inversor 53423E0096, deviceTime 2027-01-01 15:09:04): PV 5764 W, casa 424 W, exportando a la red 5,226 W · batería 0 W, SOC 100%, 55.7 V · hoy 54.6/9.9/48.6 (gen/cons/exp), descarga 0, de red 5.4, carga 0.7",
-  leido: "Chess · Luxpowertek vie 1 ene 3:09 PM (Ene oficial vista Año 54.4/9.8/48.5/0)",
-  hoy:  { generado: 54.6, consumido: 9.9, exportada: 48.6, descargada: 0, nota: "Chess · Luxpowertek vie 1 ene 3:09 PM: hoy 54.6/9.9/48.6 (gen/cons/exp), descarga 0, de red 5.4, carga 0.7 · PV 5764 W, casa 424 W, exportando a la red 5,226 W, SOC 100%, 55.7 V." },
+  fuente: "Chess · Luxpowertek vie 1 ene 4:05 PM (inversor 53423E0096, deviceTime 2027-01-01 16:05:29): PV 3119 W, casa 706 W, exportando a la red 2,352 W · batería 0 W, SOC 100%, 54.0 V · hoy 58.6/10.3/52.3 (gen/cons/exp), descarga 0, de red 5.4, carga 0.8",
+  leido: "Chess · Luxpowertek vie 1 ene 4:05 PM (Ene oficial vista Año 58.3/10.2/52.1/0)",
+  hoy:  { generado: 58.6, consumido: 10.3, exportada: 52.3, descargada: 0, nota: "Chess · Luxpowertek vie 1 ene 4:05 PM: hoy 58.6/10.3/52.3 (gen/cons/exp), descarga 0, de red 5.4, carga 0.8 · PV 3119 W, casa 706 W, exportando a la red 2,352 W, SOC 100%, 54.0 V." },
   ayer: { generado: 48.6, consumido: 16.0, exportada: 42.7, descargada: 0, nota: "jue 31 dic, día cerrado (Chess, lectura 1 ene 6:40 AM): gen 48.6 / cons 16.0 / exp 42.7 / descarga 0, de red 11.3, carga 1.2." },
-  mesActual:   { nombre: "Enero", dias: "1–1", gen: 54.4, cons: 9.8, exportada: 48.5, bateriaDescargada: 0, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess vie 1 ene 3:09 PM: producción 54.4 / consumo 9.8 / exportada 48.5 / descarga 0; Datos → Energía días 1–1 importado 5.4 / batería cargada 0.7. No se suman los días." },
+  mesActual:   { nombre: "Enero", dias: "1–1", gen: 58.3, cons: 10.2, exportada: 52.1, bateriaDescargada: 0, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess vie 1 ene 4:05 PM: producción 58.3 / consumo 10.2 / exportada 52.1 / descarga 0; Datos → Energía días 1–1 importado 5.4 / batería cargada 0.8. No se suman los días." },
   mesAnterior: { nombre: "Diciembre", dias: "1–31", gen: 1352.2, cons: 866.5, exportada: 1103.7, bateriaDescargada: 1.1, nota: "totales oficiales finales Luxpowertek vista Año (mes 12), leídos por Chess vie 1 ene 6:40 AM: producción 1352.2 / consumo 866.5 / exportada 1103.7 / descarga 1.1; de la red 649.8 / carga 38.3 (suma diaria de Energía). Diciembre cerrado." },
   porDia: [
-    { dia: 1, gen: 54.6, cons: 9.9, exportada: 48.6, descargada: 0, enCurso: true },
+    { dia: 1, gen: 58.6, cons: 10.3, exportada: 52.3, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
@@ -40,6 +40,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+  {"id": "r-0103-costco-vence", "prio": true, "urg": "amarillo", "dia": "domingo 3 ene 2027", "txt": "Costco vence el domingo 3 de enero.", "det": "March, WhatsApp vie 1 ene 2:39 PM: «Solo ojo con Costco: vence el domingo 3.» (wa-hourly-2027-01-01-1523.md)", "hasta": "2027-01-03T23:59:00-06:00"},
   {"id": "r-0101-pastillas-tomadas", "prio": true, "urg": "verde", "dia": "hoy vie 1 ene · 2:57 PM", "txt": "✅ Ya tomé mis pastillas (vie 1 ene, 2:57 PM).", "det": "Avisado por Mauricio en Grok Bot, vie 1 ene 2:57 PM (hora de Mérida)", "hasta": "2027-01-01T23:59:00-06:00"},
  {
   "id": "r-0102-cumple-cinthia-lopez",
@@ -13461,34 +13462,35 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-1506-club-privee",
+  "id": "s-0101-1605-club-privee",
   "txt": "Hoy responde en Club privee a Verónica, que a las 2:03 PM preguntó «Falta algo ?» antes de ir a casa de tía; el grupo planea cenar en la playa a las 5–6 PM."
  },
  {
-  "id": "s-0101-1506-sueter",
-  "txt": "Hoy viernes 1 de enero recoge tu suéter rojo en casa de tu papá; Verónica lo guardó y el recordatorio era para las 12:00 PM."
+  "id": "s-0101-1605-mary",
+  "txt": "Hoy viernes 1 de enero falta acordar hora y lugar para ver a Mary; su último mensaje fue «Acabo de despertar» a las 12:35 PM."
  },
  {
-  "id": "s-0101-1506-pagos-vencidos",
-  "txt": "Confirma en el banco los pagos que vencieron el jueves 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+  "id": "s-0101-1605-pagos-vencidos",
+  "txt": "Revisa los pagos que vencieron el jueves 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-0101-1506-hsbc",
-  "txt": "Paga hoy o mañana la HSBC Viva Plus ••••9904 ($3,090.57), que vence mañana sábado 2 de enero, y adelanta Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93), que vencen el domingo 3."
+  "id": "s-0101-1605-hsbc",
+  "txt": "Mañana sábado 2 de enero vence la HSBC Viva Plus ••••9904 ($3,090.57); el domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93). March también avisó que Costco vence el domingo 3."
  },
  {
-  "id": "s-0101-1506-venta-final",
+  "id": "s-0101-1605-venta-final",
   "txt": "Hoy pide la venta final de diciembre, de la que dependen las metas 2027 del lunes 4; mañana sábado 2 manda al equipo los acuerdos de enero, según Claude Duet."
  },
  {
-  "id": "s-0101-1506-sabado",
-  "txt": "Mañana sábado 2 de enero a las 10:00 AM prepara la respuesta guardada para cotizaciones y revísala con Yatz y Lizeth; confirma con Ángeles la revisión del domo en C. 43 216, San Antonio Cucul."
+  "id": "s-0101-1605-sabado",
+  "txt": "Mañana sábado 2 de enero está la playa todo el día; también siguen Armando en Alpina, el seminario mayor y la revisión del domo en C. 43 216, San Antonio Cucul, esta última sin confirmar."
  },
  {
-  "id": "s-0101-1506-sueno",
-  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Ultrahuman te acostaste a la 1:48 AM y dormiste 9 h 29 min. Mañana sábado el plan es playa todo el día."
+  "id": "s-0101-1605-sueno",
+  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Ultrahuman anoche te acostaste a la 1:48 AM y dormiste 9 h 29 min."
  }
 ]
+
 const SALUD = {
   avisos: [
     "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
@@ -13824,7 +13826,8 @@ const SUSCRIPCIONES = [
 { id:"u-disney-plus", servicio:"Disney+ (PayPal · TDC Scotiabank 1586)", monto:2839, moneda:"MXN", cadencia:"s/d (probable anual)", mensual:false, proxima:"s/d", nota:"NUEVO cargo mié 18 nov 3:48 AM: Scotiabank TDC 1586 $2,839.00 «PAYPAL *DISNEYPLUS» (alerta Hotmail) · PayPal recibo 3:49 AM «pago a WDC (Mexico) S. de R…» $2,839.00 MXN (Gmail mau5588). Monto alto: confirma si es plan anual / si lo reconoces", gmail:GM("1a1ee0f70284426c","1a1ee0f70284426c"), link:G("1a1ee0f70284426c") },
 { id:"u-tesla-fsd", servicio:"Tesla Full Self-Driving (Supervisado) · Model Y", monto:2299, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"16 dic", nota:"RENOVÓ lun 16 nov 4:48 PM (confirmación Tesla en Hotmail: periodo 16 nov–16 dic) · antes: aviso Tesla mié 11 nov 6:03 AM: renueva automático 16 nov, MXN $2,299/mes, tarjeta terminación 9516", gmail:GM("1a1ca7e0c9e5f866","1a1ca7e0c9e5f866"), link:G("1a1ca7e0c9e5f866") },
 { id:"u-grok",    servicio:"SuperGrok Plus (Apple)",       monto:1999, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"27 oct", nota:"factura 27 sep", gmail:GM("1a0e32be96f3f9fc","1a0e32be96f3f9fc"), link:G("1a0e32be96f3f9fc") },
-{ id:"u-chatgpt", servicio:"ChatGPT Pro 100 (Apple)",      monto:1989, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"cobrado sáb 7 nov ~4:35 AM PayPal $1,989 MXN → Apple; recibo Apple Hotmail/Gmail ~9:40 AM Order MVS3DKW2S6 ChatGPT Pro 100 (Monthly) Renews 7 December 2026 $1,989.00 · próxima 7 dic", gmail:GM("1a1b593939381532","1a1b593939381532"), link:G("1a1b593939381532") },
+{ id:"u-fitia-premium", servicio:"Fitia Premium (Apple)", monto:749, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"4 ene 2027", nota:"Confirmada vie 1 ene 3:27 PM: prueba gratis 3 días desde el 1 ene 2027; se renueva a $749.00 al año a partir del 4 ene 2027. Cancela un día antes si no la quieres.", gmail:GM("1a2d327076c4e439","1a2d327076c4e439"), link:G("1a2d327076c4e439") },
+{ id:"u-chatgpt", servicio:"ChatGPT Pro 100 (Apple)",      monto:1989, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 ene 2027", nota:"cobrado sáb 7 nov ~4:35 AM PayPal $1,989 MXN → Apple; recibo Apple Hotmail/Gmail ~9:40 AM Order MVS3DKW2S6 ChatGPT Pro 100 (Monthly) Renews 7 December 2026 $1,989.00 · próxima 7 dic", gmail:GM("1a1b593939381532","1a1b593939381532"), link:G("1a1b593939381532") },
 { id:"u-claude-max", servicio:"Claude Max (Anthropic · Stripe)", monto:1862.97, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"8 ene 2027", nota:"RENOVÓ mar 8 dic: recibo Anthropic #2471-3910-6551 por $100.00 USD, pagado con tarjeta ••••1586 (periodo 8 dic 2026 – 8 ene 2027). Antes: renovó dom 8 nov, recibo Anthropic #2686-6144-9335 12:57 PM por $100.00 USD (periodo 8 nov – 8 dic) — antes era Max 20x $200 USD, ahora cobra la mitad · Scotiabank: cargo automático $1,862.97 MXN «ANTHROPIC* CLAUDE SUB» TDC terminación 1586 (alerta 12:56 PM)", gmail:GM("1a1bc85f58117fa5","1a1bc85f58117fa5"), link:G("1a1bc85f58117fa5") },
 { id:"u-casa-yttv", servicio:"YouTube TV Base Plan (casamendicutiensenat)", monto:1505, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d", nota:"$82.99 USD ≈ $1,505 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · precio desde ene 2025 (aviso 12 dic 2024); sigue recibiendo mails de miembro (sep–oct 2026); sin recibo reciente con monto", gmail:GMCASA("193bb62805507d28","193bb62805507d28"), link:GCASA("193bb62805507d28") },
 { id:"u-nso",     servicio:"Nintendo Switch Online + Expansion (familiar)", monto:1489.37, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"fin de periodo s/d", nota:"$79.99 USD × FIX 18.6192 ≈ $1,489.37 MXN · para apagar la renovación: antes del 28 oct, 10:50 PM Mérida", gmail:GM("1a0eb83b72491e35","1a0eb83b72491e35"), link:G("1a0eb83b72491e35") },
