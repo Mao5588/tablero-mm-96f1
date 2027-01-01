@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 10:10 AM",
+ "updated": "Actualizado 11:04 AM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -40,6 +40,22 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+{
+ "id": "r-0108-0900-tc-inbursa-juan",
+ "urg": "verde",
+ "dia": "vie 8 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Inbursa Juan.",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida) · event kgig3eblkutq2t99d0hjemuj34_20270108T150000Z",
+ "hasta": "2027-01-08T09:30:00-06:00"
+},
+{
+ "id": "r-0108-0900-tc-telcel",
+ "urg": "verde",
+ "dia": "vie 8 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Telcel (día 10).",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
+ "hasta": "2027-01-08T09:30:00-06:00"
+},
  {"id":"r-0101-ver-mary","prio":true,"urg":"rojo","dia":"Vie 1 ene","txt":"Al levantarte: ir a ver a Mary","det":"Mary Llamadas, WhatsApp 1:18 AM (vía Chief)","hasta":"2027-01-01T23:59:00-06:00"},
  {"id":"r-0101-sueter-rojo-veronica","prio":true,"urg":"amarillo","dia":"Vie 1 ene","txt":"Recoger el suéter rojo con Verónica","det":"Chat Wi, 1:38 AM (vía Chief)","hasta":"2027-01-03T23:59:00-06:00"},
  {
@@ -61,13 +77,13 @@ const RECORDATORIOS = [
   "hasta": "2027-01-02T23:59:00-06:00"
  },
  {
-  "id": "r-0107-1400-arely-ahorro",
-  "cuando": "jue 7 ene · 2:00 PM",
-  "hasta": "2027-01-07T14:15:00-06:00",
-  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
-  "urg": "verde"
- },
+ "id": "r-0107-1400-arely-ahorro",
+ "cuando": "jue 7 ene · 2:00 PM",
+ "hasta": "2027-01-07T14:15:00-06:00",
+ "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+ "urg": "verde"
+},
  {
   "id": "r-1231-cajas-regalo-gabriel",
   "prio": true,
@@ -162,21 +178,21 @@ const RECORDATORIOS = [
   "hasta": "2027-01-06T23:59:00-06:00"
  },
  {
-  "id": "r-0106-0900-tc-juan-citibanamex",
-  "urg": "verde",
-  "dia": "mié 6 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
-  "hasta": "2027-01-06T09:30:00-06:00"
- },
+ "id": "r-0106-0900-tc-juan-citibanamex",
+ "urg": "verde",
+ "dia": "mié 6 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida)",
+ "hasta": "2027-01-06T09:30:00-06:00"
+},
  {
-  "id": "r-0106-0900-tc-telmex",
-  "urg": "verde",
-  "dia": "mié 6 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
-  "hasta": "2027-01-06T09:30:00-06:00"
- },
+ "id": "r-0106-0900-tc-telmex",
+ "urg": "verde",
+ "dia": "mié 6 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida)",
+ "hasta": "2027-01-06T09:30:00-06:00"
+},
  {
   "id": "r-0101-hsbc-inbursa",
   "urg": "amarillo",
@@ -228,21 +244,21 @@ const RECORDATORIOS = [
   "hasta": "2027-01-15T23:59:00-06:00"
  },
  {
-  "id": "r-0105-0900-tc-platinum-amex",
-  "urg": "verde",
-  "dia": "mar 5 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
-  "hasta": "2027-01-05T09:30:00-06:00"
- },
+ "id": "r-0105-0900-tc-platinum-amex",
+ "urg": "verde",
+ "dia": "mar 5 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida)",
+ "hasta": "2027-01-05T09:30:00-06:00"
+},
  {
-  "id": "r-1229-unani-vacaciones",
-  "urg": "verde",
-  "dia": "14 dic 2026 – 12 ene 2027",
-  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
-  "hasta": "2027-01-13T00:00:00-06:00"
- },
+ "id": "r-1229-unani-vacaciones",
+ "urg": "verde",
+ "dia": "14 dic 2026 – 12 ene 2027",
+ "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida)",
+ "hasta": "2027-01-13T00:00:00-06:00"
+},
  {
   "id": "r-1229-renta-maria-perera",
   "prio": true,
@@ -278,13 +294,13 @@ const RECORDATORIOS = [
   "hasta": "2026-12-31T23:59:00-06:00"
  },
  {
-  "id": "r-0104-0935-vuelo-vb3068",
-  "urg": "verde",
-  "dia": "lun 4 ene · 9:35–11:53 AM",
-  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
-  "hasta": "2027-01-04T12:00:00-06:00"
- },
+ "id": "r-0104-0935-vuelo-vb3068",
+ "urg": "verde",
+ "dia": "lun 4 ene · 9:35–11:53 AM",
+ "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
+ "det": "Google Calendar (principal) leído vie 1 ene 11:04 AM (hora de Mérida)",
+ "hasta": "2027-01-04T12:00:00-06:00"
+},
  {
   "id": "r-1231-marigabys-after",
   "urg": "amarillo",
@@ -342,15 +358,7 @@ const RECORDATORIOS = [
   "det": "WhatsApp chat «Nacho», ronda wa-hourly-2026-12-24-1138.md (jue 24 dic, hora de Mérida)",
   "hasta": "2027-01-05T23:59:00-06:00"
  },
- {
-  "id": "r-0101-0900-tc-costco",
-  "urg": "verde",
-  "dia": "hoy vie 1 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído jue 31 dic 11:09 PM (hora de Mérida)",
-  "hasta": "2027-01-01T10:00:00-06:00"
- },
- {
+  {
   "id": "r-0104-erika-visita-merida",
   "urg": "verde",
   "dia": "dom 10 ene 2027 10:54 PM – vie 15 ene 2027 5:35 PM",
@@ -839,7 +847,7 @@ const CORREOS = [
  "cuenta": "Gmail mau5588 (+ Hotmail)",
  "cuando": "hoy vie 1 ene, 5:02 AM · sin leer",
  "asunto": "Recordatorio de pago",
- "porque": "AmEx recuerda el pago de la tarjeta terminación 446007 (Platinum ••••6007): el estado de cuenta ya está disponible y pide pagar a más tardar en la fecha límite. El aviso no trae monto ni fecha. En Control de Gastos, AmEx Platinum ••••46007 sigue «por pagar» ($28,304.04, vencía el 31 dic).",
+ "porque": "AmEx recuerda el pago de la tarjeta terminación 446007 (Platinum ••••6007): el estado de cuenta ya está disponible y pide pagar a más tardar en la fecha límite. El aviso no trae monto ni fecha. En Control de Gastos, AmEx Platinum ••••46007 sigue «por pagar» ($28,304.04, vencía el 31 dic). American Express avisó hoy 1 ene a las 10:44 AM que recibió un pago de $28,400.00 MXN del 31 dic a The Platinum Credit Card; el pago estaba en proceso de ser debitado. Revisa el saldo restante en la app.",
  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d0eab2cf9349f",
  "gmail": {
   "cuenta": "mau5588@gmail.com",
@@ -5394,6 +5402,21 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+{
+ "id": "w-0101-1028-edy-smol-borrador",
+ "prio": true,
+ "urg": "amarillo",
+ "fecha": "2027-01-01",
+ "whatsapp": {
+  "chat": "Mauricio USA",
+  "verificado": true,
+  "nota": "nombre exacto según Chief"
+ },
+ "dia": "hoy vie 1 ene · 10:25 AM",
+ "txt": "Pendiente: el aviso del nuevo video de Edy Smol «¡HASTA CON CORO! EDY SMOL LE CAMBIA LA LETRA A MC» quedó como borrador sin enviar en el chat «Mauricio USA». Revisa si quieres enviarlo o quitarlo.",
+ "det": "wa-hourly-2027-01-01-1028.md (terminó 10:32 AM, hora de Mérida)",
+ "hasta": "2027-01-02T23:59:00-06:00"
+},
  {
   "id": "w-1231-2028-veronica-ya-andamos",
   "urg": "amarillo",
@@ -13443,32 +13466,36 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-1010-ver-mary",
-  "txt": "Hoy viernes 1 de enero quedaste de ir a ver a Mary al levantarte (chat Mary Llamadas, 1:18 AM); también sigue sin escucharse su audio de 24 s del 31 dic."
+  "id": "s-0101-1100-mary",
+  "txt": "Hoy viernes 1 de enero ve a ver a Mary, como le dijiste a la 1:18 AM, y escucha su audio de 24 segundos del 31 dic."
  },
  {
-  "id": "s-0101-1010-venta-final",
-  "txt": "Hoy Claude Duet pide la venta final de diciembre, de la que salen las metas 2027 del lunes 4; el mensaje de los siete acuerdos al equipo queda para mañana sábado 2."
+  "id": "s-0101-1100-venta-final",
+  "txt": "Hoy revisa el mensaje de Claude Duet que pide la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca el mensaje con los siete acuerdos al equipo."
  },
  {
-  "id": "s-0101-1010-vencidos-31",
-  "txt": "Hoy confirma si ya se pagaron las tarjetas que vencían ayer 31 dic: AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), que siguen «por pagar» en Control de Gastos."
+  "id": "s-0101-1100-pagos-ayer",
+  "txt": "Hoy confirma en tus bancos los pagos que vencieron ayer 31 dic y siguen pendientes en el tablero: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-0101-1010-hsbc-9904",
-  "txt": "Mañana sábado 2 de enero vence HSBC Viva Plus ••••9904 de Juan ($3,090.57); conviene dejarla pagada desde hoy."
+  "id": "s-0101-1100-amex",
+  "txt": "American Express avisó hoy a las 10:44 AM de un pago de $28,400.00 del 31 dic a la Platinum, en proceso de débito; ese monto coincide con el movimiento de $28,400 por el que preguntó March. Revisa hoy en la app el saldo de Amex antes de hacer otro pago."
  },
  {
-  "id": "s-0101-1010-costco",
-  "txt": "El domingo 3 de enero vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93). El aviso de calendario de Costco era hoy a las 9:00 AM, dos días antes del vencimiento."
+  "id": "s-0101-1100-hsbc",
+  "txt": "Deja pagada hoy la HSBC Viva Plus ••••9904 de Juan ($3,090.57), que vence mañana sábado 2 de enero."
  },
  {
-  "id": "s-0101-1010-cotizaciones",
-  "txt": "Mañana sábado 2 de enero a las 10:00 AM tienes el pendiente de crear la respuesta guardada con información para cotizaciones y revisarla con Yatz y Lizeth."
+  "id": "s-0101-1100-borrador-edy",
+  "txt": "Revisa hoy el chat «Mauricio USA»: el aviso del video de Edy Smol quedó como borrador sin enviar, según la ronda de WhatsApp que terminó a las 10:32 AM."
  },
  {
-  "id": "s-0101-1010-sueter-veronica",
-  "txt": "Sigue pendiente recoger tu suéter rojo con Verónica (ella confirmó que lo agarró, chat Wi, 1:38 AM)."
+  "id": "s-0101-1100-cotizaciones",
+  "txt": "Mañana sábado 2 de enero a las 10:00 AM crea la respuesta guardada con información para cotizaciones y revísala con Yatz y Lizeth."
+ },
+ {
+  "id": "s-0101-1100-sueno",
+  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Oura, anoche dormiste de 1:42 AM a 8:45 AM (5.9 horas), menos de las 8 horas sugeridas."
  }
 ];
 const SALUD = {
