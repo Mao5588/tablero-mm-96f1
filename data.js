@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 7:07 PM",
+  "updated": "Actualizado 8:04 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -70,6 +70,15 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {
+  "id": "r-1231-2000-mau-a-las-8",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "hoy jue 31 dic · 8:00 PM",
+  "txt": "Hoy a las 8:00 PM te esperan («Mau a las 8»). En el grupo Wi, Verónica preguntó a qué hora iban y se confirmó las 8:00 PM; no se indica el lugar.",
+  "det": "WhatsApp «Wi», 6:47–7:03 PM (ronda wa-hourly-2026-12-31-1931.md, terminó 7:58 PM, hora de Mérida)",
+  "hasta": "2026-12-31T23:59:00-06:00"
+ },
  {
   "id": "r-1231-pastillas-tomadas",
   "prio": true,
@@ -5376,6 +5385,20 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
  {
+  "id": "w-1231-1818-jose-sabido-llamo",
+  "urg": "amarillo",
+  "prio": true,
+  "fecha": "2026-12-31",
+  "whatsapp": {
+   "chat": "Jose Sabido",
+   "verificado": true,
+   "nota": "nombre exacto según la ronda de Chief"
+  },
+  "dia": "hoy jue 31 dic · 6:18 PM",
+  "txt": "Jose Sabido escribió a las 6:18 PM «Orita te llamo» y «Ando cocinando», y mandó un sticker. No se ve si ya llamó. Puedes esperar su llamada o devolverla si no se comunican.",
+  "det": "wa-hourly-2026-12-31-1931.md (terminó 7:58 PM, hora de Mérida)"
+ },
+ {
   "id": "w-1231-1726-veronica-llaves",
   "urg": "amarillo",
   "prio": true,
@@ -5386,8 +5409,8 @@ const WHATSAPP = [
    "nota": "nombre exacto según Chief"
   },
   "dia": "hoy jue 31 dic · 5:00–5:26 PM",
-  "txt": "A las 5:00 PM le escribiste «Stas?» a Verónica; a las 5:01 PM le mandaste una foto de varias llaves y «Fui a casa de tía», y a las 5:02 PM «Solo te pasé a dejar eso». A las 5:26 PM ella respondió «??». No hay respuesta tuya después: falta contestarle.",
-  "det": "wa-hourly-2026-12-31-1731.md (terminó 5:49 PM, hora de Mérida)"
+  "txt": "A las 5:00 PM le escribiste «Stas?» a Verónica; a las 5:01 PM le mandaste una foto de varias llaves y «Fui a casa de tía», y a las 5:02 PM «Solo te pasé a dejar eso». A las 5:26 PM ella respondió «??». A las 6:15 PM, después de tu «Fui a casa de tía», preguntó «Cómo te fue?». No hay respuesta tuya después: falta contestarle.",
+  "det": "wa-hourly-2026-12-31-1931.md (terminó 7:58 PM, hora de Mérida)"
  },
  {
   "id": "w-1231-1629-mauyjuan-rh-reja",
@@ -13396,46 +13419,46 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-1900-pagos-hoy",
+  "id": "s-1231-2004-pagos-hoy",
   "urg": "rojo",
   "txt": "Esta noche jueves 31, confirma los pagos que vencen hoy: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Control de Gastos todavía los muestra sin marca de pago."
  },
  {
-  "id": "s-1231-1900-amex-march",
+  "id": "s-1231-2004-amex-march",
   "urg": "rojo",
   "txt": "Antes de hacer otro pago a AmEx Platinum ••••6007 ($28,304.04, vence hoy), aclara con March si los $28,400 que salieron de Banamex ••••772 a las 11:46 AM fueron ese pago."
  },
  {
-  "id": "s-1231-1900-veronica",
+  "id": "s-1231-2004-veronica",
   "urg": "amarillo",
-  "txt": "Responde a Verónica esta noche: te escribió «??» a las 5:26 PM, después de que le dejaste las llaves en casa de tu tía."
+  "txt": "Responde a Verónica: a las 6:15 PM te preguntó «Cómo te fue?», después de su «??» de las 5:26 PM, y todavía no hay respuesta tuya."
  },
  {
-  "id": "s-1231-1900-llamadas",
+  "id": "s-1231-2004-ocho",
+  "urg": "amarillo",
+  "txt": "Hoy a las 8:00 PM te esperan («Mau a las 8»), según lo acordado en el grupo Wi. Jose Sabido avisó a las 6:18 PM que te llamaba; si no lo hizo, puedes devolverle la llamada."
+ },
+ {
+  "id": "s-1231-2004-llamadas",
   "urg": "amarillo",
   "txt": "Escucha el audio de Mary Llamadas y devuélvele la llamada perdida de las 5:41 PM; también tienes pendiente devolverle la llamada a Tía Gaby."
  },
  {
-  "id": "s-1231-1900-vac",
+  "id": "s-1231-2004-plaud",
   "urg": "amarillo",
-  "txt": "Revisa en Mau y Juan el aviso de las 4:29 PM sobre la reja abierta y responde la pregunta de si había alguien en RH."
+  "txt": "Claude Duet pidió a las 7:22 PM que revises en la app de Plaud el aviso de acceso sin permiso, sin usar el enlace del correo."
  },
  {
-  "id": "s-1231-1900-applecare",
+  "id": "s-1231-2004-manana",
   "urg": "amarillo",
-  "txt": "Revisa la cobertura de tu iPad Pro en Configuración > General > Información > Cobertura: Apple avisó hoy a las 6:34 PM que su AppleCare+ venció ayer 30 de diciembre."
+  "txt": "Mañana viernes 1 de enero es inhábil y vencen HSBC e Inbursa. A las 9:00 AM tu calendario recuerda pagar la TC Costco."
  },
  {
-  "id": "s-1231-1900-manana",
-  "urg": "amarillo",
-  "txt": "Mañana viernes 1 de enero es inhábil y está marcado el vencimiento de HSBC e Inbursa. A las 9:00 AM tu calendario recuerda pagar la TC Costco, y Alumayab regresa hasta el sábado 2 de enero."
- },
- {
-  "id": "s-1231-1900-salud",
+  "id": "s-1231-2004-salud",
   "urg": "verde",
-  "txt": "Abre la app de Oura para sincronizarla, porque todavía no muestra la noche del 31 de diciembre. Ultrahuman registró 5 h 46 min de sueño y recuperación 57; intenta acostarte antes de la 1:00 AM."
+  "txt": "Oura todavía muestra la noche del 30 de diciembre, no la del 31. Ultrahuman de hoy registró 5 h 46 min de sueño y recuperación 57; intenta acostarte antes de la 1 AM."
  }
-];
+]
 
 const SALUD = {
   avisos: [
@@ -14560,6 +14583,16 @@ const SEGURIDAD = [
 
 /* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
+{
+ "id": "cd-Avisos-del-dia-20261231",
+ "txt": "🤖 Revisar en la app de Plaud el aviso de acceso sin permiso a su nube, que tocó algunos archivos de tu espacio; no uses el enlace del correo. — Claude Duet · Avisos del día · Entregado (jue 31 dic 2026, 7:22 PM Mérida; act. 7:24 PM).",
+ "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-31 · lectura 31 dic 2026, 8:04 PM Mérida",
+ "fecha": "2026-12-31",
+ "sec": "urgente",
+ "urg": "amarillo",
+ "src": "Trabajin · Claude Duet",
+ "link": null
+},
 {
  "id": "cd-Resumen-matutino-20261231",
  "txt": "🤖 Confirmar si llegó el resto de un pedido pagado que un cliente quiere hoy, mandar al equipo los acuerdos de enero y pedir la venta final de diciembre, y revisar en las apps de los bancos un pago de hoy y un dato por actualizar antes de fin de año. Alumayab cierra hoy a las 2 y mañana no abre. — Claude Duet · Resumen de la mañana · Entregado (jue 31 dic 2026, 8:02 AM Mérida; act. 8:04 AM).",
