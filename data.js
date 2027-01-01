@@ -40,6 +40,7 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {"id":"r-0102-0630-alex-santiago","prio":true,"urg":"amarillo","dia":"Sáb 2 ene, 6:30 (AM o PM sin aclarar)","txt":"Cita con Alex Santiago (amigo de Gabriel) a las 6:30","det":"WhatsApp: tú escribiste «Mañana 630» (4:38 PM) y Alex respondió «Va, va»; el plan no está claro. Nota: Alex preguntó «¿Puedes vacunar a Juan?» y respondiste «Me late»; no queda claro si es parte del mismo plan. (vía Chief)","hasta":"2027-01-02T23:59:00-06:00"},
   {"id": "r-0103-costco-vence", "prio": true, "urg": "amarillo", "dia": "domingo 3 ene 2027", "txt": "Costco vence el domingo 3 de enero.", "det": "March, WhatsApp vie 1 ene 2:39 PM: «Solo ojo con Costco: vence el domingo 3.» (wa-hourly-2027-01-01-1523.md)", "hasta": "2027-01-03T23:59:00-06:00"},
   {"id": "r-0101-pastillas-tomadas", "prio": true, "urg": "verde", "dia": "hoy vie 1 ene · 2:57 PM", "txt": "✅ Ya tomé mis pastillas (vie 1 ene, 2:57 PM).", "det": "Avisado por Mauricio en Grok Bot, vie 1 ene 2:57 PM (hora de Mérida)", "hasta": "2027-01-01T23:59:00-06:00"},
  {
