@@ -13461,32 +13461,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-1410-club-privee",
-  "txt": "Hoy responde en Club privee a Verónica, que a las 2:03 PM preguntó «Falta algo ?» antes de reunirse en casa de tía; el grupo planea cenar en la playa a las 5–6 PM."
+  "id": "s-0101-1506-club-privee",
+  "txt": "Hoy responde en Club privee a Verónica, que a las 2:03 PM preguntó «Falta algo ?» antes de ir a casa de tía; el grupo planea cenar en la playa a las 5–6 PM."
  },
  {
-  "id": "s-0101-1410-sueter",
-  "txt": "Antes de terminar hoy viernes 1 de enero, recoge tu suéter rojo en casa de tu papá; Verónica lo guardó y el recordatorio era para las 12:00 PM."
+  "id": "s-0101-1506-sueter",
+  "txt": "Hoy viernes 1 de enero recoge tu suéter rojo en casa de tu papá; Verónica lo guardó y el recordatorio era para las 12:00 PM."
  },
  {
-  "id": "s-0101-1410-pagos",
-  "txt": "Hoy confirma en el banco los pagos vencidos del jueves 31 dic que siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+  "id": "s-0101-1506-pagos-vencidos",
+  "txt": "Confirma en el banco los pagos que vencieron el jueves 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-0101-1410-hsbc-domingo",
-  "txt": "Paga hoy o mañana la HSBC Viva Plus ••••9904 ($3,090.57), que vence mañana sábado 2 de enero, y adelanta si puedes Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93), que vencen el domingo 3."
+  "id": "s-0101-1506-hsbc",
+  "txt": "Paga hoy o mañana la HSBC Viva Plus ••••9904 ($3,090.57), que vence mañana sábado 2 de enero, y adelanta Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93), que vencen el domingo 3."
  },
  {
-  "id": "s-0101-1410-venta-final",
+  "id": "s-0101-1506-venta-final",
   "txt": "Hoy pide la venta final de diciembre, de la que dependen las metas 2027 del lunes 4; mañana sábado 2 manda al equipo los acuerdos de enero, según Claude Duet."
  },
  {
-  "id": "s-0101-1410-sabado-trabajo",
-  "txt": "Mañana sábado 2 de enero a las 10:00 AM prepara la respuesta guardada para cotizaciones y revísala con Yatz y Lizeth; confirma también con Ángeles la revisión del domo en C. 43 216, San Antonio Cucul, y no olvides el asador."
+  "id": "s-0101-1506-sabado",
+  "txt": "Mañana sábado 2 de enero a las 10:00 AM prepara la respuesta guardada para cotizaciones y revísala con Yatz y Lizeth; confirma con Ángeles la revisión del domo en C. 43 216, San Antonio Cucul."
  },
  {
-  "id": "s-0101-1410-playa-sueno",
-  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Ultrahuman te acostaste a la 1:48 AM y dormiste 9 h 29 min. Mañana sábado el grupo planea pasar todo el día en la playa."
+  "id": "s-0101-1506-sueno",
+  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Ultrahuman te acostaste a la 1:48 AM y dormiste 9 h 29 min. Mañana sábado el plan es playa todo el día."
  }
 ]
 const SALUD = {
