@@ -40,6 +40,8 @@ const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", 
 const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
+ {"id":"r-0101-ver-mary","prio":true,"urg":"rojo","dia":"Vie 1 ene","txt":"Al levantarte: ir a ver a Mary","det":"Mary Llamadas, WhatsApp 1:18 AM (vía Chief)","hasta":"2027-01-01T23:59:00-06:00"},
+ {"id":"r-0101-sueter-rojo-veronica","prio":true,"urg":"amarillo","dia":"Vie 1 ene","txt":"Recoger el suéter rojo con Verónica","det":"Chat Wi, 1:38 AM (vía Chief)","hasta":"2027-01-03T23:59:00-06:00"},
  {
   "id": "r-1231-pastillas-tomadas",
   "prio": true,
