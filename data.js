@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 6:03 PM",
+  "updated": "Actualizado 7:07 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -17,9 +17,9 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek jue 31 dic 5:39 PM, atardecer (inversor 53423E0096, deviceTime 2026-12-31 17:39:18): PV 23 W, casa 639 W, importando de la red 616 W · batería 0 W, SOC 100%, 53.4 V · hoy 48.6/11.2/42.7 (gen/cons/exp), descarga 0, de red 6.0, carga 0.8",
-  leido: "Chess · Luxpowertek jue 31 dic 5:39 PM, atardecer (Dic oficial vista Año 1352.2/861.7/1103.7/1.1; Nov 1477.7/1163.2/1170.1/3.3)",
-  hoy:  { generado: 48.6, consumido: 11.2, exportada: 42.7, descargada: 0, nota: "Chess · Luxpowertek jue 31 dic 5:39 PM, atardecer: hoy 48.6/11.2/42.7 (gen/cons/exp), descarga 0, de red 6.0, carga 0.8 · PV 23 W, casa 639 W, importando de la red 616 W, SOC 100%, 53.4 V." },
+  fuente: "Chess · Luxpowertek jue 31 dic 6:19 PM, atardecer (inversor 53423E0096, deviceTime 2026-12-31 18:19:37): PV 0 W, casa 424 W, importando de la red 424 W · batería 0 W, SOC 100%, 54.1 V · hoy 48.6/11.5/42.7 (gen/cons/exp), descarga 0",
+  leido: "Chess · Luxpowertek jue 31 dic 6:19 PM, atardecer (Dic oficial vista Año 1352.2/861.7/1103.7/1.1; Nov 1477.7/1163.2/1170.1/3.3; totales anuales de la lectura de las 5:39 PM)",
+  hoy:  { generado: 48.6, consumido: 11.5, exportada: 42.7, descargada: 0, nota: "Chess · Luxpowertek jue 31 dic 6:19 PM, atardecer: hoy 48.6/11.5/42.7 (gen/cons/exp), descarga 0 · PV 0 W, casa 424 W, importando de la red 424 W, SOC 100%, 54.1 V." },
   ayer: { generado: 53.5, consumido: 17.3, exportada: 46.4, descargada: 0, nota: "mié 30 dic, día cerrado (Chess, lectura 31 dic 6:42 AM): gen 53.5 / cons 17.3 / exp 46.4 / descarga 0, de red 11.7, carga 1.1." },
   mesActual:   { nombre: "Diciembre", dias: "1–31", gen: 1352.2, cons: 861.7, exportada: 1103.7, bateriaDescargada: 1.1, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 12), leídos por Chess jue 31 dic 5:39 PM, atardecer: producción 1352.2 / consumo 861.7 / exportada 1103.7 / descarga 1.1; Datos → Energía días 1–31 importado 644.5 / batería cargada 37.9. No se suman los días." },
   mesAnterior: { nombre: "Noviembre", dias: "1–30", gen: 1477.7, cons: 1163.2, exportada: 1170.1, bateriaDescargada: 3.3, nota: "totales oficiales Luxpowertek AÑO yearColumn (mes 11) sin lectura nueva (se mantienen): Producción solar 1477.7 / Consumo 1163.2 / Exportada 1170.1 / Batería Descargada 3.3 / AC acoplado/Generador 0 — noviembre ya cerrado" },
@@ -54,7 +54,7 @@ const SOLAR = {
     { dia: 28, gen: 55.3, cons: 27.6, exportada: 49.0, descargada: 0 },
     { dia: 29, gen: 31.0, cons: 16.5, exportada: 26.5, descargada: 0 },
     { dia: 30, gen: 53.5, cons: 17.3, exportada: 46.4, descargada: 0 },
-    { dia: 31, gen: 48.6, cons: 11.2, exportada: 42.7, descargada: 0, enCurso: true },
+    { dia: 31, gen: 48.6, cons: 11.5, exportada: 42.7, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
@@ -93,7 +93,7 @@ const RECORDATORIOS = [
   "cuando": "jue 7 ene · 2:00 PM",
   "hasta": "2027-01-07T14:15:00-06:00",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
   "urg": "verde"
  },
  {
@@ -194,7 +194,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -202,13 +202,13 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
   "id": "r-0101-hsbc-inbursa",
   "urg": "amarillo",
-  "dia": "vie 1 ene 2027",
+  "dia": "mañana vie 1 ene 2027",
   "txt": "Vencen las tarjetas HSBC e Inbursa.",
   "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
   "hasta": "2027-01-01T23:59:00-06:00"
@@ -260,7 +260,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
  {
@@ -268,7 +268,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -310,7 +310,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -373,9 +373,9 @@ const RECORDATORIOS = [
  {
   "id": "r-0101-0900-tc-costco",
   "urg": "verde",
-  "dia": "vie 1 ene 2027 9:00 AM",
+  "dia": "mañana vie 1 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Costco (aviso 2 días antes; vence día 3).",
-  "det": "Google Calendar (principal) leído jue 31 dic 5:02 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído jue 31 dic 7:06 PM (hora de Mérida)",
   "hasta": "2027-01-01T10:00:00-06:00"
  },
  {
@@ -829,6 +829,22 @@ const RECORDATORIOS = [
 
 /* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
+{
+ "id": "c-1231-1834-applecare-ipad",
+ "urg": "amarillo",
+ "de": "Apple Support (AppleSupport@email.apple.com)",
+ "cuenta": "Gmail mau5588 (+ Hotmail)",
+ "cuando": "hoy jue 31 dic, 6:34 PM · sin leer",
+ "asunto": "Aviso de vencimiento de tu plan AppleCare+",
+ "porque": "Apple informa que la cobertura de AppleCare+ del iPad Pro venció el mié 30 dic 2026. Puedes revisar la cobertura en el iPad: Configuración > General > Información > Cobertura.",
+ "link": "https://mail.google.com/mail/u/0/#inbox/1a2ceab634d41797",
+ "gmail": {
+  "cuenta": "mau5588@gmail.com",
+  "conector": "user-Gmail",
+  "threadId": "1a2ceab634d41797",
+  "messageId": "1a2ceab634d41797"
+ }
+},
  {
   "id": "c-1230-1856-rappi-pago",
   "urg": "amarillo",
@@ -13380,44 +13396,44 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-pagos-hoy-18h",
+  "id": "s-1231-1900-pagos-hoy",
   "urg": "rojo",
-  "txt": "Antes de cerrar hoy jueves 31, confirma los pagos de Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00), que Control de Gastos muestra venciendo hoy y sin marca de pago."
+  "txt": "Esta noche jueves 31, confirma los pagos que vencen hoy: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Control de Gastos todavía los muestra sin marca de pago."
  },
  {
-  "id": "s-1231-amex-march-18h",
+  "id": "s-1231-1900-amex-march",
   "urg": "rojo",
-  "txt": "Antes de pagar otra vez AmEx Platinum ••••6007 ($28,304.04, vence hoy), revisa por qué salieron $28,400 de Banamex ••••772 a las 11:46 AM y respóndele a March."
+  "txt": "Antes de hacer otro pago a AmEx Platinum ••••6007 ($28,304.04, vence hoy), aclara con March si los $28,400 que salieron de Banamex ••••772 a las 11:46 AM fueron ese pago."
  },
  {
-  "id": "s-1231-veronica-18h",
+  "id": "s-1231-1900-veronica",
   "urg": "amarillo",
-  "txt": "Contéstale hoy a Verónica: a las 5:26 PM respondió «??» después de que le dejaste las llaves en casa de tu tía."
+  "txt": "Responde a Verónica esta noche: te escribió «??» a las 5:26 PM, después de que le dejaste las llaves en casa de tu tía."
  },
  {
-  "id": "s-1231-mary-llamada-18h",
+  "id": "s-1231-1900-llamadas",
   "urg": "amarillo",
-  "txt": "Escucha el audio de 24 segundos de Mary Llamadas (3:32 PM) y devuélvele la llamada perdida de las 5:41 PM; también sigue pendiente la llamada perdida de Tía Gaby (2:13 PM)."
+  "txt": "Escucha el audio de Mary Llamadas y devuélvele la llamada perdida de las 5:41 PM; también tienes pendiente devolverle la llamada a Tía Gaby."
  },
  {
-  "id": "s-1231-rh-reja-18h",
+  "id": "s-1231-1900-vac",
   "urg": "amarillo",
-  "txt": "En Mau y Juan sigue sin respuesta la pregunta de las 4:29 PM sobre si hay alguien en RH y el aviso de la reja abierta."
+  "txt": "Revisa en Mau y Juan el aviso de las 4:29 PM sobre la reja abierta y responde la pregunta de si había alguien en RH."
  },
  {
-  "id": "s-1231-inbursa-recogida-18h",
+  "id": "s-1231-1900-applecare",
   "urg": "amarillo",
-  "txt": "Si aún no recogiste la tarjeta Súper Crédito Inbursa, hoy 31 de diciembre es el último día para recogerla en la sucursal Yucatán Mérida; de lo contrario se cancela la Inbursa Sam’s Club."
+  "txt": "Revisa la cobertura de tu iPad Pro en Configuración > General > Información > Cobertura: Apple avisó hoy a las 6:34 PM que su AppleCare+ venció ayer 30 de diciembre."
  },
  {
-  "id": "s-1231-manana-pagos-18h",
+  "id": "s-1231-1900-manana",
   "urg": "amarillo",
-  "txt": "Mañana viernes 1 de enero vencen HSBC e Inbursa, y es día inhábil. El calendario tiene a las 9:00 AM el aviso de pagar la TC Costco."
+  "txt": "Mañana viernes 1 de enero es inhábil y está marcado el vencimiento de HSBC e Inbursa. A las 9:00 AM tu calendario recuerda pagar la TC Costco, y Alumayab regresa hasta el sábado 2 de enero."
  },
  {
-  "id": "s-1231-salud-18h",
+  "id": "s-1231-1900-salud",
   "urg": "verde",
-  "txt": "Ultrahuman registró hoy 5 h 46 min de sueño y recuperación 57. Oura todavía no calcula la noche del 31 de diciembre: se calcula al abrir la app y sincronizar."
+  "txt": "Abre la app de Oura para sincronizarla, porque todavía no muestra la noche del 31 de diciembre. Ultrahuman registró 5 h 46 min de sueño y recuperación 57; intenta acostarte antes de la 1:00 AM."
  }
 ];
 
