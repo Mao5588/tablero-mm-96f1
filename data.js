@@ -8,7 +8,7 @@
 const META = {
   "nombre": "Mau",
   "fecha": "Jueves 31 de diciembre de 2026",
-  "updated": "Actualizado 8:04 PM",
+  "updated": "Actualizado 9:05 PM",
   "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
   "ciudad": "Mérida",
   "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5385,6 +5385,20 @@ const CORREOS = [
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
  {
+  "id": "w-1231-2028-veronica-ya-andamos",
+  "urg": "amarillo",
+  "prio": true,
+  "fecha": "2026-12-31",
+  "whatsapp": {
+   "chat": "Match Veronica Mendicuti",
+   "verificado": true,
+   "nota": "nombre exacto según la ronda de Chief"
+  },
+  "dia": "hoy jue 31 dic · 8:28 PM",
+  "txt": "A las 8:28 PM Verónica escribió «Ya andamos aquí», sin indicar el lugar. Antes, a las 8:27 PM, preguntó «Te dormiste ?» y a las 8:28 PM le contestaste «Si» y «Durísimo». No hay respuesta tuya a «Ya andamos aquí». Puede referirse a la reunión de las 8:00 PM del grupo Wi; puedes avisarle cuándo llegas. Sigue sin respuesta directa a su «Cómo te fue ?» de las 6:15 PM.",
+  "det": "wa-hourly-2026-12-31-2028.md (terminó 8:35 PM, hora de Mérida)"
+ },
+ {
   "id": "w-1231-1818-jose-sabido-llamo",
   "urg": "amarillo",
   "prio": true,
@@ -5394,8 +5408,8 @@ const WHATSAPP = [
    "verificado": true,
    "nota": "nombre exacto según la ronda de Chief"
   },
-  "dia": "hoy jue 31 dic · 6:18 PM",
-  "txt": "Jose Sabido escribió a las 6:18 PM «Orita te llamo» y «Ando cocinando», y mandó un sticker. No se ve si ya llamó. Puedes esperar su llamada o devolverla si no se comunican.",
+  "dia": "hoy jue 31 dic · 6:18 PM y llamada perdida 7:58 PM",
+  "txt": "Jose Sabido escribió a las 6:18 PM «Orita te llamo» y «Ando cocinando», y mandó un sticker. A las 7:58 PM hubo una llamada de voz perdida suya, sin mensaje posterior. Puedes devolverle la llamada.",
   "det": "wa-hourly-2026-12-31-1931.md (terminó 7:58 PM, hora de Mérida)"
  },
  {
@@ -13419,43 +13433,35 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-1231-2004-pagos-hoy",
-  "urg": "rojo",
-  "txt": "Esta noche jueves 31, confirma los pagos que vencen hoy: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00). Control de Gastos todavía los muestra sin marca de pago."
+  "id": "s-1231-2105-pagos-hoy",
+  "txt": "Esta noche jueves 31, confirma los pagos que vencen hoy: Volaris INVEX ••••3189 ($54,269.16), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-1231-2004-amex-march",
-  "urg": "rojo",
-  "txt": "Antes de hacer otro pago a AmEx Platinum ••••6007 ($28,304.04, vence hoy), aclara con March si los $28,400 que salieron de Banamex ••••772 a las 11:46 AM fueron ese pago."
+  "id": "s-1231-2105-amex-march",
+  "txt": "Antes de hacer otro pago a AmEx Platinum ••••6007 ($28,304.04, vencía hoy), aclara con March si los $28,400 que salieron de Banamex ••••772 a las 11:46 AM fueron ese pago."
  },
  {
-  "id": "s-1231-2004-veronica",
-  "urg": "amarillo",
-  "txt": "Responde a Verónica: a las 6:15 PM te preguntó «Cómo te fue?», después de su «??» de las 5:26 PM, y todavía no hay respuesta tuya."
+  "id": "s-1231-2105-veronica",
+  "txt": "Verónica escribió a las 8:28 PM «Ya andamos aquí», sin decir el lugar, y todavía no le contestas. También sigue sin respuesta su «Cómo te fue ?» de las 6:15 PM."
  },
  {
-  "id": "s-1231-2004-ocho",
-  "urg": "amarillo",
-  "txt": "Hoy a las 8:00 PM te esperan («Mau a las 8»), según lo acordado en el grupo Wi. Jose Sabido avisó a las 6:18 PM que te llamaba; si no lo hizo, puedes devolverle la llamada."
+  "id": "s-1231-2105-jose",
+  "txt": "Jose Sabido tuvo una llamada de voz perdida a las 7:58 PM, después de avisarte a las 6:18 PM que te llamaba. Puedes devolverle la llamada."
  },
  {
-  "id": "s-1231-2004-llamadas",
-  "urg": "amarillo",
-  "txt": "Escucha el audio de Mary Llamadas y devuélvele la llamada perdida de las 5:41 PM; también tienes pendiente devolverle la llamada a Tía Gaby."
+  "id": "s-1231-2105-llamadas",
+  "txt": "Escucha el audio de Mary Llamadas de las 3:32 PM y devuélvele la llamada perdida de las 5:41 PM; también tienes pendiente devolverle la llamada a Tía Gaby."
  },
  {
-  "id": "s-1231-2004-plaud",
-  "urg": "amarillo",
+  "id": "s-1231-2105-plaud",
   "txt": "Claude Duet pidió a las 7:22 PM que revises en la app de Plaud el aviso de acceso sin permiso, sin usar el enlace del correo."
  },
  {
-  "id": "s-1231-2004-manana",
-  "urg": "amarillo",
+  "id": "s-1231-2105-manana",
   "txt": "Mañana viernes 1 de enero es inhábil y vencen HSBC e Inbursa. A las 9:00 AM tu calendario recuerda pagar la TC Costco."
  },
  {
-  "id": "s-1231-2004-salud",
-  "urg": "verde",
+  "id": "s-1231-2105-salud",
   "txt": "Oura todavía muestra la noche del 30 de diciembre, no la del 31. Ultrahuman de hoy registró 5 h 46 min de sueño y recuperación 57; intenta acostarte antes de la 1 AM."
  }
 ]
