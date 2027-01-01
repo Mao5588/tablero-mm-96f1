@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 4:05 PM",
+ "updated": "Actualizado 5:12 PM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13463,34 +13463,38 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-1605-club-privee",
+  "id": "s-0101-1712-club-privee",
   "txt": "Hoy responde en Club privee a Verónica, que a las 2:03 PM preguntó «Falta algo ?» antes de ir a casa de tía; el grupo planea cenar en la playa a las 5–6 PM."
  },
  {
-  "id": "s-0101-1605-mary",
+  "id": "s-0101-1712-mary",
   "txt": "Hoy viernes 1 de enero falta acordar hora y lugar para ver a Mary; su último mensaje fue «Acabo de despertar» a las 12:35 PM."
  },
  {
-  "id": "s-0101-1605-pagos-vencidos",
+  "id": "s-0101-1712-pagos-vencidos",
   "txt": "Revisa los pagos que vencieron el jueves 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
  },
  {
-  "id": "s-0101-1605-hsbc",
+  "id": "s-0101-1712-hsbc",
   "txt": "Mañana sábado 2 de enero vence la HSBC Viva Plus ••••9904 ($3,090.57); el domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93). March también avisó que Costco vence el domingo 3."
  },
  {
-  "id": "s-0101-1605-venta-final",
+  "id": "s-0101-1712-alex",
+  "txt": "Mañana sábado 2 de enero quedó con Alex Santiago a las 6:30; él contestó «Va, va», pero no se aclaró si es AM o PM."
+ },
+ {
+  "id": "s-0101-1712-venta-final",
   "txt": "Hoy pide la venta final de diciembre, de la que dependen las metas 2027 del lunes 4; mañana sábado 2 manda al equipo los acuerdos de enero, según Claude Duet."
  },
  {
-  "id": "s-0101-1605-sabado",
+  "id": "s-0101-1712-sabado",
   "txt": "Mañana sábado 2 de enero está la playa todo el día; también siguen Armando en Alpina, el seminario mayor y la revisión del domo en C. 43 216, San Antonio Cucul, esta última sin confirmar."
  },
  {
-  "id": "s-0101-1605-sueno",
+  "id": "s-0101-1712-sueno",
   "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Ultrahuman anoche te acostaste a la 1:48 AM y dormiste 9 h 29 min."
  }
-]
+];
 
 const SALUD = {
   avisos: [
