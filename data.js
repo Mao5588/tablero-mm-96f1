@@ -917,7 +917,7 @@ const META = {
  },
  "nombre": "Mau",
  "fecha": "Sábado 2 de enero de 2027",
- "updated": "Actualizado 9:04 AM (hora de Mérida)",
+ "updated": "Actualizado 10:08 AM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -1696,6 +1696,22 @@ const RECORDATORIOS = [
 ];
 
 const CORREOS = [
+ {
+  "id": "c-0102-0911-whoop-login",
+  "urg": "amarillo",
+  "de": "WHOOP (support@whoop.com)",
+  "cuenta": "Gmail mau5588 (+ Hotmail)",
+  "cuando": "hoy sáb 2 ene, 9:11 AM · sin leer",
+  "asunto": "Alerta de inicio de sesión, ¿Fuiste tú?",
+  "porque": "Aviso de inicio de sesión en tu cuenta de WHOOP a las 9:11 AM (llegó junto con el código de verificación; conviene verificar si lo reconoces).",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d6f484ef94819",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d6f484ef94819",
+   "messageId": "1a2d6f484ef94819"
+  }
+ },
  {
   "id": "c-0102-0645-banamex-googleone",
   "urg": "amarillo",
@@ -6351,6 +6367,35 @@ const CORREOS = [
 ];
 
 const WHATSAPP = [
+ {
+  "id": "w-0102-0934-va-visita-puc",
+  "urg": "rojo",
+  "fecha": "2027-01-02",
+  "whatsapp": {
+   "chat": "VA CIRCUITO",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "sáb 2 ene · 9:34–9:40 AM (hora de Mérida)",
+  "txt": "VAC escribió que Ángeles pregunta cuándo van a medir con el señor Fernando Puc, y «A medir». Ángeles reenvió que la pasta de Fernando Puc está pendiente y debería quedar entre mañana y el jueves, y preguntó si ya pusieron la pasta. VAC mandó la ubicación C. 43 216, San Antonio Cucul, y pidió apoyo con esa visita hoy; reenvió «Pueden ir a las 11am para que yo esté presente». Ángeles respondió que no tiene a nadie hoy y que sería el lunes. VAC preguntó si pueden ir Jonatan con Enrique. No se vio respuesta posterior. La visita de hoy a las 11:00 AM sigue sin persona asignada.",
+  "det": "wa-hourly-2027-01-02-0923.md",
+  "prio": true,
+  "hasta": "2027-01-02T23:59:00-06:00"
+ },
+ {
+  "id": "w-0102-0859-redes-herramax",
+  "urg": "amarillo",
+  "fecha": "2027-01-02",
+  "whatsapp": {
+   "chat": "REDES VA PRIVADO",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "sáb 2 ene · 8:59 AM (hora de Mérida)",
+  "txt": "Saul Cervera mencionó a @Mendicuti: «Buenos días @Mendicuti nos confirmas si hay algún cambio con publicaciones para iniciar a publicar en Herramax». Cita el PDF ENERO2027_HERRAMAX.pdf. No se vio respuesta de Mauricio.",
+  "det": "wa-hourly-2027-01-02-0923.md",
+  "prio": true
+ },
  {
   "id": "w-0102-0839-club-privee-desayuno",
   "urg": "amarillo",
@@ -14603,34 +14648,33 @@ const WHATSAPP = [
 
 const SUGERENCIAS = [
  {
-  "id": "s-0102b-rene-bono",
+  "id": "s-0102c-visita-puc",
+  "txt": "Hoy sábado 2 a las 11:00 AM VAC pidió una visita en C. 43 216, San Antonio Cucul, para estar presente; Ángeles dijo que no tiene a nadie hoy y VAC preguntó si pueden ir Jonatan con Enrique. Sigue sin persona asignada."
+ },
+ {
+  "id": "s-0102c-saul-herramax",
+  "txt": "Saul Cervera te mencionó hoy a las 8:59 AM en REDES VA PRIVADO para confirmar si hay algún cambio en las publicaciones antes de empezar a publicar en Herramax; no se vio tu respuesta."
+ },
+ {
+  "id": "s-0102c-rene-bono",
   "txt": "René Herramax pidió hoy sábado 2 a las 8:46 AM que le adelantes su bono, o al menos $5,000; no se vio tu respuesta y él espera."
  },
  {
-  "id": "s-0102b-tc-hoy",
+  "id": "s-0102c-tc-hoy",
   "txt": "Hoy sábado 2 vence HSBC Viva Plus ••••9904 por $3,090.57. Mañana domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
-  "id": "s-0102b-alex-630",
-  "txt": "Hoy sábado 2 a las 6:30 PM tienes la cita con Alex Santiago; el desayuno de Club privee frente al mar era a las 9:00 o 9:15 AM porque la lancha no sale."
+  "id": "s-0102c-alex-630",
+  "txt": "Hoy sábado 2 a las 6:30 PM tienes la cita con Alex Santiago."
  },
  {
-  "id": "s-0102b-herramax-duet",
-  "txt": "Claude Duet pide mandar a Rodrigo la solicitud de la venta final de diciembre y los siete acuerdos de enero al equipo, y revisar hoy los pagos personales del 2 al 4 de enero."
- },
- {
-  "id": "s-0102b-fitia",
+  "id": "s-0102c-fitia",
   "txt": "Fitia Premium cobra $749 al año el lunes 4 de enero si no la cancelas antes; ese mismo lunes 4 a las 9:35 AM sale el vuelo VB 3068 a Mérida."
  },
  {
-  "id": "s-0102b-amazon-planea",
-  "txt": "Amazon avisó un incremento de precio en Planea y Ahorra (recambio Diaper Genie Essentials, entrega jueves 14 de enero); tienes hasta el miércoles 6 para ajustarlo o cancelarlo."
- },
- {
-  "id": "s-0102b-sueno",
-  "txt": "Ultrahuman hoy solo tiene movimiento 100 y 2,739 pasos; Oura y Whoop aún no cierran el sueño de hoy. Acuéstate antes de la 1:00 AM esta noche."
- }
-];
+  "id": "s-0102c-sueno",
+  "txt": "Ultrahuman de hoy: recuperación 85, sueño 80 (7 h 38 m, 1:48–9:45 AM). Oura de hoy: readiness 74 y sueño 65 (6.7 h). Acuéstate antes de la 1:00 AM esta noche."
+ }];
 
 const SALUD = {
  "avisos": [
