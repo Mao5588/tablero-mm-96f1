@@ -6,10 +6,10 @@
    ===================================================================== */
 (function(){
 const META = {
- "whatsapp": {"ts":"2027-01-01T21:10:22-06:00","fuente":"ronda WA wa-hourly-2027-01-01-2109.md, terminó vie 1 ene 2027 a las 9:10 PM (hora de Mérida)"},
+ "whatsapp": {"ts":"2027-01-01T21:39:38-06:00","fuente":"ronda WA wa-hourly-2027-01-01-2124.md, terminó vie 1 ene 2027 a las 9:39 PM (hora de Mérida)"},
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 9:13 PM (hora de Mérida)",
+ "updated": "Actualizado 10:07 PM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5363,6 +5363,7 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+ {"id":"w-0101-2139-veronica-hbo","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Match Veronica Mendicuti","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 9:30–9:38 PM (hora de Mérida)","txt":"Pendiente: Match Veronica Mendicuti pidió ayuda para poner HBO Max; la app le mostró que la cuenta pertenece a otra persona y preguntó «Pongo I'm home ?» (9:36 PM) antes de mandar otro QR (9:38 PM). Falta confirmar si quedó resuelto.","det":"wa-hourly-2027-01-01-2124.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
  {"id":"w-0101-2109-march-renovaciones","urg":"rojo","fecha":"2027-01-01","whatsapp":{"chat":"March","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 8:39 PM (hora de Mérida)","txt":"Pendiente: March avisó a las 8:39 PM (hora de Mérida) que Fitia Premium está en prueba gratis y cobra $749/año el lunes 4 de enero si no cancelas antes. ChatGPT Pro 100 renueva el jueves 7 de enero por $1,989/mes. Falta decidir si cancelas Fitia y si continúas con ChatGPT Pro. También falta revisar con March si los $28,400 del 31 dic se aplicaron a Amex Platinum 6007 (el correo es de la 1008).","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-07T23:59:00-06:00","prio":true},
  {"id":"w-0101-2109-cumple-alex","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Cumple alex","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:04–6:16 PM (hora de Mérida)","txt":"Pendiente: Cumple alex: la invitación del tercer cumpleaños de Alejandro dice «SÁB | 12 | 3 A 6», pero la fecha no está confirmada: el 12 de enero de 2027 no es sábado. La dirección parece de ejemplo. Falta confirmar la fecha y el lugar reales. Mary y Match planean decoración y regalitos con tema Toy Story.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-08T23:59:00-06:00","prio":true},
  {"id":"w-0101-2109-saul-notas-voz","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Saul Cervera Merca","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:14–6:45 PM (hora de Mérida)","txt":"Saul Cervera Merca: el plan pasó del Starbucks de Montejo a Campestre («ya estamos en el de campestre», 6:43 PM, hora de Mérida). Faltan por escuchar sus notas de voz de 6:15 a 6:45 PM (hora de Mérida). Sigue sin cerrarse el plan del fin de semana.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-03T23:59:00-06:00","prio":true},
@@ -13450,32 +13451,32 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-2105-hsbc",
-  "txt": "Deja listo esta noche el pago de la HSBC Viva Plus ••••9904, de $3,090.57, que vence mañana sábado 2 de enero. Para el domingo 3 quedan Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
+  "id": "s-0101-2208-hsbc",
+  "txt": "Deja programado esta noche el pago de HSBC Viva Plus ••••9904 ($3,090.57), que vence mañana sábado 2 de enero. El domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
-  "id": "s-0101-2105-costco",
-  "txt": "Antes del domingo, revisa la fecha de pago de Costco: March avisó que vence el domingo 3 de enero, pero la nota de De March indica que el estado de cuenta dice martes 5."
+  "id": "s-0101-2208-veronica-hbo",
+  "txt": "Confirma esta noche con Verónica Mendicuti si logró entrar a HBO Max tras el aviso de cuenta ajena y su pregunta «Pongo I'm home ?», y coordina cuándo recoges tu suéter rojo en casa de tu papá."
  },
  {
-  "id": "s-0101-2105-venta",
-  "txt": "Esta noche revisa y manda el mensaje pendiente para pedir la venta final de diciembre; de esa cifra dependen las metas 2027 del lunes 4. Mañana sábado envía al equipo los acuerdos de enero."
+  "id": "s-0101-2208-venta",
+  "txt": "Antes de dormir, revisa que ya esté pedido el cierre de venta final de diciembre para tener listas las metas 2027 del lunes 4; mañana sábado envía al equipo los acuerdos de enero."
  },
  {
-  "id": "s-0101-2105-fin-semana",
-  "txt": "Cierra esta noche con Saul Cervera el plan del fin de semana y confirma con Alex Santiago si la cita de mañana sábado a las 6:30 es por la mañana o por la tarde."
+  "id": "s-0101-2208-sabado-vac",
+  "txt": "Deja listo para mañana sábado 2 el asador que necesita VAC y la respuesta guardada para cotizaciones (revisión con Yatz y Lizeth a las 10:00 AM). Mañana también cumple años Cinthia Lopez G."
  },
  {
-  "id": "s-0101-2105-sabado",
-  "txt": "Prepara esta noche el asador que VAC necesita mañana sábado 2 y la respuesta guardada para cotizaciones, que revisarás con Yatz y Lizeth a las 10:00 AM. Mañana también es el cumpleaños de Cinthia Lopez G."
+  "id": "s-0101-2208-planes",
+  "txt": "Define con Alex Santiago si la cita de mañana sábado a las 6:30 es AM o PM, y escucha las notas de voz de Saul Cervera y Jose Sabido antes de salir mañana a la playa."
  },
  {
-  "id": "s-0101-2105-sueter",
-  "txt": "Organiza para esta noche o mañana el paso por tu suéter rojo en casa de tu papá, que Verónica te guardó; mañana sábado tienes planeado estar en la playa todo el día."
+  "id": "s-0101-2208-costco-fitia",
+  "txt": "Verifica antes del domingo si Costco Banamex ($2,665.85) vence el domingo 3 o el martes 5, y decide si cancelarás Fitia Premium antes del cobro anual de $749 el lunes 4."
  },
  {
-  "id": "s-0101-2105-sueno",
-  "txt": "Esta noche acuéstate antes de la 1:00 AM. Hoy Ultrahuman marcó recuperación 84 y sueño 89 (9 h 29 m), y Whoop recuperación 81%."
+  "id": "s-0101-2208-sueno",
+  "txt": "Acuéstate antes de la 1:00 AM para sostener tu recuperación: hoy cerraste con Ultrahuman en 83 (sueño 89, 9 h 29 m), Oura Readiness en 83 y Whoop en 81%."
  }
 ]
 
@@ -13874,7 +13875,7 @@ const SUSCRIPCIONES = [
 { id:"u-g100",    servicio:"Google 100 GB (cuenta Apple ige.carrillopalma)", monto:39, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"21 ene 2027", nota:"RENOVÓ lun 21 dic 4:26 PM: recibo de Apple (pedido MNY72YVF3N, total $168.00 con GoPro Quik) · 100 GB (mensual) $39.00, se renueva el 21/01/2027 (cuenta Apple ige.carrillopalma, pagado con PayPal) · antes: Apple avisó lun 16 nov 11:41 AM (correo Gmail): Google 100 GB por mes $39.00/mes se renueva el 21/11/2026 (cuenta Apple ige.carrillopalma) · PayPal pagó $39.00 MXN a Google sáb 14 nov 1:04 PM (Id. 3VS50842U3214721U); el recibo no dice producto, probable este plan · antes: factura 1 oct", gmail:GM("1a1db7281943319e","1a1db7281943319e"), link:G("1a1db7281943319e") },
 { id:"u-m365-basic-gplay", servicio:"Microsoft 365 Basic (OneDrive) vía Google Play (PayPal)", monto:38.99, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d (mensual; el recibo no da la próxima fecha)", nota:"RENOVÓ ayer vie 25 dic 7:20 PM: recibo Google Play GPA.3379-4187-1707-08003..62 «Microsoft 365 Basic Subscription - Monthly (Microsoft OneDrive)» $38.99/mes (incluye IVA $5.38), pagado con PayPal mau5588@gmail.com; PayPal a Google $38.99 MXN 7:20 PM. Distinta de Microsoft 365 Family vía Google Play ($224.99).", gmail:GM("1a2afef5cf1c65a3","1a2afef5cf1c65a3"), link:G("1a2afef5cf1c65a3") },
 { id:"u-instagram-plus", servicio:"Instagram Plus (Apple · Eduardo)", monto:39, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 ene", nota:"Apple cobró vie 11 dic 5:53 PM: Instagram Plus (Mensual) $39.00 vía PayPal · se renueva el 11/01/2027 · eduardo.mendicuti@icloud.com", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn--ZgAAA"), gmail:GM("1a1ae83afbf5df0e","1a1ae9ba665816a0"), link:G("1a1ae9ba665816a0") },
-{ id:"u-ipv",     servicio:"IPVanish VPN (PayPal)",        monto:4.49, moneda:"USD", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"último cobro dom 1 nov ($4.49 USD por PayPal)", gmail:GM("1a0faad4259747f9","1a0faad4259747f9"), link:G("1a0faad4259747f9") },
+{ id:"u-ipv",     servicio:"IPVanish VPN (PayPal)",        monto:4.49, moneda:"USD", cadencia:"mensual", mensual:true, proxima:"lun 1 feb 2027", nota:"cobrado hoy vie 1 ene 2027 ($4.49 USD por PayPal, 9:33 PM)", gmail:GM("1a2d476128d72e5c","1a2d476128d72e5c"), link:G("1a2d476128d72e5c") },
 { id:"u-audible", servicio:"Audible",                      monto:null, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"aviso de renovación automática 4 oct", gmail:GM("1a1078ad6b716a07","1a1078ad6b716a07"), link:G("1a1078ad6b716a07") },
 { id:"u-norton",  servicio:"Norton vía Google Play",       monto:null, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"renovó 23 sep", gmail:GM("1a0d0066d793e6f8","1a0d0066d793e6f8"), link:G("1a0d0066d793e6f8") }
 
