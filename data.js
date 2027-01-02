@@ -917,7 +917,7 @@ const META = {
  },
  "nombre": "Mau",
  "fecha": "Sábado 2 de enero de 2027",
- "updated": "Actualizado 10:08 AM (hora de Mérida)",
+ "updated": "Actualizado 11:07 AM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -14648,31 +14648,35 @@ const WHATSAPP = [
 
 const SUGERENCIAS = [
  {
-  "id": "s-0102c-visita-puc",
-  "txt": "Hoy sábado 2 a las 11:00 AM VAC pidió una visita en C. 43 216, San Antonio Cucul, para estar presente; Ángeles dijo que no tiene a nadie hoy y VAC preguntó si pueden ir Jonatan con Enrique. Sigue sin persona asignada."
+  "id": "s-0102d-visita-puc",
+  "txt": "Hoy sábado 2 a las 11:00 AM VAC pidió una visita en C. 43 216, San Antonio Cucul; en la ronda de WhatsApp de las 9:23 AM seguía sin persona asignada. Ángeles dijo que no tiene a nadie hoy y VAC preguntó si pueden ir Jonatan con Enrique."
  },
  {
-  "id": "s-0102c-saul-herramax",
+  "id": "s-0102d-saul-herramax",
   "txt": "Saul Cervera te mencionó hoy a las 8:59 AM en REDES VA PRIVADO para confirmar si hay algún cambio en las publicaciones antes de empezar a publicar en Herramax; no se vio tu respuesta."
  },
  {
-  "id": "s-0102c-rene-bono",
-  "txt": "René Herramax pidió hoy sábado 2 a las 8:46 AM que le adelantes su bono, o al menos $5,000; no se vio tu respuesta y él espera."
+  "id": "s-0102d-rene-bono",
+  "txt": "René Herramax pidió hoy sábado 2 a las 8:46 AM que le adelantes su bono, o al menos $5,000; no se vio tu respuesta."
  },
  {
-  "id": "s-0102c-tc-hoy",
+  "id": "s-0102d-tc-hoy",
   "txt": "Hoy sábado 2 vence HSBC Viva Plus ••••9904 por $3,090.57. Mañana domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
-  "id": "s-0102c-alex-630",
+  "id": "s-0102d-alex-630",
   "txt": "Hoy sábado 2 a las 6:30 PM tienes la cita con Alex Santiago."
  },
  {
-  "id": "s-0102c-fitia",
+  "id": "s-0102d-presentacion",
+  "txt": "Claude Duet actualizó a las 10:47 AM la presentación de Herramax para la junta del martes 5: ahora son 12 láminas. Conviene revisarla y conseguir la venta final de diciembre; la meta sigue provisional en 44.5 M."
+ },
+ {
+  "id": "s-0102d-fitia",
   "txt": "Fitia Premium cobra $749 al año el lunes 4 de enero si no la cancelas antes; ese mismo lunes 4 a las 9:35 AM sale el vuelo VB 3068 a Mérida."
  },
  {
-  "id": "s-0102c-sueno",
+  "id": "s-0102d-sueno",
   "txt": "Ultrahuman de hoy: recuperación 85, sueño 80 (7 h 38 m, 1:48–9:45 AM). Oura de hoy: readiness 74 y sueño 65 (6.7 h). Acuéstate antes de la 1:00 AM esta noche."
  }];
 
@@ -19205,8 +19209,8 @@ const URGENTES = [
  },
  {
   "id": "cd-uef91bca261ca5f7ff06b99ca89cb6973",
-  "txt": "🤖 Revisar la presentación de 11 láminas para la junta del martes 5, conseguir la venta final de diciembre (meta provisional 44.5 M) y revisar el lunes el material de las 5 promociones con faltante. — Claude Duet · Presentación de Herramax para la junta del martes 5 · Lista para revisar, metas provisionales (sáb 2 ene 2027, 1:27 AM Mérida).",
-  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-02 · lectura sáb 2 ene 2027, 7:06 AM Mérida",
+  "txt": "🤖 Revisar la presentación de 12 láminas para la junta del martes 5 (se agregó la lámina 11: el material que va a recoger el cliente espera en la parte de atrás, con foto, y su renglón en Acuerdos), conseguir la venta final de diciembre (meta provisional 44.5 M) y revisar el lunes el material de las 5 promociones con faltante. — Claude Duet · Presentación de Herramax para la junta del martes 5 · Lista para revisar, metas provisionales (sáb 2 ene 2027, 10:47 AM Mérida).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-02 · lectura sáb 2 ene 2027, 11:06 AM Mérida",
   "fecha": "2027-01-02",
   "sec": "urgente",
   "urg": "rojo",
