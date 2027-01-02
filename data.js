@@ -9,7 +9,7 @@ const META = {
  "whatsapp": {"ts":"2027-01-01T21:39:38-06:00","fuente":"ronda WA wa-hourly-2027-01-01-2124.md, terminó vie 1 ene 2027 a las 9:39 PM (hora de Mérida)"},
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 10:07 PM (hora de Mérida)",
+ "updated": "Actualizado 11:07 PM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13451,34 +13451,34 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-2208-hsbc",
+  "id": "s-0101-2307-hsbc",
   "txt": "Deja programado esta noche el pago de HSBC Viva Plus ••••9904 ($3,090.57), que vence mañana sábado 2 de enero. El domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
-  "id": "s-0101-2208-veronica-hbo",
-  "txt": "Confirma esta noche con Verónica Mendicuti si logró entrar a HBO Max tras el aviso de cuenta ajena y su pregunta «Pongo I'm home ?», y coordina cuándo recoges tu suéter rojo en casa de tu papá."
+  "id": "s-0101-2307-veronica-hbo",
+  "txt": "Confirma esta noche con Verónica Mendicuti si logró entrar a HBO Max tras el aviso de cuenta ajena y su pregunta «Pongo I'm home ?», y coordina cuándo recoges tu suéter en casa de tu papá."
  },
  {
-  "id": "s-0101-2208-venta",
-  "txt": "Antes de dormir, revisa que ya esté pedido el cierre de venta final de diciembre para tener listas las metas 2027 del lunes 4; mañana sábado envía al equipo los acuerdos de enero."
+  "id": "s-0101-2307-venta",
+  "txt": "Antes de dormir, revisa que ya esté pedido el cierre de venta final de diciembre para tener listas las metas 2027 del lunes 4; mañana sábado 2 envía al equipo los acuerdos de enero."
  },
  {
-  "id": "s-0101-2208-sabado-vac",
-  "txt": "Deja listo para mañana sábado 2 el asador que necesita VAC y la respuesta guardada para cotizaciones (revisión con Yatz y Lizeth a las 10:00 AM). Mañana también cumple años Cinthia Lopez G."
+  "id": "s-0101-2307-sabado",
+  "txt": "Mañana sábado 2 es el cumpleaños de Cinthia Lopez G. También está la cita con Alex Santiago a las 6:30 (AM o PM sin aclarar) y el plan de playa."
  },
  {
-  "id": "s-0101-2208-planes",
-  "txt": "Define con Alex Santiago si la cita de mañana sábado a las 6:30 es AM o PM, y escucha las notas de voz de Saul Cervera y Jose Sabido antes de salir mañana a la playa."
+  "id": "s-0101-2307-fitia",
+  "txt": "Decide antes del lunes 4 si cancelas Fitia Premium, que cobra $749/año ese día si no la cancelas. ChatGPT Pro 100 renueva el jueves 7 de enero por $1,989/mes."
  },
  {
-  "id": "s-0101-2208-costco-fitia",
-  "txt": "Verifica antes del domingo si Costco Banamex ($2,665.85) vence el domingo 3 o el martes 5, y decide si cancelarás Fitia Premium antes del cobro anual de $749 el lunes 4."
+  "id": "s-0101-2307-costco",
+  "txt": "Costco Banamex ••••4862 ($2,665.85): March dijo domingo 3, y el estado de cuenta junto con Control_Gastos de enero dicen martes 5. Confírmalo en la app antes del domingo."
  },
  {
-  "id": "s-0101-2208-sueno",
-  "txt": "Acuéstate antes de la 1:00 AM para sostener tu recuperación: hoy cerraste con Ultrahuman en 83 (sueño 89, 9 h 29 m), Oura Readiness en 83 y Whoop en 81%."
+  "id": "s-0101-2307-sueno",
+  "txt": "Acuéstate antes de la 1:00 AM para sostener tu recuperación: hoy Ultrahuman quedó en 83 (sueño 89, 9 h 29 m), Oura Readiness en 83 y Whoop en 81%."
  }
-]
+];
 
 const SALUD = {
   avisos: [
