@@ -18,14 +18,15 @@ const META = {
 /* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
    Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek vie 1 ene 8:19 PM, noche (inversor 53423E0096, deviceTime 2027-01-01 20:19:18): PV 0 W, casa 1812 W, importando de la red 1,812 W · batería 0 W, SOC 100%, 55.2 V · hoy 60.1/13.6/53.3 (gen/cons/exp), descarga 0, de red 9.2, carga 0.9",
-  leido: "Chess · Luxpowertek vie 1 ene 8:19 PM, noche (Ene oficial vista Año 60.1/13.5/53.3/0)",
-  hoy:  { generado: 60.1, consumido: 13.6, exportada: 53.3, descargada: 0, nota: "Chess · Luxpowertek vie 1 ene 8:19 PM, noche: hoy 60.1/13.6/53.3 (gen/cons/exp), descarga 0, de red 9.2, carga 0.9 · PV 0 W, casa 1812 W, importando de la red 1,812 W, SOC 100%, 55.2 V." },
-  ayer: { generado: 48.6, consumido: 16.0, exportada: 42.7, descargada: 0, nota: "jue 31 dic, día cerrado (Chess, lectura 1 ene 6:40 AM): gen 48.6 / cons 16.0 / exp 42.7 / descarga 0, de red 11.3, carga 1.2." },
-  mesActual:   { nombre: "Enero", dias: "1–1", gen: 60.1, cons: 13.5, exportada: 53.3, bateriaDescargada: 0, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess vie 1 ene 8:19 PM, noche: producción 60.1 / consumo 13.5 / exportada 53.3 / descarga 0; Datos → Energía días 1–1 importado 9.2 / batería cargada 0.9. No se suman los días." },
+  fuente: "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer (inversor 53423E0096, deviceTime 2027-01-02 06:37:24): PV 30 W, casa 529 W, importando de la red 501 W · batería 0 W, SOC 100%, 54.4 V · hoy 0/5.0/0 (gen/cons/exp), descarga 0, de red 5.4, carga 0.4",
+  leido: "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer (Ene oficial vista Año 60.1/23.1/53.3/0)",
+  hoy:  { generado: 0, consumido: 5.0, exportada: 0, descargada: 0, nota: "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer: hoy 0/5.0/0 (gen/cons/exp), descarga 0, de red 5.4, carga 0.4 · PV 30 W, casa 529 W, importando de la red 501 W, SOC 100%, 54.4 V." },
+  ayer: { generado: 60.1, consumido: 18.1, exportada: 53.3, descargada: 0, nota: "vie 1 ene, día cerrado (Chess, lectura 2 ene 6:37 AM): gen 60.1 / cons 18.1 / exp 53.3 / descarga 0, de red 13.0, carga 1.2." },
+  mesActual:   { nombre: "Enero", dias: "1–2", gen: 60.1, cons: 23.1, exportada: 53.3, bateriaDescargada: 0, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess sáb 2 ene 6:37 AM, amanecer: producción 60.1 / consumo 23.1 / exportada 53.3 / descarga 0; Datos → Energía días 1–2 importado 18.4 / batería cargada 1.6. No se suman los días." },
   mesAnterior: { nombre: "Diciembre", dias: "1–31", gen: 1352.2, cons: 866.5, exportada: 1103.7, bateriaDescargada: 1.1, nota: "totales oficiales finales Luxpowertek vista Año (mes 12), leídos por Chess vie 1 ene 6:40 AM: producción 1352.2 / consumo 866.5 / exportada 1103.7 / descarga 1.1; de la red 649.8 / carga 38.3 (suma diaria de Energía). Diciembre cerrado." },
   porDia: [
-    { dia: 1, gen: 60.1, cons: 13.6, exportada: 53.3, descargada: 0, enCurso: true },
+    { dia: 1, gen: 60.1, cons: 18.1, exportada: 53.3, descargada: 0 },
+    { dia: 2, gen: 0, cons: 5.0, exportada: 0, descargada: 0, enCurso: true },
   ],
   bateria: 100
 };
@@ -42,7 +43,7 @@ const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=Ameri
 const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
  {"id":"r-0102-0630-alex-santiago","prio":true,"urg":"amarillo","dia":"Sáb 2 ene, 6:30 (AM o PM sin aclarar)","txt":"Cita con Alex Santiago (amigo de Gabriel) a las 6:30","det":"WhatsApp: tú escribiste «Mañana 630» (4:38 PM) y Alex respondió «Va, va»; el plan no está claro. Nota: Alex preguntó «¿Puedes vacunar a Juan?» y respondiste «Me late»; no queda claro si es parte del mismo plan. (vía Chief)","hasta":"2027-01-02T23:59:00-06:00"},
-  {"id": "r-0103-costco-vence", "prio": true, "urg": "amarillo", "dia": "domingo 3 ene 2027", "txt": "Costco vence el domingo 3 de enero.", "det": "March, WhatsApp vie 1 ene 2:39 PM: «Solo ojo con Costco: vence el domingo 3.» (wa-hourly-2027-01-01-1523.md)", "hasta": "2027-01-03T23:59:00-06:00"},
+  {"id": "r-0105-costco-vence", "prio": true, "urg": "amarillo", "dia": "martes 5 ene 2027", "txt": "Costco Banamex 4862 vence el martes 5 de enero: $2,665.85.", "det": "Corregido: March dijo domingo 3, pero el pago de Costco Banamex 4862 vence el martes 5 ene 2027 por $2,665.85 (Control_Gastos).", "hasta": "2027-01-05T23:59:00-06:00"},
   {"id": "r-0101-pastillas-tomadas", "prio": true, "urg": "verde", "dia": "hoy vie 1 ene · 2:57 PM", "txt": "✅ Ya tomé mis pastillas (vie 1 ene, 2:57 PM).", "det": "Avisado por Mauricio en Grok Bot, vie 1 ene 2:57 PM (hora de Mérida)", "hasta": "2027-01-01T23:59:00-06:00"},
  {
   "id": "r-0102-cumple-cinthia-lopez",
