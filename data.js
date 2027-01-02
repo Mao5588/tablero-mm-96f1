@@ -13466,35 +13466,35 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
   {
-   "id": "s-0101-1806-hsbc",
+   "id": "s-0101-1906-hsbc",
    "txt": "Mañana sábado 2 de enero vence la HSBC Viva Plus ••••9904 ($3,090.57) según Control de Gastos de enero; es el único pago de tarjeta de ese archivo con vencimiento mañana."
   },
   {
-   "id": "s-0101-1806-vencidos",
+   "id": "s-0101-1906-vencidos",
    "txt": "Antes de salir mañana a la playa, revisa los pagos del jueves 31 dic que Control de Gastos sigue mostrando por pagar: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
   },
   {
-   "id": "s-0101-1806-saul",
+   "id": "s-0101-1906-saul",
    "txt": "Esta noche o mañana define con Saul Cervera el plan del fin de semana: quedaron entre la negrita, el sb u otra opción, y él dijo a las 5:41 PM que ya lo revisarían."
   },
   {
-   "id": "s-0101-1806-alex",
+   "id": "s-0101-1906-alex",
    "txt": "Confirma con Alex Santiago si la cita de mañana sábado 2 de enero a las 6:30 es en la mañana o en la tarde; también pendía escuchar su audio de 0:55 de las 4:34 PM."
   },
   {
-   "id": "s-0101-1806-cumple-alex",
+   "id": "s-0101-1906-cumple-alex",
    "txt": "En Cumple alex siguen buscando regalitos con tema Toy Story: Mary dijo que los dulceros se compran en mayorero y se embolsan. Aparte, mañana sábado 2 de enero es el cumpleaños de Cinthia Lopez G."
   },
   {
-   "id": "s-0101-1806-trabajo",
+   "id": "s-0101-1906-trabajo",
    "txt": "Pide hoy la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca mandar al equipo los acuerdos de enero y revisar con Yatz y Lizeth, a las 10:00 AM, la respuesta guardada para cotizaciones."
   },
   {
-   "id": "s-0101-1806-sabado",
+   "id": "s-0101-1906-sabado",
    "txt": "Mañana sábado 2 de enero tienen playa todo el día; recuerda el asador para el día de trabajo de VAC (Armando en Alpina y José Enrique-Emmanuel al seminario mayor) y confirma la visita al domo de C. 43 216, San Antonio Cucul."
   },
   {
-   "id": "s-0101-1806-sueno",
+   "id": "s-0101-1906-sueno",
    "txt": "Esta noche procura acostarte antes de la 1:00 AM, ya que mañana es día de playa. La noche pasada te acostaste a la 1:48 AM y dormiste 9 h 29 min, según Ultrahuman."
   }
  ];
