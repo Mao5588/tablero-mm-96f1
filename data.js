@@ -980,6 +980,7 @@ const SOLAR = {
 };
 
 const RECORDATORIOS = [
+ {"id": "r-0102-0900-desayuno-club-privee", "prio": true, "urg": "amarillo", "dia": "Hoy sáb 2 ene, 9:00–9:15 AM", "txt": "Desayuno frente al mar con Club privee", "det": "Mary lo propuso porque la lancha no sale por la vaciante. Grupo Club privee, 8:39 AM (vía Chief, wa-hourly-2027-01-02-0824.md)", "hasta": "2027-01-02T12:00:00-06:00"},
  {
   "id": "r-0102-0630-alex-santiago",
   "prio": true,
