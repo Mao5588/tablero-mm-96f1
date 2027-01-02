@@ -924,14 +924,14 @@ const META = {
 };
 
 const SOLAR = {
- "fuente": "Chess · Luxpowertek sáb 2 ene 9:04 AM, mañana (inversor 53423E0096, deviceTime 2027-01-02 09:04:27): PV 5932 W, casa 415 W, exportando a la red 5,399 W · batería 0 W, SOC 100%, 54.2 V · hoy 5.8/6.5/4.6 (gen/cons/exp), descarga 0, de red 5.6, carga 0.5",
- "leido": "Chess · Luxpowertek sáb 2 ene 9:04 AM, mañana (Ene oficial vista Año 65.6/24.6/57.7/0)",
+ "fuente": "Chess · Luxpowertek sáb 2 ene 10:08 AM, mañana (inversor 53423E0096, deviceTime 2027-01-02 10:08:56): PV 8071 W, casa 745 W, exportando a la red 7,135 W · batería 0 W, SOC 100%, 53.4 V · hoy 13.2/7.2/11.4 (gen/cons/exp), descarga 0, de red 5.6, carga 0.5",
+ "leido": "Chess · Luxpowertek sáb 2 ene 10:08 AM, mañana (Ene oficial vista Año 73.3/25.3/64.7/0)",
  "hoy": {
-  "generado": 5.8,
-  "consumido": 6.5,
-  "exportada": 4.6,
+  "generado": 13.2,
+  "consumido": 7.2,
+  "exportada": 11.4,
   "descargada": 0,
-  "nota": "Chess · Luxpowertek sáb 2 ene 9:04 AM, mañana: hoy 5.8/6.5/4.6 (gen/cons/exp), descarga 0, de red 5.6, carga 0.5 · PV 5932 W, casa 415 W, exportando a la red 5,399 W, SOC 100%, 54.2 V."
+  "nota": "Chess · Luxpowertek sáb 2 ene 10:08 AM, mañana: hoy 13.2/7.2/11.4 (gen/cons/exp), descarga 0, de red 5.6, carga 0.5 · PV 8071 W, casa 745 W, exportando a la red 7,135 W, SOC 100%, 53.4 V."
  },
  "ayer": {
   "generado": 60.1,
@@ -943,12 +943,12 @@ const SOLAR = {
  "mesActual": {
   "nombre": "Enero",
   "dias": "1–2",
-  "gen": 65.6,
-  "cons": 24.6,
-  "exportada": 57.7,
+  "gen": 73.3,
+  "cons": 25.3,
+  "exportada": 64.7,
   "bateriaDescargada": 0,
   "acAcopladoGenerador": 0,
-  "nota": "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess sáb 2 ene 9:04 AM, mañana: producción 65.6 / consumo 24.6 / exportada 57.7 / descarga 0; Datos → Energía días 1–2 importado 18.6 / batería cargada 1.7. No se suman los días."
+  "nota": "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess sáb 2 ene 10:08 AM, mañana: producción 73.3 / consumo 25.3 / exportada 64.7 / descarga 0; Datos → Energía días 1–2 importado 18.6 / batería cargada 1.7. No se suman los días."
  },
  "mesAnterior": {
   "nombre": "Diciembre",
@@ -969,9 +969,9 @@ const SOLAR = {
   },
   {
    "dia": 2,
-   "gen": 5.8,
-   "cons": 6.5,
-   "exportada": 4.6,
+   "gen": 13.2,
+   "cons": 7.2,
+   "exportada": 11.4,
    "descargada": 0,
    "enCurso": true
   }
