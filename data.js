@@ -6,9 +6,10 @@
    ===================================================================== */
 (function(){
 const META = {
+ "whatsapp": {"ts":"2027-01-01T21:10:22-06:00","fuente":"ronda WA wa-hourly-2027-01-01-2109.md, terminó vie 1 ene 2027 a las 9:10 PM (hora de Mérida)"},
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 9:05 PM",
+ "updated": "Actualizado 9:13 PM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -5362,6 +5363,12 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+ {"id":"w-0101-2109-march-renovaciones","urg":"rojo","fecha":"2027-01-01","whatsapp":{"chat":"March","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 8:39 PM (hora de Mérida)","txt":"Pendiente: March avisó a las 8:39 PM (hora de Mérida) que Fitia Premium está en prueba gratis y cobra $749/año el lunes 4 de enero si no cancelas antes. ChatGPT Pro 100 renueva el jueves 7 de enero por $1,989/mes. Falta decidir si cancelas Fitia y si continúas con ChatGPT Pro. También falta revisar con March si los $28,400 del 31 dic se aplicaron a Amex Platinum 6007 (el correo es de la 1008).","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-07T23:59:00-06:00","prio":true},
+ {"id":"w-0101-2109-cumple-alex","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Cumple alex","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:04–6:16 PM (hora de Mérida)","txt":"Pendiente: Cumple alex: la invitación del tercer cumpleaños de Alejandro dice «SÁB | 12 | 3 A 6», pero la fecha no está confirmada: el 12 de enero de 2027 no es sábado. La dirección parece de ejemplo. Falta confirmar la fecha y el lugar reales. Mary y Match planean decoración y regalitos con tema Toy Story.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-08T23:59:00-06:00","prio":true},
+ {"id":"w-0101-2109-saul-notas-voz","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Saul Cervera Merca","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:14–6:45 PM (hora de Mérida)","txt":"Saul Cervera Merca: el plan pasó del Starbucks de Montejo a Campestre («ya estamos en el de campestre», 6:43 PM, hora de Mérida). Faltan por escuchar sus notas de voz de 6:15 a 6:45 PM (hora de Mérida). Sigue sin cerrarse el plan del fin de semana.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-03T23:59:00-06:00","prio":true},
+ {"id":"w-0101-2109-jose-sabido-ubicacion","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Jose Sabido","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:07–6:45 PM (hora de Mérida)","txt":"Jose Sabido mandó una ubicación a las 6:45 PM (hora de Mérida), cerca de Prolongación Paseo / Calle 3 A, Calle 3 B, Calle 5 y Calle 7; el nombre exacto no se lee completo. Faltan por escuchar sus dos notas de voz de las 6:07 y 6:11 PM (hora de Mérida). Tú habías dicho «Yo voy».","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
+ {"id":"w-0101-2109-plinio-cancun","urg":"verde","fecha":"2027-01-01","whatsapp":{"chat":"Plinio Lavin","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 7:57–8:09 PM (hora de Mérida)","txt":"Plinio Lavin escribió a las 8:09 PM (hora de Mérida): «Nos trajo mi papá a cancummm». Aviso familiar, sin respuesta pendiente; su nota de video de las 8:00 PM (hora de Mérida) no se reprodujo.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
+ {"id":"w-0101-2109-atrapados-foto","urg":"verde","fecha":"2027-01-01","whatsapp":{"chat":"Atrapados en…","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 8:52–8:54 PM (hora de Mérida)","txt":"Atrapados en…: a las 8:52 PM (hora de Mérida) mandaste una foto y escribiste «Andan aquí tus primas Saúl y Josa». Ricardo Allen Rosali comentó a las 8:54 PM (hora de Mérida) y tú reaccionaste. Conversación casual, sin respuesta pendiente.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
  {"id":"w-0101-1757-saul-fin-de-semana","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Saul Cervera Merca","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:26–6:00 PM","txt":"Pendiente: Saul Cervera Merca: sigue sin cerrarse el plan del fin de semana (la negrita, sb u otra cosa). Saul dijo a las 5:41 PM «ahorita que venga ya checamos entonces»; tú contestaste a las 5:56 PM y mandaste un sticker a las 6:00 PM.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-03T23:59:00-06:00","prio":true},
  {"id":"w-0101-1756-cumple-alex","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Cumple alex","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:35–5:56 PM","txt":"Pendiente: Cumple alex: Mary y Match planean decoración y regalitos con tema Toy Story. Mary dijo que los dulceros se compran en mayorero y se embolsan; Meta AI pidió presupuesto para proponer regalitos. No se ve fecha ni hora confirmada del cumpleaños.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-08T23:59:00-06:00","prio":true},
  {"id":"w-0101-1750-ana-paola-agendado","urg":"verde","fecha":"2027-01-01","whatsapp":{"chat":"Ana Paola","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:50 PM","txt":"Ana Paola escribió «Alo! Perfecto agendado» y reaccionaste con ❤️. En lo leído no se ve fecha, hora ni lugar de lo agendado.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-08T23:59:00-06:00"},
@@ -5379,21 +5386,6 @@ const WHATSAPP = [
   "txt": "Club privee (2:03 PM): Verónica preguntó «Falta algo ?» y dijo «Ya vamos»; destino: casa de tía. No se ve respuesta tuya a esa pregunta. Mary avisó a la 1:17 PM que hoy a las 5–6 PM van a la playa a cenar y mañana sábado 2 de enero a la playa todo el día.",
   "det": "wa-hourly-2027-01-01-1323.md (terminó 2:07 PM, hora de Mérida)",
   "hasta": "2027-01-01T23:59:00-06:00"
- },
- {
-  "id": "w-0101-1235-mary-desperto",
-  "prio": true,
-  "urg": "rojo",
-  "fecha": "2027-01-01",
-  "whatsapp": {
-   "chat": "Mary Llamadas",
-   "verificado": true,
-   "nota": "nombre exacto según Chief"
-  },
-  "dia": "hoy vie 1 ene · 12:35 PM",
-  "txt": "Mary Llamadas (12:35 PM): respondió «Acabo de despertar» a tus mensajes de las 12:03 PM («Hello», «Stas?»). Sigue abierto el plan de ir a verla hoy (y su audio anterior de 24 s del 31 dic).",
-  "det": "wa-hourly-2027-01-01-1229.md (terminó 12:39 PM, hora de Mérida)",
-  "hasta": "2027-01-02T23:59:00-06:00"
  },
  {
   "id": "w-0101-1148-rayo-mcqueen",
