@@ -912,12 +912,12 @@ const HECHOS = [
 
 const META = {
  "whatsapp": {
-  "ts": "2027-01-01T21:39:38-06:00",
-  "fuente": "ronda WA wa-hourly-2027-01-01-2124.md, terminó vie 1 ene 2027 a las 9:39 PM (hora de Mérida)"
+  "ts": "2027-01-02T08:58:07-06:00",
+  "fuente": "ronda WA wa-hourly-2027-01-02-0824.md, terminó sáb 2 ene 2027 a las 8:58 AM (hora de Mérida)"
  },
  "nombre": "Mau",
  "fecha": "Sábado 2 de enero de 2027",
- "updated": "Actualizado 8:05 AM (hora de Mérida)",
+ "updated": "Actualizado 9:04 AM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -6352,18 +6352,45 @@ const CORREOS = [
 
 const WHATSAPP = [
  {
-  "id": "w-0101-2139-veronica-hbo",
+  "id": "w-0102-0839-club-privee-desayuno",
   "urg": "amarillo",
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "whatsapp": {
-   "chat": "Match Veronica Mendicuti",
+   "chat": "Club privee",
    "verificado": true,
    "nota": "nombre exacto según Chief"
   },
-  "dia": "vie 1 ene · 9:30–9:38 PM (hora de Mérida)",
-  "txt": "Pendiente: Match Veronica Mendicuti pidió ayuda para poner HBO Max; la app le mostró que la cuenta pertenece a otra persona y preguntó «Pongo I'm home ?» (9:36 PM) antes de mandar otro QR (9:38 PM). Falta confirmar si quedó resuelto.",
-  "det": "wa-hourly-2027-01-01-2124.md",
-  "hasta": "2027-01-02T23:59:00-06:00",
+  "dia": "sáb 2 ene · 8:25–8:39 AM (hora de Mérida)",
+  "txt": "Club privee: Verónica preguntó «Buenos días ☀️ Que hicieron siempre ?» (8:25 AM). Mary: «No va a salir la lancha», «Hay vaciante» y «Pensando en ir a desayunar frente al mar» (8:26 AM). Tía Gaby: «Vamos y estamos un rato ahí. Te animas vero?» (8:33 AM). Mary: «Vamos a las 9» y «9:15» (8:39 AM). El plan de playa de hoy cambió: la lancha no sale por la vaciante y proponen desayunar frente al mar a las 9 o 9:15.",
+  "det": "wa-hourly-2027-01-02-0824.md",
+  "hasta": "2027-01-02T23:59:00-06:00"
+ },
+ {
+  "id": "w-0102-0816-march-verificar",
+  "urg": "amarillo",
+  "fecha": "2027-01-02",
+  "whatsapp": {
+   "chat": "March",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "sáb 2 ene · 8:16 AM (hora de Mérida)",
+  "txt": "Pendiente: March (8:16 AM) dice que no hay paquetes para hoy y que una suscripción Amazon Planea y Ahorra llega el jueves 14 de enero. Pide verificar si fuiste tú: Scotiabank Apple $258, PayPal IPVanish $4.49 USD y Banamex Google One $59 hoy. Hoy cumple Cinthia Lopez G., según Outlook. Pagos: Volaris, Volaris J y HSBC Juan vencen hoy según calendario, sin confirmación. Costco Banamex vence el 5 de enero, mínimo $1,940, según correo del banco.",
+  "det": "wa-hourly-2027-01-02-0824.md",
+  "prio": true
+ },
+ {
+  "id": "w-0102-0846-rene-bono",
+  "urg": "rojo",
+  "fecha": "2027-01-02",
+  "whatsapp": {
+   "chat": "René Herramax",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "sáb 2 ene · 8:45–8:47 AM (hora de Mérida)",
+  "txt": "Pendiente: René Herramax escribió «Buenos días» (8:45 AM), «Viniste hoy?» (8:46 AM), «Me puedes adelantar mi bono hoy» (8:46 AM) y «O si al menos 5 mil con eso salgo» (8:47 AM). No se vio respuesta de Mauricio. René espera.",
+  "det": "wa-hourly-2027-01-02-0824.md",
   "prio": true
  },
  {
@@ -14576,28 +14603,32 @@ const WHATSAPP = [
 
 const SUGERENCIAS = [
  {
-  "id": "s-0102-agenda-hoy",
-  "txt": "Hoy sábado 2 tienes playa todo el día, la cita con Alex Santiago a las 6:30 y el cumpleaños de Cinthia Lopez G.; coordina tiempos para no empalmar la playa con las 6:30."
+  "id": "s-0102b-rene-bono",
+  "txt": "René Herramax pidió hoy sábado 2 a las 8:46 AM que le adelantes su bono, o al menos $5,000; no se vio tu respuesta y él espera."
  },
  {
-  "id": "s-0102-sueter-rojo",
-  "txt": "Pasa hoy sábado o mañana domingo por tu suéter rojo a casa de tu papá, antes del vuelo a Mérida del lunes 4 a las 9:35 AM (VB 3068)."
- },
- {
-  "id": "s-0102-herramax-duet",
-  "txt": "Claude Duet actualizó a las 8:05 AM el resumen de la mañana: pide a Rodrigo la venta de diciembre, manda los acuerdos de enero a la tienda y la regla de compras corregida antes del lunes 4, y revisa hoy los pagos personales del 2 al 4 de enero."
- },
- {
-  "id": "s-0102-tc-pagos",
+  "id": "s-0102b-tc-hoy",
   "txt": "Hoy sábado 2 vence HSBC Viva Plus ••••9904 por $3,090.57. Mañana domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
-  "id": "s-0102-amazon-planea",
-  "txt": "Amazon avisó un incremento de precio en Planea y Ahorra (recambio Diaper Genie Essentials, entrega jue 14 ene); tienes hasta el miércoles 6 para ajustarlo o cancelarlo."
+  "id": "s-0102b-alex-630",
+  "txt": "Hoy sábado 2 a las 6:30 PM tienes la cita con Alex Santiago; el desayuno de Club privee frente al mar era a las 9:00 o 9:15 AM porque la lancha no sale."
  },
  {
-  "id": "s-0102-salud-sueno",
-  "txt": "Oura y Ultrahuman aún no cierran el sueño de hoy (Ultrahuman marca 2,739 pasos y movimiento 100). Acuéstate antes de la 1:00 AM esta noche."
+  "id": "s-0102b-herramax-duet",
+  "txt": "Claude Duet pide mandar a Rodrigo la solicitud de la venta final de diciembre y los siete acuerdos de enero al equipo, y revisar hoy los pagos personales del 2 al 4 de enero."
+ },
+ {
+  "id": "s-0102b-fitia",
+  "txt": "Fitia Premium cobra $749 al año el lunes 4 de enero si no la cancelas antes; ese mismo lunes 4 a las 9:35 AM sale el vuelo VB 3068 a Mérida."
+ },
+ {
+  "id": "s-0102b-amazon-planea",
+  "txt": "Amazon avisó un incremento de precio en Planea y Ahorra (recambio Diaper Genie Essentials, entrega jueves 14 de enero); tienes hasta el miércoles 6 para ajustarlo o cancelarlo."
+ },
+ {
+  "id": "s-0102b-sueno",
+  "txt": "Ultrahuman hoy solo tiene movimiento 100 y 2,739 pasos; Oura y Whoop aún no cierran el sueño de hoy. Acuéstate antes de la 1:00 AM esta noche."
  }
 ];
 
