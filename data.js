@@ -917,7 +917,7 @@ const META = {
  },
  "nombre": "Mau",
  "fecha": "Sábado 2 de enero de 2027",
- "updated": "Actualizado 7:07 AM (hora de Mérida)",
+ "updated": "Actualizado 8:05 AM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -1001,7 +1001,7 @@ const RECORDATORIOS = [
  {
   "id": "r-0102-cumple-cinthia-lopez",
   "urg": "verde",
-  "dia": "mañana sáb 2 ene 2027",
+  "dia": "hoy sáb 2 ene 2027",
   "txt": "Cumpleaños de Cinthia Lopez G.",
   "det": "Recordatorio de calendario recibido en Hotmail vie 1 ene 2:00 PM (hora de Mérida)",
   "hasta": "2027-01-02T23:59:00-06:00"
@@ -1010,7 +1010,7 @@ const RECORDATORIOS = [
   "id": "r-0102-playa-dia",
   "prio": true,
   "urg": "verde",
-  "dia": "Mañana sáb 2 ene",
+  "dia": "Hoy sáb 2 ene",
   "txt": "Playa todo el día",
   "det": "Grupo Club privee, Mary 1:17 PM (vía Chief)",
   "hasta": "2027-01-02T23:59:00-06:00"
@@ -1035,8 +1035,8 @@ const RECORDATORIOS = [
   "id": "r-0101-sueter-rojo-veronica",
   "prio": true,
   "urg": "rojo",
-  "dia": "Hoy vie 1 ene · 12:00 PM",
-  "txt": "Pasar por tu suéter rojo a casa de tu papá (recordatorio urgente de hoy 12:00 PM; Verónica lo guardó)",
+  "dia": "ayer vie 1 ene · 12:00 PM",
+  "txt": "Pasar por tu suéter rojo a casa de tu papá (recordatorio urgente del vie 1 ene 12:00 PM; Verónica lo guardó)",
   "det": "Recordatorios + chat Wi (wa-hourly-2027-01-01-1229.md)",
   "hasta": "2027-01-03T23:59:00-06:00"
  },
@@ -1061,7 +1061,7 @@ const RECORDATORIOS = [
  {
   "id": "r-1231-verificar-movs-30dic",
   "urg": "amarillo",
-  "dia": "ayer jue 31 dic",
+  "dia": "jue 31 dic",
   "txt": "Verificar movimientos del 30 dic: Santander $4,541.66 y Openbank $10,075.81 (ambos a ****3706) y compra Scotiabank $917.40.",
   "det": "March en WhatsApp (vía Chief 31 dic 8:25 AM, hora de Mérida)",
   "hasta": "2027-01-02T23:59:00-06:00"
@@ -1094,7 +1094,7 @@ const RECORDATORIOS = [
  {
   "id": "r-1230-nomina-armando-borges",
   "urg": "amarillo",
-  "dia": "anteayer mié 30 dic",
+  "dia": "mié 30 dic",
   "txt": "Revisar la nómina de Armando Borges: cree que le faltan $200. El descuento de la pintura empezaría la próxima semana.",
   "det": "WhatsApp, ronda mié 30 dic 11:24 AM (vía Chief 11:31 AM, hora de Mérida)",
   "hasta": "2027-01-02T23:59:00-06:00"
@@ -1103,7 +1103,7 @@ const RECORDATORIOS = [
   "id": "r-1230-oscar-imss",
   "prio": true,
   "urg": "amarillo",
-  "dia": "anteayer mié 30 dic",
+  "dia": "mié 30 dic",
   "txt": "Oscar (Herramax, 22 años, hijo de Enrique) está suspendido el mié 30 dic y el mar 5 ene; no llevó justificante y no tiene seguro social: revisar su alta en el IMSS.",
   "det": "WhatsApp, ronda mié 30 dic 10:33–10:40 AM (vía Chief 10:41 AM, hora de Mérida)",
   "hasta": "2027-01-05T23:59:00-06:00"
@@ -14576,27 +14576,27 @@ const WHATSAPP = [
 const SUGERENCIAS = [
  {
   "id": "s-0102-agenda-hoy",
-  "txt": "Hoy sábado 2 tienes playa todo el día, cita con Alex Santiago a las 6:30 PM y el cumpleaños de Cinthia Lopez G.; coordina tiempos para no empalmar la salida de la playa con las 6:30."
+  "txt": "Hoy sábado 2 tienes playa todo el día, la cita con Alex Santiago a las 6:30 y el cumpleaños de Cinthia Lopez G.; coordina tiempos para no empalmar la playa con las 6:30."
  },
  {
   "id": "s-0102-sueter-rojo",
-  "txt": "Aprovecha hoy sábado o mañana domingo para pasar por tu suéter rojo a casa de tu papá, antes de volar a Mérida el lunes 4 a las 9:35 AM (VB 3068)."
+  "txt": "Pasa hoy sábado o mañana domingo por tu suéter rojo a casa de tu papá, antes del vuelo a Mérida del lunes 4 a las 9:35 AM (VB 3068)."
  },
  {
   "id": "s-0102-herramax-duet",
-  "txt": "Claude Duet dejó listas esta madrugada la presentación de 11 láminas para la junta del martes 5 y el libro de Herramax con mínimos (columna AH); falta pedir/conseguir hoy la venta final de diciembre para cerrar las metas 2027."
+  "txt": "Claude Duet actualizó a las 8:05 AM el resumen de la mañana: pide a Rodrigo la venta de diciembre, manda los acuerdos de enero a la tienda y la regla de compras corregida antes del lunes 4, y revisa hoy los pagos personales del 2 al 4 de enero."
  },
  {
   "id": "s-0102-tc-pagos",
-  "txt": "Revisa tus tarjetas vencidas y próximas de esta semana: HSBC Viva Plus ••••9904 ($3,034.48) y Costco Banamex ••••4862 ($2,665.85, vence mar 5 ene; March señaló dom 3)."
+  "txt": "Hoy sábado 2 vence HSBC Viva Plus ••••9904 por $3,090.57. Mañana domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
   "id": "s-0102-amazon-planea",
-  "txt": "Amazon avisó a las 6:42 AM un incremento de precio en Planea y Ahorra (recambio Diaper Genie Essentials, entrega jue 14 ene); tienes hasta el miércoles 6 para ajustarlo o cancelarlo."
+  "txt": "Amazon avisó un incremento de precio en Planea y Ahorra (recambio Diaper Genie Essentials, entrega jue 14 ene); tienes hasta el miércoles 6 para ajustarlo o cancelarlo."
  },
  {
   "id": "s-0102-salud-sueno",
-  "txt": "Oura y Ultrahuman aún no cierran el sueño de hoy (Ultrahuman marca 2,739 pasos y mov. 100); busca acostarte antes de la 1:00 AM esta noche para mantener tu recuperación arriba de 80."
+  "txt": "Oura y Ultrahuman aún no cierran el sueño de hoy (Ultrahuman marca 2,739 pasos y movimiento 100). Acuéstate antes de la 1:00 AM esta noche."
  }
 ];
 
@@ -19099,6 +19099,26 @@ const SEGURIDAD = [
 
 const URGENTES = [
  {
+  "id": "cd-Resumen-matutino-20270101",
+  "txt": "🤖 Pedir a Rodrigo la venta de diciembre y mandar los acuerdos de enero a la tienda; mandar la regla de compras corregida antes del lunes 4; revisar pagos personales con fecha del 2 al 4 de enero. Tareas sugeridas nuevas: ventas para la auditoría del martes 5, copias repetidas en Drive y renovación de Grok Bot, que vence el 8 de enero. — Claude Duet · Resumen de la mañana · Entregado (sáb 2 ene 2027, 8:03 AM Mérida; act. 8:05 AM).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-01 · lectura vie 1 ene 2027, 8:06 AM Mérida",
+  "fecha": "2027-01-01",
+  "sec": "urgente",
+  "urg": "rojo",
+  "src": "Trabajin · Claude Duet",
+  "link": null
+ },
+ {
+  "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
+  "txt": "🤖 Revisar y mandar los dos mensajes que ya están listos con fecha de hoy: el que pide a Rodrigo la venta final de diciembre y el de los siete acuerdos para el equipo. No se sabe si ya se mandó alguno. Las metas 2027 del lunes 4 dependen de esa cifra. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (sáb 2 ene 2027, 8:01 AM Mérida; act. 8:05 AM).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-02 · actualizado sáb 2 ene 2027, 8:05 AM Mérida",
+  "fecha": "2026-12-30",
+  "sec": "urgente",
+  "urg": "rojo",
+  "src": "Trabajin · Claude Duet",
+  "link": "https://drive.google.com/file/d/1OiXYuMSCiha6bd2YrxfJZ77EhOdT35B7/view"
+ },
+ {
   "id": "cd-0102-0051-mac-device",
   "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on Mac» (Mérida, Yucatán) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 2 ene 2027, 12:51 AM Mérida).",
   "det": "Gmail mau5588 · Anthropic · 2 ene 2027 12:51 AM Mérida · id 1a2d52b4803528a8",
@@ -19138,16 +19158,6 @@ const URGENTES = [
   "link": "https://claude.ai/artifact/AJUeDKxsRaPFKG2SS54r3q"
  },
  {
-  "id": "cd-Resumen-matutino-20270101",
-  "txt": "🤖 Pedir hoy la venta final de diciembre, de la que salen las metas 2027 del lunes 4, y mandar los acuerdos al equipo mañana sábado 2; confirmar si llegó el material que falta de un pedido pagado de diciembre, y revisar asuntos personales con fecha del 2 al 4 de enero. — Claude Duet · Resumen de la mañana · Entregado (vie 1 ene 2027, 8:01 AM Mérida; act. 8:03 AM).",
-  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-01 · lectura vie 1 ene 2027, 8:06 AM Mérida",
-  "fecha": "2027-01-01",
-  "sec": "urgente",
-  "urg": "rojo",
-  "src": "Trabajin · Claude Duet",
-  "link": null
- },
- {
   "id": "cd-Avisos-del-dia-20261231",
   "txt": "🤖 Revisar en la app de Plaud el aviso de acceso sin permiso a su nube, que tocó algunos archivos de tu espacio; no uses el enlace del correo. — Claude Duet · Avisos del día · Entregado (jue 31 dic 2026, 7:22 PM Mérida; act. 7:24 PM).",
   "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2026-12-31 · lectura 31 dic 2026, 8:04 PM Mérida",
@@ -19166,16 +19176,6 @@ const URGENTES = [
   "urg": "rojo",
   "src": "Trabajin · Claude Duet",
   "link": null
- },
- {
-  "id": "cd-ucc0773d2f53df52090eec05fadf129a0",
-  "txt": "🤖 Revisar y mandar los dos mensajes: el que pide la venta final de diciembre es para hoy viernes 1, y el de los siete acuerdos para el equipo es para el sábado 2. No se ve que se hayan mandado. Las metas 2027 del lunes 4 dependen de esa cifra. — Claude Duet · Presentación de cierre de año de Herramax · Espera tu revisión (vie 1 ene 2027, 7:59 AM Mérida; act. 8:03 AM).",
-  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-01 · actualizado vie 1 ene 2027, 8:03 AM Mérida",
-  "fecha": "2026-12-30",
-  "sec": "urgente",
-  "urg": "rojo",
-  "src": "Trabajin · Claude Duet",
-  "link": "https://drive.google.com/file/d/1OiXYuMSCiha6bd2YrxfJZ77EhOdT35B7/view"
  },
  {
   "id": "cd-Avisos del día-20261230",
