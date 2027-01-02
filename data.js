@@ -1,50 +1,1003 @@
-/* =====================================================================
-   data.js — DATOS DEL TABLERO DE MAU
-   Edita este archivo y presiona "Actualizar 🔄" en el tablero (o corre `node build.js`
-   para incrustar estos datos como respaldo dentro de index.html).
-   urg: "rojo" (urgente) · "amarillo" (esta semana) · "verde" (FYI)
-   ===================================================================== */
-(function(){
+const ATHLETEDATA = {
+ "fuente": "athletedata.health",
+ "via": "Personal (Chess)",
+ "leido": "vie 11 dic 2026, ~10:30 AM (hora de Mérida)",
+ "leido_iso": "2026-12-11T10:30:00-06:00",
+ "sync": "sincronizado hace 3 min al leer",
+ "resumen": [
+  {
+   "k": "ctl",
+   "label": "Forma física · CTL",
+   "valor": "23",
+   "sub": "último año de 5 a 50",
+   "nota": "~159 TSS/sem mantiene CTL",
+   "dir": "up",
+   "ind": "↑ subir",
+   "tono": "amber",
+   "sem": "amarillo",
+   "flecha": "↑ subir",
+   "ideal": "≥30–40",
+   "ideal_nota": "mantener ~159 TSS/sem"
+  },
+  {
+   "k": "atl",
+   "label": "Fatiga · ATL",
+   "valor": "15",
+   "sub": "7 días móviles",
+   "nota": "",
+   "dir": "ok",
+   "ind": "✓ bajo / controlado",
+   "tono": "green",
+   "sem": "amarillo",
+   "flecha": "↑ subir suave",
+   "ideal": "18–30",
+   "ideal_nota": "subir forma sin sobrecarga (0.8–1.3× CTL)"
+  },
+  {
+   "k": "tsb",
+   "label": "Forma · TSB",
+   "valor": "+5",
+   "sub": "Fresco · 11 dic",
+   "nota": "días óptimos +5 a +25",
+   "dir": "ok",
+   "ind": "✓ en rango",
+   "tono": "green",
+   "sem": "verde",
+   "flecha": "✓ en rango",
+   "ideal": "-10 a +5",
+   "ideal_nota": "entrenando · +5 a +25 fresco"
+  },
+  {
+   "k": "tss7",
+   "label": "Carga · 7d · TSS",
+   "valor": "95",
+   "sub": "últimos 7 días",
+   "nota": "~159 mantiene CTL",
+   "dir": "up",
+   "ind": "↑ subir",
+   "tono": "amber",
+   "sem": "rojo",
+   "flecha": "↑ subir",
+   "ideal": "160–200/sem",
+   "ideal_nota": "~159 mantiene CTL"
+  },
+  {
+   "k": "vol7",
+   "label": "Volumen · 7d",
+   "valor": "4 h",
+   "sub": "12 sesiones",
+   "nota": "",
+   "dir": "up",
+   "ind": "↑ subir",
+   "tono": "amber",
+   "sem": "amarillo",
+   "flecha": "↑ subir",
+   "ideal": "5–6 h/sem",
+   "ideal_nota": "plan 5.3 h"
+  },
+  {
+   "k": "peso",
+   "label": "Peso",
+   "valor": "129.6 kg",
+   "sub": "última lectura",
+   "nota": "",
+   "dir": "down",
+   "ind": "↓ bajar",
+   "tono": "coral",
+   "sem": "rojo",
+   "flecha": "↓ bajar",
+   "ideal": "bajar gradual",
+   "ideal_nota": "tendencia ↓"
+  }
+ ],
+ "hoy": [
+  {
+   "titulo": "Preparación athletedata",
+   "valor": "55/100",
+   "pct": 55,
+   "etiqueta": "Suave",
+   "barra": "naranja",
+   "dir": "up",
+   "ind": "↑ subir",
+   "tono": "amber",
+   "metricas": [
+    {
+     "label": "HRV",
+     "valor": "30 ms",
+     "sub": "11 dic",
+     "dir": "up",
+     "ind": "↑ subir",
+     "tono": "amber",
+     "sem": "rojo",
+     "flecha": "↑ subir",
+     "ideal": "≥45 ms",
+     "ideal_nota": "subir sobre tu base"
+    },
+    {
+     "label": "RHR",
+     "valor": "67 bpm",
+     "sub": "11 dic",
+     "dir": "down",
+     "ind": "↓ bajar",
+     "tono": "coral",
+     "sem": "amarillo",
+     "flecha": "↓ bajar",
+     "ideal": "<60 bpm",
+     "ideal_nota": ""
+    },
+    {
+     "label": "Deuda de sueño",
+     "valor": "2 h 14 min",
+     "sub": "4 noches",
+     "dir": "down",
+     "ind": "↓ bajar",
+     "tono": "coral",
+     "sem": "rojo",
+     "flecha": "↓ bajar",
+     "ideal": "0 h (<30 min)",
+     "ideal_nota": ""
+    }
+   ],
+   "sem": "amarillo",
+   "flecha": "↑ subir",
+   "ideal": "≥75/100",
+   "ideal_nota": ""
+  },
+  {
+   "titulo": "Indicador de carga",
+   "valor": "7/100",
+   "pct": 7,
+   "etiqueta": "Baja",
+   "barra": "gradiente",
+   "dir": "ok",
+   "ind": "✓ baja (puede subir moderadamente)",
+   "tono": "green",
+   "metricas": [
+    {
+     "label": "Factores principales",
+     "valor": "",
+     "sub": "Menos sueño de lo habitual y balance de carga"
+    }
+   ],
+   "sem": "amarillo",
+   "flecha": "↑ subir moderado",
+   "ideal": "25–65/100",
+   "ideal_nota": "zona productiva"
+  },
+  {
+   "titulo": "Balance de carga",
+   "valor": "0.78",
+   "etiqueta": "Poco entrenado",
+   "sub": "Ratio de carga 0.8–1.3 seguro",
+   "dir": "up",
+   "ind": "↑ subir hacia 0.8–1.3",
+   "tono": "amber",
+   "deportes": [
+    {
+     "label": "Caminata",
+     "pct": 52
+    },
+    {
+     "label": "Otro",
+     "pct": 48
+    }
+   ],
+   "sem": "amarillo",
+   "flecha": "↑ subir",
+   "ideal": "0.8–1.3",
+   "ideal_nota": "rango seguro"
+  }
+ ],
+ "plan": {
+  "objetivo": "Forma física general (“Better shape and higher VO2max”)",
+  "hoy": {
+   "fecha": "vie 11 dic 2026",
+   "estado": "planificado · pendiente",
+   "titulo": "Caminata aeróbica 50 min",
+   "tipo": "Caminata",
+   "carga_objetivo": 25,
+   "bloques": [
+    {
+     "min": "10 min",
+     "txt": "calentamiento en Z1",
+     "zona": "<143 bpm"
+    },
+    {
+     "min": "30 min",
+     "txt": "constantes en Z2",
+     "zona": "143–157 bpm"
+    },
+    {
+     "min": "10 min",
+     "txt": "vuelta a la calma en Z1",
+     "zona": "<143 bpm"
+    }
+   ],
+   "coach": "Bloque 1 (semana 1): sesión aeróbica suave tras las 7.0 h y 162 de carga de la semana pasada, manteniendo el pulso controlado."
+  },
+  "zonas": [
+   {
+    "z": "Z1",
+    "rango": "<143"
+   },
+   {
+    "z": "Z2",
+    "rango": "143–157"
+   },
+   {
+    "z": "Z3",
+    "rango": "157–165"
+   },
+   {
+    "z": "Z4",
+    "rango": "165–174"
+   },
+   {
+    "z": "Z5",
+    "rango": ">174"
+   }
+  ],
+  "zonas_nota": "LTHR est. 176 bpm",
+  "progreso": [
+   {
+    "label": "Fácil (Z1–Z2)",
+    "valor": "0 min",
+    "extra": "+35 planificados",
+    "meta": "meta 120–150 min"
+   },
+   {
+    "label": "Intenso (Z4+)",
+    "valor": "0 min",
+    "extra": "",
+    "meta": "meta 10–30 min"
+   },
+   {
+    "label": "Fuerza",
+    "valor": "0 sesiones",
+    "extra": "",
+    "meta": "meta 60–90 min"
+   }
+  ],
+  "semana": {
+   "titulo": "Resto de la semana (7–13 dic)",
+   "dias": [
+    {
+     "dia": "Sáb 12",
+     "txt": "Trote suave por intervalos",
+     "dur": "35 min"
+    },
+    {
+     "dia": "Dom 13",
+     "txt": "Caminata larga aeróbica",
+     "dur": "75 min"
+    }
+   ]
+  },
+  "proxima": {
+   "titulo": "Próxima semana (14–20 dic · 5.3 h)",
+   "dias": [
+    {
+     "dia": "Lun",
+     "txt": "Descanso",
+     "dur": ""
+    },
+    {
+     "dia": "Mar",
+     "txt": "Carrera larga trote-caminata",
+     "dur": "45 min"
+    },
+    {
+     "dia": "Mié",
+     "txt": "Caminata recuperación",
+     "dur": "45 min"
+    },
+    {
+     "dia": "Jue",
+     "txt": "Caminata intervalos Z3",
+     "dur": "55 min"
+    },
+    {
+     "dia": "Vie",
+     "txt": "Caminata aeróbica",
+     "dur": "55 min"
+    },
+    {
+     "dia": "Sáb",
+     "txt": "Trote suave intervalos",
+     "dur": "40 min"
+    },
+    {
+     "dia": "Dom",
+     "txt": "Caminata larga aeróbica",
+     "dur": "80 min"
+    }
+   ]
+  }
+ },
+ "semaforo_nota": "Semáforo según rangos de referencia de entrenamiento (carga/forma estilo TrainingPeaks-Coggan) y los rangos que muestra athletedata."
+};
+
+const HECHOS = [
+ "w-1226-1005-sweethome-areli-perros",
+ "r-etelvina-merida",
+ "c-1212-2118-scotia-oxxo",
+ "c-1209-1223-plata-login",
+ "c-1209-1141-freddy-caja-ahorro",
+ "c-1209-1030-herramax-herraje-alumayab",
+ "c-1208-1823-tesla-llave",
+ "tc-pago-2005-2026-12-10",
+ "tc-pago-9387-2026-12-01",
+ "tc-pago-5072-2026-12-02",
+ "tc-pago-9142-2026-12-04",
+ "tc-pago-5670-2026-12-06",
+ "tc-pago-4862-2026-12-07",
+ "w-1205-1228-inbursa",
+ "w-1209-1005-fredy-ahorro",
+ "w-1202-1000-calidad-herramax",
+ "w-1204-1431-actinver",
+ "w-1209-1221-va-seminario",
+ "w-1203-1840-arely-noahorro",
+ "w-1207-1529-amanda",
+ "w-1202-0714-paquete-terraza",
+ "w-1209-liz-cajachica",
+ "w-1204-2027-mauyjuan",
+ "w-1203-1259-alpina-maquila",
+ "w-1205-1228-etelvina",
+ "w-1207-0932-freddy",
+ "w-1207-1023-giovanni",
+ "w-1207-1012-hector",
+ "c-1118-1702-openbank-vencido",
+ "c-1119-1840-profuturo",
+ "c-1117-1220-openbank-limite",
+ "c-1113-1001-bancoplata-pago",
+ "c-1110-1104-freelance-facturas",
+ "c-1106-0953-telmex-recibo",
+ "c-1121-1453-scotia-slowbar",
+ "c-1201-1038-ups-fn",
+ "c-1120-1550-ebay-cancelado",
+ "c-1117-1047-ebay-beats-reparto",
+ "c-1106-1152-sobre-inventario",
+ "c-1106-0935-poot-descuentos",
+ "c-1120-1551-klar-linea",
+ "c-1105-1546-apple-imprint",
+ "c-1119-2054-netflix-extra",
+ "c-1113-2305-openbank-9516",
+ "c-1107-1207-amz-morton",
+ "c-1106-2200-amz-aquatru",
+ "c-1205-0959-sap-ariba-started",
+ "c-1205-0934-rene-transferencias",
+ "tc-amexp",
+ "tc-bbva",
+ "tc-sig",
+ "p-dhl-5598595041",
+ "p-dhl-8450271336",
+ "p-telmex-059470654",
+ "p-amazonmx-waterwipes-planea-20261214",
+ "m-1127-1044-amex-inbursa",
+ "m-1129-1044-semana",
+ "m-1202-1106-inbursa-credito",
+ "m-1202-1202-nissan-remolque",
+ "m-1203-1106-aguinaldos",
+ "m-1203-2001-viernes4",
+ "m-1204-0946-faltas-nomina",
+ "m-1204-1106-ebay-subasta",
+ "m-1205-0946-whoop-login",
+ "m-1125-iphone-ebay",
+ "m-1206-1137-bbva-cheque",
+ "m-1207-nomina-3dec",
+ "m-1207-paquetes",
+ "m-1207-netflix-disp",
+ "m-1208-1303-bbva-llamada",
+ "w-1209-1233-fredy-direccion",
+ "tc-pago-6603-2026-12-03",
+ "r-1203-aeromex",
+ "w-1204-1628-reunion",
+ "w-1202-1100-papa-linea",
+ "w-1205-0829-veronica",
+ "r-1205-vogue",
+ "r-1202-nrfinance",
+ "r-1107-1155-ytm-cobro",
+ "u-1204-1930-rosali",
+ "u-1204-1312-calderon",
+ "u-1204-1826-gabs-repelente",
+ "u-1204-1613-reunion",
+ "u-1204-1431-actinver",
+ "v-renta-1101",
+ "v-vol-1102",
+ "v-amexp-1027",
+ "v-sig-1128",
+ "v-telmex",
+ "x-1105-1032-fb-tuxtla",
+ "x-1105-0911-fb-merida",
+ "x-1101-1535-yale-bloqueo",
+ "x-1029-1158-yale-bloqueo",
+ "x-1025-1242-disney-houston",
+ "x-1024-1653-fb-llave",
+ "x-1019-2000-yale-bloqueo",
+ "x-google",
+ "x-1108-0618-buro-scotia",
+ "x-1107-1820-paramount-lewes",
+ "x-1101-0805-cuota-falso",
+ "x-1101-falsos-hotmail",
+ "x-1030-1736-cloudstorage-falso",
+ "x-1030-0829-netflix-falso",
+ "x-1028-1721-ig-tizimin",
+ "x-1022-1055-ig-tuxtla",
+ "c-1122-1542-telmex-nov",
+ "c-1201-1951-nrfm-pago",
+ "c-1117-2044-openbank-hoy",
+ "c-1117-0005-openbank-hoy",
+ "c-1202-0842-ebay-usps",
+ "c-1121-1255-ebay-iphone-compra",
+ "c-1201-1130-hsbc-5670",
+ "c-1127-1005-freddy-nomina-vac",
+ "c-1130-0421-giuseppe-vds",
+ "c-1123-0700-scotia-fashionnova",
+ "c-1110-0836-lizeth-comisiones",
+ "c-1126-0846-tatiana-vtc",
+ "w-1203-1035-va-riel3",
+ "w-1202-1745-freddy-poot",
+ "w-1203-2001-march-viernes",
+ "w-1203-1500-angeles-nomina",
+ "t-1106-1027-rene-telas",
+ "u-1116-2030-arely-pago",
+ "c-1121-1247-totalplay-paypal",
+ "c-1109-1118-rh-incidencias",
+ "c-1113-1546-banamex-4120",
+ "c-1118-1648-tesla-conect-renov",
+ "c-1114-1956-banamex-6831",
+ "c-1111-1557-lizeth-gracias",
+ "c-1115-0646-mifel-actualizacion",
+ "c-1112-1057-tatiana-entrada",
+ "c-1116-0924-banamex-dep",
+ "c-1117-1041-banamex-3404",
+ "w-1109-1341-liz-cajachica",
+ "w-1108-0822-gotas",
+ "c-1117-1119-santander-deposito",
+ "w-1116-0832-miriam-bibiana",
+ "w-1108-1022-amazon",
+ "c-1117-1119-santander-30000",
+ "w-1107-2030-vero",
+ "w-1110-1727-areli-help",
+ "w-1122-1839-familia",
+ "w-1116-1223-paca",
+ "c-1119-1149-telcel-pago",
+ "c-1118-1323-juan-cda",
+ "w-1109-0828-jorge-audio",
+ "w-1111-1029-lizzeth",
+ "w-1116-0924-klar",
+ "w-1116-1132-mary",
+ "c-1116-1325-liverpool-reembolso",
+ "c-1123-0457-apple-substack",
+ "c-1112-0733-amex-platinum-edc",
+ "c-1109-0824-corah-sueldo",
+ "w-1116-1631-saul",
+ "w-1113-0801-gema",
+ "w-1109-1527-zamen-maleta",
+ "u-1107-1025-mejora-hora",
+ "u-1107-1126-gina-plan",
+ "r-1118-0900-plata",
+ "u-grok",
+ "u-1107-0855-manuf-material",
+ "p-zara-1013",
+ "p-amz-morton-1107",
+ "u-1109-0931-scotia-consultorio",
+ "u-1109-0931-gio-stock",
+ "u-1109-1000-calidad-herramax",
+ "u-1109-0828-jorge-audio",
+ "u-1107-1025-gio-stock",
+ "u-1106-2255-material-pago",
+ "u-1107-0415-wa-ayusa",
+ "u-1107-0415-rectificar",
+ "u-1106-2255-amex",
+ "r-fix-1106",
+ "u-1106-2255-danny",
+ "w-1103-1527-herramax-mejora",
+ "w-1103-1122-va-plaza",
+ "u-1103-1122-va-ines",
+ "w-1103-0822-va-calderon",
+ "w-1103-0822-gaby-leal",
+ "u-1103-0922-dhl-firma",
+ "u-1101-1535-yale",
+ "u-1030-1726-yale",
+ "u-1029-1523-herrajes-archivado",
+ "u-1029-1158-yale",
+ "c-1101-1535-yale-bloqueo",
+ "c-1030-1726-yale-atascada",
+ "c-1029-1158-yale-bloqueo",
+ "c-1102-0817-claudia-banco",
+ "c-1029-2218-disney-login",
+ "s-1014-1500-login",
+ "c-1014-1052-xreal",
+ "c-1014-1052-amex-edo",
+ "c-1014-0856-amazon-diaper",
+ "c-1014-0805-disney",
+ "c-1013-1858-appleone",
+ "c-comisiones-1012",
+ "c-tradein-1013",
+ "c-herramax-promos-1009",
+ "c-1014-1400-icloud-eddie",
+ "w-1101-1523-roddolfo-codigo",
+ "u-1101-1523-roddolfo-codigo",
+ "w-1101-1523-ronda",
+ "w-1101-1425-eladio-pib",
+ "w-1101-1425-ronda",
+ "w-1101-1425-roddolfo-vpn",
+ "w-1031-1330-arely-bano",
+ "w-1031-1427-ronda",
+ "s-1031-1455-candy",
+ "s-1031-1455-arely",
+ "u-1029-1128-jorge-lavador",
+ "u-1029-0930-va-jesus",
+ "u-1028-1431-miriam-efectivo",
+ "w-1029-0930-va-jesus",
+ "w-1028-1431-miriam-efectivo",
+ "s-1029-0957-jesus",
+ "s-1029-0855-miriam",
+ "u-1027-1825-mercadolibre",
+ "w-1027-1825-mercadolibre",
+ "s-1028-1855-mercadolibre",
+ "u-1028-1131-fatima-firmas",
+ "u-1028-1028-herramax-calidad",
+ "r-1026-herramax-calidad",
+ "w-1027-1527-mary-prestamo",
+ "c-1025-1242-disney-houston",
+ "u-1027-1227-erika",
+ "w-1027-1227-erika-llamar",
+ "u-1027-1028-liz-600",
+ "u-1027-1028-giovanni-stock",
+ "w-1026-1430-giovanni-inventario",
+ "u-1024-1029-giovanni-archivo",
+ "w-1024-1922-jose-sabido",
+ "w-1024-1922-vero-bolsa",
+ "w-1024-1728-ronda",
+ "w-1022-1727-roddolfo",
+ "w-1023-1528-vac-medida",
+ "w-1023-1229-analau",
+ "w-1023-1229-ronda",
+ "w-1023-1126-nabile",
+ "w-1021-2023-matchvero",
+ "r-1021-mercado",
+ "u-1020-1520-jorgeb",
+ "u-1019-2055-yale",
+ "w-zamen-1008",
+ "w-sara-rifa",
+ "r-isai",
+ "c-nrf",
+ "c-trade",
+ "c-amazon",
+ "c-unani",
+ "c-subs",
+ "c-audible",
+ "c-edocta",
+ "c-login",
+ "c-plata",
+ "w-areli",
+ "w-gabriel",
+ "w-vero",
+ "w-esperando",
+ "s-inbursa",
+ "s-nrf",
+ "s-pastilla",
+ "s-areli",
+ "s-angeles",
+ "s-solar",
+ "u2",
+ "u3",
+ "u5",
+ "u6",
+ "f-nrf",
+ "f-nrf2",
+ "f-hsbc",
+ "w-inbursa",
+ "v-hsbc",
+ "v-inbursa",
+ "v-nrf",
+ "c-google",
+ "u1",
+ "u8",
+ "s-pdf",
+ "u7",
+ "r-plinio8",
+ "w-dany",
+ "w-vac",
+ "w-angeles",
+ "w-giovanni",
+ "w-klar",
+ "u9",
+ "c-lizeth",
+ "t-lizeth",
+ "u11",
+ "r-amexp",
+ "v-amexp",
+ "w-fernando",
+ "s-herrajes",
+ "w-yatziri",
+ "r-mjbday",
+ "t-freddy",
+ "w-technsports-1007",
+ "r-rhom",
+ "r-plinio7",
+ "w-ginna-1007",
+ "r-leticia-1008",
+ "r-chatarra-1008",
+ "r-tortas",
+ "w-leticia-1008",
+ "u-1008-chatarra",
+ "c-withings-1008",
+ "w-giovanni-diego-1008",
+ "w-musa",
+ "w-memorae",
+ "w-jenny-predial-1007",
+ "w-sweet-owalas-1007",
+ "w-arely-jueves-1008",
+ "w-ginna-1008b",
+ "w-vero-1008",
+ "w-eddie-1008",
+ "w-fredy-1008",
+ "w-plata-1008",
+ "w-rappi-1008",
+ "w-impresion-1008",
+ "w-josue-1007",
+ "w-miriam",
+ "w-alex-1007b",
+ "w-yatziri-josue-1007",
+ "w-vac-espejo-1007",
+ "w-nol-1007",
+ "c-amex6007",
+ "u-1008-giovanni",
+ "u-1008-ginna",
+ "r-eddie",
+ "r-diana",
+ "c-amz-ibesky-1008",
+ "c-amzreemb-1007",
+ "c-apple-1007",
+ "u-1008-arely",
+ "s-1008-1448-giovanni",
+ "s-1008-1448-ginna",
+ "u-1009-0825-ginna",
+ "u-1009-0825-google",
+ "u-1009-0825-amexp",
+ "u-1009-0825-nrf",
+ "w-ginna-monte-1008",
+ "s-1009-0925-amexp",
+ "w-marisol-1008",
+ "u-1009-1015-giovanni",
+ "u-1009-0825-citij",
+ "u-1009-0825-cfe",
+ "u-1009-0825-trade",
+ "u-1009-0825-angeles",
+ "c-openbank-1009",
+ "c-cfe-1008",
+ "c-amz-problema-1008",
+ "w-giovanni-oscar-1009",
+ "w-veronica-inv-1009",
+ "w-angeles-vidrios-1008",
+ "w-vac-material-1008",
+ "w-nol-comensales-1008",
+ "s-1009-1155-giovanni",
+ "s-1009-1155-citij",
+ "s-1009-1155-angeles",
+ "s-1009-1155-veronica",
+ "v-citij-1008",
+ "v-apple7",
+ "r-citij-1008",
+ "p-trade",
+ "u-1010-arely",
+ "u-1010-telcel",
+ "r-telcel",
+ "w-josue-spark-1009",
+ "w-vac-roce-1009",
+ "p-bento2",
+ "c-freelancemid-1010",
+ "r-areli-1010",
+ "w-arely-resp-1008",
+ "w-arely-salud-1009",
+ "v-telcel",
+ "w-mauyjuan-papi-1010",
+ "u-1010-ortopedia",
+ "w-amazon-pedido-1008",
+ "s-1011-1152-paquete",
+ "u-1012-0911-plat",
+ "u-1012-0911-arely",
+ "u-1012-0911-ortopedia",
+ "u-1012-0911-angeles",
+ "u-1012-0911-sensor",
+ "r-arelypago-1012",
+ "c-netflix-paypal-1012",
+ "c-apple-recibo-1012",
+ "c-nomina-angeles-1009",
+ "c-meta-cancel-1011",
+ "c-amz-senecesli-1011",
+ "c-paramount-pv-1011",
+ "c-paypal-apple-1011",
+ "c-rappi-edc-1011",
+ "c-tesla-fsd-1011",
+ "s-1012-0911-plat",
+ "s-1012-0911-arely",
+ "s-1012-0911-ortopedia",
+ "s-1012-0911-sensor",
+ "w-1012-sensor",
+ "w-1012-angeles-lista",
+ "w-1012-ortopedia",
+ "w-1012-veronica",
+ "w-1012-nacho",
+ "w-1012-arely-hablar",
+ "w-1012-amazon",
+ "w-1012-tesla-app",
+ "w-1012-rc",
+ "w-1012-viva-pablo",
+ "w-1012-liz-deuda",
+ "w-1012-giovanni",
+ "w-1012-ginna",
+ "w-1012-areli-manejo",
+ "w-1012-miriam",
+ "w-1012-jenny",
+ "w-1012-josue-audio",
+ "v-caminoreal-0917",
+ "e-arcos-0926",
+ "e-ortopedia-1012",
+ "w-1012-1610-surtido",
+ "s-1012-1650-michael",
+ "s-1012-1650-comisiones",
+ "s-1012-1650-calderon",
+ "s-1012-1650-angeles",
+ "s-1012-1650-erika",
+ "s-1012-1650-buenfin",
+ "s-1012-1650-manana",
+ "s-1012-1650-salud",
+ "u-1012-1610-michael",
+ "u-1012-1610-calderon",
+ "u-1012-1610-cumbres",
+ "u-1012-1610-comisiones",
+ "u-1012-1610-vacpuerta",
+ "u-1012-1610-buenfin",
+ "u-1012-1610-unani",
+ "u-1012-1610-inbursa",
+ "u-1012-1915-michael",
+ "r-michael-1012",
+ "w-1012-1610-michael",
+ "t-connor",
+ "s-1012-1920-michael",
+ "w-1013-2148-juan-tc",
+ "r-1013-2148-juan-tc",
+ "t-dsi-1009",
+ "u-1014-1052-berel",
+ "u-1014-1052-angeles",
+ "r-1014-1131-arely-abre",
+ "r-1014-1131-angelzupo",
+ "r-1014-1250-fredy-armadora",
+ "r-1013-1334-dany",
+ "r-1014-1052-berel",
+ "r-1014-1052-fatima",
+ "w-1014-1131-arely-abre",
+ "w-1014-1250-fredy-armadora",
+ "w-1014-1131-angelzupo",
+ "w-1013-1334-dany",
+ "s-1014-1250-arely",
+ "s-1014-1250-fredy",
+ "s-1014-1250-angel",
+ "u-1014-1131-arely-abre",
+ "u-1014-1250-dany",
+ "u-1014-1250-angelzupo",
+ "r-1014-1052-veronica",
+ "u-1014-1250-fredy",
+ "w-1014-1052-berel",
+ "w-1014-1052-fatima",
+ "w-1014-1052-veronica",
+ "s-1014-1555-login",
+ "u-1014-1855-findmy",
+ "u-1014-1500-login",
+ "u-1014-1950-domo",
+ "u-1014-2155-paca-lagos",
+ "s-1015-0915-seguridad",
+ "s-1015-0915-salvador",
+ "r-1014-1730-domo",
+ "w-1014-1730-domo",
+ "r-1014-2155-paca-lagos",
+ "w-1014-2155-paca-lagos",
+ "x-1014-1855-findmy",
+ "c-1014-1842-findmy",
+ "x-1014-1855-amex-applepay",
+ "x-1014-1500-fb-tuxtla",
+ "x-1014-1500-rappi",
+ "r-1015-salvador",
+ "f-salv",
+ "u-1015-1015-berel-cancel",
+ "u-1015-1648-matchveronica",
+ "r-1015-1648-matchveronica",
+ "w-1015-1622-matchveronica-err",
+ "s-1015-1755-matchveronica",
+ "w-1015-1722-gabriel",
+ "s-1016-0950-cumplealex",
+ "r-1016-1058-yazmin",
+ "c-1016-1040-yazmin-lizeth",
+ "c-1015-1950-yazmin",
+ "s-1016-1058-yazmin",
+ "w-1013-1334-bertha",
+ "p-amz-disfraz-1016",
+ "p-amz-siafu-1014",
+ "w-1016-0928-cumplealex-err",
+ "r-1016-0950-cumplealex",
+ "r-1015-dhl",
+ "r-totalplay-1016",
+ "r-1019-gema",
+ "r-1019-tiagaby",
+ "c-1013-1401-buenfin",
+ "c-dhl-1013",
+ "w-1015-1722-grety",
+ "w-1015-1622-ferrara",
+ "w-1013-1235-nabile-buenfin",
+ "s-1019-1255-dhl",
+ "s-1019-1255-buenfin",
+ "s-1019-1255-deducible",
+ "u-1019-1012-grety",
+ "u-1019-1012-ortopedia",
+ "u-1019-1012-klar",
+ "s-1019-1555-gema",
+ "s-1019-1555-ortopedia",
+ "w-1019-1319-gema",
+ "r-1015-1755-grety",
+ "r-1015-1648-klar",
+ "w-1015-1622-klar",
+ "c-1019-2000-yale-bloqueo",
+ "p-dhl-3366208075",
+ "u-1019-1012-dhl",
+ "r-1015-1158-amazon-hoy",
+ "r-1021-cumple-natalia",
+ "r-1021-unani",
+ "w-1021-1130-sweethome",
+ "w-1021-1100-berel",
+ "w-1021-1024-anapaola",
+ "w-1021-0926-berel",
+ "c-1021-1333-amz-caminadora",
+ "c-1021-1340-apple-loora",
+ "c-1021-0941-duolingo",
+ "c-1020-1327-x-xai-login",
+ "s-1021-2050-vero",
+ "s-1021-arely-sale",
+ "s-1021-2050-areli",
+ "s-1021-2050-gabriel",
+ "w-1023-1126-valorum",
+ "w-1023-1126-juan",
+ "w-1024-1029-arely-abre",
+ "u-1024-1029-arely-abre",
+ "w-1024-1227-mario-recibos",
+ "u-1024-1227-mario-recibos",
+ "w-1023-1330-nabile-banderas",
+ "r-1024-1400-familia",
+ "u-1027-0834-giovanni",
+ "u-1024-1653-fb-llave",
+ "u-1024-0823-juan-compu",
+ "u-1023-1830-juan-idea",
+ "u-1023-1728-danny",
+ "u-1023-1622-zoclos",
+ "u-1023-1622-chan",
+ "u-1023-1548-lizzeth-llamada",
+ "u-1023-1505-liz-efectivo",
+ "u-1023-1150-rene-mueble",
+ "u-1022-0924-viniles",
+ "w-1027-0834-giovanni",
+ "w-1024-1029-giovanni-archivo",
+ "w-1026-1730-danny-dinero",
+ "w-1023-1728-danny",
+ "w-1026-0829-rene-aparador",
+ "w-1023-1126-rene-mueble",
+ "r-1026-0826-rene-aparador",
+ "w-1024-1728-fb-llave",
+ "w-1024-0823-juan-compu",
+ "w-1023-1830-juan-idea",
+ "w-1023-1622-zoclos",
+ "w-1023-1622-chan",
+ "w-1023-1528-lizzeth",
+ "w-1102-1027-mauyjuan-error",
+ "e-1013-bertha-1103",
+ "r-fix-1104",
+ "r-1105-arely-ahorro",
+ "r-1105-applecare",
+ "r-1105-viva-regreso",
+ "r-fix-1105",
+ "w-1207-1357-liz",
+ "w-1207-1107-redes",
+ "w-1204-2126-nol",
+ "w-1205-0829-gabs-nol",
+ "r-1217-concierto-manzanero",
+ "p-ebay-iphone-cancel-1120",
+ "p-amz-microondas-1117",
+ "p-xreal-aura-1117",
+ "w-1204-1524-nol",
+ "tc-pago-3494-2026-12-16",
+ "tc-pago-9516-2026-12-16"
+];
+
 const META = {
- "whatsapp": {"ts":"2027-01-01T21:39:38-06:00","fuente":"ronda WA wa-hourly-2027-01-01-2124.md, terminó vie 1 ene 2027 a las 9:39 PM (hora de Mérida)"},
+ "whatsapp": {
+  "ts": "2027-01-01T21:39:38-06:00",
+  "fuente": "ronda WA wa-hourly-2027-01-01-2124.md, terminó vie 1 ene 2027 a las 9:39 PM (hora de Mérida)"
+ },
  "nombre": "Mau",
- "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 11:07 PM (hora de Mérida)",
+ "fecha": "Sábado 2 de enero de 2027",
+ "updated": "Actualizado 7:07 AM (hora de Mérida)",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
 };
 
-/* REGLA (5 nov 2026, voz Mauricio): mesActual/mesAnterior totals MUST come from
-   Luxpowertek AÑO (year) chart / official month totals — NEVER by summing incomplete porDia. */
 const SOLAR = {
-  fuente: "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer (inversor 53423E0096, deviceTime 2027-01-02 06:37:24): PV 30 W, casa 529 W, importando de la red 501 W · batería 0 W, SOC 100%, 54.4 V · hoy 0/5.0/0 (gen/cons/exp), descarga 0, de red 5.4, carga 0.4",
-  leido: "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer (Ene oficial vista Año 60.1/23.1/53.3/0)",
-  hoy:  { generado: 0, consumido: 5.0, exportada: 0, descargada: 0, nota: "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer: hoy 0/5.0/0 (gen/cons/exp), descarga 0, de red 5.4, carga 0.4 · PV 30 W, casa 529 W, importando de la red 501 W, SOC 100%, 54.4 V." },
-  ayer: { generado: 60.1, consumido: 18.1, exportada: 53.3, descargada: 0, nota: "vie 1 ene, día cerrado (Chess, lectura 2 ene 6:37 AM): gen 60.1 / cons 18.1 / exp 53.3 / descarga 0, de red 13.0, carga 1.2." },
-  mesActual:   { nombre: "Enero", dias: "1–2", gen: 60.1, cons: 23.1, exportada: 53.3, bateriaDescargada: 0, acAcopladoGenerador: 0, nota: "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess sáb 2 ene 6:37 AM, amanecer: producción 60.1 / consumo 23.1 / exportada 53.3 / descarga 0; Datos → Energía días 1–2 importado 18.4 / batería cargada 1.6. No se suman los días." },
-  mesAnterior: { nombre: "Diciembre", dias: "1–31", gen: 1352.2, cons: 866.5, exportada: 1103.7, bateriaDescargada: 1.1, nota: "totales oficiales finales Luxpowertek vista Año (mes 12), leídos por Chess vie 1 ene 6:40 AM: producción 1352.2 / consumo 866.5 / exportada 1103.7 / descarga 1.1; de la red 649.8 / carga 38.3 (suma diaria de Energía). Diciembre cerrado." },
-  porDia: [
-    { dia: 1, gen: 60.1, cons: 18.1, exportada: 53.3, descargada: 0 },
-    { dia: 2, gen: 0, cons: 5.0, exportada: 0, descargada: 0, enCurso: true },
-  ],
-  bateria: 100
+ "fuente": "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer (inversor 53423E0096, deviceTime 2027-01-02 06:37:24): PV 30 W, casa 529 W, importando de la red 501 W · batería 0 W, SOC 100%, 54.4 V · hoy 0/5.0/0 (gen/cons/exp), descarga 0, de red 5.4, carga 0.4",
+ "leido": "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer (Ene oficial vista Año 60.1/23.1/53.3/0)",
+ "hoy": {
+  "generado": 0,
+  "consumido": 5,
+  "exportada": 0,
+  "descargada": 0,
+  "nota": "Chess · Luxpowertek sáb 2 ene 6:37 AM, amanecer: hoy 0/5.0/0 (gen/cons/exp), descarga 0, de red 5.4, carga 0.4 · PV 30 W, casa 529 W, importando de la red 501 W, SOC 100%, 54.4 V."
+ },
+ "ayer": {
+  "generado": 60.1,
+  "consumido": 18.1,
+  "exportada": 53.3,
+  "descargada": 0,
+  "nota": "vie 1 ene, día cerrado (Chess, lectura 2 ene 6:37 AM): gen 60.1 / cons 18.1 / exp 53.3 / descarga 0, de red 13.0, carga 1.2."
+ },
+ "mesActual": {
+  "nombre": "Enero",
+  "dias": "1–2",
+  "gen": 60.1,
+  "cons": 23.1,
+  "exportada": 53.3,
+  "bateriaDescargada": 0,
+  "acAcopladoGenerador": 0,
+  "nota": "totales oficiales Luxpowertek vista Año (mes 1), leídos por Chess sáb 2 ene 6:37 AM, amanecer: producción 60.1 / consumo 23.1 / exportada 53.3 / descarga 0; Datos → Energía días 1–2 importado 18.4 / batería cargada 1.6. No se suman los días."
+ },
+ "mesAnterior": {
+  "nombre": "Diciembre",
+  "dias": "1–31",
+  "gen": 1352.2,
+  "cons": 866.5,
+  "exportada": 1103.7,
+  "bateriaDescargada": 1.1,
+  "nota": "totales oficiales finales Luxpowertek vista Año (mes 12), leídos por Chess vie 1 ene 6:40 AM: producción 1352.2 / consumo 866.5 / exportada 1103.7 / descarga 1.1; de la red 649.8 / carga 38.3 (suma diaria de Energía). Diciembre cerrado."
+ },
+ "porDia": [
+  {
+   "dia": 1,
+   "gen": 60.1,
+   "cons": 18.1,
+   "exportada": 53.3,
+   "descargada": 0
+  },
+  {
+   "dia": 2,
+   "gen": 0,
+   "cons": 5,
+   "exportada": 0,
+   "descargada": 0,
+   "enCurso": true
+  }
+ ],
+ "bateria": 100
 };
 
-
-
-const G   = id => "https://mail.google.com/mail/u/0/#inbox/" + id;
-/* ids de correo para el botón "Hecho": cuenta + conector + threadId + messageId (último mensaje del hilo) */
-const GM   = (t,m) => ({ cuenta:"mau5588@gmail.com", conector:"user-Gmail", threadId:t, messageId:m });
-const GMCASA = (t,m) => ({ cuenta:"casamendicutiensenat@gmail.com", conector:"user-Gmail--casamendicutiensenat", threadId:t, messageId:m });
-const GCASA = id => "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/" + id;
-const OUTM = m => ({ cuenta:"mau5588@hotmail.com", conector:"user-Outlook-xai", messageId:m });
-const CAL = e  => "https://www.google.com/calendar/event?eid=" + e + "&ctz=America/Merida";
-const TC_SHEET = "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit";
 const RECORDATORIOS = [
- {"id":"r-0102-0630-alex-santiago","prio":true,"urg":"amarillo","dia":"Sáb 2 ene, 6:30 (AM o PM sin aclarar)","txt":"Cita con Alex Santiago (amigo de Gabriel) a las 6:30","det":"WhatsApp: tú escribiste «Mañana 630» (4:38 PM) y Alex respondió «Va, va»; el plan no está claro. Nota: Alex preguntó «¿Puedes vacunar a Juan?» y respondiste «Me late»; no queda claro si es parte del mismo plan. (vía Chief)","hasta":"2027-01-02T23:59:00-06:00"},
-  {"id": "r-0105-costco-vence", "prio": true, "urg": "amarillo", "dia": "martes 5 ene 2027", "txt": "Costco Banamex 4862 vence el martes 5 de enero: $2,665.85.", "det": "Corregido: March dijo domingo 3, pero el pago de Costco Banamex 4862 vence el martes 5 ene 2027 por $2,665.85 (Control_Gastos).", "hasta": "2027-01-05T23:59:00-06:00"},
-  {"id": "r-0101-pastillas-tomadas", "prio": true, "urg": "verde", "dia": "hoy vie 1 ene · 2:57 PM", "txt": "✅ Ya tomé mis pastillas (vie 1 ene, 2:57 PM).", "det": "Avisado por Mauricio en Grok Bot, vie 1 ene 2:57 PM (hora de Mérida)", "hasta": "2027-01-01T23:59:00-06:00"},
+ {
+  "id": "r-0102-0630-alex-santiago",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "Sáb 2 ene, 6:30 (AM o PM sin aclarar)",
+  "txt": "Cita con Alex Santiago (amigo de Gabriel) a las 6:30",
+  "det": "WhatsApp: tú escribiste «Mañana 630» (4:38 PM) y Alex respondió «Va, va»; el plan no está claro. Nota: Alex preguntó «¿Puedes vacunar a Juan?» y respondiste «Me late»; no queda claro si es parte del mismo plan. (vía Chief)",
+  "hasta": "2027-01-02T23:59:00-06:00"
+ },
+ {
+  "id": "r-0105-costco-vence",
+  "prio": true,
+  "urg": "amarillo",
+  "dia": "martes 5 ene 2027",
+  "txt": "Costco Banamex 4862 vence el martes 5 de enero: $2,665.85.",
+  "det": "Corregido: March dijo domingo 3, pero el pago de Costco Banamex 4862 vence el martes 5 ene 2027 por $2,665.85 (Control_Gastos).",
+  "hasta": "2027-01-05T23:59:00-06:00"
+ },
  {
   "id": "r-0102-cumple-cinthia-lopez",
   "urg": "verde",
@@ -54,15 +1007,6 @@ const RECORDATORIOS = [
   "hasta": "2027-01-02T23:59:00-06:00"
  },
  {
-  "id": "r-0101-comida-tia",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "Hoy vie 1 ene",
-  "txt": "Comida en casa de tía (sin hora exacta)",
-  "det": "Grupo Club privee, Verónica 1:31 PM (vía Chief)",
-  "hasta": "2027-01-01T23:59:00-06:00"
- },
-  {
   "id": "r-0102-playa-dia",
   "prio": true,
   "urg": "verde",
@@ -72,29 +1016,20 @@ const RECORDATORIOS = [
   "hasta": "2027-01-02T23:59:00-06:00"
  },
  {
- "id": "r-0108-0900-tc-inbursa-juan",
- "urg": "verde",
- "dia": "vie 8 ene 2027 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — Inbursa Juan.",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event kgig3eblkutq2t99d0hjemuj34_20270108T150000Z",
- "hasta": "2027-01-08T09:30:00-06:00"
-},
+  "id": "r-0108-0900-tc-inbursa-juan",
+  "urg": "verde",
+  "dia": "vie 8 ene 2027 9:00 AM",
+  "txt": "Calendario: aviso Pagar TC — Inbursa Juan.",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event kgig3eblkutq2t99d0hjemuj34_20270108T150000Z",
+  "hasta": "2027-01-08T09:30:00-06:00"
+ },
  {
- "id": "r-0108-0900-tc-telcel",
- "urg": "verde",
- "dia": "vie 8 ene 2027 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — Telcel (día 10).",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
- "hasta": "2027-01-08T09:30:00-06:00"
-},
- {
-  "id": "r-0101-ver-mary",
-  "prio": true,
-  "urg": "rojo",
-  "dia": "Hoy vie 1 ene",
-  "txt": "Ir a ver a Mary hoy (respondió a las 12:35 PM «Acabo de despertar»; falta acordar hora y lugar)",
-  "det": "Mary Llamadas, WhatsApp 12:35 PM (wa-hourly-2027-01-01-1229.md)",
-  "hasta": "2027-01-01T23:59:00-06:00"
+  "id": "r-0108-0900-tc-telcel",
+  "urg": "verde",
+  "dia": "vie 8 ene 2027 9:00 AM",
+  "txt": "Calendario: aviso Pagar TC — Telcel (día 10).",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
+  "hasta": "2027-01-08T09:30:00-06:00"
  },
  {
   "id": "r-0101-sueter-rojo-veronica",
@@ -115,14 +1050,14 @@ const RECORDATORIOS = [
   "hasta": "2027-01-02T23:59:00-06:00"
  },
  {
- "id": "r-0107-1400-arely-ahorro",
- "cuando": "jue 7 ene · 2:00 PM",
- "hasta": "2027-01-07T14:15:00-06:00",
- "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
- "urg": "verde",
- "dia": "jue 7 ene 2027 2:00 PM"
-},
+  "id": "r-0107-1400-arely-ahorro",
+  "cuando": "jue 7 ene · 2:00 PM",
+  "hasta": "2027-01-07T14:15:00-06:00",
+  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+  "urg": "verde",
+  "dia": "jue 7 ene 2027 2:00 PM"
+ },
  {
   "id": "r-1231-verificar-movs-30dic",
   "urg": "amarillo",
@@ -147,15 +1082,6 @@ const RECORDATORIOS = [
   "txt": "URGENTE: hacer una respuesta guardada con la información para las cotizaciones y revisarla con Yatz y Lizeth.",
   "det": "Pedido por Mauricio en Grok Bot, mié 30 dic 5:17 PM (hora de Mérida)",
   "hasta": "2027-01-02T23:59:00-06:00"
- },
- {
-  "id": "r-1231-alumineros-horario",
-  "prio": true,
-  "urg": "verde",
-  "dia": "jue 31 dic, hasta las 2:00 PM",
-  "txt": "Los alumineros trabajan el jueves 31 dic hasta las 2:00 PM; el vie 1 ene 2027 es día inhábil.",
-  "det": "WhatsApp chat March, 2:40 PM mié 30 dic (vía Chief 2:56 PM, hora de Mérida)",
-  "hasta": "2027-01-01T23:59:00-06:00"
  },
  {
   "id": "r-0104-1000-va-pdf-angeles",
@@ -199,28 +1125,20 @@ const RECORDATORIOS = [
   "hasta": "2027-01-06T23:59:00-06:00"
  },
  {
- "id": "r-0106-0900-tc-juan-citibanamex",
- "urg": "verde",
- "dia": "mié 6 ene 2027 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event 6b34bnv18bvbgs8rchm6hl6k28_20270106T150000Z",
- "hasta": "2027-01-06T09:30:00-06:00"
-},
+  "id": "r-0106-0900-tc-juan-citibanamex",
+  "urg": "verde",
+  "dia": "mié 6 ene 2027 9:00 AM",
+  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event 6b34bnv18bvbgs8rchm6hl6k28_20270106T150000Z",
+  "hasta": "2027-01-06T09:30:00-06:00"
+ },
  {
- "id": "r-0106-0900-tc-telmex",
- "urg": "verde",
- "dia": "mié 6 ene 2027 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event hv4badc82b0eqns88rej22csbs_20270106T150000Z",
- "hasta": "2027-01-06T09:30:00-06:00"
-},
- {
-  "id": "r-0101-hsbc-inbursa",
-  "urg": "amarillo",
-  "dia": "hoy vie 1 ene 2027",
-  "txt": "Vencen las tarjetas HSBC e Inbursa.",
-  "det": "WhatsApp, ronda mié 30 dic 8:29–8:37 AM (vía Chief 8:39 AM, hora de Mérida)",
-  "hasta": "2027-01-01T23:59:00-06:00"
+  "id": "r-0106-0900-tc-telmex",
+  "urg": "verde",
+  "dia": "mié 6 ene 2027 9:00 AM",
+  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event hv4badc82b0eqns88rej22csbs_20270106T150000Z",
+  "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
   "id": "r-0104-nrfm-cobro",
@@ -248,21 +1166,21 @@ const RECORDATORIOS = [
   "hasta": "2027-01-15T23:59:00-06:00"
  },
  {
- "id": "r-0105-0900-tc-platinum-amex",
- "urg": "verde",
- "dia": "mar 5 ene 2027 9:00 AM",
- "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event 46ql8med3rubfe60j22k9bgnd8_20270105T150000Z",
- "hasta": "2027-01-05T09:30:00-06:00"
-},
+  "id": "r-0105-0900-tc-platinum-amex",
+  "urg": "verde",
+  "dia": "mar 5 ene 2027 9:00 AM",
+  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event 46ql8med3rubfe60j22k9bgnd8_20270105T150000Z",
+  "hasta": "2027-01-05T09:30:00-06:00"
+ },
  {
- "id": "r-1229-unani-vacaciones",
- "urg": "verde",
- "dia": "14 dic 2026 – 12 ene 2027",
- "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event cdlff4ioq49153d6p6otohmt9c",
- "hasta": "2027-01-13T00:00:00-06:00"
-},
+  "id": "r-1229-unani-vacaciones",
+  "urg": "verde",
+  "dia": "14 dic 2026 – 12 ene 2027",
+  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event cdlff4ioq49153d6p6otohmt9c",
+  "hasta": "2027-01-13T00:00:00-06:00"
+ },
  {
   "id": "r-1229-renta-maria-perera",
   "prio": true,
@@ -272,13 +1190,13 @@ const RECORDATORIOS = [
   "det": "WhatsApp de mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
  },
  {
- "id": "r-0104-0935-vuelo-vb3068",
- "urg": "verde",
- "dia": "lun 4 ene · 9:35–11:53 AM",
- "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
- "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event a9sit1ait850ap1c37q8a4udas",
- "hasta": "2027-01-04T12:00:00-06:00"
-},
+  "id": "r-0104-0935-vuelo-vb3068",
+  "urg": "verde",
+  "dia": "lun 4 ene · 9:35–11:53 AM",
+  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida) · event a9sit1ait850ap1c37q8a4udas",
+  "hasta": "2027-01-04T12:00:00-06:00"
+ },
  {
   "id": "r-1228-instalacion-veronica",
   "fecha": "2026-12-28",
@@ -765,75 +1683,145 @@ const RECORDATORIOS = [
   "dia": "27 nov / 13, 20 y 24 dic",
   "txt": "Familia: 27 nov Thanksgiving · 13 dic desayuno López y Enseñat · 20 dic posada con intercambio · 24 dic cena de Navidad (Tía Gaby 18:37; todos invitados)",
   "det": "WhatsApp FAMILIA"
+ },
+ {
+  "id": "r-0109-0910-vuelo-gdl",
+  "urg": "amarillo",
+  "dia": "sáb 9 ene 2027 9:10 AM",
+  "txt": "Vuelo a Guadalajara (VB 3061) · sale 9:10 AM de Mérida (MID), llega 11:45 AM.",
+  "det": "Google Calendar (principal) leído sáb 2 ene 7:05 AM (hora de Mérida)",
+  "hasta": "2027-01-09T11:45:00-06:00"
  }
-];;
+];
 
-
-/* 2) CORREOS IMPORTANTES — solo lectura; links directos al mensaje */
 const CORREOS = [
-{
- "id": "c-0101-0840-cfe-cfemail",
- "urg": "amarillo",
- "de": "CFE (cfecontigo@cfe.mx)",
- "cuenta": "Hotmail",
- "cuando": "hoy vie 1 ene, 8:40 AM · sin leer",
- "asunto": "Confirmación de Alta en CFEMail",
- "porque": "CFE pide confirmar el registro del servicio CFEMail para recibir avisos de facturación y vencimiento; si tú no lo solicitaste, basta con no confirmarlo.",
- "link": "https://outlook.live.com/mail/0/inbox",
- "outlook": {
-  "cuenta": "mau5588@hotmail.com",
-  "conector": "user-Outlook",
-  "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgV0ggAA"
- }
-},
-{
- "id": "c-0101-0832-whoop-login",
- "urg": "amarillo",
- "de": "WHOOP (support@whoop.com)",
- "cuenta": "Gmail mau5588 (+ Hotmail)",
- "cuando": "hoy vie 1 ene, 8:32 AM · sin leer",
- "asunto": "Alerta de inicio de sesión, ¿Fuiste tú?",
- "porque": "Aviso de inicio de sesión en tu cuenta de WHOOP a las 8:32 AM (justo tras el código de verificación; probablemente fue Chess/Personal reconectando sesión, pero conviene verificar si lo reconoces).",
- "link": "https://mail.google.com/mail/u/0/#inbox/1a2d1ab0ce84a540",
- "gmail": {
-  "cuenta": "mau5588@gmail.com",
-  "conector": "user-Gmail",
-  "threadId": "1a2d1ab0ce84a540",
-  "messageId": "1a2d1ab0ce84a540"
- }
-},
-{
- "id": "c-0101-0502-amex-recordatorio",
- "urg": "amarillo",
- "de": "American Express (AmericanExpress@welcome.americanexpress.com)",
- "cuenta": "Gmail mau5588 (+ Hotmail)",
- "cuando": "hoy vie 1 ene, 5:02 AM · sin leer",
- "asunto": "Recordatorio de pago",
- "porque": "AmEx recuerda el pago de la tarjeta terminación 446007 (Platinum ••••6007): el estado de cuenta ya está disponible y pide pagar a más tardar en la fecha límite. El aviso no trae monto ni fecha. En Control de Gastos, AmEx Platinum ••••46007 sigue «por pagar» ($28,304.04, vencía el 31 dic). American Express avisó hoy 1 ene a las 10:44 AM de un pago de $28,400.00 en proceso, pero para la tarjeta terminación 441008, no la Platinum 446007; falta confirmar que la 6007 quedó pagada. Revisa el saldo restante en la app.",
- "link": "https://mail.google.com/mail/u/0/#inbox/1a2d0eab2cf9349f",
- "gmail": {
-  "cuenta": "mau5588@gmail.com",
-  "conector": "user-Gmail",
-  "threadId": "1a2d0eab2cf9349f",
-  "messageId": "1a2d0eab2cf9349f"
- }
-},
-{
- "id": "c-1231-1834-applecare-ipad",
- "urg": "amarillo",
- "de": "Apple Support (AppleSupport@email.apple.com)",
- "cuenta": "Gmail mau5588 (+ Hotmail)",
- "cuando": "ayer jue 31 dic, 6:34 PM · sin leer",
- "asunto": "Aviso de vencimiento de tu plan AppleCare+",
- "porque": "Apple informa que la cobertura de AppleCare+ del iPad Pro venció el mié 30 dic 2026. Puedes revisar la cobertura en el iPad: Configuración > General > Información > Cobertura.",
- "link": "https://mail.google.com/mail/u/0/#inbox/1a2ceab634d41797",
- "gmail": {
-  "cuenta": "mau5588@gmail.com",
-  "conector": "user-Gmail",
-  "threadId": "1a2ceab634d41797",
-  "messageId": "1a2ceab634d41797"
- }
-},
+ {
+  "id": "c-0102-0645-banamex-googleone",
+  "urg": "amarillo",
+  "de": "Banamex (notificaciones@banamex.com)",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy sáb 2 ene, 6:45 AM · sin leer",
+  "asunto": "Retiro/Compra con tarjeta Banamex",
+  "porque": "Cargo exitoso de $59.00 MXN en Costco Banamex ••••4862 en GOOGLE ONE (aut. 843593).",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d66f31fc1e060",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d66f31fc1e060",
+   "messageId": "1a2d66f31fc1e060"
+  }
+ },
+ {
+  "id": "c-0102-0642-amazon-planea",
+  "urg": "amarillo",
+  "de": "Planea y Ahorra de Amazon (no-reply@amazon.com.mx)",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy sáb 2 ene, 6:42 AM · sin leer",
+  "asunto": "Revisa tu próxima entrega",
+  "porque": "Aviso de incremento de precio en Recambio redondo Diaper Genie Essentials (llega jue 14 ene); último día para modificar o cancelar: mié 6 ene.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d66c42cd16974",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d66c42cd16974",
+   "messageId": "1a2d66c42cd16974"
+  }
+ },
+ {
+  "id": "c-0102-0051-anthropic-device",
+  "urg": "amarillo",
+  "de": "Anthropic (mail.anthropic.com)",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy sáb 2 ene, 12:51 AM · sin leer",
+  "asunto": "Security alert: new trusted device added to your Claude account",
+  "porque": "Se añadió un nuevo dispositivo de confianza a tu cuenta de Claude (también aviso de Google sobre datos compartidos con Claude); confirma si fuiste tú.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d52b4803528a8",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d52b4803528a8",
+   "messageId": "1a2d52b4803528a8"
+  }
+ },
+ {
+  "id": "c-0102-0043-herramax-minimos",
+  "urg": "amarillo",
+  "de": "Mauricio (mau5588@gmail.com)",
+  "cuenta": "Gmail mau5588",
+  "cuando": "hoy sáb 2 ene, 12:43 AM · sin leer",
+  "asunto": "Un solo texto para pegar en tu laptop: mínimos dentro del libro de Herramax",
+  "porque": "Correo con el adjunto y los pasos para integrar mínimos en el libro de Herramax con Claude Duet (ya ejecutado a la 1:25 AM; queda revisar col AH).",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d5235573b7416",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d5235573b7416",
+   "messageId": "1a2d5235573b7416"
+  }
+ },
+ {
+  "id": "c-0101-0840-cfe-cfemail",
+  "urg": "amarillo",
+  "de": "CFE (cfecontigo@cfe.mx)",
+  "cuenta": "Hotmail",
+  "cuando": "ayer vie 1 ene, 8:40 AM · sin leer",
+  "asunto": "Confirmación de Alta en CFEMail",
+  "porque": "CFE pide confirmar el registro del servicio CFEMail para recibir avisos de facturación y vencimiento; si tú no lo solicitaste, basta con no confirmarlo.",
+  "link": "https://outlook.live.com/mail/0/inbox",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgV0ggAA"
+  }
+ },
+ {
+  "id": "c-0101-0832-whoop-login",
+  "urg": "amarillo",
+  "de": "WHOOP (support@whoop.com)",
+  "cuenta": "Gmail mau5588 (+ Hotmail)",
+  "cuando": "ayer vie 1 ene, 8:32 AM · sin leer",
+  "asunto": "Alerta de inicio de sesión, ¿Fuiste tú?",
+  "porque": "Aviso de inicio de sesión en tu cuenta de WHOOP a las 8:32 AM (justo tras el código de verificación; probablemente fue Chess/Personal reconectando sesión, pero conviene verificar si lo reconoces).",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d1ab0ce84a540",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d1ab0ce84a540",
+   "messageId": "1a2d1ab0ce84a540"
+  }
+ },
+ {
+  "id": "c-0101-0502-amex-recordatorio",
+  "urg": "amarillo",
+  "de": "American Express (AmericanExpress@welcome.americanexpress.com)",
+  "cuenta": "Gmail mau5588 (+ Hotmail)",
+  "cuando": "ayer vie 1 ene, 5:02 AM · sin leer",
+  "asunto": "Recordatorio de pago",
+  "porque": "AmEx recuerda el pago de la tarjeta terminación 446007 (Platinum ••••6007): el estado de cuenta ya está disponible y pide pagar a más tardar en la fecha límite. El aviso no trae monto ni fecha. En Control de Gastos, AmEx Platinum ••••46007 sigue «por pagar» ($28,304.04, vencía el 31 dic). American Express avisó hoy 1 ene a las 10:44 AM de un pago de $28,400.00 en proceso, pero para la tarjeta terminación 441008, no la Platinum 446007; falta confirmar que la 6007 quedó pagada. Revisa el saldo restante en la app.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d0eab2cf9349f",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d0eab2cf9349f",
+   "messageId": "1a2d0eab2cf9349f"
+  }
+ },
+ {
+  "id": "c-1231-1834-applecare-ipad",
+  "urg": "amarillo",
+  "de": "Apple Support (AppleSupport@email.apple.com)",
+  "cuenta": "Gmail mau5588 (+ Hotmail)",
+  "cuando": "jue 31 dic, 6:34 PM · sin leer",
+  "asunto": "Aviso de vencimiento de tu plan AppleCare+",
+  "porque": "Apple informa que la cobertura de AppleCare+ del iPad Pro venció el mié 30 dic 2026. Puedes revisar la cobertura en el iPad: Configuración > General > Información > Cobertura.",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2ceab634d41797",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2ceab634d41797",
+   "messageId": "1a2ceab634d41797"
+  }
+ },
  {
   "id": "c-1230-1856-rappi-pago",
   "urg": "amarillo",
@@ -5359,21 +6347,158 @@ const CORREOS = [
   },
   "link": "https://mail.google.com/mail/u/0/#inbox/1a1acf9c67a290f3"
  }
-];;
+];
 
-
-/* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
- {"id":"w-0101-2139-veronica-hbo","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Match Veronica Mendicuti","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 9:30–9:38 PM (hora de Mérida)","txt":"Pendiente: Match Veronica Mendicuti pidió ayuda para poner HBO Max; la app le mostró que la cuenta pertenece a otra persona y preguntó «Pongo I'm home ?» (9:36 PM) antes de mandar otro QR (9:38 PM). Falta confirmar si quedó resuelto.","det":"wa-hourly-2027-01-01-2124.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
- {"id":"w-0101-2109-march-renovaciones","urg":"rojo","fecha":"2027-01-01","whatsapp":{"chat":"March","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 8:39 PM (hora de Mérida)","txt":"Pendiente: March avisó a las 8:39 PM (hora de Mérida) que Fitia Premium está en prueba gratis y cobra $749/año el lunes 4 de enero si no cancelas antes. ChatGPT Pro 100 renueva el jueves 7 de enero por $1,989/mes. Falta decidir si cancelas Fitia y si continúas con ChatGPT Pro. También falta revisar con March si los $28,400 del 31 dic se aplicaron a Amex Platinum 6007 (el correo es de la 1008).","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-07T23:59:00-06:00","prio":true},
- {"id":"w-0101-2109-cumple-alex","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Cumple alex","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:04–6:16 PM (hora de Mérida)","txt":"Pendiente: Cumple alex: la invitación del tercer cumpleaños de Alejandro dice «SÁB | 12 | 3 A 6», pero la fecha no está confirmada: el 12 de enero de 2027 no es sábado. La dirección parece de ejemplo. Falta confirmar la fecha y el lugar reales. Mary y Match planean decoración y regalitos con tema Toy Story.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-08T23:59:00-06:00","prio":true},
- {"id":"w-0101-2109-saul-notas-voz","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Saul Cervera Merca","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:14–6:45 PM (hora de Mérida)","txt":"Saul Cervera Merca: el plan pasó del Starbucks de Montejo a Campestre («ya estamos en el de campestre», 6:43 PM, hora de Mérida). Faltan por escuchar sus notas de voz de 6:15 a 6:45 PM (hora de Mérida). Sigue sin cerrarse el plan del fin de semana.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-03T23:59:00-06:00","prio":true},
- {"id":"w-0101-2109-jose-sabido-ubicacion","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Jose Sabido","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 6:07–6:45 PM (hora de Mérida)","txt":"Jose Sabido mandó una ubicación a las 6:45 PM (hora de Mérida), cerca de Prolongación Paseo / Calle 3 A, Calle 3 B, Calle 5 y Calle 7; el nombre exacto no se lee completo. Faltan por escuchar sus dos notas de voz de las 6:07 y 6:11 PM (hora de Mérida). Tú habías dicho «Yo voy».","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
- {"id":"w-0101-2109-plinio-cancun","urg":"verde","fecha":"2027-01-01","whatsapp":{"chat":"Plinio Lavin","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 7:57–8:09 PM (hora de Mérida)","txt":"Plinio Lavin escribió a las 8:09 PM (hora de Mérida): «Nos trajo mi papá a cancummm». Aviso familiar, sin respuesta pendiente; su nota de video de las 8:00 PM (hora de Mérida) no se reprodujo.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
- {"id":"w-0101-2109-atrapados-foto","urg":"verde","fecha":"2027-01-01","whatsapp":{"chat":"Atrapados en…","verificado":true,"nota":"nombre exacto según Chief"},"dia":"vie 1 ene · 8:52–8:54 PM (hora de Mérida)","txt":"Atrapados en…: a las 8:52 PM (hora de Mérida) mandaste una foto y escribiste «Andan aquí tus primas Saúl y Josa». Ricardo Allen Rosali comentó a las 8:54 PM (hora de Mérida) y tú reaccionaste. Conversación casual, sin respuesta pendiente.","det":"wa-hourly-2027-01-01-2109.md","hasta":"2027-01-02T23:59:00-06:00","prio":true},
- {"id":"w-0101-1757-saul-fin-de-semana","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Saul Cervera Merca","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:26–6:00 PM","txt":"Pendiente: Saul Cervera Merca: sigue sin cerrarse el plan del fin de semana (la negrita, sb u otra cosa). Saul dijo a las 5:41 PM «ahorita que venga ya checamos entonces»; tú contestaste a las 5:56 PM y mandaste un sticker a las 6:00 PM.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-03T23:59:00-06:00","prio":true},
- {"id":"w-0101-1756-cumple-alex","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Cumple alex","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:35–5:56 PM","txt":"Pendiente: Cumple alex: Mary y Match planean decoración y regalitos con tema Toy Story. Mary dijo que los dulceros se compran en mayorero y se embolsan; Meta AI pidió presupuesto para proponer regalitos. No se ve fecha ni hora confirmada del cumpleaños.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-08T23:59:00-06:00","prio":true},
- {"id":"w-0101-1750-ana-paola-agendado","urg":"verde","fecha":"2027-01-01","whatsapp":{"chat":"Ana Paola","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:50 PM","txt":"Ana Paola escribió «Alo! Perfecto agendado» y reaccionaste con ❤️. En lo leído no se ve fecha, hora ni lugar de lo agendado.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-08T23:59:00-06:00"},
+ {
+  "id": "w-0101-2139-veronica-hbo",
+  "urg": "amarillo",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Match Veronica Mendicuti",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "vie 1 ene · 9:30–9:38 PM (hora de Mérida)",
+  "txt": "Pendiente: Match Veronica Mendicuti pidió ayuda para poner HBO Max; la app le mostró que la cuenta pertenece a otra persona y preguntó «Pongo I'm home ?» (9:36 PM) antes de mandar otro QR (9:38 PM). Falta confirmar si quedó resuelto.",
+  "det": "wa-hourly-2027-01-01-2124.md",
+  "hasta": "2027-01-02T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-2109-march-renovaciones",
+  "urg": "rojo",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "March",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "vie 1 ene · 8:39 PM (hora de Mérida)",
+  "txt": "Pendiente: March avisó a las 8:39 PM (hora de Mérida) que Fitia Premium está en prueba gratis y cobra $749/año el lunes 4 de enero si no cancelas antes. ChatGPT Pro 100 renueva el jueves 7 de enero por $1,989/mes. Falta decidir si cancelas Fitia y si continúas con ChatGPT Pro. También falta revisar con March si los $28,400 del 31 dic se aplicaron a Amex Platinum 6007 (el correo es de la 1008).",
+  "det": "wa-hourly-2027-01-01-2109.md",
+  "hasta": "2027-01-07T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-2109-cumple-alex",
+  "urg": "amarillo",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Cumple alex",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "vie 1 ene · 6:04–6:16 PM (hora de Mérida)",
+  "txt": "Pendiente: Cumple alex: la invitación del tercer cumpleaños de Alejandro dice «SÁB | 12 | 3 A 6», pero la fecha no está confirmada: el 12 de enero de 2027 no es sábado. La dirección parece de ejemplo. Falta confirmar la fecha y el lugar reales. Mary y Match planean decoración y regalitos con tema Toy Story.",
+  "det": "wa-hourly-2027-01-01-2109.md",
+  "hasta": "2027-01-08T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-2109-saul-notas-voz",
+  "urg": "amarillo",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Saul Cervera Merca",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "vie 1 ene · 6:14–6:45 PM (hora de Mérida)",
+  "txt": "Saul Cervera Merca: el plan pasó del Starbucks de Montejo a Campestre («ya estamos en el de campestre», 6:43 PM, hora de Mérida). Faltan por escuchar sus notas de voz de 6:15 a 6:45 PM (hora de Mérida). Sigue sin cerrarse el plan del fin de semana.",
+  "det": "wa-hourly-2027-01-01-2109.md",
+  "hasta": "2027-01-03T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-2109-jose-sabido-ubicacion",
+  "urg": "amarillo",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Jose Sabido",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "vie 1 ene · 6:07–6:45 PM (hora de Mérida)",
+  "txt": "Jose Sabido mandó una ubicación a las 6:45 PM (hora de Mérida), cerca de Prolongación Paseo / Calle 3 A, Calle 3 B, Calle 5 y Calle 7; el nombre exacto no se lee completo. Faltan por escuchar sus dos notas de voz de las 6:07 y 6:11 PM (hora de Mérida). Tú habías dicho «Yo voy».",
+  "det": "wa-hourly-2027-01-01-2109.md",
+  "hasta": "2027-01-02T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-2109-plinio-cancun",
+  "urg": "verde",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Plinio Lavin",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "vie 1 ene · 7:57–8:09 PM (hora de Mérida)",
+  "txt": "Plinio Lavin escribió a las 8:09 PM (hora de Mérida): «Nos trajo mi papá a cancummm». Aviso familiar, sin respuesta pendiente; su nota de video de las 8:00 PM (hora de Mérida) no se reprodujo.",
+  "det": "wa-hourly-2027-01-01-2109.md",
+  "hasta": "2027-01-02T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-2109-atrapados-foto",
+  "urg": "verde",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Atrapados en…",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "vie 1 ene · 8:52–8:54 PM (hora de Mérida)",
+  "txt": "Atrapados en…: a las 8:52 PM (hora de Mérida) mandaste una foto y escribiste «Andan aquí tus primas Saúl y Josa». Ricardo Allen Rosali comentó a las 8:54 PM (hora de Mérida) y tú reaccionaste. Conversación casual, sin respuesta pendiente.",
+  "det": "wa-hourly-2027-01-01-2109.md",
+  "hasta": "2027-01-02T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-1757-saul-fin-de-semana",
+  "urg": "amarillo",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Saul Cervera Merca",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy vie 1 ene · 5:26–6:00 PM",
+  "txt": "Pendiente: Saul Cervera Merca: sigue sin cerrarse el plan del fin de semana (la negrita, sb u otra cosa). Saul dijo a las 5:41 PM «ahorita que venga ya checamos entonces»; tú contestaste a las 5:56 PM y mandaste un sticker a las 6:00 PM.",
+  "det": "wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)",
+  "hasta": "2027-01-03T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-1756-cumple-alex",
+  "urg": "amarillo",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Cumple alex",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy vie 1 ene · 5:35–5:56 PM",
+  "txt": "Pendiente: Cumple alex: Mary y Match planean decoración y regalitos con tema Toy Story. Mary dijo que los dulceros se compran en mayorero y se embolsan; Meta AI pidió presupuesto para proponer regalitos. No se ve fecha ni hora confirmada del cumpleaños.",
+  "det": "wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)",
+  "hasta": "2027-01-08T23:59:00-06:00",
+  "prio": true
+ },
+ {
+  "id": "w-0101-1750-ana-paola-agendado",
+  "urg": "verde",
+  "fecha": "2027-01-01",
+  "whatsapp": {
+   "chat": "Ana Paola",
+   "verificado": true,
+   "nota": "nombre exacto según Chief"
+  },
+  "dia": "hoy vie 1 ene · 5:50 PM",
+  "txt": "Ana Paola escribió «Alo! Perfecto agendado» y reaccionaste con ❤️. En lo leído no se ve fecha, hora ni lugar de lo agendado.",
+  "det": "wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)",
+  "hasta": "2027-01-08T23:59:00-06:00"
+ },
  {
   "id": "w-0101-1403-club-privee-falta-algo",
   "prio": true,
@@ -13446,1166 +14571,4563 @@ const WHATSAPP = [
   "txt": "VA vigentes: bancarios puerta pivote (Juan Jiménez/Nicolás); Cumbres (Jesús, confirmar terminado); Jovita/Josué recibo; plaza; Miriam cobranza efectivo",
   "det": "wa-hourly-2026-11-07-0825.md"
  }
-];;
+];
 
-
-/* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-2307-hsbc",
-  "txt": "Deja programado esta noche el pago de HSBC Viva Plus ••••9904 ($3,090.57), que vence mañana sábado 2 de enero. El domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
+  "id": "s-0102-agenda-hoy",
+  "txt": "Hoy sábado 2 tienes playa todo el día, cita con Alex Santiago a las 6:30 PM y el cumpleaños de Cinthia Lopez G.; coordina tiempos para no empalmar la salida de la playa con las 6:30."
  },
  {
-  "id": "s-0101-2307-veronica-hbo",
-  "txt": "Confirma esta noche con Verónica Mendicuti si logró entrar a HBO Max tras el aviso de cuenta ajena y su pregunta «Pongo I'm home ?», y coordina cuándo recoges tu suéter en casa de tu papá."
+  "id": "s-0102-sueter-rojo",
+  "txt": "Aprovecha hoy sábado o mañana domingo para pasar por tu suéter rojo a casa de tu papá, antes de volar a Mérida el lunes 4 a las 9:35 AM (VB 3068)."
  },
  {
-  "id": "s-0101-2307-venta",
-  "txt": "Antes de dormir, revisa que ya esté pedido el cierre de venta final de diciembre para tener listas las metas 2027 del lunes 4; mañana sábado 2 envía al equipo los acuerdos de enero."
+  "id": "s-0102-herramax-duet",
+  "txt": "Claude Duet dejó listas esta madrugada la presentación de 11 láminas para la junta del martes 5 y el libro de Herramax con mínimos (columna AH); falta pedir/conseguir hoy la venta final de diciembre para cerrar las metas 2027."
  },
  {
-  "id": "s-0101-2307-sabado",
-  "txt": "Mañana sábado 2 es el cumpleaños de Cinthia Lopez G. También está la cita con Alex Santiago a las 6:30 (AM o PM sin aclarar) y el plan de playa."
+  "id": "s-0102-tc-pagos",
+  "txt": "Revisa tus tarjetas vencidas y próximas de esta semana: HSBC Viva Plus ••••9904 ($3,034.48) y Costco Banamex ••••4862 ($2,665.85, vence mar 5 ene; March señaló dom 3)."
  },
  {
-  "id": "s-0101-2307-fitia",
-  "txt": "Decide antes del lunes 4 si cancelas Fitia Premium, que cobra $749/año ese día si no la cancelas. ChatGPT Pro 100 renueva el jueves 7 de enero por $1,989/mes."
+  "id": "s-0102-amazon-planea",
+  "txt": "Amazon avisó a las 6:42 AM un incremento de precio en Planea y Ahorra (recambio Diaper Genie Essentials, entrega jue 14 ene); tienes hasta el miércoles 6 para ajustarlo o cancelarlo."
  },
  {
-  "id": "s-0101-2307-costco",
-  "txt": "Costco Banamex ••••4862 ($2,665.85): March dijo domingo 3, y el estado de cuenta junto con Control_Gastos de enero dicen martes 5. Confírmalo en la app antes del domingo."
- },
- {
-  "id": "s-0101-2307-sueno",
-  "txt": "Acuéstate antes de la 1:00 AM para sostener tu recuperación: hoy Ultrahuman quedó en 83 (sueño 89, 9 h 29 m), Oura Readiness en 83 y Whoop en 81%."
+  "id": "s-0102-salud-sueno",
+  "txt": "Oura y Ultrahuman aún no cierran el sueño de hoy (Ultrahuman marca 2,739 pasos y mov. 100); busca acostarte antes de la 1:00 AM esta noche para mantener tu recuperación arriba de 80."
  }
 ];
 
 const SALUD = {
-  avisos: [
-    "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
-    "Withings (mié 14, ~7:30 AM): último peso 134.6 kg (lun 12 oct, 6:22 PM), grasa 44.8 kg; hace ~30 días 137.0 kg (18 sep) → −2.4 kg en 24 días. Presión 126/79, pulso 84 (lun 12, 5:05 PM). Sueño 13 oct 11:22 h, score 83; SpO2 94%; pasos 13 oct 2,515. Sin pesaje ni presión nuevos el 13 ni 14."
-  ],
-  cita: { txt:"Cita con internista Isaí", cuando:"HOY mar 6 oct, 2:00 PM", hasta:"2026-10-06T15:00:00-06:00" },
-  tarjetas: [
-    { key:"sueno", emo:"😴", titulo:"Sueño",
-      hoy:[ ["Whoop rendimiento","90%","vie 9 oct · durmió 8:19 h · necesitaba 7:37","Whoop"],
-            ["Ultrahuman sueño","77","vie 9 oct · 8h 27m (00:03–08:48) · en cama 8h 50m · profundo 58m · REM 2h 2m","Ultrahuman"] ],
-      ayer:[ ["Whoop rendimiento","84%","jue 8 oct · durmió 8:18 h de 8:00","Whoop"],
-             ["Withings sueño","86","vie 9 oct · SpO2 95%","Withings"],["Ultrahuman sueño","93","jue 8 oct · 8h 21m","Ultrahuman"] ] },
-    { key:"pasos", emo:"👟", titulo:"Pasos",
-      hoy:[ ["Pasos","--","aún sin dato hoy (sesiones cerradas)","Ultrahuman"] ],
-      ayer:[ ["Pasos","10,226","jue 8 oct · Withings","Withings"] ],
-      notaEmo:"👟", nota:"Jue 8 oct: 10,226 pasos (Withings). Meta: 7,000+." },
-    { key:"fc", emo:"💓", titulo:"FC / HRV",
-      hoy:[ ["Whoop recuperación","55%","vie 9 oct","Whoop"],["HRV","40 ms","vie 9 oct","Whoop"],["Pulso en reposo","69","lpm · vie 9 oct","Whoop"],["Ultrahuman recuperación","74","vie 9 oct · HRV 70 ms · FC mín 62","Ultrahuman"] ],
-      ayer:[ ["Whoop recuperación","62%","jue 8 oct · HRV 41 · reposo 67","Whoop"],["Ultrahuman recuperación","81","jue 8 oct · HRV 64 · FC mín 61","Ultrahuman"] ] },
-    { key:"actividad", emo:"🔥", titulo:"Actividad",
-      hoy:[ ["Whoop esfuerzo","5.4","vie 9 oct (última lectura 6:01 PM)","Whoop"],["Ultrahuman movimiento","81","vie 9 oct","Ultrahuman"] ],
-      ayer:[ ["Whoop esfuerzo","7.1","jue 8 oct","Whoop"],["Ultrahuman movimiento","75","jue 8 oct","Ultrahuman"] ] },
-    { key:"presion", emo:"🩸", titulo:"Presión",
-      hoy:[ ["Presión","126/79","pulso 84 · lun 12 oct","Withings"] ],
-      ayer:[ ["Presión previa","149/89","pulso 82 · 7 oct, 10:35 AM","Withings"],["Presión anterior","147/87","pulso 100/96 · 5 oct, 3:38–3:40 PM","Withings"] ],
-      nota:"Lectura nueva hoy lun 12: 126/79 (el 7 oct fue 149/89). Bien controlada; sigue tomando tus pastillas." },
-    { key:"peso", emo:"⚖️", titulo:"Peso y composición",
-      lblHoy:"lun 28 dic, 6:48 PM", lblAyer:"Previo · lun 14 dic",
-      hoy:[ ["Peso","128.5 kg","lun 28 dic, 6:48 PM (app.withings.com)","Withings"],["Masa grasa","40.6 kg","magra 87.9 kg · IMC 34.5","Withings"],["IMC","34.5","según Withings",""] ],
-      ayer:[ ["Peso","130.4 kg","lun 14 dic","Withings"] ] }
-  ],
-  /* Ultrahuman (anillo) — leído jue 5 nov 2026, 8:00 AM Mérida (Day View; salud_hoy.json). */
-  ultrahuman: {
-    leido: "jue 5 nov, 8:00 AM",
-    dias: [
-      { fecha:"Jue 5 nov", sueno:48, recovery:28, movement:85, total:"2h 57m", enCama:"3h 14m", pasos:"--", fc:74, hrv:36, temp:"35.53 °C prom." },
-      { fecha:"Mié 4 nov", sueno:79, recovery:57, movement:53, total:"8h 0m", enCama:"9h 5m", pasos:"--", fc:79, hrv:37, temp:"34.84 °C prom." },
-      { fecha:"Mar 3 nov", sueno:86, recovery:75, movement:88, total:"7h 22m", enCama:"7h 51m", pasos:"--", fc:77, hrv:47, temp:"--" }
+ "avisos": [
+  "Whoop (Personal, mié 14, ~7:27 AM): Overview 13 oct — recuperación 55%, sueño 76% (10:28 h de 9:44; 11:27 en cama), strain 7.8. Hoy 14 oct aún sin score. Ultrahuman (sync ~7:35): día 13 — sleep 84, recovery 72, movimiento 58, HRV 35 ms, FC media 74; sueño 11 h 23 m (8:08 PM–7:49 AM).",
+  "Withings (mié 14, ~7:30 AM): último peso 134.6 kg (lun 12 oct, 6:22 PM), grasa 44.8 kg; hace ~30 días 137.0 kg (18 sep) → −2.4 kg en 24 días. Presión 126/79, pulso 84 (lun 12, 5:05 PM). Sueño 13 oct 11:22 h, score 83; SpO2 94%; pasos 13 oct 2,515. Sin pesaje ni presión nuevos el 13 ni 14."
+ ],
+ "cita": {
+  "txt": "Cita con internista Isaí",
+  "cuando": "HOY mar 6 oct, 2:00 PM",
+  "hasta": "2026-10-06T15:00:00-06:00"
+ },
+ "tarjetas": [
+  {
+   "key": "sueno",
+   "emo": "😴",
+   "titulo": "Sueño",
+   "hoy": [
+    [
+     "Whoop rendimiento",
+     "90%",
+     "vie 9 oct · durmió 8:19 h · necesitaba 7:37",
+     "Whoop"
     ],
-    hrvForm: "36 ms (promedio 7 días al 5 nov) · zona 35-42 ms",
-    metabolic: "-- (sin CGM)"
+    [
+     "Ultrahuman sueño",
+     "77",
+     "vie 9 oct · 8h 27m (00:03–08:48) · en cama 8h 50m · profundo 58m · REM 2h 2m",
+     "Ultrahuman"
+    ]
+   ],
+   "ayer": [
+    [
+     "Whoop rendimiento",
+     "84%",
+     "jue 8 oct · durmió 8:18 h de 8:00",
+     "Whoop"
+    ],
+    [
+     "Withings sueño",
+     "86",
+     "vie 9 oct · SpO2 95%",
+     "Withings"
+    ],
+    [
+     "Ultrahuman sueño",
+     "93",
+     "jue 8 oct · 8h 21m",
+     "Ultrahuman"
+    ]
+   ]
   },
-  /* Recuperación 6/7/8 oct: Whoop % vs Ultrahuman índice */
-  comparaRecuperacion: [ ["6 oct",74,75],["7 oct",57,53],["8 oct",62,81] ],
-  comparaHRV: { whoop:[["6 oct",45],["7 oct",38],["8 oct",41]], ultrahuman:[["6 oct",63],["7 oct",61],["8 oct",64]], nota:"miden distinto, no comparar directo" },
-  tendencias: {
-    recuperacion: [ ["4 oct",70],["5 oct",82],["6 oct",74],["7 oct",57],["8 oct",62] ],          // Whoop %
-    hrv:          [ ["4 oct",43,"43"],["5 oct",49,"49"],["6 oct",45,"45"],["7 oct",38,"38"],["8 oct",41,"41"] ], // ms
-    peso:   { de:"130.1 kg (2 dic, 3:09 PM)", a:"128.5 kg (28 dic, 6:48 PM)", delta:"−1.6 kg", periodo:"en 26 días", baja:true },
-    presion:{ de:"135/87 (2 sep)", a:"126/79 (12 oct)" }
+  {
+   "key": "pasos",
+   "emo": "👟",
+   "titulo": "Pasos",
+   "hoy": [
+    [
+     "Pasos",
+     "--",
+     "aún sin dato hoy (sesiones cerradas)",
+     "Ultrahuman"
+    ]
+   ],
+   "ayer": [
+    [
+     "Pasos",
+     "10,226",
+     "jue 8 oct · Withings",
+     "Withings"
+    ]
+   ],
+   "notaEmo": "👟",
+   "nota": "Jue 8 oct: 10,226 pasos (Withings). Meta: 7,000+."
   },
-  /* Tendencia 3 meses — báscula Withings. fecha "YYYY-MM-DD"; null si falta el dato.
-     Huecos de más de `tendencia3mGapDias` días se dibujan punteados. `nota` opcional aparece en el tooltip. */
-  tendencia3m: [
-    { fecha:"2026-07-12", peso:138.5, grasa:45.4, grasaPct:32.8 },
-    { fecha:"2026-07-13", peso:134.5, grasa:43.5, grasaPct:32.3 },
-    { fecha:"2026-07-14", peso:135.3, grasa:42.7, grasaPct:31.6 },
-    { fecha:"2026-07-15", peso:136.5, grasa:42.6, grasaPct:31.2 },
-    { fecha:"2026-07-24", peso:137.8, grasa:51.3, grasaPct:37.2 },
-    { fecha:"2026-07-25", peso:137.5, grasa:48.2, grasaPct:35.1 },
-    { fecha:"2026-07-27", peso:137.2, grasa:50.5, grasaPct:36.8 },
-    { fecha:"2026-08-16", peso:135.1, grasa:46.3, grasaPct:34.3 },
-    { fecha:"2026-08-17", peso:136.4, grasa:47.7, grasaPct:35.0 },
-    { fecha:"2026-08-18", peso:135.2, grasa:46.5, grasaPct:34.4 },
-    { fecha:"2026-08-19", peso:134.8, grasa:46.2, grasaPct:34.3 },
-    { fecha:"2026-08-22", peso:136.1, grasa:45.3, grasaPct:33.3 },
-    { fecha:"2026-08-23", peso:136.5, grasa:46.1, grasaPct:33.8 },
-    { fecha:"2026-08-24", peso:135.7, grasa:46.8, grasaPct:34.5 },
-    { fecha:"2026-08-26", peso:135.9, grasa:45.1, grasaPct:33.2 },
-    { fecha:"2026-08-27", peso:134.6, grasa:45.2, grasaPct:33.6 },
-    { fecha:"2026-08-31", peso:137.0, grasa:null, grasaPct:null },
-    { fecha:"2026-09-01", peso:136.6, grasa:46.7, grasaPct:34.2 },
-    { fecha:"2026-09-05", peso:137.6, grasa:46.8, grasaPct:34.0 },
-    { fecha:"2026-09-07", peso:136.8, grasa:47.3, grasaPct:34.6 },
-    { fecha:"2026-09-18", peso:137.0, grasa:null, grasaPct:null },
-    { fecha:"2026-09-24", peso:137.0, grasa:47.0, grasaPct:34.3 },
-    { fecha:"2026-09-30", peso:136.8, grasa:44.5, grasaPct:32.5, nota:"composición incompleta" },
-    { fecha:"2026-10-05", peso:138.4, grasa:48.6, grasaPct:35.1 },
-    { fecha:"2026-10-06", peso:136.2, grasa:47.1, grasaPct:34.6 },
-    { fecha:"2026-10-07", peso:135.0, grasa:46.3, grasaPct:34.3, nota:"9:25 AM · composición incompleta" },
-    { fecha:"2026-10-09", peso:135.2, grasa:45.8, grasaPct:33.9, nota:"5:51 PM" },
-    { fecha:"2026-10-11", peso:134.6, grasa:45.1, grasaPct:33.5, nota:"12:58 PM" },
-    { fecha:"2026-10-12", peso:134.6, grasa:44.8, grasaPct:33.3, nota:"6:22 PM" },
-    { fecha:"2026-10-14", peso:134.4, grasa:42.5, grasaPct:31.6, nota:"6:19 PM" },
-    { fecha:"2026-10-16", peso:133.9, grasa:43.8, grasaPct:32.7, nota:"5:12 PM" },
-    { fecha:"2026-10-19", peso:133.8, grasa:45.1, grasaPct:33.7, nota:"6:14 PM" },
-    { fecha:"2026-10-21", peso:133.6, grasa:44.5, grasaPct:33.3, nota:"6:05 PM" },
-    { fecha:"2026-10-27", peso:131.1, grasa:42.4, grasaPct:32.3, nota:"6:54 PM" },
-    { fecha:"2026-11-06", peso:131.2, grasa:43.6, grasaPct:33.2, nota:"1:34 PM" },
-    { fecha:"2026-11-10", peso:132.0, grasa:44.1, grasaPct:33.4, nota:"8:21 PM" },
-    { fecha:"2026-11-12", peso:130.8, grasa:42.1, grasaPct:32.2, nota:"9:32 PM" },
-    { fecha:"2026-11-17", peso:129.2, grasa:44.0, grasaPct:34.1, nota:"11:44 AM" },
-    { fecha:"2026-12-02", peso:130.1, grasa:null, grasaPct:null, nota:"3:09 PM" },
-    { fecha:"2026-12-14", peso:130.4, grasa:null, grasaPct:null },
-    { fecha:"2026-12-28", peso:128.5, grasa:40.6, grasaPct:31.6, nota:"6:48 PM" }
+  {
+   "key": "fc",
+   "emo": "💓",
+   "titulo": "FC / HRV",
+   "hoy": [
+    [
+     "Whoop recuperación",
+     "55%",
+     "vie 9 oct",
+     "Whoop"
+    ],
+    [
+     "HRV",
+     "40 ms",
+     "vie 9 oct",
+     "Whoop"
+    ],
+    [
+     "Pulso en reposo",
+     "69",
+     "lpm · vie 9 oct",
+     "Whoop"
+    ],
+    [
+     "Ultrahuman recuperación",
+     "74",
+     "vie 9 oct · HRV 70 ms · FC mín 62",
+     "Ultrahuman"
+    ]
+   ],
+   "ayer": [
+    [
+     "Whoop recuperación",
+     "62%",
+     "jue 8 oct · HRV 41 · reposo 67",
+     "Whoop"
+    ],
+    [
+     "Ultrahuman recuperación",
+     "81",
+     "jue 8 oct · HRV 64 · FC mín 61",
+     "Ultrahuman"
+    ]
+   ]
+  },
+  {
+   "key": "actividad",
+   "emo": "🔥",
+   "titulo": "Actividad",
+   "hoy": [
+    [
+     "Whoop esfuerzo",
+     "5.4",
+     "vie 9 oct (última lectura 6:01 PM)",
+     "Whoop"
+    ],
+    [
+     "Ultrahuman movimiento",
+     "81",
+     "vie 9 oct",
+     "Ultrahuman"
+    ]
+   ],
+   "ayer": [
+    [
+     "Whoop esfuerzo",
+     "7.1",
+     "jue 8 oct",
+     "Whoop"
+    ],
+    [
+     "Ultrahuman movimiento",
+     "75",
+     "jue 8 oct",
+     "Ultrahuman"
+    ]
+   ]
+  },
+  {
+   "key": "presion",
+   "emo": "🩸",
+   "titulo": "Presión",
+   "hoy": [
+    [
+     "Presión",
+     "126/79",
+     "pulso 84 · lun 12 oct",
+     "Withings"
+    ]
+   ],
+   "ayer": [
+    [
+     "Presión previa",
+     "149/89",
+     "pulso 82 · 7 oct, 10:35 AM",
+     "Withings"
+    ],
+    [
+     "Presión anterior",
+     "147/87",
+     "pulso 100/96 · 5 oct, 3:38–3:40 PM",
+     "Withings"
+    ]
+   ],
+   "nota": "Lectura nueva hoy lun 12: 126/79 (el 7 oct fue 149/89). Bien controlada; sigue tomando tus pastillas."
+  },
+  {
+   "key": "peso",
+   "emo": "⚖️",
+   "titulo": "Peso y composición",
+   "lblHoy": "lun 28 dic, 6:48 PM",
+   "lblAyer": "Previo · lun 14 dic",
+   "hoy": [
+    [
+     "Peso",
+     "128.5 kg",
+     "lun 28 dic, 6:48 PM (app.withings.com)",
+     "Withings"
+    ],
+    [
+     "Masa grasa",
+     "40.6 kg",
+     "magra 87.9 kg · IMC 34.5",
+     "Withings"
+    ],
+    [
+     "IMC",
+     "34.5",
+     "según Withings",
+     ""
+    ]
+   ],
+   "ayer": [
+    [
+     "Peso",
+     "130.4 kg",
+     "lun 14 dic",
+     "Withings"
+    ]
+   ]
+  }
+ ],
+ "ultrahuman": {
+  "leido": "jue 5 nov, 8:00 AM",
+  "dias": [
+   {
+    "fecha": "Jue 5 nov",
+    "sueno": 48,
+    "recovery": 28,
+    "movement": 85,
+    "total": "2h 57m",
+    "enCama": "3h 14m",
+    "pasos": "--",
+    "fc": 74,
+    "hrv": 36,
+    "temp": "35.53 °C prom."
+   },
+   {
+    "fecha": "Mié 4 nov",
+    "sueno": 79,
+    "recovery": 57,
+    "movement": 53,
+    "total": "8h 0m",
+    "enCama": "9h 5m",
+    "pasos": "--",
+    "fc": 79,
+    "hrv": 37,
+    "temp": "34.84 °C prom."
+   },
+   {
+    "fecha": "Mar 3 nov",
+    "sueno": 86,
+    "recovery": 75,
+    "movement": 88,
+    "total": "7h 22m",
+    "enCama": "7h 51m",
+    "pasos": "--",
+    "fc": 77,
+    "hrv": 47,
+    "temp": "--"
+   }
   ],
-  tendencia3mGapDias: 10,
-  tendencia3mResumen: "Peso: 134.5–138.5 kg en julio → 128.5 kg (28 dic, el más bajo de la serie) · Grasa: ~40.6–45 kg",
-  tendencia3mNota: "Fuente: báscula Withings (app.withings.com), 12 jul–28 dic 2026. Días sin medición no se muestran.",
-  labs: { fecha:"2 dic 2026",
-    nota:"Biomédicos Circuito · sin ayuno. Cambio vs 13 jul: TG 482→220.9 · colesterol 279→224.3 · HDL 35→38.0 · LDL 152→155.0 · ALT 56→68.9 · vitamina D 16.9→24.1 · glucosa 97→88.2.",
-    items:[
-    ["TG","220.9","alto","antes 482 (13 jul)"],
-    ["Colesterol","224.3","alto","antes 279 (13 jul)"],
-    ["HDL","38.0","bajo","antes 35 (13 jul)"],
-    ["LDL","155.0","alto","antes 152 (13 jul)"],
-    ["no-HDL","186.3","alto"],
-    ["ALT","68.9","alto","antes 56 (13 jul)"],
-    ["AST","28.9","ok"],
-    ["Vitamina D","24.1","bajo","insuficiente · antes 16.9 (13 jul)"],
-    ["Glucosa","88.2","ok","antes 97 (13 jul)"] ] },
-  conclusiones: [
-    "Sueño: la sesión más reciente es 10 h 8 min (Apple, fuente WHOOP; de jue 3 dic, 10:21 PM a vie 4 dic, 8:53 AM; en cama 10 h 31 min). Whoop del jue 3 dic: 7:54 h de 7:37 (89%). Withings del lun 1 dic: 8:52 h, score 81. Todavía no hay sesión de la noche del 4 al 5 dic.",
-    "Pulso en reposo: 78 lpm el vie 4 dic (Apple); hoy sáb 5 dic va 85 lpm (parcial, Apple). Whoop del jue 3 dic: 75 lpm. HRV (SDNN): 44 ms el vie 4 dic (Apple); hoy 27 ms (parcial, Apple). Whoop del jue 3 dic: 34 ms. SpO2: 94.1% el vie 4 dic (Apple, mín 90 · máx 100); hoy 95% (parcial, Apple). Withings del mié 2 dic: 94%. Whoop, jue 3 dic: recuperación 55%, esfuerzo 6.5.",
-    "Pasos: ayer vie 4 dic, 6,506 (Apple). Hoy sáb 5 dic, 80 (parcial, Apple, leído sáb 5 dic, 12:53 AM).",
-    "Peso: último pesaje 129.6 kg el vie 4 dic, 9:03 AM (Withings; IMC 34.8), −0.5 kg vs el 2 dic. Apple Salud trae 130.1 kg el mié 2 dic (promedio del día), anterior al de Withings.",
-    "Presión: Apple Salud no trae medición. La última real es 127/81, pulso 72, el lun 19 oct a las 9:38 AM (Withings). Labs: los más recientes son del 2 dic 2026, Biomédicos Circuito (sin ayuno): TG 220.9, colesterol 224.3, HDL 38.0, LDL 155.0, no-HDL 186.3, ALT 68.9, AST 28.9, vitamina D 24.1, glucosa 88.2. Contra el 13 jul: TG 482→220.9, colesterol 279→224.3, HDL 35→38.0, LDL 152→155.0, ALT 56→68.9, vitamina D 16.9→24.1, glucosa 97→88.2."
+  "hrvForm": "36 ms (promedio 7 días al 5 nov) · zona 35-42 ms",
+  "metabolic": "-- (sin CGM)"
+ },
+ "comparaRecuperacion": [
+  [
+   "6 oct",
+   74,
+   75
   ],
-  sugerencias: [
-    "Todavía no hay sesión de sueño de la noche del 4 al 5 dic en Apple Salud.",
-    "Pasos: ayer vie 4 dic, 6,506 (Apple). Hoy sáb 5 dic, 80 (parcial, Apple, leído sáb 5 dic, 12:53 AM).",
-    "Último pesaje: 129.6 kg el vie 4 dic, 9:03 AM (Withings).",
-    "Última presión registrada: 127/81, pulso 72, el lun 19 oct (Withings). Apple Salud no trae presión.",
-    "Labs más recientes: 2 dic 2026, Biomédicos Circuito (sin ayuno). Ya no aplican los de julio."
+  [
+   "7 oct",
+   57,
+   53
+  ],
+  [
+   "8 oct",
+   62,
+   81
   ]
+ ],
+ "comparaHRV": {
+  "whoop": [
+   [
+    "6 oct",
+    45
+   ],
+   [
+    "7 oct",
+    38
+   ],
+   [
+    "8 oct",
+    41
+   ]
+  ],
+  "ultrahuman": [
+   [
+    "6 oct",
+    63
+   ],
+   [
+    "7 oct",
+    61
+   ],
+   [
+    "8 oct",
+    64
+   ]
+  ],
+  "nota": "miden distinto, no comparar directo"
+ },
+ "tendencias": {
+  "recuperacion": [
+   [
+    "4 oct",
+    70
+   ],
+   [
+    "5 oct",
+    82
+   ],
+   [
+    "6 oct",
+    74
+   ],
+   [
+    "7 oct",
+    57
+   ],
+   [
+    "8 oct",
+    62
+   ]
+  ],
+  "hrv": [
+   [
+    "4 oct",
+    43,
+    "43"
+   ],
+   [
+    "5 oct",
+    49,
+    "49"
+   ],
+   [
+    "6 oct",
+    45,
+    "45"
+   ],
+   [
+    "7 oct",
+    38,
+    "38"
+   ],
+   [
+    "8 oct",
+    41,
+    "41"
+   ]
+  ],
+  "peso": {
+   "de": "130.1 kg (2 dic, 3:09 PM)",
+   "a": "128.5 kg (28 dic, 6:48 PM)",
+   "delta": "−1.6 kg",
+   "periodo": "en 26 días",
+   "baja": true
+  },
+  "presion": {
+   "de": "135/87 (2 sep)",
+   "a": "126/79 (12 oct)"
+  }
+ },
+ "tendencia3m": [
+  {
+   "fecha": "2026-07-12",
+   "peso": 138.5,
+   "grasa": 45.4,
+   "grasaPct": 32.8
+  },
+  {
+   "fecha": "2026-07-13",
+   "peso": 134.5,
+   "grasa": 43.5,
+   "grasaPct": 32.3
+  },
+  {
+   "fecha": "2026-07-14",
+   "peso": 135.3,
+   "grasa": 42.7,
+   "grasaPct": 31.6
+  },
+  {
+   "fecha": "2026-07-15",
+   "peso": 136.5,
+   "grasa": 42.6,
+   "grasaPct": 31.2
+  },
+  {
+   "fecha": "2026-07-24",
+   "peso": 137.8,
+   "grasa": 51.3,
+   "grasaPct": 37.2
+  },
+  {
+   "fecha": "2026-07-25",
+   "peso": 137.5,
+   "grasa": 48.2,
+   "grasaPct": 35.1
+  },
+  {
+   "fecha": "2026-07-27",
+   "peso": 137.2,
+   "grasa": 50.5,
+   "grasaPct": 36.8
+  },
+  {
+   "fecha": "2026-08-16",
+   "peso": 135.1,
+   "grasa": 46.3,
+   "grasaPct": 34.3
+  },
+  {
+   "fecha": "2026-08-17",
+   "peso": 136.4,
+   "grasa": 47.7,
+   "grasaPct": 35
+  },
+  {
+   "fecha": "2026-08-18",
+   "peso": 135.2,
+   "grasa": 46.5,
+   "grasaPct": 34.4
+  },
+  {
+   "fecha": "2026-08-19",
+   "peso": 134.8,
+   "grasa": 46.2,
+   "grasaPct": 34.3
+  },
+  {
+   "fecha": "2026-08-22",
+   "peso": 136.1,
+   "grasa": 45.3,
+   "grasaPct": 33.3
+  },
+  {
+   "fecha": "2026-08-23",
+   "peso": 136.5,
+   "grasa": 46.1,
+   "grasaPct": 33.8
+  },
+  {
+   "fecha": "2026-08-24",
+   "peso": 135.7,
+   "grasa": 46.8,
+   "grasaPct": 34.5
+  },
+  {
+   "fecha": "2026-08-26",
+   "peso": 135.9,
+   "grasa": 45.1,
+   "grasaPct": 33.2
+  },
+  {
+   "fecha": "2026-08-27",
+   "peso": 134.6,
+   "grasa": 45.2,
+   "grasaPct": 33.6
+  },
+  {
+   "fecha": "2026-08-31",
+   "peso": 137,
+   "grasa": null,
+   "grasaPct": null
+  },
+  {
+   "fecha": "2026-09-01",
+   "peso": 136.6,
+   "grasa": 46.7,
+   "grasaPct": 34.2
+  },
+  {
+   "fecha": "2026-09-05",
+   "peso": 137.6,
+   "grasa": 46.8,
+   "grasaPct": 34
+  },
+  {
+   "fecha": "2026-09-07",
+   "peso": 136.8,
+   "grasa": 47.3,
+   "grasaPct": 34.6
+  },
+  {
+   "fecha": "2026-09-18",
+   "peso": 137,
+   "grasa": null,
+   "grasaPct": null
+  },
+  {
+   "fecha": "2026-09-24",
+   "peso": 137,
+   "grasa": 47,
+   "grasaPct": 34.3
+  },
+  {
+   "fecha": "2026-09-30",
+   "peso": 136.8,
+   "grasa": 44.5,
+   "grasaPct": 32.5,
+   "nota": "composición incompleta"
+  },
+  {
+   "fecha": "2026-10-05",
+   "peso": 138.4,
+   "grasa": 48.6,
+   "grasaPct": 35.1
+  },
+  {
+   "fecha": "2026-10-06",
+   "peso": 136.2,
+   "grasa": 47.1,
+   "grasaPct": 34.6
+  },
+  {
+   "fecha": "2026-10-07",
+   "peso": 135,
+   "grasa": 46.3,
+   "grasaPct": 34.3,
+   "nota": "9:25 AM · composición incompleta"
+  },
+  {
+   "fecha": "2026-10-09",
+   "peso": 135.2,
+   "grasa": 45.8,
+   "grasaPct": 33.9,
+   "nota": "5:51 PM"
+  },
+  {
+   "fecha": "2026-10-11",
+   "peso": 134.6,
+   "grasa": 45.1,
+   "grasaPct": 33.5,
+   "nota": "12:58 PM"
+  },
+  {
+   "fecha": "2026-10-12",
+   "peso": 134.6,
+   "grasa": 44.8,
+   "grasaPct": 33.3,
+   "nota": "6:22 PM"
+  },
+  {
+   "fecha": "2026-10-14",
+   "peso": 134.4,
+   "grasa": 42.5,
+   "grasaPct": 31.6,
+   "nota": "6:19 PM"
+  },
+  {
+   "fecha": "2026-10-16",
+   "peso": 133.9,
+   "grasa": 43.8,
+   "grasaPct": 32.7,
+   "nota": "5:12 PM"
+  },
+  {
+   "fecha": "2026-10-19",
+   "peso": 133.8,
+   "grasa": 45.1,
+   "grasaPct": 33.7,
+   "nota": "6:14 PM"
+  },
+  {
+   "fecha": "2026-10-21",
+   "peso": 133.6,
+   "grasa": 44.5,
+   "grasaPct": 33.3,
+   "nota": "6:05 PM"
+  },
+  {
+   "fecha": "2026-10-27",
+   "peso": 131.1,
+   "grasa": 42.4,
+   "grasaPct": 32.3,
+   "nota": "6:54 PM"
+  },
+  {
+   "fecha": "2026-11-06",
+   "peso": 131.2,
+   "grasa": 43.6,
+   "grasaPct": 33.2,
+   "nota": "1:34 PM"
+  },
+  {
+   "fecha": "2026-11-10",
+   "peso": 132,
+   "grasa": 44.1,
+   "grasaPct": 33.4,
+   "nota": "8:21 PM"
+  },
+  {
+   "fecha": "2026-11-12",
+   "peso": 130.8,
+   "grasa": 42.1,
+   "grasaPct": 32.2,
+   "nota": "9:32 PM"
+  },
+  {
+   "fecha": "2026-11-17",
+   "peso": 129.2,
+   "grasa": 44,
+   "grasaPct": 34.1,
+   "nota": "11:44 AM"
+  },
+  {
+   "fecha": "2026-12-02",
+   "peso": 130.1,
+   "grasa": null,
+   "grasaPct": null,
+   "nota": "3:09 PM"
+  },
+  {
+   "fecha": "2026-12-14",
+   "peso": 130.4,
+   "grasa": null,
+   "grasaPct": null
+  },
+  {
+   "fecha": "2026-12-28",
+   "peso": 128.5,
+   "grasa": 40.6,
+   "grasaPct": 31.6,
+   "nota": "6:48 PM"
+  }
+ ],
+ "tendencia3mGapDias": 10,
+ "tendencia3mResumen": "Peso: 134.5–138.5 kg en julio → 128.5 kg (28 dic, el más bajo de la serie) · Grasa: ~40.6–45 kg",
+ "tendencia3mNota": "Fuente: báscula Withings (app.withings.com), 12 jul–28 dic 2026. Días sin medición no se muestran.",
+ "labs": {
+  "fecha": "2 dic 2026",
+  "nota": "Biomédicos Circuito · sin ayuno. Cambio vs 13 jul: TG 482→220.9 · colesterol 279→224.3 · HDL 35→38.0 · LDL 152→155.0 · ALT 56→68.9 · vitamina D 16.9→24.1 · glucosa 97→88.2.",
+  "items": [
+   [
+    "TG",
+    "220.9",
+    "alto",
+    "antes 482 (13 jul)"
+   ],
+   [
+    "Colesterol",
+    "224.3",
+    "alto",
+    "antes 279 (13 jul)"
+   ],
+   [
+    "HDL",
+    "38.0",
+    "bajo",
+    "antes 35 (13 jul)"
+   ],
+   [
+    "LDL",
+    "155.0",
+    "alto",
+    "antes 152 (13 jul)"
+   ],
+   [
+    "no-HDL",
+    "186.3",
+    "alto"
+   ],
+   [
+    "ALT",
+    "68.9",
+    "alto",
+    "antes 56 (13 jul)"
+   ],
+   [
+    "AST",
+    "28.9",
+    "ok"
+   ],
+   [
+    "Vitamina D",
+    "24.1",
+    "bajo",
+    "insuficiente · antes 16.9 (13 jul)"
+   ],
+   [
+    "Glucosa",
+    "88.2",
+    "ok",
+    "antes 97 (13 jul)"
+   ]
+  ]
+ },
+ "conclusiones": [
+  "Sueño: la sesión más reciente es 10 h 8 min (Apple, fuente WHOOP; de jue 3 dic, 10:21 PM a vie 4 dic, 8:53 AM; en cama 10 h 31 min). Whoop del jue 3 dic: 7:54 h de 7:37 (89%). Withings del lun 1 dic: 8:52 h, score 81. Todavía no hay sesión de la noche del 4 al 5 dic.",
+  "Pulso en reposo: 78 lpm el vie 4 dic (Apple); hoy sáb 5 dic va 85 lpm (parcial, Apple). Whoop del jue 3 dic: 75 lpm. HRV (SDNN): 44 ms el vie 4 dic (Apple); hoy 27 ms (parcial, Apple). Whoop del jue 3 dic: 34 ms. SpO2: 94.1% el vie 4 dic (Apple, mín 90 · máx 100); hoy 95% (parcial, Apple). Withings del mié 2 dic: 94%. Whoop, jue 3 dic: recuperación 55%, esfuerzo 6.5.",
+  "Pasos: ayer vie 4 dic, 6,506 (Apple). Hoy sáb 5 dic, 80 (parcial, Apple, leído sáb 5 dic, 12:53 AM).",
+  "Peso: último pesaje 129.6 kg el vie 4 dic, 9:03 AM (Withings; IMC 34.8), −0.5 kg vs el 2 dic. Apple Salud trae 130.1 kg el mié 2 dic (promedio del día), anterior al de Withings.",
+  "Presión: Apple Salud no trae medición. La última real es 127/81, pulso 72, el lun 19 oct a las 9:38 AM (Withings). Labs: los más recientes son del 2 dic 2026, Biomédicos Circuito (sin ayuno): TG 220.9, colesterol 224.3, HDL 38.0, LDL 155.0, no-HDL 186.3, ALT 68.9, AST 28.9, vitamina D 24.1, glucosa 88.2. Contra el 13 jul: TG 482→220.9, colesterol 279→224.3, HDL 35→38.0, LDL 152→155.0, ALT 56→68.9, vitamina D 16.9→24.1, glucosa 97→88.2."
+ ],
+ "sugerencias": [
+  "Todavía no hay sesión de sueño de la noche del 4 al 5 dic en Apple Salud.",
+  "Pasos: ayer vie 4 dic, 6,506 (Apple). Hoy sáb 5 dic, 80 (parcial, Apple, leído sáb 5 dic, 12:53 AM).",
+  "Último pesaje: 129.6 kg el vie 4 dic, 9:03 AM (Withings).",
+  "Última presión registrada: 127/81, pulso 72, el lun 19 oct (Withings). Apple Salud no trae presión.",
+  "Labs más recientes: 2 dic 2026, Biomédicos Circuito (sin ayuno). Ya no aplican los de julio."
+ ]
 };
 
-/* ===================== SECCIONES NUEVAS (lun 5 oct, 7:50 PM) =====================
-   Regla: solo montos y fechas leídos en correo / calendario / tu hoja "TC" de Drive.
-   monto:null = no se conoce (se muestra "s/d"). */
-const OUT_AMAZON = "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDasAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem";
-const OUT_PLATA  = "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDeEAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem";
-const SEM41_SHEET = "https://docs.google.com/spreadsheets/d/1KQ6xPrrVTK2FmnDnIMlP9axWC9hybtby8PsKeW_SjIU/edit";
-
-/* 💳 FINANZAS
-   vencimientos: semana:true = cae del lun 5 al dom 11 oct · pendiente:true = suma al total "por pagar esta semana" */
 const FINANZAS = {
-  semanaTxt: "lun 30 nov – dom 6 dic · Control de Gastos diciembre (30 nov del mes anterior)",
-  pagadas: "TC Plata $8,400 y Scotiabank $2,536: tu hoja TC las marca pagadas (lun 19, 2:51 PM, saldo $0). · Totalplay $1,469.82 pagada lun 19 ~9:20 AM (PayPal). · Apple One Premium $529 cobrada lun 19 ~9:39 AM (PayPal → Apple Services). · TC Open: Openbank confirmó pago $2,543.76 a ****9516 (jue 15, 1:16 PM); hoja TC en $0 / próximo 17 nov. · Telcel: pagada el sáb 10 oct, 9:01 AM (correo “Resumen de compra Telcel”, pago de factura exitoso). · Tesla Santander (15 oct) · Mifel (16 oct) · HSBC TDC *5670 ($8,345.62 venció 4 oct): probablemente pagada (hoja TC en $0, siguiente límite 1 nov) — confírmalo en la app. · PLATINUM AMEX $36,700 (vencía 7 oct): la marcaste Hecho el vie 9 oct, 9:23 AM (hoja $0 / próximo 7 nov). · Citibanamex (Juan) $5,350 (vencía jue 8 oct): la marcaste Hecho el vie 9 oct, 12:45 PM (la hoja TC aún dice $5,350).",
-  nota: "Saldos “hoja TC” = lo que tú anotaste en tu Google Sheet TC (corte / saldo pendiente). Telmex: recibo nov mail 9:53 AM Total a pagar $204.96 (límite 26 nov, Nº 9999484229). Telcel de noviembre ya quedó pagada el sáb 31 oct, 12:12 PM ($1,548.99, folio 803243). · Vie 6 ~3:31 PM: depósito Banamex $16,200 a PLATINUM BANAMEX**494 (posible pago Control nov Banamex Platinum $16,120 — confirma en app; ≠ PLATINUM AMEX).",
-  vencimientos: [
-    { id:"v-sig-1128", fecha:"Sáb 28 nov", txt:"TC Signature SC", monto:9500, estado:"vence sáb 28 nov · por pagar $9,500 (hoja TC; sin cambios de saldo al 23 nov)", urg:"amarillo", semana:true, pendiente:true, src:"Drive", link:TC_SHEET },
-    { id:"v-renta-1101", fecha:"Dom 1 nov", txt:"Renta", monto:13600, estado:"hoja TC: límite dom 1 nov, $13,600 · confirma que ya salió", urg:"rojo", semana:false, pendiente:true, src:"Drive", link:TC_SHEET },
-    { id:"v-hsbc-1101", fecha:"Mar 1 dic", txt:"TC HSBC — corte $1,500", monto:0, estado:"hoja TC re-leída mar 3 nov, 9:52 AM: saldo $0 (antes $1,500), sin corte nuevo", urg:"verde", semana:false, pendiente:false, src:"Drive", link:TC_SHEET },
-    { id:"v-volj-1102", fecha:"Lun 2 nov", txt:"Volaris J **4533 — corte $33,500", monto:0, estado:"PAGADA · saldo $0 (hoja/Personal 5 nov)", urg:"verde", semana:false, pendiente:false, src:"Drive", link:TC_SHEET },
-    { id:"v-vol-1102", fecha:"Lun 2 nov", txt:"Volaris INVEX **2962 — corte $59,850", monto:35452, estado:"PENDIENTE porción Mau $35,452 · venció lun 2 nov · sin confirmación de pago (hoja TC 9:50 AM)", urg:"rojo", semana:false, pendiente:true, src:"Drive", link:TC_SHEET },
-    { id:"v-nrfm-1101", fecha:"Dom 1 nov", txt:"NR Finance (Kix) — mensualidad de noviembre, contrato 992025061824014", monto:4182.23, estado:"PAGADO dom 1 nov, 8:16 PM (NR Finance por WhatsApp, ref. E0019685840; alerta Scotiabank TDC 1586 8:16 PM)", urg:"verde", semana:false, pendiente:false, src:"Hotmail", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJnB_68gAA"), link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJnB%2B68gAA&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"v-bnmx494-1017pag", fecha:"Vie 16 oct", txt:"Banamex Platinum **494 — pago mínimo (corte 25 sep)", monto:11770, estado:"PAGADO sáb 17, 11:14 AM: depósito SPEI de $47,000 (un día después del límite) · Control sep: $57,277.34 para no generar intereses, faltarían ~$10,277.34", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a14adb772a38cb0","1a14adb772a38cb0"), link:G("1a14adb772a38cb0") },
-    { id:"v-inbursa", fecha:"Dom 4 oct", txt:"Inbursa *9142 — pago mínimo (saldo ~$3,941.72)", monto:1454.06, estado:"VENCIDO · no reflejado", urg:"rojo", semana:false, pendiente:true, src:"WhatsApp", link:null },
-    { id:"v-nrf", fecha:"Jue 1 oct", txt:"NR Finance (Kix) — pago de octubre: 4 cargos domiciliados rechazados en Santander *302", monto:null, estado:"RECHAZADO · fondos insuficientes", urg:"rojo", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a0fe725c33494d2","1a0fe725c33494d2"), link:G("1a0fe725c33494d2") },
-    { id:"v-amexp-1027", fecha:"Sáb 7 nov", txt:"PLATINUM AMEX — corte $32,700.00 · pagar el 7 nov", monto:32700, estado:"PENDIENTE · vencía sáb 7 nov · hoja TC 10:58 AM Corte/Saldo $0 (Due 7 dic); se mantiene hasta Hecho · distinta de AMEX ••••6007", nota:"Corte 27 oct · pago 7 nov · el Control de octubre la carga como AmEx Platinum **42005 (Juan, Mau adicional) $32,622.68, mín. $10,578.56, con pago sáb 31 oct (regla AmEx)", urg:"rojo", semana:false, pendiente:true, src:"Drive", link:"https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit" },
-    { id:"v-apple7", fecha:"Mié 7 oct", txt:"Cargo automático Apple: ChatGPT Pro 100 $1,989 + Microsoft 365 Family $169", monto:2158, estado:"ya cobrado · recibos de Apple mié 7 oct, 10:01 y 10:02 PM (ChatGPT renueva 7 nov; Microsoft 365, 27 oct) · PayPal también registró ese día pagos a Apple de $169 (3:47 AM) y $268 (8:41 PM) — este último = YouTube Music $169 (renueva 7 nov) + créditos extra de Grok $99, según el recibo de Apple que llegó jue 8 oct, 9:33 AM", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a119acaaad622c0","1a119ad92c4a07c1"), link:G("1a119acaaad622c0") },
-    { id:"v-citij-1008", fecha:"Mar 8 dic", txt:"TC Citibanamex (Juan) — corte $3,650 / saldo $0", monto:0, estado:"hoja TC 19:50: Corte $3,650 / Saldo $0 — bajo Pagadas; Due sheet 8 dic; cal aviso hoy 9 AM ya pasó", urg:"verde", semana:false, pendiente:false, src:"Drive", link:"https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit" },
-    { id:"v-telmex", fecha:"Jue 26 nov", txt:"Telmex — recibo de noviembre Total $204.96", monto:204.96, estado:"PENDIENTE · recibo Hotmail 9:53 AM Total a pagar $204.96 · límite 26 nov · Nº 9999484229 Infinitum 499 · saldo anterior $803.95 · cal aviso 9 AM hoy ya pasó", urg:"amarillo", semana:true, pendiente:true, src:"Hotmail+Calendar", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAASUwAA"), link:"https://www.google.com/calendar/event?eid=aHY0YmFkYzgyYjBlcW5zODhyZWoyMmNzYnNfMjAyNjExMDZUMTUwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida" },
-    { id:"v-jefit-1008", fecha:"Jue 8 oct", txt:"Cargo automático Google Play: JEFIT Elite (mensual)", monto:299, estado:"ya cobrado · PayPal 9:00 AM (recibo Google Play)", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a11c0819579a409","1a11c0819579a409"), link:G("1a11c0819579a409") },
-    { id:"v-jefit-1108", fecha:"Dom 8 nov", txt:"Cargo automático Google Play: JEFIT Elite (mensual)", monto:299, estado:"ya cobrado · Google Play + PayPal $299.00 MXN 9:00 AM (GPA.3366-6745-7951-40273..47, IVA $41.24, PayPal 476179696G1236015) · próxima 8 dic", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a1bbad3f1561e0c","1a1bbad3f1561e0c"), link:G("1a1bbad3f1561e0c") },
-    { id:"v-anthropic-1108", fecha:"Dom 8 nov", txt:"Cargo de Anthropic: Claude Max ($100.00 USD)", monto:1862.97, estado:"ya cobrado · recibo Anthropic #2686-6144-9335 12:57 PM · Scotiabank cargo automático $1,862.97 MXN TDC 1586 (12:56 PM) · próxima 8 dic", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a1bc85f58117fa5","1a1bc85f58117fa5"), link:G("1a1bc85f58117fa5") },
-    { id:"v-anthropic-1008", fecha:"Jue 8 oct", txt:"Cargo de Anthropic: Claude Max 20x ($200.00 USD ≈ $3,627 MXN)", monto:3627, estado:"ya cobrado · recibo del jue 8 oct 12:57 PM, tarjeta terminación 1015 · renueva 8 nov", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a11ce106de8acc5","1a11ce106de8acc5"), link:G("1a11ce106de8acc5") },
-    { id:"v-telcel", fecha:"Sáb 10 oct", txt:"Telcel", monto:null, estado:"PAGADA el sáb 10, 9:01 AM (correo Telcel “Resumen de compra”)", urg:"verde", semana:false, pendiente:false, src:"Calendar", link:"https://www.google.com/calendar/event?eid=dmhzNmxjNm51NWkzYWZ0ODBuaDcwb2RhdmNfMjAyNjEwMDhUMTUwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida" },
-    { id:"v-lumo", fecha:"Sáb 10 oct", txt:"Cargo automático Apple: Lumosity Premium", monto:299, estado:"se renovaba solo el sáb 10 (ya pasó la fecha)", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a1064fef3400eae","1a1064fef3400eae"), link:G("1a1064fef3400eae") },
-    { id:"v-with", fecha:"Dom 11 oct", txt:"Cargo automático Apple: Withings+", monto:199, estado:"se renovaba solo el dom 11 (ya pasó)", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a10b76be799b0c0","1a10b76be799b0c0"), link:G("1a10b76be799b0c0") },
-    { id:"v-starlink-1013", fecha:"Mar 13 oct", txt:"Starlink — cargo automático mensual (periodo 13 oct – 12 nov)", monto:255, estado:"se cobró el mar 13 (automático) · aviso Starlink lun 12, 8:28 PM (Hotmail y Gmail)", urg:"verde", semana:false, pendiente:false, src:"Hotmail", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY-xWWsAAAA="), link:G("1a13317631a11b01") },
-    { id:"v-scribd-1013", fecha:"Mar 13 oct", txt:"Cargo automático PayPal: Scribd", monto:149, estado:"ya cobrado · recibo PayPal mar 13, 1:29 PM", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a136bdf5395b3f4","1a136bdf5395b3f4"), link:G("1a136bdf5395b3f4") },
-    { id:"v-casa-appleone-1013", fecha:"Mar 13 oct", txt:"Cargo automático PayPal (cuenta casa): Apple Services — Apple One Premium", monto:780, estado:"ya cobrado · $43.03 USD ≈ $780 MXN (tipo de cambio Banxico $18.1343 que usa el tablero) · recibo PayPal mar 13, 2:38 PM (casamendicutiensenat)", urg:"verde", semana:false, pendiente:false, src:"Gmail Casa", gmail:GM("1a136fcda944df63","1a136fcda944df63"), link:G("1a136fcda944df63") },
-    { id:"v-tesla-conect-1018", fecha:"Dom 18 oct", txt:"Tesla Conectividad Premium (Model Y) — renovación automática mensual", monto:149, estado:"ya se cobró el dom 18 oct a la tarjeta terminación 9516 · correo de Tesla 4:48 PM: renovada del 18 oct al 18 nov ($149/mes sin impuestos)", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a13523ff4701419","1a13523ff4701419"), link:G("1a13523ff4701419") },
-    { id:"v-plat", fecha:"Dom 13 dic", txt:"TC Platinum — saldo pendiente $16,121 (Due day hoja TC)", monto:16121, estado:"hoja TC 11:56: corte/saldo $16,121 · Due day 13 dic · Control nov Banamex **3494 $16,120.04 pago 17 nov · distinta de PLATINUM AMEX", urg:"amarillo", semana:false, pendiente:true, src:"Drive", link:"https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit" },
-    { id:"v-tesla-tc-1115", fecha:"Mar 15 dic", txt:"TC Tesla Santander — corte $15,000", monto:15000, estado:"PENDIENTE · hoja TC 19:50 corte/saldo $15,000 · Due 15 dic · cal aviso ~2 días antes", urg:"amarillo", semana:false, pendiente:true, src:"Drive", link:TC_SHEET },
-    { id:"v-inbcorte", fecha:"Mié 14 oct", txt:"Corte Inbursa *9142", monto:null, estado:"corte", urg:"verde", src:"WhatsApp", link:null },
-    { id:"v-totalplay", fecha:"Vie 16 oct", txt:"Totalplay — estado de cuenta de octubre", monto:1469.82, estado:"PAGADO lun 19 ~9:20 AM vía PayPal $1,469.82 (recibo Gmail)", urg:"verde", semana:false, pendiente:false, src:"Gmail", gmail:GM("1a154c06615686d3","1a154c06615686d3"), link:G("1a154c06615686d3") },
-    { id:"v-open", fecha:"Sáb 17 oct", txt:"TC Open — corte $350.00 (pagada)", monto:350, estado:"PAGADA: Openbank «Gracias por tu pago» $2,543.76 a ****9516 (jue 15, 1:16 PM) · hoja TC saldo $0 / próximo 17 nov", urg:"verde", semana:false, pendiente:false, src:"Outlook+Drive", link:TC_SHEET },
-    { id:"v-plata-1020", fecha:"Mar 20 oct", txt:"TC Plata — corte $8,400.00 (pagada)", monto:8400, estado:"PAGADA según tu hoja TC (editada lun 19, 2:51 PM: saldo $0, próximo límite 20 nov) · Banco Plata pedía mínimo $932.28 antes del 22 oct", urg:"verde", semana:false, pendiente:false, src:"Drive", link:TC_SHEET },
-    { id:"v-scotia", fecha:"Mié 21 oct", txt:"Scotiabank (Scotia Singular **8664) — corte 3 oct $2,536 (pagada)", monto:2536, estado:"PAGADA según tu hoja TC (editada lun 19, 2:51 PM: saldo $0, próximo límite 21 nov) · Control oct: $2,535.68, vencía vie 23 oct", urg:"verde", semana:false, pendiente:false, src:"Drive", link:TC_SHEET },
-    { id:"v-plata-1123", fecha:"Lun 23 nov", txt:"TC Plata — estado de cuenta corte 22 oct (gastos 23 sep–22 oct)", monto:3730.35, estado:"pago mínimo + pagos a meses $3,730.35 · límite lun 23 nov (correo Banco Plata vie 23, 8:07 AM) · la hoja TC aún dice próximo límite 20 nov", urg:"verde", src:"Hotmail", link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJlrs4QgAA&exvsurl=1&viewmodel=ReadMessageItem" },
-  ],
-  cobros: [
-    { id:"f-1019-1443-santander", txt:"Santander ****4598: depósito en efectivo $8,500.00 (2:40 PM) y transferencia $8,500.02 a ****3706 en STP (2:43 PM)", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"correos Santander del lun 19 · referencia 1559224", src:"Gmail", gmail:GM("1a155e76a8e95ad3","1a155e76a8e95ad3"), link:G("1a155e76a8e95ad3") },
-    { id:"f-1015-1457-mifel", txt:"Mifel: transferencia $10,000.00 desde ****2484 (jue 15, 2:33 PM)", urg:"amarillo", grupo:"💸 Movimientos grandes / transferencias", det:"Destino Mauricio Alejandro Men… · si no la reconoces, marca a Mifel", src:"Outlook", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTJYAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTJYAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-1015-1457-openpago", txt:"Openbank: pago TC ****9516 por $2,543.76 (jue 15, 1:16 PM) + retiro Apartado Open $2,600 → ****0006 (1:15 PM)", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"Correos «Gracias por tu pago» y «Retiro exitoso»", src:"Outlook", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACZGUb3wAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACZGUb3wAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-salv", txt:"Cobrar a Salvador Jacobo: cobro del mar 13 sin confirmar; renta del jue 15 oct (cita 9:00 AM) — confirma si se cobró", monto:null, link:"https://www.google.com/calendar/event?eid=ZXA4ZGZoMGdjZzRrNnF0djk1b3Z0ZWFtM2cgbWF1NTU4OEBt&ctz=America/Merida" }
-  ],
-  items: [
-    { id:"f-nrf", txt:"Santander: 4 cargos de NR Finance México rechazados por fondos insuficientes (cuenta *302)", urg:"rojo", grupo:"⚠️ Cargos rechazados / avisos", det:"$1,041.38 · $1,037.19 · $1,049.74 · $1,053.92 — vie 2 oct. Hubo otro intento fallido el 1 oct. NRFM mandó “Aviso importante: insuficiencia de fondos” (contrato 992025061824014); el pago vencía el 1° de octubre.", src:"Gmail", gmail:GM("1a0fe725c33494d2","1a0fe725c33494d2"), link:G("1a0fe725c33494d2") },
-    { id:"f-nrf2", txt:"NRFM: “Aviso Importante: Insuficiencia de fondos”", urg:"rojo", grupo:"⚠️ Cargos rechazados / avisos", det:"jue 1 oct · paga directo a NR Finance o deposita en *302", src:"Gmail", gmail:GM("1a0fa081d85944d0","1a0fa081d85944d0"), link:G("1a0fa081d85944d0") },
-    { id:"f-cfe0427", txt:"CFE: factura nueva del RPU 771760100427 (el correo no trae monto ni fecha límite)", urg:"amarillo", grupo:"⚠️ Cargos rechazados / avisos", det:"mié 7 oct, 9:58 AM · el pago de $61.00 de las 10:01 AM en la app CFE fue al RPU 771760300396, no a este", src:"Outlook", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDioAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDioAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-limite", txt:"Banamex: “Superaste tu límite de transacción”", urg:"amarillo", grupo:"⚠️ Cargos rechazados / avisos", det:"mié 30 sep", src:"Gmail", gmail:GM("1a0f328c45b6be0d","1a0f328c45b6be0d"), link:G("1a0f328c45b6be0d") },
-    { id:"f-hsbcc", txt:"HSBC: aviso de cambios a tu contrato (vigentes desde 3 nov 2026)", urg:"verde", grupo:"⚠️ Cargos rechazados / avisos", det:"vie 2 oct", src:"Gmail", gmail:GM("1a0fb766430d24b8","1a0fb766430d24b8"), link:G("1a0fb766430d24b8") },
-    { id:"f-plata", txt:"Banco Plata: cambian tasas de Ahorro Fijo y Flexible desde el 7 oct", urg:"verde", grupo:"⚠️ Cargos rechazados / avisos", det:"Ahorro Flexible 8.5% con Plata+ · lun 5 oct, 6:33 PM", src:"Outlook", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDeEAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDeEAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-ec-open-1027", txt:"Openbank — estado de cuenta de tu TC Open ****9516 ya disponible (en la app Openbank / Open Web)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"el mar 27 oct, 8:05 AM · sin montos en el correo (Hotmail) · la hoja TC tiene Open en $0 / próximo límite 17 nov", src:"Hotmail", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJmOpu7AAA"), link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJmOpu7AAA&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-ec-ph-1130", txt:"Palacio de Hierro — estado de cuenta de la tarjeta Palacio (PDF adjunto protegido con los últimos 4 dígitos; sin montos ni fecha de pago en el correo)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"lun 30 nov, 9:22 AM · sin montos en el correo ni en el PDF (Hotmail, credito@ph.com.mx). Esta tarjeta no está en la hoja TC.", src:"Hotmail", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJIoYwAA"), link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJsJIoYwAA&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-ec-ph-1026", txt:"Palacio de Hierro — estado de cuenta de la tarjeta Palacio listo (consúltalo en línea)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"lun 26 oct, 10:01 PM · sin montos en el correo (Hotmail)", src:"Gmail", gmail:GM("1a17b859bb3aefba","1a17b859bb3aefba"), link:G("1a17b859bb3aefba") },
-    { id:"f-ec-862-1021", txt:"Banamex tarjeta ****862 — estado de cuenta de octubre listo (app Banamex o adjunto)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"mié 21 oct, 4:22 PM · sin montos en el correo", src:"Gmail", gmail:GM("1a1608ed9ad63cb4","1a1608ed9ad63cb4"), link:G("1a1608ed9ad63cb4") },
-    { id:"f-ec-893-1013", txt:"Banamex cuenta ****893 (Juan Zamorano) — estado de cuenta (PDF adjunto)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"mar 13 oct, 10:43 PM · sin montos en el correo", src:"Gmail", gmail:GM("1a138b928c51f789","1a138b928c51f789"), link:G("1a138b928c51f789") },
-    { id:"f-ec-700-1014", txt:"Banamex tarjeta ****700 (Mauricio) — estado de cuenta (PDF adjunto)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"mié 14 oct, 3:19 AM · sin montos en el correo", src:"Gmail", gmail:GM("1a138b928c51f789","1a139b5a49752e22"), link:G("1a139b5a49752e22") },
-    { id:"f-ec-spin-1014", txt:"Spin by OXXO — estado de cuenta septiembre", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"mié 14 oct, 8:15 AM · FYI sin montos (Hotmail)", src:"Hotmail", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTDUAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTDUAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-disney-1014", txt:"Disney+ Premium: sube a MXN $2,839/año desde el 18 nov 2026 (renovación automática)", urg:"amarillo", grupo:"⚠️ Cargos rechazados / avisos", det:"mié 14 oct, 5:08 AM · cancela o cambia plan antes si no quieres el aumento", src:"Outlook", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTC0AAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTC0AAAA%3D&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-ec-sant", txt:"Santander Integral — estado de cuenta (PDF + XML)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"lun 5 oct, 9:31 AM", src:"Gmail", gmail:GM("1a10cb153ac022fb","1a10cb153ac022fb"), link:G("1a10cb153ac022fb") },
-    { id:"f-ec-494", txt:"Banamex tarjeta ****494 — estado de cuenta (PDF adjunto)", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"lun 28 sep", src:"Gmail", gmail:GM("1a0ea7d356e48e4d","1a0ea7d356e48e4d"), link:G("1a0ea7d356e48e4d") },
-    { id:"f-ec-862", txt:"Banamex tarjeta ****862 — estado de cuenta", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"lun 21 sep", src:"Gmail", gmail:GM("1a0c7a70574e6b98","1a0c7a70574e6b98"), link:G("1a0c7a70574e6b98") },
-    { id:"f-ec-617", txt:"Banamex cuenta ****617 — estado de cuenta", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"dom 20 sep", src:"Gmail", gmail:GM("1a0c1cc0c9726498","1a0c1cc0c9726498"), link:G("1a0c1cc0c9726498") },
-    { id:"f-ec-ph", txt:"Palacio de Hierro — estado de cuenta", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"vie 25 sep", src:"Gmail", gmail:GM("1a0dbdee9da2b67d","1a0dbdee9da2b67d"), link:G("1a0dbdee9da2b67d") },
-    { id:"f-amexinfo", txt:"AMEX: “Información sobre el pago de su Tarjeta”", urg:"verde", grupo:"📄 Estados de cuenta que llegaron", det:"mié 23 sep", src:"Gmail", gmail:GM("1a0cedaddc2acfe8","1a0cedaddc2acfe8"), link:G("1a0cedaddc2acfe8") },
-    { id:"f-banamex-dep-1012", txt:"Banamex: depósito de $9,999.00 MN a tu cuenta de Cheques ***720", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"lun 12 oct, 3:20 PM · informativo; confirma que es el que esperabas", src:"Gmail", gmail:GM("1a131fcd037383d2","1a131fcd037383d2"), link:G("1a131fcd037383d2") },
-    { id:"f-santander-1010", txt:"Santander: transferencia de $11,254.98 de tu cuenta ****4598 a la cuenta ****3706 (STP)", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"sáb 10 oct, 10:23 AM · si no la reconoces: SuperLínea 55 5169 4303", src:"Gmail", gmail:GM("1a126a0ba4678613","1a126a0ba4678613"), link:G("1a126a0ba4678613") },
-    { id:"f-openbank-1009", txt:"Openbank: transferencia de $10,000.00 de tu cuenta ****0006 a la cuenta ****3706", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"vie 9 oct, 10:40 AM (ref. 091026) · antes abonaste y retiraste $10,000 de tus Apartados Open (10:38–10:39 AM) · si no la reconoces: Línea Open 55 7005 5755", src:"Outlook", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACY32nTUAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACY32nTUAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem" },
-    { id:"f-dep26", txt:"Depósito en efectivo en ventanilla: $26,000.00", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"mar 29 sep", src:"Gmail", gmail:GM("1a0ef2e9b4b33b10","1a0ef2e9b4b33b10"), link:G("1a0ef2e9b4b33b10") },
-    { id:"f-spei", txt:"SPEI recibido $699.26 en cuenta *4598", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"vie 2 oct", src:"Gmail", gmail:GM("1a0fee169c3dfa69","1a0fee169c3dfa69"), link:G("1a0fee169c3dfa69") },
-    { id:"f-mifel", txt:"Mifel: transferencia SPEI abonada", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"mié 30 sep · monto s/d", src:"Gmail", gmail:GM("1a0f37d83e8fc0f0","1a0f37d83e8fc0f0"), link:G("1a0f37d83e8fc0f0") },
-    { id:"f-banadep", txt:"Banamex: avisos de depósito", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"30 sep y 1 oct · montos s/d", src:"Gmail", gmail:GM("1a0f76abe8e912b8","1a0f76abe8e912b8"), link:G("1a0f76abe8e912b8") },
-    { id:"f-camino", txt:"Camino Real Aeropuerto: CFDI de estancia por $12,218.24", urg:"verde", grupo:"💸 Movimientos grandes / transferencias", det:"lun 21 sep", src:"Gmail", gmail:GM("1a0c57e1e81e6e7d","1a0c57e1e81e6e7d"), link:G("1a0c57e1e81e6e7d") }
-  ]
+ "semanaTxt": "lun 30 nov – dom 6 dic · Control de Gastos diciembre (30 nov del mes anterior)",
+ "pagadas": "TC Plata $8,400 y Scotiabank $2,536: tu hoja TC las marca pagadas (lun 19, 2:51 PM, saldo $0). · Totalplay $1,469.82 pagada lun 19 ~9:20 AM (PayPal). · Apple One Premium $529 cobrada lun 19 ~9:39 AM (PayPal → Apple Services). · TC Open: Openbank confirmó pago $2,543.76 a ****9516 (jue 15, 1:16 PM); hoja TC en $0 / próximo 17 nov. · Telcel: pagada el sáb 10 oct, 9:01 AM (correo “Resumen de compra Telcel”, pago de factura exitoso). · Tesla Santander (15 oct) · Mifel (16 oct) · HSBC TDC *5670 ($8,345.62 venció 4 oct): probablemente pagada (hoja TC en $0, siguiente límite 1 nov) — confírmalo en la app. · PLATINUM AMEX $36,700 (vencía 7 oct): la marcaste Hecho el vie 9 oct, 9:23 AM (hoja $0 / próximo 7 nov). · Citibanamex (Juan) $5,350 (vencía jue 8 oct): la marcaste Hecho el vie 9 oct, 12:45 PM (la hoja TC aún dice $5,350).",
+ "nota": "Saldos “hoja TC” = lo que tú anotaste en tu Google Sheet TC (corte / saldo pendiente). Telmex: recibo nov mail 9:53 AM Total a pagar $204.96 (límite 26 nov, Nº 9999484229). Telcel de noviembre ya quedó pagada el sáb 31 oct, 12:12 PM ($1,548.99, folio 803243). · Vie 6 ~3:31 PM: depósito Banamex $16,200 a PLATINUM BANAMEX**494 (posible pago Control nov Banamex Platinum $16,120 — confirma en app; ≠ PLATINUM AMEX).",
+ "vencimientos": [
+  {
+   "id": "v-sig-1128",
+   "fecha": "Sáb 28 nov",
+   "txt": "TC Signature SC",
+   "monto": 9500,
+   "estado": "vence sáb 28 nov · por pagar $9,500 (hoja TC; sin cambios de saldo al 23 nov)",
+   "urg": "amarillo",
+   "semana": true,
+   "pendiente": true,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-renta-1101",
+   "fecha": "Dom 1 nov",
+   "txt": "Renta",
+   "monto": 13600,
+   "estado": "hoja TC: límite dom 1 nov, $13,600 · confirma que ya salió",
+   "urg": "rojo",
+   "semana": false,
+   "pendiente": true,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-hsbc-1101",
+   "fecha": "Mar 1 dic",
+   "txt": "TC HSBC — corte $1,500",
+   "monto": 0,
+   "estado": "hoja TC re-leída mar 3 nov, 9:52 AM: saldo $0 (antes $1,500), sin corte nuevo",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-volj-1102",
+   "fecha": "Lun 2 nov",
+   "txt": "Volaris J **4533 — corte $33,500",
+   "monto": 0,
+   "estado": "PAGADA · saldo $0 (hoja/Personal 5 nov)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-vol-1102",
+   "fecha": "Lun 2 nov",
+   "txt": "Volaris INVEX **2962 — corte $59,850",
+   "monto": 35452,
+   "estado": "PENDIENTE porción Mau $35,452 · venció lun 2 nov · sin confirmación de pago (hoja TC 9:50 AM)",
+   "urg": "rojo",
+   "semana": false,
+   "pendiente": true,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-nrfm-1101",
+   "fecha": "Dom 1 nov",
+   "txt": "NR Finance (Kix) — mensualidad de noviembre, contrato 992025061824014",
+   "monto": 4182.23,
+   "estado": "PAGADO dom 1 nov, 8:16 PM (NR Finance por WhatsApp, ref. E0019685840; alerta Scotiabank TDC 1586 8:16 PM)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Hotmail",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJnB_68gAA"
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJnB%2B68gAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "v-bnmx494-1017pag",
+   "fecha": "Vie 16 oct",
+   "txt": "Banamex Platinum **494 — pago mínimo (corte 25 sep)",
+   "monto": 11770,
+   "estado": "PAGADO sáb 17, 11:14 AM: depósito SPEI de $47,000 (un día después del límite) · Control sep: $57,277.34 para no generar intereses, faltarían ~$10,277.34",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a14adb772a38cb0",
+    "messageId": "1a14adb772a38cb0"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a14adb772a38cb0"
+  },
+  {
+   "id": "v-inbursa",
+   "fecha": "Dom 4 oct",
+   "txt": "Inbursa *9142 — pago mínimo (saldo ~$3,941.72)",
+   "monto": 1454.06,
+   "estado": "VENCIDO · no reflejado",
+   "urg": "rojo",
+   "semana": false,
+   "pendiente": true,
+   "src": "WhatsApp",
+   "link": null
+  },
+  {
+   "id": "v-nrf",
+   "fecha": "Jue 1 oct",
+   "txt": "NR Finance (Kix) — pago de octubre: 4 cargos domiciliados rechazados en Santander *302",
+   "monto": null,
+   "estado": "RECHAZADO · fondos insuficientes",
+   "urg": "rojo",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0fe725c33494d2",
+    "messageId": "1a0fe725c33494d2"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0fe725c33494d2"
+  },
+  {
+   "id": "v-amexp-1027",
+   "fecha": "Sáb 7 nov",
+   "txt": "PLATINUM AMEX — corte $32,700.00 · pagar el 7 nov",
+   "monto": 32700,
+   "estado": "PENDIENTE · vencía sáb 7 nov · hoja TC 10:58 AM Corte/Saldo $0 (Due 7 dic); se mantiene hasta Hecho · distinta de AMEX ••••6007",
+   "nota": "Corte 27 oct · pago 7 nov · el Control de octubre la carga como AmEx Platinum **42005 (Juan, Mau adicional) $32,622.68, mín. $10,578.56, con pago sáb 31 oct (regla AmEx)",
+   "urg": "rojo",
+   "semana": false,
+   "pendiente": true,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-apple7",
+   "fecha": "Mié 7 oct",
+   "txt": "Cargo automático Apple: ChatGPT Pro 100 $1,989 + Microsoft 365 Family $169",
+   "monto": 2158,
+   "estado": "ya cobrado · recibos de Apple mié 7 oct, 10:01 y 10:02 PM (ChatGPT renueva 7 nov; Microsoft 365, 27 oct) · PayPal también registró ese día pagos a Apple de $169 (3:47 AM) y $268 (8:41 PM) — este último = YouTube Music $169 (renueva 7 nov) + créditos extra de Grok $99, según el recibo de Apple que llegó jue 8 oct, 9:33 AM",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a119acaaad622c0",
+    "messageId": "1a119ad92c4a07c1"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a119acaaad622c0"
+  },
+  {
+   "id": "v-citij-1008",
+   "fecha": "Mar 8 dic",
+   "txt": "TC Citibanamex (Juan) — corte $3,650 / saldo $0",
+   "monto": 0,
+   "estado": "hoja TC 19:50: Corte $3,650 / Saldo $0 — bajo Pagadas; Due sheet 8 dic; cal aviso hoy 9 AM ya pasó",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-telmex",
+   "fecha": "Jue 26 nov",
+   "txt": "Telmex — recibo de noviembre Total $204.96",
+   "monto": 204.96,
+   "estado": "PENDIENTE · recibo Hotmail 9:53 AM Total a pagar $204.96 · límite 26 nov · Nº 9999484229 Infinitum 499 · saldo anterior $803.95 · cal aviso 9 AM hoy ya pasó",
+   "urg": "amarillo",
+   "semana": true,
+   "pendiente": true,
+   "src": "Hotmail+Calendar",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAASUwAA"
+   },
+   "link": "https://www.google.com/calendar/event?eid=aHY0YmFkYzgyYjBlcW5zODhyZWoyMmNzYnNfMjAyNjExMDZUMTUwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
+  },
+  {
+   "id": "v-jefit-1008",
+   "fecha": "Jue 8 oct",
+   "txt": "Cargo automático Google Play: JEFIT Elite (mensual)",
+   "monto": 299,
+   "estado": "ya cobrado · PayPal 9:00 AM (recibo Google Play)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a11c0819579a409",
+    "messageId": "1a11c0819579a409"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a11c0819579a409"
+  },
+  {
+   "id": "v-jefit-1108",
+   "fecha": "Dom 8 nov",
+   "txt": "Cargo automático Google Play: JEFIT Elite (mensual)",
+   "monto": 299,
+   "estado": "ya cobrado · Google Play + PayPal $299.00 MXN 9:00 AM (GPA.3366-6745-7951-40273..47, IVA $41.24, PayPal 476179696G1236015) · próxima 8 dic",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a1bbad3f1561e0c",
+    "messageId": "1a1bbad3f1561e0c"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a1bbad3f1561e0c"
+  },
+  {
+   "id": "v-anthropic-1108",
+   "fecha": "Dom 8 nov",
+   "txt": "Cargo de Anthropic: Claude Max ($100.00 USD)",
+   "monto": 1862.97,
+   "estado": "ya cobrado · recibo Anthropic #2686-6144-9335 12:57 PM · Scotiabank cargo automático $1,862.97 MXN TDC 1586 (12:56 PM) · próxima 8 dic",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a1bc85f58117fa5",
+    "messageId": "1a1bc85f58117fa5"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a1bc85f58117fa5"
+  },
+  {
+   "id": "v-anthropic-1008",
+   "fecha": "Jue 8 oct",
+   "txt": "Cargo de Anthropic: Claude Max 20x ($200.00 USD ≈ $3,627 MXN)",
+   "monto": 3627,
+   "estado": "ya cobrado · recibo del jue 8 oct 12:57 PM, tarjeta terminación 1015 · renueva 8 nov",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a11ce106de8acc5",
+    "messageId": "1a11ce106de8acc5"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a11ce106de8acc5"
+  },
+  {
+   "id": "v-telcel",
+   "fecha": "Sáb 10 oct",
+   "txt": "Telcel",
+   "monto": null,
+   "estado": "PAGADA el sáb 10, 9:01 AM (correo Telcel “Resumen de compra”)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Calendar",
+   "link": "https://www.google.com/calendar/event?eid=dmhzNmxjNm51NWkzYWZ0ODBuaDcwb2RhdmNfMjAyNjEwMDhUMTUwMDAwWiBtYXU1NTg4QG0&ctz=America/Merida"
+  },
+  {
+   "id": "v-lumo",
+   "fecha": "Sáb 10 oct",
+   "txt": "Cargo automático Apple: Lumosity Premium",
+   "monto": 299,
+   "estado": "se renovaba solo el sáb 10 (ya pasó la fecha)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a1064fef3400eae",
+    "messageId": "1a1064fef3400eae"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a1064fef3400eae"
+  },
+  {
+   "id": "v-with",
+   "fecha": "Dom 11 oct",
+   "txt": "Cargo automático Apple: Withings+",
+   "monto": 199,
+   "estado": "se renovaba solo el dom 11 (ya pasó)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a10b76be799b0c0",
+    "messageId": "1a10b76be799b0c0"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a10b76be799b0c0"
+  },
+  {
+   "id": "v-starlink-1013",
+   "fecha": "Mar 13 oct",
+   "txt": "Starlink — cargo automático mensual (periodo 13 oct – 12 nov)",
+   "monto": 255,
+   "estado": "se cobró el mar 13 (automático) · aviso Starlink lun 12, 8:28 PM (Hotmail y Gmail)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Hotmail",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY-xWWsAAAA="
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a13317631a11b01"
+  },
+  {
+   "id": "v-scribd-1013",
+   "fecha": "Mar 13 oct",
+   "txt": "Cargo automático PayPal: Scribd",
+   "monto": 149,
+   "estado": "ya cobrado · recibo PayPal mar 13, 1:29 PM",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a136bdf5395b3f4",
+    "messageId": "1a136bdf5395b3f4"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a136bdf5395b3f4"
+  },
+  {
+   "id": "v-casa-appleone-1013",
+   "fecha": "Mar 13 oct",
+   "txt": "Cargo automático PayPal (cuenta casa): Apple Services — Apple One Premium",
+   "monto": 780,
+   "estado": "ya cobrado · $43.03 USD ≈ $780 MXN (tipo de cambio Banxico $18.1343 que usa el tablero) · recibo PayPal mar 13, 2:38 PM (casamendicutiensenat)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail Casa",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a136fcda944df63",
+    "messageId": "1a136fcda944df63"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a136fcda944df63"
+  },
+  {
+   "id": "v-tesla-conect-1018",
+   "fecha": "Dom 18 oct",
+   "txt": "Tesla Conectividad Premium (Model Y) — renovación automática mensual",
+   "monto": 149,
+   "estado": "ya se cobró el dom 18 oct a la tarjeta terminación 9516 · correo de Tesla 4:48 PM: renovada del 18 oct al 18 nov ($149/mes sin impuestos)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a13523ff4701419",
+    "messageId": "1a13523ff4701419"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a13523ff4701419"
+  },
+  {
+   "id": "v-plat",
+   "fecha": "Dom 13 dic",
+   "txt": "TC Platinum — saldo pendiente $16,121 (Due day hoja TC)",
+   "monto": 16121,
+   "estado": "hoja TC 11:56: corte/saldo $16,121 · Due day 13 dic · Control nov Banamex **3494 $16,120.04 pago 17 nov · distinta de PLATINUM AMEX",
+   "urg": "amarillo",
+   "semana": false,
+   "pendiente": true,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-tesla-tc-1115",
+   "fecha": "Mar 15 dic",
+   "txt": "TC Tesla Santander — corte $15,000",
+   "monto": 15000,
+   "estado": "PENDIENTE · hoja TC 19:50 corte/saldo $15,000 · Due 15 dic · cal aviso ~2 días antes",
+   "urg": "amarillo",
+   "semana": false,
+   "pendiente": true,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-inbcorte",
+   "fecha": "Mié 14 oct",
+   "txt": "Corte Inbursa *9142",
+   "monto": null,
+   "estado": "corte",
+   "urg": "verde",
+   "src": "WhatsApp",
+   "link": null
+  },
+  {
+   "id": "v-totalplay",
+   "fecha": "Vie 16 oct",
+   "txt": "Totalplay — estado de cuenta de octubre",
+   "monto": 1469.82,
+   "estado": "PAGADO lun 19 ~9:20 AM vía PayPal $1,469.82 (recibo Gmail)",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a154c06615686d3",
+    "messageId": "1a154c06615686d3"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a154c06615686d3"
+  },
+  {
+   "id": "v-open",
+   "fecha": "Sáb 17 oct",
+   "txt": "TC Open — corte $350.00 (pagada)",
+   "monto": 350,
+   "estado": "PAGADA: Openbank «Gracias por tu pago» $2,543.76 a ****9516 (jue 15, 1:16 PM) · hoja TC saldo $0 / próximo 17 nov",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Outlook+Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-plata-1020",
+   "fecha": "Mar 20 oct",
+   "txt": "TC Plata — corte $8,400.00 (pagada)",
+   "monto": 8400,
+   "estado": "PAGADA según tu hoja TC (editada lun 19, 2:51 PM: saldo $0, próximo límite 20 nov) · Banco Plata pedía mínimo $932.28 antes del 22 oct",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-scotia",
+   "fecha": "Mié 21 oct",
+   "txt": "Scotiabank (Scotia Singular **8664) — corte 3 oct $2,536 (pagada)",
+   "monto": 2536,
+   "estado": "PAGADA según tu hoja TC (editada lun 19, 2:51 PM: saldo $0, próximo límite 21 nov) · Control oct: $2,535.68, vencía vie 23 oct",
+   "urg": "verde",
+   "semana": false,
+   "pendiente": false,
+   "src": "Drive",
+   "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+  },
+  {
+   "id": "v-plata-1123",
+   "fecha": "Lun 23 nov",
+   "txt": "TC Plata — estado de cuenta corte 22 oct (gastos 23 sep–22 oct)",
+   "monto": 3730.35,
+   "estado": "pago mínimo + pagos a meses $3,730.35 · límite lun 23 nov (correo Banco Plata vie 23, 8:07 AM) · la hoja TC aún dice próximo límite 20 nov",
+   "urg": "verde",
+   "src": "Hotmail",
+   "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJlrs4QgAA&exvsurl=1&viewmodel=ReadMessageItem"
+  }
+ ],
+ "cobros": [
+  {
+   "id": "f-1019-1443-santander",
+   "txt": "Santander ****4598: depósito en efectivo $8,500.00 (2:40 PM) y transferencia $8,500.02 a ****3706 en STP (2:43 PM)",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "correos Santander del lun 19 · referencia 1559224",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a155e76a8e95ad3",
+    "messageId": "1a155e76a8e95ad3"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a155e76a8e95ad3"
+  },
+  {
+   "id": "f-1015-1457-mifel",
+   "txt": "Mifel: transferencia $10,000.00 desde ****2484 (jue 15, 2:33 PM)",
+   "urg": "amarillo",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "Destino Mauricio Alejandro Men… · si no la reconoces, marca a Mifel",
+   "src": "Outlook",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTJYAAAA="
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTJYAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-1015-1457-openpago",
+   "txt": "Openbank: pago TC ****9516 por $2,543.76 (jue 15, 1:16 PM) + retiro Apartado Open $2,600 → ****0006 (1:15 PM)",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "Correos «Gracias por tu pago» y «Retiro exitoso»",
+   "src": "Outlook",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACZGUb3wAAAA="
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACZGUb3wAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-salv",
+   "txt": "Cobrar a Salvador Jacobo: cobro del mar 13 sin confirmar; renta del jue 15 oct (cita 9:00 AM) — confirma si se cobró",
+   "monto": null,
+   "link": "https://www.google.com/calendar/event?eid=ZXA4ZGZoMGdjZzRrNnF0djk1b3Z0ZWFtM2cgbWF1NTU4OEBt&ctz=America/Merida"
+  }
+ ],
+ "items": [
+  {
+   "id": "f-nrf",
+   "txt": "Santander: 4 cargos de NR Finance México rechazados por fondos insuficientes (cuenta *302)",
+   "urg": "rojo",
+   "grupo": "⚠️ Cargos rechazados / avisos",
+   "det": "$1,041.38 · $1,037.19 · $1,049.74 · $1,053.92 — vie 2 oct. Hubo otro intento fallido el 1 oct. NRFM mandó “Aviso importante: insuficiencia de fondos” (contrato 992025061824014); el pago vencía el 1° de octubre.",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0fe725c33494d2",
+    "messageId": "1a0fe725c33494d2"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0fe725c33494d2"
+  },
+  {
+   "id": "f-nrf2",
+   "txt": "NRFM: “Aviso Importante: Insuficiencia de fondos”",
+   "urg": "rojo",
+   "grupo": "⚠️ Cargos rechazados / avisos",
+   "det": "jue 1 oct · paga directo a NR Finance o deposita en *302",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0fa081d85944d0",
+    "messageId": "1a0fa081d85944d0"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0fa081d85944d0"
+  },
+  {
+   "id": "f-cfe0427",
+   "txt": "CFE: factura nueva del RPU 771760100427 (el correo no trae monto ni fecha límite)",
+   "urg": "amarillo",
+   "grupo": "⚠️ Cargos rechazados / avisos",
+   "det": "mié 7 oct, 9:58 AM · el pago de $61.00 de las 10:01 AM en la app CFE fue al RPU 771760300396, no a este",
+   "src": "Outlook",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDioAAAA="
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDioAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-limite",
+   "txt": "Banamex: “Superaste tu límite de transacción”",
+   "urg": "amarillo",
+   "grupo": "⚠️ Cargos rechazados / avisos",
+   "det": "mié 30 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0f328c45b6be0d",
+    "messageId": "1a0f328c45b6be0d"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0f328c45b6be0d"
+  },
+  {
+   "id": "f-hsbcc",
+   "txt": "HSBC: aviso de cambios a tu contrato (vigentes desde 3 nov 2026)",
+   "urg": "verde",
+   "grupo": "⚠️ Cargos rechazados / avisos",
+   "det": "vie 2 oct",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0fb766430d24b8",
+    "messageId": "1a0fb766430d24b8"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0fb766430d24b8"
+  },
+  {
+   "id": "f-plata",
+   "txt": "Banco Plata: cambian tasas de Ahorro Fijo y Flexible desde el 7 oct",
+   "urg": "verde",
+   "grupo": "⚠️ Cargos rechazados / avisos",
+   "det": "Ahorro Flexible 8.5% con Plata+ · lun 5 oct, 6:33 PM",
+   "src": "Outlook",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDeEAAAA="
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACYecDeEAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-ec-open-1027",
+   "txt": "Openbank — estado de cuenta de tu TC Open ****9516 ya disponible (en la app Openbank / Open Web)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "el mar 27 oct, 8:05 AM · sin montos en el correo (Hotmail) · la hoja TC tiene Open en $0 / próximo límite 17 nov",
+   "src": "Hotmail",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJmOpu7AAA"
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJmOpu7AAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-ec-ph-1130",
+   "txt": "Palacio de Hierro — estado de cuenta de la tarjeta Palacio (PDF adjunto protegido con los últimos 4 dígitos; sin montos ni fecha de pago en el correo)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "lun 30 nov, 9:22 AM · sin montos en el correo ni en el PDF (Hotmail, credito@ph.com.mx). Esta tarjeta no está en la hoja TC.",
+   "src": "Hotmail",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJIoYwAA"
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJsJIoYwAA&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-ec-ph-1026",
+   "txt": "Palacio de Hierro — estado de cuenta de la tarjeta Palacio listo (consúltalo en línea)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "lun 26 oct, 10:01 PM · sin montos en el correo (Hotmail)",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a17b859bb3aefba",
+    "messageId": "1a17b859bb3aefba"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a17b859bb3aefba"
+  },
+  {
+   "id": "f-ec-862-1021",
+   "txt": "Banamex tarjeta ****862 — estado de cuenta de octubre listo (app Banamex o adjunto)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "mié 21 oct, 4:22 PM · sin montos en el correo",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a1608ed9ad63cb4",
+    "messageId": "1a1608ed9ad63cb4"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a1608ed9ad63cb4"
+  },
+  {
+   "id": "f-ec-893-1013",
+   "txt": "Banamex cuenta ****893 (Juan Zamorano) — estado de cuenta (PDF adjunto)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "mar 13 oct, 10:43 PM · sin montos en el correo",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a138b928c51f789",
+    "messageId": "1a138b928c51f789"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a138b928c51f789"
+  },
+  {
+   "id": "f-ec-700-1014",
+   "txt": "Banamex tarjeta ****700 (Mauricio) — estado de cuenta (PDF adjunto)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "mié 14 oct, 3:19 AM · sin montos en el correo",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a138b928c51f789",
+    "messageId": "1a139b5a49752e22"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a139b5a49752e22"
+  },
+  {
+   "id": "f-ec-spin-1014",
+   "txt": "Spin by OXXO — estado de cuenta septiembre",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "mié 14 oct, 8:15 AM · FYI sin montos (Hotmail)",
+   "src": "Hotmail",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTDUAAAA="
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTDUAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-disney-1014",
+   "txt": "Disney+ Premium: sube a MXN $2,839/año desde el 18 nov 2026 (renovación automática)",
+   "urg": "amarillo",
+   "grupo": "⚠️ Cargos rechazados / avisos",
+   "det": "mié 14 oct, 5:08 AM · cancela o cambia plan antes si no quieres el aumento",
+   "src": "Outlook",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTC0AAAA="
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTC0AAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-ec-sant",
+   "txt": "Santander Integral — estado de cuenta (PDF + XML)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "lun 5 oct, 9:31 AM",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a10cb153ac022fb",
+    "messageId": "1a10cb153ac022fb"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a10cb153ac022fb"
+  },
+  {
+   "id": "f-ec-494",
+   "txt": "Banamex tarjeta ****494 — estado de cuenta (PDF adjunto)",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "lun 28 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0ea7d356e48e4d",
+    "messageId": "1a0ea7d356e48e4d"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0ea7d356e48e4d"
+  },
+  {
+   "id": "f-ec-862",
+   "txt": "Banamex tarjeta ****862 — estado de cuenta",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "lun 21 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0c7a70574e6b98",
+    "messageId": "1a0c7a70574e6b98"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0c7a70574e6b98"
+  },
+  {
+   "id": "f-ec-617",
+   "txt": "Banamex cuenta ****617 — estado de cuenta",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "dom 20 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0c1cc0c9726498",
+    "messageId": "1a0c1cc0c9726498"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0c1cc0c9726498"
+  },
+  {
+   "id": "f-ec-ph",
+   "txt": "Palacio de Hierro — estado de cuenta",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "vie 25 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0dbdee9da2b67d",
+    "messageId": "1a0dbdee9da2b67d"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0dbdee9da2b67d"
+  },
+  {
+   "id": "f-amexinfo",
+   "txt": "AMEX: “Información sobre el pago de su Tarjeta”",
+   "urg": "verde",
+   "grupo": "📄 Estados de cuenta que llegaron",
+   "det": "mié 23 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0cedaddc2acfe8",
+    "messageId": "1a0cedaddc2acfe8"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0cedaddc2acfe8"
+  },
+  {
+   "id": "f-banamex-dep-1012",
+   "txt": "Banamex: depósito de $9,999.00 MN a tu cuenta de Cheques ***720",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "lun 12 oct, 3:20 PM · informativo; confirma que es el que esperabas",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a131fcd037383d2",
+    "messageId": "1a131fcd037383d2"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a131fcd037383d2"
+  },
+  {
+   "id": "f-santander-1010",
+   "txt": "Santander: transferencia de $11,254.98 de tu cuenta ****4598 a la cuenta ****3706 (STP)",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "sáb 10 oct, 10:23 AM · si no la reconoces: SuperLínea 55 5169 4303",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a126a0ba4678613",
+    "messageId": "1a126a0ba4678613"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a126a0ba4678613"
+  },
+  {
+   "id": "f-openbank-1009",
+   "txt": "Openbank: transferencia de $10,000.00 de tu cuenta ****0006 a la cuenta ****3706",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "vie 9 oct, 10:40 AM (ref. 091026) · antes abonaste y retiraste $10,000 de tus Apartados Open (10:38–10:39 AM) · si no la reconoces: Línea Open 55 7005 5755",
+   "src": "Outlook",
+   "outlook": {
+    "cuenta": "mau5588@hotmail.com",
+    "conector": "user-Outlook-xai",
+    "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACY32nTUAAAA="
+   },
+   "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBIQAAAKH974JJ6D9FgQRVi7GvGYoACY32nTUAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem"
+  },
+  {
+   "id": "f-dep26",
+   "txt": "Depósito en efectivo en ventanilla: $26,000.00",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "mar 29 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0ef2e9b4b33b10",
+    "messageId": "1a0ef2e9b4b33b10"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0ef2e9b4b33b10"
+  },
+  {
+   "id": "f-spei",
+   "txt": "SPEI recibido $699.26 en cuenta *4598",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "vie 2 oct",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0fee169c3dfa69",
+    "messageId": "1a0fee169c3dfa69"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0fee169c3dfa69"
+  },
+  {
+   "id": "f-mifel",
+   "txt": "Mifel: transferencia SPEI abonada",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "mié 30 sep · monto s/d",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0f37d83e8fc0f0",
+    "messageId": "1a0f37d83e8fc0f0"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0f37d83e8fc0f0"
+  },
+  {
+   "id": "f-banadep",
+   "txt": "Banamex: avisos de depósito",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "30 sep y 1 oct · montos s/d",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0f76abe8e912b8",
+    "messageId": "1a0f76abe8e912b8"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0f76abe8e912b8"
+  },
+  {
+   "id": "f-camino",
+   "txt": "Camino Real Aeropuerto: CFDI de estancia por $12,218.24",
+   "urg": "verde",
+   "grupo": "💸 Movimientos grandes / transferencias",
+   "det": "lun 21 sep",
+   "src": "Gmail",
+   "gmail": {
+    "cuenta": "mau5588@gmail.com",
+    "conector": "user-Gmail",
+    "threadId": "1a0c57e1e81e6e7d",
+    "messageId": "1a0c57e1e81e6e7d"
+   },
+   "link": "https://mail.google.com/mail/u/0/#inbox/1a0c57e1e81e6e7d"
+  }
+ ]
 };
 
-
-
-/* 💳 PAGO DE TARJETAS (hoja TC de Drive) — leída lun 5 oct, 8:40 PM.
-   Solo columnas no sensibles: banco, últimos 4 (solo si la celda es un número de tarjeta), día de corte, fecha límite,
-   monto del corte, saldo por pagar y plan de pago (digital / efectivo). NUNCA usuarios, claves ni números completos.
-   La hoja no tiene columna de pago mínimo. Estado: saldo 0 = sin saldo pendiente (pagado), >0 = por pagar, <0 = a favor. */
-const TARJETAS_TC = {
-  link: TC_SHEET,
-  hoy: "2026-11-18", finSemana: "2026-11-22",
-  leida: "lun 23 nov 9:56 AM (hoja TC Sheet1 A1:H30 re-leída: sin cambios; Control_Gastos sin cambios; Control_Gastos Nov modif. 22 nov 12:23 AM, sin cambios desde la lectura de 7:53 AM) · vie 20 nov 12:01 PM (Control_Gastos_Noviembre re-leído: Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado 18 nov 9:35 AM, 93469 bytes, sin cambios vs jue 19) · jue 19 nov 3:55 PM (hoja TC re-leída A1:H30 sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM: sin cambios) · jue 19 nov 1:58 PM (hoja TC re-leída A1:H30: montos sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM: sin cambios) · jue 19 nov 12:55 PM (hoja TC modif. 9:38 AM verificada por metadatos Drive: sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM: sin cambios) · jue 19 nov 9:58 AM (hoja TC modif. 9:38 AM re-leída: montos sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM re-leído: sin cambios) · mié 18 nov 8:56 PM (hoja TC modif. 11:49 AM re-leída: sin cambios; Control_Gastos Nov modif. 9:35 AM re-leído: sin cambios) · mié 18 nov 6:50 PM (hoja TC modif. 11:49 AM re-leída: sin cambios; Control_Gastos Nov modif. 9:35 AM sin cambios) · mié 18 nov 5:58 PM (hoja TC modif. 11:49 AM Sheet1 re-leída: sin cambios) · mié 18 nov 11:57 AM (hoja TC modif. 11:49 AM Sheet1 re-leída: Citibanamex Juan Saldo $3,650 Due 8 dic; Telcel nueva fila Due 28 nov; Totalplay Due 16 dic; resto sin cambios) · mar 17 nov 6:08 PM (hoja TC Sheet1 re-leída: sin cambios) · mar 17 nov 3:52 PM (hoja TC modif. 3:44 PM: Plata y Scotiabank ya con saldo $0 y Due a diciembre; Signature SC $9,500 Due 28 nov; Mercado corte $7,200) · mar 17 nov 12:52 PM (hoja TC Sheet1 modif. 11:35 AM: sin cambios) · mar 17 nov 7:57 AM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 10:55 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 9:53 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 8:52 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 7:56 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 4:50 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 3:58 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 11:57 AM (hoja TC modificada 10 nov 10:36 AM, sin cambios) · lun 16 nov 10:55 AM (Sheet1 valores re-leídos: sin cambios vs 9:05) · lun 16 nov 9:05 AM (Sheet1 valores re-leídos: Telcel venció 10 nov, 2 filas sin monto; Mifel hoy saldo $0; Totalplay hoy sin monto; Open $2,600 el 17; Plata $9,800 el 20; Scotiabank $9,500 el 21; Santander J el 22 saldo $0; Mercado el 23 saldo $0) · lun 16 nov 7:52 AM (hoja TC modificada 10 nov 10:36 AM, sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM, metadatos Drive leídos) · dom 15 nov 8:54 PM (hoja TC modificada 10 nov 10:36 AM, sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM, metadatos Drive leídos) · dom 15 nov 1:55 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · dom 15 nov 7:57 AM (hoja TC Sheet1 re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 5:58 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 4:03 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 3:03 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 12:58 PM (hoja TC Sheet1 re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 10:51 AM (hoja TC Sheet1 A–I re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · vie 13 nov 8:57 PM (hoja TC Sheet1 re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · vie 13 nov 3:56 PM (hoja TC Sheet1 A–I re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · dom 8 nov ~10:58 AM (hoja TC A–I re-leída: 30 filas, sin cambios vs 9:54; PLATINUM AMEX override $32,700 vencía ayer sáb 7 / Saldo $0 Corte $32,700 Due sheet 7 dic; Open $2,600 Due 17 nov; Plata $9,800 Due 20 nov; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic) · dom 8 nov ~7:54 AM (hoja TC A–I re-leída: 30 filas, sin cambios vs 11:00 PM; PLATINUM AMEX override $32,700 vencía ayer sáb 7 / Saldo $0 Due sheet 7 dic; Open $2,600 Due 17 nov; Plata $9,800 Due 20 nov; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic) · sáb 7 nov ~11:00 PM (hoja TC A–I re-leída: sin cambios vs 9:01; 30 filas; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · sáb 7 nov ~9:01 PM (hoja TC A–I re-leída: sin cambios vs 7:57; 30 filas; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · sáb 7 nov ~7:57 PM (hoja TC A–J re-leída: sin cambios vs 6:52; 30 filas; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · sáb 7 nov ~6:00 PM (hoja TC A–J re-leída: sin cambios vs 4:54; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · vie 6 nov ~10:55 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · vie 6 nov ~8:50 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo hoja $0; Juan Citi Saldo $0 próximo 8 dic; Platinum $16,121; Tesla $15k; Open $2,600; Plata $9,800) · vie 6 nov ~6:55 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo hoja $0; Juan Citi Saldo $0 próximo 8 dic; Platinum $16,121; Tesla $15k; Open $2,600; Plata $9,800) · vie 6 nov ~4:53 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo hoja $0; Juan Citi Saldo $0 próximo 8 dic; Platinum $16,121 el 13 dic; Tesla $15,000 el 15 dic; Open $2,600; Plata $9,800; Banamex depósito $16,200 hoy a **494 ≈ Control nov Banamex Platinum) · vie 6 nov ~12:55 PM (hoja TC Sheet1 re-leída: PLATINUM AMEX $32,700 vence 7; Citi Juan $3,650 vence 8; Platinum $16,121 el 13; Te",
-  colFecha: "columna C “Due day” = fecha límite de pago",
-  totalesHoja: {cortes:253211, saldo:161225, digital:92950, efectivo:57636},
-  filas: [
-    { id:"tc-scotia", banco:"Scotiabank", ult4:"", corteDia:3, limite:"2026-12-21", corte:9500, saldo:0, digital:null, efectivo:null, nota:"hoja TC mar 17 nov 3:51 PM (modif. 3:44 PM): Scotiabank Saldo $0, Due pasó al 21 dic (pagada; transferencia ScotiaWeb $9,500 a las 3:42 PM)" },
-    { id:"tc-sig", banco:"Signature SC", ult4:"0713", corteDia:8, limite:"2026-11-28", corte:9500, saldo:9500, digital:null, efectivo:null, nota:"hoja TC mar 17 nov 3:51 PM (modif. 3:44 PM): fila nueva «Signature SC» corte día 8, Saldo $9,500, Due 28 nov (misma terminación 0713 que Inbursa; revisa si es otra tarjeta)" },
-    { id:"tc-hd", banco:"Home Depot", ult4:"", corteDia:9, limite:"2026-11-28", corte:null, saldo:0, digital:null, efectivo:null, nota:"hoja mar 27, 11:42 AM: ya pasó al 28 nov, saldo $0 · Control oct: nada a pagar (saldo a favor $1,143.14)" },
-    { id:"tc-rappi", banco:"Rappi", ult4:"7806", corteDia:10, limite:"2026-11-28", corte:6500, saldo:0, digital:null, efectivo:null, nota:"hoja mar 27, 2:54 PM: ya pasó al 28 nov con saldo $0 (pagada) · Control oct: RappiCard Banorte **7806 $6,357.58" },
-    { id:"tc-santj", banco:"Santander (Juan)", ult4:"8728", corteDia:11, limite:"2026-12-22", corte:37000, saldo:0, digital:null, efectivo:37000, nota:"hoja TC mar 17 nov 3:51 PM: Santander J Due pasó al 22 dic (sin saldo anotado)" },
-    { id:"tc-scotj", banco:"Scotia (Juan)", ult4:"9387", corteDia:11, limite:"2026-11-28", corte:2000, saldo:0, digital:2000, efectivo:null, nota:"hoja mar 27, 2:54 PM: ya pasó al 28 nov, saldo $0" },
-    { id:"tc-amex", banco:"AMEX", ult4:"6007", corteDia:11, limite:"2026-12-28", corte:71200.29, saldo:0, digital:null, efectivo:null, nota:"hoja TC dom 29 nov ~11:15 PM: Corte $71,200.29 / Saldo $0 / Due 28 dic · PAGADA (Mauricio, 29 nov) · distinta de PLATINUM AMEX" },
-    { id:"tc-walmart", banco:"Walmart", ult4:"", corteDia:12, limite:"2026-11-29", corte:2100, saldo:0, digital:2100, efectivo:null, nota:"hoja mar 27, 2:54 PM: siguiente límite 29 nov, corte $2,100, saldo $0" },
-    { id:"tc-volj", banco:"Volaris (Juan)", ult4:"4533", corteDia:12, limite:"2026-11-28", corte:33500, saldo:0, digital:33500, efectivo:null, nota:"hoja editada mié 4 nov, 10:30 AM: saldo $0 y límite pasó al 28 nov (pagada)" },
-    { id:"tc-vol", banco:"Volaris INVEX", ult4:"2962", corteDia:12, limite:"2026-11-28", corte:59850, saldo:0, digital:null, efectivo:null, nota:"hoja TC 10:50: Saldo $0 Due 28 nov (antes pendiente $35,452 due 2 nov — hoja limpió saldo; bajo Pagadas salvo Hecho previo)" },
-    { id:"tc-merc", banco:"Mercado Pago", ult4:"", corteDia:13, limite:"2026-12-23", corte:7200, saldo:0, digital:null, efectivo:1600, nota:"hoja TC mar 17 nov 3:51 PM: Mercado Saldo $0, Corte $7,200, Due 23 dic" },
-    { id:"tc-inbj", banco:"Inbursa (Juan)", ult4:"", corteDia:13, limite:"2026-11-28", corte:28500, saldo:0, digital:28500, efectivo:null, nota:"hoja mar 27, 2:54 PM: ya pasó al 28 nov, saldo $0" },
-    { id:"tc-inb", banco:"Inbursa", ult4:"0713", corteDia:14, limite:"2026-12-01", corte:2400, saldo:0, digital:2400, efectivo:null, nota:"hoja leída dom 1 nov, 6:35 PM: saldo $0 (pagada), próximo límite 1 dic" },
-    { id:"tc-hsbcj", banco:"HSBC (Juan)", ult4:"9904", corteDia:14, limite:"2026-11-28", corte:null, saldo:0, digital:null, efectivo:null, nota:"hoja mié 4 nov, 10:30 AM: límite pasó al 28 nov" },
-    { id:"tc-tesla", banco:"Tesla Santander", ult4:"", corteDia:15, limite:"2026-12-15", corte:15000, saldo:15000, digital:null, efectivo:null, nota:"hoja TC 10:50: corte/saldo $15,000 Due 15 dic" },
-    { id:"tc-hsbc", banco:"HSBC", ult4:"", corteDia:15, limite:"2026-12-01", corte:null, saldo:0, digital:null, efectivo:null, nota:"hoja editada dom 1 nov, 6:46 PM: límite pasó al 1 dic, saldo sigue en $1,500" },
-    { id:"tc-costco", banco:"Costco", ult4:"862", corteDia:16, limite:"2026-12-03", corte:22300, saldo:0, digital:6800, efectivo:null, nota:"PAGADA mié 4 nov 2026: $22,300 a Costco Banamex **862 (Banamex 10:24 AM) · pagos_tc monto $0 · próximo límite 3 dic" },
-    { id:"tc-citij", banco:"Citibanamex (Juan)", ult4:"", corteDia:21, limite:"2026-12-08", corte:3650, saldo:3650, digital:null, efectivo:null, nota:"hoja TC mié 18 nov 11:57 AM (modif. 11:49 AM): Corte $3,650 / Saldo $3,650 Due 8 dic — pendiente" },
-    { id:"tc-plata", banco:"Plata", ult4:"", corteDia:22, limite:"2026-12-20", corte:9800, saldo:0, digital:null, efectivo:null, nota:"hoja TC mar 17 nov 3:51 PM (modif. 3:44 PM): Plata Saldo $0, Due pasó al 20 dic (pagada) · Control nov Plata **9109 $9,774.78" },
-    { id:"tc-bbva", banco:"BBVA Casa", ult4:"", corteDia:24, limite:"2026-11-30", corte:null, saldo:null, digital:18100, efectivo:null, nota:"hoja mar 27, 2:54 PM: límite 30 nov, plan digital $18,100 (sin corte ni saldo anotados)" },
-    { id:"tc-mifel", banco:"Mifel (mía)", ult4:"", corteDia:25, limite:"2026-12-16", corte:null, saldo:0, digital:null, efectivo:null },
-    { id:"tc-plat", banco:"Platinum", ult4:"", corteDia:26, limite:"2026-12-13", corte:16121, saldo:16121, digital:null, efectivo:null, nota:"hoja TC 11:56: corte/saldo $16,121 · Due day 13 dic · Control nov Banamex **3494 $16,120.04 pago 17 nov · distinta de PLATINUM AMEX" },
-    { id:"tc-open", banco:"Open", ult4:"", corteDia:26, limite:"2026-12-17", corte:2600, saldo:0, digital:2600, efectivo:null, nota:"hoja TC mar 17 nov 3:51 PM: Open Saldo $0, Due 17 dic · Control nov Openbank **9516 $2,527" },
-    { id:"tc-amexp", banco:"AMEX Platinum", ult4:"", corteDia:27, limite:"2026-11-07", corte:32700, saldo:32700, digital:null, efectivo:null, nota:"hoja TC 7:54 AM: Corte $32,700 / Saldo $0 / Due sheet 7 dic — OVERRIDE pendiente (vencía sáb 7 nov) hasta Hecho — NO fusionar con AMEX ••••6007" }
-  ],
-  otros: [
-    { txt:"Telmex", limite:"2026-10-08", nota:"monto s/d" },
-    { txt:"Telcel", limite:"2026-11-28", nota:"hoja mié 18 nov 11:57 AM: nueva fila con límite 28 nov (monto s/d) · anterior PAGADA sáb 31 oct, 12:12 PM: $1,548.99 con ****6603 (correo Telcel, folio 803243)" },
-    { txt:"Totalplay", limite:"2026-12-16", nota:"hoja mié 18 nov: Due 16 dic · pero Totalplay Cobranza avisó 8:53 AM de fecha límite de $1,469.82 (WhatsApp) · octubre PAGADO lun 19 ~9:20 AM PayPal $1,469.82 · la hoja TC ya trae el siguiente 16 nov" },
-    { txt:"Coche Kix NR", limite:"2026-11-29", nota:"noviembre PAGADO dom 1 nov, 8:16 PM: $4,182.23 (NR Finance, ref. E0019685840) · hoja TC ya al 29 nov" },
-    { txt:"Renta", limite:"2026-12-01", monto:13600, nota:"hoja mié 4 nov, 10:30 AM: ya pasó al 1 dic (noviembre cubierta)" }
-  ],
-  conflictos: [
-    "PLATINUM AMEX (corte 27): la hoja TC (mié 28, 12:48 PM) dice corte $32,700, saldo −$4,000 y pago 7 nov; el Control de octubre (editado mié 28, 12:49 PM) agregó «AmEx Platinum **42005» (Juan Zamorano F., Mau adicional), periodo 28 sep–27 oct, $32,622.68 para no generar intereses, mín. $10,578.56, con pago sáb 31 oct (regla AmEx). Parece la misma tarjeta; tú dijiste que se paga el 7 nov — si quieres ir a la segura, págala el 31. Sigue siendo distinta de AMEX ••••6007.",
-    "HSBC **5670: el correo de HSBC (mié 28, 12:29 PM) pide $6,845.62 con límite mar 3 nov; la hoja TC dice $1,500 al dom 1 nov y el Control de octubre $1,475.93 al mar 3 nov. Revisa el monto real en la app.",
-    "Banamex Platinum **494: corte 25 sep, límite vie 16 oct, mínimo $11,770.00; el sáb 17 a las 11:14 AM entró un depósito SPEI de $47,000 (aviso Banamex). Control sep («Banamex Platinum **3494») decía $57,277.34 para no generar intereses, así que faltarían ~$10,277.34. En la hoja TC la «Platinum» (corte 26) dice $10,300 con límite 13 nov; si es la misma tarjeta, los montos no cuadran.",
-    "AMEX ••••6007: la hoja TC (mar 27, 2:54 PM) dice corte $80,500, saldo $40,500 y límite 28 oct; el Control de octubre (editado mié 14, 9:38 AM) dice «AmEx Platinum **46007», corte 11 oct, $82,248.32 para no generar intereses (mín. $8,750) y pago el sáb 31 oct. Págala el 28 para ir a la segura. Sigue siendo distinta de PLATINUM AMEX ($36,700).",
-    "Scotiabank: la hoja TC dice límite 21 oct; el Control de octubre (estado de cuenta Scotia Singular **8664, corte 3 oct) dice vie 23 oct. Págala el 21 para ir a la segura.",
-    "Inbursa: la hoja TC (terminación 0713) trae saldo $2,400 al 1 nov, pero en WhatsApp quedó pendiente el mínimo de Inbursa *9142 ($1,454.06, vencido 4 oct) — parecen tarjetas distintas.",
-    "Platinum (corte 26, límite 13 oct, $10,300) vs Control sep “Banamex Platinum **3494” ($57,277.34, límite ~15 oct): si es la misma tarjeta, los montos no cuadran.",
-    "Volaris: desde mar 27, 11:42 AM la hoja TC ya trae la ••••2962 con $59,850 (límite 2 nov) y la 4533 (Juan) con corte $33,500 y saldo $0; antes las dos estaban en $0; el Control de octubre (editado lun 19, 3:33 PM) ya carga **3189 $59,830.27 (mín. $5,000) y **4110 $33,017.43 (mín. $3,612.50), las dos con pago sáb 31 oct (el estado de cuenta INVEX de la **3189 decía límite lun 2 nov). Revisa si son las de la hoja con otro número y anota los saldos.",
-    "Aeroméxico **6603 (Juan) $53,517.42 con límite 3 oct (Control sep) no aparece en la hoja TC."
-  ],
-  conflictosPagadas: [
-    "AMEX Platinum (corte 27, límite 7 oct, $36,700): la marcaste Hecho el mar 6 oct, 4:49 PM; el Control sep tiene aparte “AmEx **42005 (Juan)” ($27,088.54, límite 12 oct, “paga 30-sep”).",
-    "Walmart: Control de gastos sep dice **5072 (Juan) $2,356.49 (mín. $495) con límite 5 oct; la hoja TC ya tiene el siguiente límite (29 oct, corte $5,200) y saldo $0 → parece pagado, confírmalo.",
-    "Costco: Control sep dice **4862 $44,957.13 con límite 6 oct; la hoja TC: siguiente límite 3 nov, corte $6,800, saldo $0 → montos muy distintos; confirma que el de $44,957.13 ya se pagó.",
-    "HSBC: Control sep dice **5670 $1,475.93 con límite 4 oct; el correo de HSBC dice $8,345.62 con límite 4 oct; la hoja TC: siguiente límite 1 nov, corte $1,500, saldo $1,500 (mar 27, 2:56 PM)."
-  ]
-};
-
-/* 📒 CONTROL DE GASTOS SEPTIEMBRE 2026 — de tu archivo de Drive Control_Gastos_Septiembre_2026.xlsx (editado 4 oct).
-   El archivo NO tiene columna de "pagado": "pendiente" = fecha límite de hoy en adelante, o vencida sin marca. */
-const CONTROL_SEP = {
-  archivo: "Control_Gastos_Septiembre_2026.xlsx",
-  link: "https://docs.google.com/spreadsheets/d/15srdGI_B2e90Xk6JZ6UurCl7d8BW5xjd/edit",
-  editado: "dom 4 oct",
-  kpis: [
-    ["💸 Total gastado (13 categorías)", 738159.13],
-    ["🧾 Total a pagar del ciclo (sin intereses)", 437018.18],
-    ["🔻 Pago mínimo total del ciclo", 49283.71],
-    ["💼 Ingresos fijos / mes", 145785.71],
-    ["🏠 Egresos fijos / mes", 102691],
-    ["➕ Neto mensual (ingresos − egresos)", 43094.71],
-    ["📆 MSI a pagar en octubre", 177422.71],
-    ["⚠️ Sobrante final del mes (hoja Resumen)", -191764.44]
-  ],
-  categorias: [
-    ["Otros",397213.35,54],["Viajes / Aerolíneas",98644.04,3],["Meses sin intereses (mensualidad)",83305.04,12],["Seguros",73323.79,3],
-    ["Suscripciones / Digital",28940.37,50],["Amazon",18859.35,18],["Rappi (delivery)",15020.82,21],["Restaurantes / Comida",11354.06,13],
-    ["Electrónica / Apple",6889.66,4],["Café / Snack",2301,1],["Compras Mercado Libre / Pago",1833.15,1],["OXXO / Conveniencia",313,4],["Farmacia",161.5,1]
-  ],
-  ingresos: [["Rentas herencia",70000],["Comisión",35000],["Salario",19285.71],["Casa Santa Fe",10000],["Comisión",7500],["Herencia mamá",4000]],
-  pendientes: [
-    { id:"cgo-amex6007", fecha:"Sáb 31 oct", tarjeta:"AmEx **46007 = AMEX ••••6007 de la hoja TC (Control de OCTUBRE la llama «AmEx Platinum»)", monto:82248.32, minimo:8750.00, nota:"corte 11 oct · agregado al Control_Gastos_Octubre mié 14, 9:38 AM · la hoja TC dice saldo $30,500 y límite 28 oct · NO es la PLATINUM AMEX de $36,700", urg:"amarillo" },
-    { id:"cgo-rappi", fecha:"Vie 30 oct", tarjeta:"RappiCard Banorte **7806 (Control de OCTUBRE)", monto:6357.58, minimo:962.50, nota:"corte 10 oct · agregado al Control_Gastos_Octubre el lun 12 oct, 11:36 AM · la hoja TC dice $6,500 y límite 28 oct", urg:"verde" },
-    { id:"cgo-amex42005", fecha:"Sáb 31 oct", tarjeta:"AmEx Platinum **42005 (Juan Zamorano F., Mau adicional — Control de OCTUBRE)", monto:32622.68, minimo:10578.56, nota:"periodo 28 sep–27 oct · agregada al Control_Gastos_Octubre mié 28, 12:49 PM (regla AmEx: pago 31 oct) · parece la PLATINUM AMEX de la hoja TC (corte $32,700, pago 7 nov) · NO es la AMEX ••••6007", urg:"amarillo" },
-    { id:"cgo-vol3189", fecha:"Sáb 31 oct", tarjeta:"Volaris INVEX Platino **3189 (Control de OCTUBRE)", monto:59830.27, minimo:5000.00, nota:"agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · el estado de cuenta INVEX decía límite lun 2 nov; el Control la paga el 31 oct (regla Volaris)", urg:"amarillo" },
-    { id:"cgo-vol4110", fecha:"Sáb 31 oct", tarjeta:"Volaris INVEX 2.0 Platino **4110 (Control de OCTUBRE)", monto:33017.43, minimo:3612.50, nota:"agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · pago 31 oct (regla Volaris)", urg:"amarillo" },
-    { id:"cgo-costco4862", fecha:"Jue 5 nov", tarjeta:"Costco Banamex **4862 (Control de OCTUBRE)", monto:22291.86, minimo:1940.00, nota:"agregada al Control_Gastos_Octubre el lun 19, 3:33 PM", urg:"verde" },
-    { id:"cgo-inb9142", fecha:"Mié 4 nov", tarjeta:"Inbursa Clásica **9142 (tarjeta nueva, Control de OCTUBRE)", monto:2300.12, minimo:2300.12, nota:"agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · la Inbursa de la hoja TC termina en 0713", urg:"verde" },
-    { id:"cgo-walm5072", fecha:"Lun 2 nov", tarjeta:"Walmart INVEX Clásica **5072 (Control de OCTUBRE)", monto:2000.34, minimo:495.00, nota:"agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · la hoja TC dice límite 29 oct", urg:"verde" },
-    { id:"cgo-hsbc5670", fecha:"Mar 3 nov", tarjeta:"HSBC Viva Plus **5670 (Control de OCTUBRE)", monto:1475.93, minimo:1475.93, nota:"agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · la hoja TC dice límite 1 nov", urg:"verde" },
-    { id:"cgo-scotia", fecha:"Vie 23 oct", tarjeta:"Scotiabank Singular WE **8664 (Control de OCTUBRE)", monto:2535.68, minimo:2535.68, nota:"corte 3 oct · tu hoja TC la marca PAGADA (lun 19, 2:51 PM, saldo $0)", urg:"verde", probPagada:true },
-    { id:"cg-aerom", fecha:"Sáb 3 oct",  tarjeta:"Aeroméxico Horizon **6603 (Juan)", monto:53517.42, minimo:4013.81, nota:"fecha límite ya pasó · el archivo no marca si se pagó", urg:"rojo" },
-    { id:"cg-hsbc", probPagada:true,  fecha:"Dom 4 oct",  tarjeta:"HSBC Viva Plus **5670", monto:1475.93, minimo:1475.93, nota:"ya pasó · ojo: el correo de HSBC dice $8,345.62 con límite 4 oct", urg:"rojo" },
-    { id:"cg-walm", probPagada:true,  fecha:"Lun 5 oct",  tarjeta:"Walmart INVEX Clásica **5072 (Juan)", monto:2356.49, minimo:495.00, nota:"venció lun 5 oct · tu hoja TC lo marca con saldo $0", urg:"rojo" },
-    { id:"cg-costco", probPagada:true,fecha:"Mar 6 oct",  tarjeta:"Costco Banamex **4862", monto:44957.13, minimo:1940.00, nota:"venció mar 6 oct · tu hoja TC lo marca con saldo $0", urg:"rojo" },
-    { id:"cg-amexj", fecha:"Lun 12 oct", tarjeta:"AmEx Platinum **42005 (Juan)", monto:27088.54, minimo:4063.28, nota:"el archivo dice “paga 30-sep”", urg:"amarillo" },
-    { id:"cg-bnmx-1017pag",  fecha:"Vie 16 oct",    tarjeta:"Banamex Platinum **3494", monto:57277.34, minimo:11770.00, nota:"depósito SPEI de $47,000 el sáb 17, 11:14 AM (aviso Banamex): cubre el mínimo con un día de atraso · faltarían ~$10,277.34 para no generar intereses", urg:"amarillo" },
-    { id:"cgo-scotia8664-nov", fecha:"Lun 23 nov", tarjeta:"Scotiabank Singular WE **8664 (Control de NOVIEMBRE)", monto:9452.96, minimo:6250.00, nota:"periodo 4 oct–3 nov · agregada al Control_Gastos_Noviembre (modificado mar 10 nov 10:53 AM)", urg:"verde" },
-    { id:"cgo-scotia1586-nov", fecha:"Lun 30 nov", tarjeta:"Scotiabank Singular Infinite **1586 (tarjeta nueva, Control de NOVIEMBRE)", monto:9374.48, minimo:9374.48, nota:"periodo 23 oct–8 nov · agregada al Control_Gastos_Noviembre (modificado mar 10 nov 10:53 AM)", urg:"verde" },
-    { id:"cgo-plata9109", fecha:"Lun 23 nov", tarjeta:"Plata Card **9109 (Control de OCTUBRE)", monto:9774.78, minimo:950.00, nota:"corte 22 oct · agregada al Control_Gastos_Octubre el mar 27, 11:14 AM · la hoja TC dice corte $9,775, saldo $1,375 y límite 20 nov", urg:"verde" },
-    { id:"cgo-open9516", fecha:"Mar 17 nov", tarjeta:"Openbank Santander **9516 (Control de OCTUBRE)", monto:2527.00, minimo:2500.00, nota:"corte 26 oct · agregada al Control_Gastos_Octubre el mar 27, 11:14 AM · la hoja TC dice corte $2,600, saldo $2,250 y límite 17 nov", urg:"verde" },
-    { id:"cg-plata", fecha:"~22 oct",    tarjeta:"Plata Card **9109", monto:4401.06, minimo:950.00, nota:"fecha aproximada en el archivo · tu hoja TC marca Plata PAGADA (lun 19, 2:51 PM)", urg:"verde", probPagada:true }
-  ],
-  porAgregar: [
-    ["Mercado Pago **88179992","Mauricio","~13 sep","ya debió salir"],
-    ["Scotia Travel **9387","Juan","~11 sep","ya debió salir"]
-  ],
-  noviembre: "📒 lun 23 nov 5:32 AM re-leído Control_Gastos_Noviembre_2026.xlsx (Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado 22 nov 12:23 AM): TOTAL A PAGAR $183,930.22 · sobrante final del mes $2,776.84 · mensualidad disponible $213,600 · MSI de noviembre aún no cargados −$69,987.65. Sin cambio de archivo desde la madrugada del 22. · antes: 📒 mié 18 nov 12:55 PM re-leído Control_Gastos_Noviembre_2026.xlsx (Drive modificado mié 18 nov 9:35 AM; resumen total a pagar sin cambios visibles) · antes: 📒 mar 17 nov 6:08 PM re-revisado Control_Gastos_Noviembre_2026.xlsx (modificado 11 nov 9:13 PM, sin cambios; existe Control_Gastos_Diciembre_2026.xlsx modificado hoy 5:53 PM) · antes: 📒 mar 17 nov 12:52 PM re-revisado Control_Gastos_Noviembre_2026.xlsx (modificado 11 nov 9:13 PM, sin cambios) · antes: 📒 mar 17 nov 7:57 AM re-revisado Control_Gastos_Noviembre_2026.xlsx (modificado 11 nov 9:13 PM, sin cambios) · antes: Control_Gastos_Noviembre_2026.xlsx VALORES re-leídos lun 16 nov 8:53 PM (sin cambios; modificado 11 nov 9:13 PM) · antes VALORES leídos lun 16 nov 9:05 AM (Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado mié 11 nov 9:13 PM Mérida / 2026-11-12T03:13:52Z, sin cambio en el resumen): total a pagar para no generar intereses $75,317.51 · mensualidad disponible $213,600 · MSI nov de cortes aún no cargados −$117,425.20 · neto mensual $43,094.71 · sobrante final del mes $63,952.00 · Noviembre aún parcial (total pagado nov $75,317.51). Pagos en el archivo: Banamex Platinum **3494 $16,120.04 (límite 17 nov), Openbank **9516 $2,527 (17 nov), Plata **9109 $9,774.78 (23 nov), Scotia **8664 $9,452.96 (23 nov), Scotia Infinite **1586 $9,374.48 (30 nov). Antes: 📒 Control_Gastos_Noviembre_2026.xlsx FRESCO (Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado HOY mar 10 nov 10:53 AM Mérida (Drive 2026-11-10T16:53:06Z), leído 10:58 AM; re-leído mié 11 nov 9:57 PM (Drive modificado 9:13 PM) sin cambio en el resumen: total $75,317.51 · sobrante final $63,952.00. Antes: se agregaron Scotiabank WE **8664 $9,452.96 (mín $6,250, límite 23 nov) y Scotiabank Singular Infinite **1586 $9,374.48 (mín $9,374.48, límite 30 nov)): 9 tarjetas que se pagan en noviembre · total $75,317.51 para no generar intereses · Walmart **5072 $2,000.34 (2 nov), HSBC **5670 $1,475.93 (3 nov), Inbursa **9142 $2,300.12 (4 nov), Costco **4862 $22,291.86 (5 nov), Banamex Platinum **3494 $16,120.04 (17 nov), Openbank **9516 $2,527 (17 nov), Plata **9109 $9,774.78 (23 nov). Gasto por mes de pago Nov $75,317.51 (parcial; faltan AmEx/Volaris corte nov que pagan 30-nov). CARTERASMAME $205,640.67. <a href=\"https://drive.google.com/file/d/1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg/view\" target=\"_blank\" rel=\"noopener\">abrir Control nov ↗</a>",
-  octubre: "📒 Control_Gastos_Octubre_2026.xlsx (Drive, guardado mié 28 oct, 1:53 PM: se agregó en Resumen la tabla «Gasto por ciclo» con el total a pagar por mes: mayo $281,743.93, junio $417,964.71, julio $470,106.82, agosto $483,132.65, septiembre $437,018.18 y octubre $256,981.99, este último parcial porque faltan LikeU, Scotia Travel, Aeroméxico, Mercado Pago y Banamex **3494; montos de tarjetas sin cambios) · antes: (Drive, editado mié 28 oct, 12:49 PM: se agregó AmEx Platinum **42005 de Juan, $32,622.68, mín. $10,578.56, pago sáb 31 oct; antes, mar 27, Plata **9109 y Openbank **9516) ya trae 13 tarjetas: Scotia Singular WE **8664 $2,535.68 (vie 23 oct); RappiCard Banorte **7806 $6,357.58 (mín. $962.50, vie 30 oct); AmEx **46007 $82,248.32 (mín. $8,750; el archivo la llama «AmEx Platinum», es la AMEX ••••6007 de la hoja TC); Volaris **3189 $59,830.27 (mín. $5,000) y Volaris **4110 $33,017.43 (mín. $3,612.50), las tres el sáb 31 oct; Walmart **5072 $2,000.34 (lun 2 nov); HSBC **5670 $1,475.93 (mar 3 nov); Inbursa **9142 (nueva) $2,300.12 (mié 4 nov); Costco **4862 $22,291.86 (mín. $1,940, jue 5 nov); Openbank **9516 $2,527 (mín. $2,500, mar 17 nov); Plata **9109 $9,774.78 (mín. $950, lun 23 nov) y Home Depot **8700 $0 (saldo a favor $1,143.14). AmEx **42005 $32,622.68 (sáb 31 oct). Suma de las 13 para no generar intereses: $256,981.99 (el archivo no trae el total ni el sobrante calculados en esta lectura). Siguen en la hoja PENDIENTES: Santander LikeU **8728, Scotia Travel **9387, Aeroméxico **6603, Mercado Pago y Banamex Platinum **3494. <a href=\"https://drive.google.com/file/d/1HrxPwYc1u6PqGWiWJ2MTnhYHNAssPeT5/view\" target=\"_blank\" rel=\"noopener\">abrir Control oct ↗</a>"
-};
-
-/* 🔁 SUSCRIPCIONES — mensual:true = cobro mensual confirmado (entra al total/mes) */
 const SUSCRIPCIONES = [
-{ id:"u-xai-ultra", servicio:"X / Grok Ultra (xAI · Stripe)", monto:3899, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"15 dic", nota:"RENOVÓ dom 15 nov 4:59 PM: recibo Grok xAI #1432-6527 por MXN $3,899.00 (periodo 15 nov – 15 dic 2026; factura E56508FCDC)", gmail:GM("1a1e170591d1a621","1a1e170591d1a621"), link:G("1a1e170591d1a621") },
-{ id:"u-disney-plus", servicio:"Disney+ (PayPal · TDC Scotiabank 1586)", monto:2839, moneda:"MXN", cadencia:"s/d (probable anual)", mensual:false, proxima:"s/d", nota:"NUEVO cargo mié 18 nov 3:48 AM: Scotiabank TDC 1586 $2,839.00 «PAYPAL *DISNEYPLUS» (alerta Hotmail) · PayPal recibo 3:49 AM «pago a WDC (Mexico) S. de R…» $2,839.00 MXN (Gmail mau5588). Monto alto: confirma si es plan anual / si lo reconoces", gmail:GM("1a1ee0f70284426c","1a1ee0f70284426c"), link:G("1a1ee0f70284426c") },
-{ id:"u-tesla-fsd", servicio:"Tesla Full Self-Driving (Supervisado) · Model Y", monto:2299, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"16 dic", nota:"RENOVÓ lun 16 nov 4:48 PM (confirmación Tesla en Hotmail: periodo 16 nov–16 dic) · antes: aviso Tesla mié 11 nov 6:03 AM: renueva automático 16 nov, MXN $2,299/mes, tarjeta terminación 9516", gmail:GM("1a1ca7e0c9e5f866","1a1ca7e0c9e5f866"), link:G("1a1ca7e0c9e5f866") },
-{ id:"u-grok",    servicio:"SuperGrok Plus (Apple)",       monto:1999, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"27 oct", nota:"factura 27 sep", gmail:GM("1a0e32be96f3f9fc","1a0e32be96f3f9fc"), link:G("1a0e32be96f3f9fc") },
-{ id:"u-fitia-premium", servicio:"Fitia Premium (Apple)", monto:749, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"4 ene 2027", nota:"Confirmada vie 1 ene 3:27 PM: prueba gratis 3 días desde el 1 ene 2027; se renueva a $749.00 al año a partir del 4 ene 2027. Cancela un día antes si no la quieres.", gmail:GM("1a2d327076c4e439","1a2d327076c4e439"), link:G("1a2d327076c4e439") },
-{ id:"u-chatgpt", servicio:"ChatGPT Pro 100 (Apple)",      monto:1989, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 ene 2027", nota:"cobrado sáb 7 nov ~4:35 AM PayPal $1,989 MXN → Apple; recibo Apple Hotmail/Gmail ~9:40 AM Order MVS3DKW2S6 ChatGPT Pro 100 (Monthly) Renews 7 December 2026 $1,989.00 · próxima 7 dic", gmail:GM("1a1b593939381532","1a1b593939381532"), link:G("1a1b593939381532") },
-{ id:"u-claude-max", servicio:"Claude Max (Anthropic · Stripe)", monto:1862.97, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"8 ene 2027", nota:"RENOVÓ mar 8 dic: recibo Anthropic #2471-3910-6551 por $100.00 USD, pagado con tarjeta ••••1586 (periodo 8 dic 2026 – 8 ene 2027). Antes: renovó dom 8 nov, recibo Anthropic #2686-6144-9335 12:57 PM por $100.00 USD (periodo 8 nov – 8 dic) — antes era Max 20x $200 USD, ahora cobra la mitad · Scotiabank: cargo automático $1,862.97 MXN «ANTHROPIC* CLAUDE SUB» TDC terminación 1586 (alerta 12:56 PM)", gmail:GM("1a1bc85f58117fa5","1a1bc85f58117fa5"), link:G("1a1bc85f58117fa5") },
-{ id:"u-casa-yttv", servicio:"YouTube TV Base Plan (casamendicutiensenat)", monto:1505, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d", nota:"$82.99 USD ≈ $1,505 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · precio desde ene 2025 (aviso 12 dic 2024); sigue recibiendo mails de miembro (sep–oct 2026); sin recibo reciente con monto", gmail:GMCASA("193bb62805507d28","193bb62805507d28"), link:GCASA("193bb62805507d28") },
-{ id:"u-nso",     servicio:"Nintendo Switch Online + Expansion (familiar)", monto:1489.37, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"fin de periodo s/d", nota:"$79.99 USD × FIX 18.6192 ≈ $1,489.37 MXN · para apagar la renovación: antes del 28 oct, 10:50 PM Mérida", gmail:GM("1a0eb83b72491e35","1a0eb83b72491e35"), link:G("1a0eb83b72491e35") },
-{ id:"u-imprint-apple", servicio:"Imprint: Visual Micro Learning Family (Apple yearly)", monto:1399, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"20 nov (vence)", nota:"NUEVA · Apple avisó jue 5 nov 3:46 PM: Yearly Family $1,399.00/año vence 20 nov — renovar o dejar expirar", gmail:GM("1a1adaddc10d6c20","1a1adaddc10d6c20"), link:G("1a1adaddc10d6c20") },
-{ id:"u-applecare-mini", servicio:"AppleCare+ Mac mini (acuerdo 279324622927)", monto:1049, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"s/d (se renueva anualmente)", nota:"NUEVA · Scotiabank TDC 1586 cargo automático $1,049.00 «APPLECARE MEX» mié 11 nov 12:16 PM · Apple Support 12:28 PM prueba de cobertura (Mac mini, serie JV9MDW0NR2)", link:"https://outlook.live.com/mail/0/inbox" },
-{ id:"u-scrypted-nvr", servicio:"Scrypted NVR Camera License (Stripe · TDC Scotiabank 1586)", monto:824.38, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"9 dic 2027", nota:"NUEVO cargo mié 9 dic ~8:33 PM al terminar la prueba: recibo Scrypted #2085-7779 por $40.00 USD (cobrado MXN $824.38, 1 USD = 20.6095; licencia 4 cámaras, 9 dic 2026 – 9 dic 2027) · Scotiabank alerta «SCRYPTED* TRIAL OVER» $824.38 · si no la querías, cancela/pide reembolso a billing@scrypted.app", gmail:GM("1a25e05ed3f7c3fe","1a25e05ed3f7c3fe"), link:G("1a25e05ed3f7c3fe") },
-{ id:"u-applecare-watch", servicio:"AppleCare+ Apple Watch Ultra 4 (acuerdo 279324622555)", monto:799, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"s/d (se renueva anualmente)", nota:"NUEVA · Scotiabank TDC 1586 cargo automático $799.00 «APPLECARE MEX» mié 11 nov 12:17 PM · Apple Support 12:26 PM prueba de cobertura (Watch Ultra 4, serie DWV33V6423)", link:"https://outlook.live.com/mail/0/inbox" },
-{ id:"u-casa-one", servicio:"Apple One Premium (casamendicutiensenat)", monto:724, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"13 dic", nota:"cobrado dom 15 nov, 3:38 PM: PayPal $43.03 USD a Apple Services (casa) · antes: cobrado mar 13 oct, 2:38 PM: $43.03 USD con impuestos (recibo PayPal) · $39.95 USD ≈ $724 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · recibo 13 sep $39.95 + impuestos ≈$43.03 PayPal · distinta de Apple One Premier MXN", gmail:GMCASA("1a136fcda944df63","1a136fcda944df63"), link:GCASA("1a136fcda944df63") },
-{ id:"u-netflix", servicio:"Netflix (PayPal)",             monto:651.28,moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d", nota:"$34.98 USD × FIX 18.6192 ≈ $651.28 MXN · cobrado jue 12 nov 3:31 AM (PayPal, Id. 0FT056031C481291J); antes 12 sep", gmail:GM("1a094bc736f9b8c2","1a094bc736f9b8c2"), link:G("1a094bc736f9b8c2") },
-{ id:"u-alarmy", servicio:"Alarmy Pro (Apple · Hotmail)", monto:599, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"28 nov (vence)", nota:"NUEVA · Apple avisó vie 13 nov 7:52 PM (Hotmail): Alarmy Pro (1 año) $599.00/año vence el 28 de noviembre" },
-{ id:"u-gplay-2ndphone", servicio:"2nd Phone Number Premium (Google Play)", monto:589, moneda:"MXN", cadencia:"trimestral", mensual:false, proxima:"7 dic 2026", nota:"Google Play recordatorio vie 6 ~12:11 PM: renovación auto 7 dic 2026 · Phone Number Premium Plan", gmail:GM("1a1b20e9280ec184","1a1b20e9280ec184"), link:G("1a1b20e9280ec184") },
-{ id:"u-casa-weather", servicio:"Weather Live / Tiempo En Vivo Pronóstico (Apple · casamendicutiensenat)", monto:544, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"3 sep 2027", nota:"$29.99 USD ≈ $544 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · renovó 5 sep 2026 (recibo Apple)", gmail:GMCASA("1a072f1039a5a508","1a072f1039a5a508"), link:GCASA("1a072f1039a5a508") },
-{ id:"u-one",     servicio:"Apple One Premier",            monto:529,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"19 ene 2027", nota:"Recibo Apple sáb 19 dic 3:35 PM (pedido MVS3JJ7Z29): Apple One Premium (mensual) $529.00, se renovará el 19 de enero de 2027. RENOVÓ sáb 19 dic ~10:40 AM: PayPal $529.00 MXN a Apple Services LATAM (recibo Gmail 1a28f2d6dc6c6a07). Antes: cobrado jue 19 nov ~10:40 AM PayPal $529 (recibo Gmail 1a1f4adf5c72a6c0)", gmail:GM("1a1f4adf5c72a6c0","1a1f4adf5c72a6c0"), link:G("1a1f4adf5c72a6c0") },
-{ id:"u-icloud6", servicio:"iCloud+ 6 TB",                 monto:499,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"21 ene 2027", nota:"RENOVÓ lun 21 dic: recibo de Apple 8:19 PM (pedido MVS3JQ7YYS) iCloud+ con 6 TB (mensual) $499.00 vía PayPal; se renovará el 21 de enero de 2027 · antes: Apple avisó lun 16 nov 12:00 AM (Mérida): se renueva $499.00 el 21 nov; subiste de plan el 21 sep", gmail:GM("1a29ab7070b79d3a","1a29b8c454ef3bd5"), link:G("1a29ab7070b79d3a") },
-{ id:"u-casa-uv", servicio:"UV Index Widget Worldwide Pro (Apple · casamendicutiensenat)", monto:453, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"21 ago 2027", nota:"$24.99 USD ≈ $453 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · renovó 23 ago 2026 (recibo Apple)", gmail:GMCASA("1a02fc8abcb83e04","1a02fc8abcb83e04"), link:GCASA("1a02fc8abcb83e04") },
-{ id:"u-apple-bill-449-1116", servicio:"Cargo Apple.com/BILL (sin recibo que lo identifique)", monto:449, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"Scotiabank TDC ••••1586 cargo $449.00 en APPLE.COM/BILL lun 16 nov 12:02 AM (alerta Hotmail + copia Gmail). No llegó un recibo de Apple por $449; a esa hora solo hay: Whitepaper.mx $265 (compra 15 nov), Ultra Successful prueba gratis 1 semana (renueva $265 el 22 nov), e iCloud+ 6 TB aviso de renovación $499 el 21 nov. No es el Apple One Premier (ese está en $529 y renueva el 19 nov).", gmail:GM("1a1e2f2db23bdc20","1a1e2f2db23bdc20"), outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACaYK4pQAAAA="), link:G("1a1e2f2db23bdc20") },
-{ id:"u-loora",   servicio:"Loora AI (cuenta Apple ige.carrillopalma)", monto:399, moneda:"MXN", cadencia:"mensual", mensual:false, proxima:"20 nov", nota:"Apple avisó dom 15 nov 11:41 AM: Loora AI Monthly $399.00/mes, renueva 20 nov (cuenta Apple ige.carrillopalma)", gmail:GM("1a0c068dcfdcfa11","1a0c2413aa41d07d"), link:G("1a0c068dcfdcfa11") },
-{ id:"u-vogue-apple", servicio:"Vogue – Yearly Subscription (Apple · Hotmail)", monto:399, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"5 dic", nota:"Apple avisó lun 30 nov 12:46 PM: se renueva automáticamente el 05/12/2026 por $399.00/año. Para evitar el cargo, cancelar al menos un día antes.", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA") },
-{ id:"u-casa-peacock", servicio:"Peacock Premium Plus (Google Play · casamendicutiensenat)", monto:396.82, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"28 ene 2027", nota:"RENOVÓ dom 27 dic 8:09 PM Mérida (recibo Google Play, fecha del recibo 28 dic 2:09 AM GMT): Peacock Premium Plus $19.99 USD/mes ≈ $396.82 MXN con FIX Banxico 19.851 del 24 dic · Amex-2005 · orden GPA.3322-5730-7593-43876..53 · casamendicutiensenat@gmail.com", gmail:GMCASA("1a2ba6925dc7ae7c","1a2ba6925dc7ae7c"), link:GCASA("1a2ba6925dc7ae7c") },
-{ id:"u-casa-chatgpt", servicio:"ChatGPT Plus (Apple · casamendicutiensenat)", monto:398, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"28 ene 2027", nota:"$19.99 USD ≈ $398 MXN · FIX Banxico $19.8885 (29 dic) · RENOVÓ mié 30 dic: PayPal $19.99 USD a Apple Services 3:21 AM (Gmail casa 1a2c6414541f85b6) y recibo Apple 7:23 AM Order MQFJ33GDJZ «ChatGPT Plus (mensual) Se renovará el enero 28, 2027» · no confundir con ChatGPT Pro 100 $1,989 que renueva el 7 ene", gmail:GMCASA("1a2c71eb11affce7","1a2c71eb11affce7"), link:GCASA("1a2c71eb11affce7") },
-{ id:"u-healthsync", servicio:"Health Sync license for Withings (AppyHapps · Google Play)", monto:371.05, moneda:"MXN", cadencia:"trimestral", mensual:false, proxima:"~17 feb 2027", nota:"RENOVÓ HOY mar 17 nov 1:28 PM: recibo Google Play GPA.3341-3518-3357-34659..0 por $20.00/3 meses (IVA $2.76 incl.; el recibo no indica moneda: se tomó USD × FIX 18.5525 ≈ $371.05 MXN) · Mastercard-1894", gmail:GM("1a1eafb90bedf0d9","1a1eafb90bedf0d9"), link:G("1a1eafb90bedf0d9") },
-
-  { id:"u-grokbot-apple-1208", servicio:"Grok Bot Premium (Apple · X Corp.)", monto:355, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"8 ene 2027", nota:"NUEVA · Apple confirmó mar 8 dic 6:26 PM (Gmail mau5588): oferta $355.00 durante 1 mes desde 08/12/2026; precio de renovación $709.00 al mes a partir del 08/01/2027 · recordatorio Apple jue 24 dic 3:59 PM (Gmail mau5588 y Hotmail): Premium (1 mes) $709.00/mes vence el 8 de enero · Apple «Tu compra reciente» 6:31 PM: compra de Grok Bot en un dispositivo no usado antes", gmail:GM("1a2583194c49fe45","1a258361563e5630"), link:G("1a2583194c49fe45") },
-{ id:"u-casa-max", servicio:"HBO Max Standard (Google Play · casamendicutiensenat)", monto:341.46, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"17 dic", nota:"RENOVÓ ayer mar 17 nov 3:59 PM: $18.49 USD × FIX Banxico 18.4677 ≈ $341.46 MXN · casamendicutiensenat@gmail.com · recibo Google Play + PayPal $18.49 USD (id 7VD433085E5965525) · paga con PayPal mau5588@gmail.com · antes 17 oct", gmail:GMCASA("1a1eb85a91853f5c","1a1eb85a91853f5c"), link:GCASA("1a1eb85a91853f5c") },
-{ id:"u-casa-hulu", servicio:"Hulu + Disney+ + Starz (PayPal · casamendicutiensenat)", monto:330, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"21 ene 2027", nota:"COBRÓ lun 21 dic 8:08 AM: recibo PayPal (casamendicutiensenat) $18.22 USD a AMEX ••1015 (PAYPAL *HULU). $18.22 USD ≈ $330 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · cobro 21 sep $18.22 (Hulu/Disney+/Starz line items); mes anterior $15.87", gmail:GMCASA("1a0c44c604a8b54c","1a0c44c604a8b54c"), link:GCASA("1a0c44c604a8b54c") },
-{ id:"u-jefit", servicio:"JEFIT Elite (Google Play · PayPal)", monto:299, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"8 dic", nota:"renovó HOY dom 8 nov, 9:00 AM Google Play + PayPal $299.00 MXN (GPA.3366-6745-7951-40273..47, IVA $41.24, PayPal txn 476179696G1236015) · próxima 8 dic", gmail:GM("1a1bbad3f1561e0c","1a1bbad3f1561e0c"), link:G("1a1bbad3f1561e0c") },
-{ id:"u-lumo",    servicio:"Lumosity Premium (Apple)",     monto:299,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"10 nov (vence, sin renovación automática)", nota:"Apple avisó el 25 oct que vence el 10 nov", gmail:GM("1a174a36cfbb0bab","1a174a36cfbb0bab"), link:G("1a174a36cfbb0bab") },
-{ id:"u-windy",   servicio:"Windy Premium (Apple)",        monto:299,  moneda:"MXN", cadencia:"anual", mensual:false, proxima:"24 sep 2027", nota:"renovó 24 sep", gmail:GM("1a0d575d3f9bd4e5","1a0d575d3f9bd4e5"), link:G("1a0d575d3f9bd4e5") },
-{ id:"u-dancehit", servicio:"DanceHit: Bailes con IA Weekly (Apple · ige.carrillopalma)", monto:299, moneda:"MXN", cadencia:"semanal", mensual:false, proxima:"25 nov", nota:"Apple recibo mié 18 nov 3:28 PM (Hotmail, pedido MNY6Z1TVN2, DanceHit Subscriptions Weekly; cuenta ige.carrillopalma): cobro semanal renovado; próximo ~25 nov (monto exacto en el recibo; vigente $299/sem) · antes: Apple avisó vie 13 nov 11:40 AM (Hotmail): se renueva desde 18/11/2026 por $299.00/semana (antes $99.00). · $99.00 MXN/semana · Apple renovación 7:40 PM (desde 04/11/2026) + factura 4 nov pedido MNY6Y7KGZD · cuenta ige.carrillopalma · se renovará mié 11 nov · dirigido a Rodolfo", gmail:GM("1a1ae83afbf5df0e","1a1ae83afbf5df0e"), link:G("1a1ae83afbf5df0e") },
-{ id:"u-substack-whitepaper", servicio:"Substack Whitepaper.mx (Apple · Hotmail)", monto:265, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"15 dic", nota:"Sigue vigente. Apple recordó lun 30 nov 12:46 PM (Hotmail) que Whitepaper.mx (Monthly) $265.00/mes vence el 15 de diciembre. Para renovar u obtener detalles, revisar la suscripción en Apple. Alta: Apple confirmó lun 16 nov ~12:00 AM (Mérida).", gmail:GM("1a1e2e22802ff36f","1a1e2e22802ff36f"), link:G("1a1e2e22802ff36f") },
-{ id:"u-substack-ultra", servicio:"Substack Ultra Successful (Apple · Hotmail)", monto:265, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"22 ene 2027", nota:"RENOVÓ mar 22 dic: alerta ScotiaWeb 3:58 PM, cargo automático $265.00 en APPLE.COM/BILL con TDC terminación 1586 (la renovación prevista para el 22/12/2026). Recibo de Apple mar 22 dic 9:42 PM: Substack Ultra Successful (mensual) $265.00, Visa ••••1586, pedido MVS3JTJ5GS; se renueva el 22/01/2027. Cobro anterior: dom 22 nov, recibo Apple 10:57 PM por $265.00, pedido MVS3G0TYBH. Próxima renovación mensual: 22 ene 2027.", gmail:GM("1a206c46029314df","1a206c46029314df"), link:G("1a206c46029314df") },
-{ id:"u-casa-paramount", servicio:"Paramount+ Premium (Google Play · casamendicutiensenat)", monto:278, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"25 ene", nota:"RENOVÓ vie 25 dic 10:50 PM Mérida (11:50 PM EST): recibo Google Play, Paramount+ Premium $13.99 USD/mes ≈ $278 MXN (FIX Banxico 24 dic $19.851), Amex-2005 · casamendicutiensenat@gmail.com · antes renovó 26 sep", gmail:GMCASA("1a2b0afe393a4f6b","1a2b0afe393a4f6b"), link:GCASA("1a2b0afe393a4f6b") },
-{ id:"u-starlink", servicio:"Starlink (Hotmail)", monto:255, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"13 dic", nota:"Starlink avisó jue 12 nov 9:39 PM: pago automático programado 13 nov, saldo MXN 255.00 (periodo 13 nov – 12 dic)", link:"https://outlook.live.com/mail/0/inbox" },
-{ id:"u-soundiiz", servicio:"Soundiiz Premium (PayPal)", monto:4.50, moneda:"EUR", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"COBRÓ jue 31 dic 2026, 8:48 PM vía PayPal: €4.50 EUR (Soundiiz Premium Subscription).", gmail:GM("1a2cf25ca943f0ef","1a2cf25ca943f0ef"), link:G("1a2cf25ca943f0ef") },
-{ id:"u-spotify", servicio:"Spotify (PayPal)",             monto:239,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"último cobro jue 31 dic 2026, 10:08 PM vía PayPal: $239.00 MXN (antes sáb 31 oct)", gmail:GM("1a2cf6f2cef0e19e","1a2cf6f2cef0e19e"), link:G("1a2cf6f2cef0e19e") },
-{ id:"u-hbomax", servicio:"HBO Max Estándar (Prime Video Channels · Hotmail)", monto:239, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"22 nov", nota:"NUEVA · aviso Prime Video dom 15 nov 9:22 PM: renueva automático dom 22 nov 2026 por $239.00 MXN/mes; cancelable en primevideo.com/settings/channels antes de esa fecha", gmail:GM("1a1e26123d678968","1a1e26123d678968"), link:G("1a1e26123d678968") },
-{ id:"u-imprint", servicio:"Imprint: Learn Visually (Google Play · Polywise)", monto:229, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"cobrado sáb 7 nov ~4:41 PM EST Google Play $229/mes (GPA.3352-9941-8051-31002..33, IVA $31.59, Amex-1008) · ACTUALIZA pago: Google Play avisó 4:43 PM Amex-1008 vencida — actualizar método o se interrumpe", gmail:GM("1a1b82c7c431a8c1","1a1b82c7c431a8c1"), link:G("1a1b82c7c431a8c1") },
-{ id:"u-msgp",    servicio:"Microsoft 365 Family vía Google Play (PayPal)", monto:224.99, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"15 dic", nota:"RENOVÓ dom 15 nov 7:26 PM: recibo Google Play GPA.3348-6292-3729-73699..59 por $224.99/mes (incluye IVA $31.03), pagado con PayPal mau5588@gmail.com; PayPal a Google Payment $224.99 MXN (7:26 PM). Antes figuraba como $38.99 (promo/trial).", gmail:GM("1a1e1f675ecdbf56","1a1e1f675ecdbf56"), link:G("1a1e1f675ecdbf56") },
-{ id:"u-casa-ytpremium-1212", servicio:"YouTube Premium (Apple · casamendicutiensenat)", monto:209, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d (cobro vía Apple; sin recibo de Apple aún)", nota:"NUEVA · YouTube dio la bienvenida sáb 12 dic 9:10 AM (Gmail casamendicutiensenat): MX$209.00/mes más impuestos, facturado por Apple, pedido 590002964022990 · casamendicutiensenat@gmail.com", gmail:GMCASA("1a26acddb38a07bb","1a26acddb38a07bb"), link:GCASA("1a26acddb38a07bb") },
-{ id:"u-flightradar24-1219", servicio:"Flightradar24 Plan Silver (Apple · anual)", monto:199, moneda:"MXN", cadencia:"anual", mensual:false, proxima:"11 dic 2027", nota:"Recibo Apple sáb 19 dic 5:37 PM (pedido MVS3HS4LXW): Flightradar24 | Flight Tracker, Plan Silver anual $199.00, se renueva el 11/12/2027.", gmail:GM("1a290ab10ab40dcf","1a2903bbd9172fc5") },
-{ id:"u-with",    servicio:"Withings+ (Apple)",            monto:199,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 dic", nota:"Cobrado mié 11 nov: PayPal recibo $199.00 MXN a Apple Services LATAM (6 PM UTC = 12:15 PM Mérida); próxima renovación ~11 dic", gmail:GM("1a1adade468b12e4","1a1adade468b12e4"), link:G("1a1adade468b12e4") },
-{ id:"u-ultrahuman-max-1220", servicio:"Ultrahuman Max (Apple)", monto:199, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"20 ene 2027", nota:"NUEVA dom 20 dic 9:42 PM: Apple «Tu suscripción está confirmada» · oferta introductoria gratis por 1 mes desde el 20/12/2026 · renovación $199.00 al mes a partir del 20/01/2027 (se renueva sola hasta cancelar; cancelar al menos un día antes) · mismo día 9:42 PM Tesla avisó que diste acceso a Ultrahuman a tu cuenta de Tesla", gmail:GM("1a296b13f9475b88","1a296b13f9475b88"), link:G("1a296b13f9475b88") },
-{ id:"u-icloud2", servicio:"iCloud+ 2 TB (cuenta mendicuti@hotmail.com)", monto:179, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"20 ene 2027", nota:"Apple avisó sáb 14 nov 1:29 PM: renueva automático 20 nov por $179.00/mes (2 TB) · PayPal cobró $179.00 MXN a Apple Services LATAM dom 20 dic 5:29 AM (txn 8B4513205G331961C); el recibo no nombra el plan, el monto coincide con iCloud+ 2 TB · recibo de Apple dom 20 dic 6:44 PM: iCloud+ con 2 TB (mensual) $179.00, se renovará el 20 ene 2027", gmail:GM("1a1db88e6b9b9a15","1a1db88e6b9b9a15"), link:G("1a1db88e6b9b9a15") },
-{ id:"u-m365",    servicio:"Microsoft 365 Family (Apple)", monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"27 dic 2026", nota:"Apple avisó anteayer lun 21 dic 2:52 PM (Hotmail): Microsoft 365 Family (1 mes) $169.00/mes se renueva automáticamente el 27/12/2026. · Antes: Cobrado vie 6 nov ~9:09 AM Apple+PayPal $169 (parte del recibo $668 ORDER MVS3BJM7FX; el resto $499 fue Super Chat IAP) · renovó 27 nov 2026", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAAQYgAA"), gmail:GM("1a1b167eb2284c7c","1a1b167eb2284c7c"), link:G("1a1b167eb2284c7c") },
-{ id:"u-ytm",     servicio:"YouTube Music Premium (Apple)",monto:169,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"7 dic", nota:"⚠ sáb 12 dic 3:23 PM: Apple emitió una NOTA DE CRÉDITO (reembolso) de -$147.19 MXN por «YouTube Music (mensual)» (Hotmail, pedido MVS3HF4W7Zr1) y PayPal registró hoy 12:48 PM un pago de $19.00 a Apple Services LATAM (Id. 8GA89106DX227124S; concepto no indicado) · el mismo día se activó YouTube Premium en casamendicutiensenat · ya no asumas el cobro del 7 dic como vigente · antes: cobrado sáb 7 nov ~11:02 AM PayPal $169 MXN → Apple Services LATAM (Id. 3V2232889H986533X); recibo Apple oficial 5:01 PM Order MVS3DLJ2LH Document 772215901909 Renews 7 December 2026 $169.00; próxima 7 dic · antes cobrado 7 oct", gmail:GM("1a1b6f618417c19e","1a1b593939381532"), link:G("1a1b6f618417c19e") },
-{ id:"u-scribd",  servicio:"Scribd (PayPal)",              monto:149,  moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"13 dic (aprox., mensual)", nota:"último cobro vie 13 nov 1:30 PM ($149.00 MXN, recibo PayPal Id. 0JG6782453507683J); antes 13 oct y 13 sep", gmail:GM("1a1d663724476281","1a1d663724476281"), link:G("1a1d663724476281") },
-{ id:"u-tesla-conect", servicio:"Tesla Conectividad Premium (Model Y)", monto:149, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"18 dic", nota:"RENOVÓ mié 18 nov 4:48 PM (correo Tesla Hotmail): periodo 18 nov–18 dic, $149/mes sin impuestos, tarjeta terminación 9516 · antes: Tesla avisó vie 13 nov 6:02 AM que renueva en 5 días (18 nov) · renovada dom 18 oct, 4:48 PM (correo Tesla): periodo 18 oct–18 nov, $149/mes sin impuestos, tarjeta terminación 9516", gmail:GM("1a13523ff4701419","1a13523ff4701419"), link:G("1a13523ff4701419") },
-{ id:"u-primev-paramount", servicio:"Paramount+ (canal Prime Video · Hotmail)", monto:149, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"18 dic", nota:"Aviso de Prime Video vie 11 dic 9:02 PM (Hotmail): Paramount+ se renovará el 18 dic 2026 por un mes más, 149,00 MXN (antes aviso 11 nov)", link:"https://outlook.live.com/mail/0/inbox" },
-{ id:"u-netflix-extra", servicio:"Netflix miembro extra (PayPal)", monto:142.62,moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d", nota:"$7.66 USD × FIX 18.6192 ≈ $142.62 MXN · autorizado jue 19 nov 8:58 PM (PayPal); cupo de miembro extra", gmail:GM("1a1f6e49e8063ad3","1a1f6e49e8063ad3"), link:G("1a1f6e49e8063ad3") },
-{ id:"u-oura",    servicio:"Oura (PayPal)",                monto:135,  moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"6 ene 2027", nota:"Oura avisó dom 27 dic 7:31 AM (Gmail mau5588 + Hotmail): el 6 de enero de 2027 se procesará el pago de $135.00 MXN (más impuestos) de la siguiente cuota mensual (6 ene – 5 feb 2027); para evitarlo, cancelar al menos un día antes en el Centro de Suscripciones. Antes: cobrado vie 6 nov 4:29 AM PayPal $135.00 MXN (txn 32W51808T6741321A)", gmail:GM("1a1b06851705a44b","1a1b06851705a44b"), link:G("1a1b06851705a44b") },
-{ id:"u-substack", servicio:"Substack “Predictive History” (Apple)", monto:135, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"12 ene 2027", nota:"RENOVÓ sáb 19 dic: recibo Apple 5:37 PM (pedido MVS3HS4LXW, total $543.00 con Flightradar24 y YouTube Premium): Substack Predictive History (mensual) $135.00, se renueva el 12/01/2027 · Apple Hotmail renovación vie 6 nov ~3:47 PM: Predictive History Monthly $135.00/mes renueva desde 12 nov 2026 — cancela ≥1 día antes si no · aviso previo era 12 oct", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAA1pgAA"), gmail:GM("1a1109d681b2f2eb","1a1109d681b2f2eb"), link:G("1a1109d681b2f2eb") },
-{ id:"u-gopro-quik-1221", servicio:"GoPro Quik (Apple · cuenta ige.carrillopalma)", monto:129, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"12 ene 2027", nota:"Cobrado lun 21 dic 4:26 PM: recibo de Apple (pedido MNY72YVF3N, total $168.00) · Subscribe to GoPro (mensual) $129.00, se renueva el 12/01/2027 · pagado con PayPal", gmail:GM("1a29ab7070b79d3a","1a29ab7070b79d3a"), link:G("1a29ab7070b79d3a") },
-{ id:"u-hayu",    servicio:"Hayu (PayPal)",                monto:52.99,moneda:"GBP", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"cobro 9 sep", gmail:GM("1a0884f3ca7d2e70","1a0884f3ca7d2e70"), link:G("1a0884f3ca7d2e70") },
-{ id:"u-yt-chapucero", servicio:"YouTube: Membresía de El Chapucero (Apple)", monto:89, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"28 ene 2027", nota:"NUEVA · Apple confirmó lun 28 dic 10:50 PM (Hotmail) la Membresía de El Chapucero, plan Plata, $89.00/mes; compra 28/12/2026; se renueva sola desde el 28/01/2027. YouTube avisó lo mismo a las 10:49 PM (Gmail mau5588).", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgSw7wAA"), gmail:GM("1a2c021fbe5a1e29","1a2c021fbe5a1e29"), link:"https://outlook.live.com/mail/0/inbox" },
-{ id:"u-ytmember", servicio:"YouTube: Membresía de Diego Ruzzarin (Apple)", monto:49, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"15 ene 2027", nota:"RENOVÓ sáb 19 dic 3:37 PM: recibo Apple (Gmail mau5588/Hotmail, pedido MVS3J3FLB8) Membresía de Diego Ruzzarin «Capital Humano 1 (Mensual)» $49.00 vía PayPal; se renueva el 15/01/2027. Antes: aviso de renovación de Apple mié 9 dic, 6:26 PM (renueva el 15 dic, $49/mes) · cancélala en Ajustes › Suscripciones si ya no la quieres", gmail:GM("1a12165d491aa26c","1a12165d491aa26c"), link:G("1a12165d491aa26c") },
-{ id:"u-g100",    servicio:"Google 100 GB (cuenta Apple ige.carrillopalma)", monto:39, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"21 ene 2027", nota:"RENOVÓ lun 21 dic 4:26 PM: recibo de Apple (pedido MNY72YVF3N, total $168.00 con GoPro Quik) · 100 GB (mensual) $39.00, se renueva el 21/01/2027 (cuenta Apple ige.carrillopalma, pagado con PayPal) · antes: Apple avisó lun 16 nov 11:41 AM (correo Gmail): Google 100 GB por mes $39.00/mes se renueva el 21/11/2026 (cuenta Apple ige.carrillopalma) · PayPal pagó $39.00 MXN a Google sáb 14 nov 1:04 PM (Id. 3VS50842U3214721U); el recibo no dice producto, probable este plan · antes: factura 1 oct", gmail:GM("1a1db7281943319e","1a1db7281943319e"), link:G("1a1db7281943319e") },
-{ id:"u-m365-basic-gplay", servicio:"Microsoft 365 Basic (OneDrive) vía Google Play (PayPal)", monto:38.99, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"s/d (mensual; el recibo no da la próxima fecha)", nota:"RENOVÓ ayer vie 25 dic 7:20 PM: recibo Google Play GPA.3379-4187-1707-08003..62 «Microsoft 365 Basic Subscription - Monthly (Microsoft OneDrive)» $38.99/mes (incluye IVA $5.38), pagado con PayPal mau5588@gmail.com; PayPal a Google $38.99 MXN 7:20 PM. Distinta de Microsoft 365 Family vía Google Play ($224.99).", gmail:GM("1a2afef5cf1c65a3","1a2afef5cf1c65a3"), link:G("1a2afef5cf1c65a3") },
-{ id:"u-instagram-plus", servicio:"Instagram Plus (Apple · Eduardo)", monto:39, moneda:"MXN", cadencia:"mensual", mensual:true, proxima:"11 ene", nota:"Apple cobró vie 11 dic 5:53 PM: Instagram Plus (Mensual) $39.00 vía PayPal · se renueva el 11/01/2027 · eduardo.mendicuti@icloud.com", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn--ZgAAA"), gmail:GM("1a1ae83afbf5df0e","1a1ae9ba665816a0"), link:G("1a1ae9ba665816a0") },
-{ id:"u-ipv",     servicio:"IPVanish VPN (PayPal)",        monto:4.49, moneda:"USD", cadencia:"mensual", mensual:true, proxima:"lun 1 feb 2027", nota:"cobrado hoy vie 1 ene 2027 ($4.49 USD por PayPal, 9:33 PM)", gmail:GM("1a2d476128d72e5c","1a2d476128d72e5c"), link:G("1a2d476128d72e5c") },
-{ id:"u-audible", servicio:"Audible",                      monto:null, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"aviso de renovación automática 4 oct", gmail:GM("1a1078ad6b716a07","1a1078ad6b716a07"), link:G("1a1078ad6b716a07") },
-{ id:"u-norton",  servicio:"Norton vía Google Play",       monto:null, moneda:"MXN", cadencia:"s/d", mensual:false, proxima:"s/d", nota:"renovó 23 sep", gmail:GM("1a0d0066d793e6f8","1a0d0066d793e6f8"), link:G("1a0d0066d793e6f8") }
-
+ {
+  "id": "u-xai-ultra",
+  "servicio": "X / Grok Ultra (xAI · Stripe)",
+  "monto": 3899,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "15 dic",
+  "nota": "RENOVÓ dom 15 nov 4:59 PM: recibo Grok xAI #1432-6527 por MXN $3,899.00 (periodo 15 nov – 15 dic 2026; factura E56508FCDC)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1e170591d1a621",
+   "messageId": "1a1e170591d1a621"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1e170591d1a621"
+ },
+ {
+  "id": "u-disney-plus",
+  "servicio": "Disney+ (PayPal · TDC Scotiabank 1586)",
+  "monto": 2839,
+  "moneda": "MXN",
+  "cadencia": "s/d (probable anual)",
+  "mensual": false,
+  "proxima": "s/d",
+  "nota": "NUEVO cargo mié 18 nov 3:48 AM: Scotiabank TDC 1586 $2,839.00 «PAYPAL *DISNEYPLUS» (alerta Hotmail) · PayPal recibo 3:49 AM «pago a WDC (Mexico) S. de R…» $2,839.00 MXN (Gmail mau5588). Monto alto: confirma si es plan anual / si lo reconoces",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1ee0f70284426c",
+   "messageId": "1a1ee0f70284426c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1ee0f70284426c"
+ },
+ {
+  "id": "u-tesla-fsd",
+  "servicio": "Tesla Full Self-Driving (Supervisado) · Model Y",
+  "monto": 2299,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "16 dic",
+  "nota": "RENOVÓ lun 16 nov 4:48 PM (confirmación Tesla en Hotmail: periodo 16 nov–16 dic) · antes: aviso Tesla mié 11 nov 6:03 AM: renueva automático 16 nov, MXN $2,299/mes, tarjeta terminación 9516",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1ca7e0c9e5f866",
+   "messageId": "1a1ca7e0c9e5f866"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1ca7e0c9e5f866"
+ },
+ {
+  "id": "u-grok",
+  "servicio": "SuperGrok Plus (Apple)",
+  "monto": 1999,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "27 oct",
+  "nota": "factura 27 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0e32be96f3f9fc",
+   "messageId": "1a0e32be96f3f9fc"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0e32be96f3f9fc"
+ },
+ {
+  "id": "u-chatgpt",
+  "servicio": "ChatGPT Pro 100 (Apple)",
+  "monto": 1989,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "7 ene 2027",
+  "nota": "cobrado sáb 7 nov ~4:35 AM PayPal $1,989 MXN → Apple; recibo Apple Hotmail/Gmail ~9:40 AM Order MVS3DKW2S6 ChatGPT Pro 100 (Monthly) Renews 7 December 2026 $1,989.00 · próxima 7 dic",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b593939381532",
+   "messageId": "1a1b593939381532"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b593939381532"
+ },
+ {
+  "id": "u-claude-max",
+  "servicio": "Claude Max (Anthropic · Stripe)",
+  "monto": 1862.97,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "8 ene 2027",
+  "nota": "RENOVÓ mar 8 dic: recibo Anthropic #2471-3910-6551 por $100.00 USD, pagado con tarjeta ••••1586 (periodo 8 dic 2026 – 8 ene 2027). Antes: renovó dom 8 nov, recibo Anthropic #2686-6144-9335 12:57 PM por $100.00 USD (periodo 8 nov – 8 dic) — antes era Max 20x $200 USD, ahora cobra la mitad · Scotiabank: cargo automático $1,862.97 MXN «ANTHROPIC* CLAUDE SUB» TDC terminación 1586 (alerta 12:56 PM)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1bc85f58117fa5",
+   "messageId": "1a1bc85f58117fa5"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1bc85f58117fa5"
+ },
+ {
+  "id": "u-casa-yttv",
+  "servicio": "YouTube TV Base Plan (casamendicutiensenat)",
+  "monto": 1505,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "s/d",
+  "nota": "$82.99 USD ≈ $1,505 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · precio desde ene 2025 (aviso 12 dic 2024); sigue recibiendo mails de miembro (sep–oct 2026); sin recibo reciente con monto",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "193bb62805507d28",
+   "messageId": "193bb62805507d28"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/193bb62805507d28"
+ },
+ {
+  "id": "u-nso",
+  "servicio": "Nintendo Switch Online + Expansion (familiar)",
+  "monto": 1489.37,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "fin de periodo s/d",
+  "nota": "$79.99 USD × FIX 18.6192 ≈ $1,489.37 MXN · para apagar la renovación: antes del 28 oct, 10:50 PM Mérida",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0eb83b72491e35",
+   "messageId": "1a0eb83b72491e35"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0eb83b72491e35"
+ },
+ {
+  "id": "u-imprint-apple",
+  "servicio": "Imprint: Visual Micro Learning Family (Apple yearly)",
+  "monto": 1399,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "20 nov (vence)",
+  "nota": "NUEVA · Apple avisó jue 5 nov 3:46 PM: Yearly Family $1,399.00/año vence 20 nov — renovar o dejar expirar",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1adaddc10d6c20",
+   "messageId": "1a1adaddc10d6c20"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1adaddc10d6c20"
+ },
+ {
+  "id": "u-applecare-mini",
+  "servicio": "AppleCare+ Mac mini (acuerdo 279324622927)",
+  "monto": 1049,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "s/d (se renueva anualmente)",
+  "nota": "NUEVA · Scotiabank TDC 1586 cargo automático $1,049.00 «APPLECARE MEX» mié 11 nov 12:16 PM · Apple Support 12:28 PM prueba de cobertura (Mac mini, serie JV9MDW0NR2)",
+  "link": "https://outlook.live.com/mail/0/inbox"
+ },
+ {
+  "id": "u-scrypted-nvr",
+  "servicio": "Scrypted NVR Camera License (Stripe · TDC Scotiabank 1586)",
+  "monto": 824.38,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "9 dic 2027",
+  "nota": "NUEVO cargo mié 9 dic ~8:33 PM al terminar la prueba: recibo Scrypted #2085-7779 por $40.00 USD (cobrado MXN $824.38, 1 USD = 20.6095; licencia 4 cámaras, 9 dic 2026 – 9 dic 2027) · Scotiabank alerta «SCRYPTED* TRIAL OVER» $824.38 · si no la querías, cancela/pide reembolso a billing@scrypted.app",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a25e05ed3f7c3fe",
+   "messageId": "1a25e05ed3f7c3fe"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a25e05ed3f7c3fe"
+ },
+ {
+  "id": "u-applecare-watch",
+  "servicio": "AppleCare+ Apple Watch Ultra 4 (acuerdo 279324622555)",
+  "monto": 799,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "s/d (se renueva anualmente)",
+  "nota": "NUEVA · Scotiabank TDC 1586 cargo automático $799.00 «APPLECARE MEX» mié 11 nov 12:17 PM · Apple Support 12:26 PM prueba de cobertura (Watch Ultra 4, serie DWV33V6423)",
+  "link": "https://outlook.live.com/mail/0/inbox"
+ },
+ {
+  "id": "u-fitia-premium",
+  "servicio": "Fitia Premium (Apple)",
+  "monto": 749,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "4 ene 2027",
+  "nota": "Confirmada vie 1 ene 3:27 PM: prueba gratis 3 días desde el 1 ene 2027; se renueva a $749.00 al año a partir del 4 ene 2027. Cancela un día antes si no la quieres.",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d327076c4e439",
+   "messageId": "1a2d327076c4e439"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d327076c4e439"
+ },
+ {
+  "id": "u-casa-one",
+  "servicio": "Apple One Premium (casamendicutiensenat)",
+  "monto": 724,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "13 dic",
+  "nota": "cobrado dom 15 nov, 3:38 PM: PayPal $43.03 USD a Apple Services (casa) · antes: cobrado mar 13 oct, 2:38 PM: $43.03 USD con impuestos (recibo PayPal) · $39.95 USD ≈ $724 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · recibo 13 sep $39.95 + impuestos ≈$43.03 PayPal · distinta de Apple One Premier MXN",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a136fcda944df63",
+   "messageId": "1a136fcda944df63"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a136fcda944df63"
+ },
+ {
+  "id": "u-netflix",
+  "servicio": "Netflix (PayPal)",
+  "monto": 651.28,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "s/d",
+  "nota": "$34.98 USD × FIX 18.6192 ≈ $651.28 MXN · cobrado jue 12 nov 3:31 AM (PayPal, Id. 0FT056031C481291J); antes 12 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a094bc736f9b8c2",
+   "messageId": "1a094bc736f9b8c2"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a094bc736f9b8c2"
+ },
+ {
+  "id": "u-alarmy",
+  "servicio": "Alarmy Pro (Apple · Hotmail)",
+  "monto": 599,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "28 nov (vence)",
+  "nota": "NUEVA · Apple avisó vie 13 nov 7:52 PM (Hotmail): Alarmy Pro (1 año) $599.00/año vence el 28 de noviembre"
+ },
+ {
+  "id": "u-gplay-2ndphone",
+  "servicio": "2nd Phone Number Premium (Google Play)",
+  "monto": 589,
+  "moneda": "MXN",
+  "cadencia": "trimestral",
+  "mensual": false,
+  "proxima": "7 dic 2026",
+  "nota": "Google Play recordatorio vie 6 ~12:11 PM: renovación auto 7 dic 2026 · Phone Number Premium Plan",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b20e9280ec184",
+   "messageId": "1a1b20e9280ec184"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b20e9280ec184"
+ },
+ {
+  "id": "u-casa-weather",
+  "servicio": "Weather Live / Tiempo En Vivo Pronóstico (Apple · casamendicutiensenat)",
+  "monto": 544,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "3 sep 2027",
+  "nota": "$29.99 USD ≈ $544 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · renovó 5 sep 2026 (recibo Apple)",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a072f1039a5a508",
+   "messageId": "1a072f1039a5a508"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a072f1039a5a508"
+ },
+ {
+  "id": "u-one",
+  "servicio": "Apple One Premier",
+  "monto": 529,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "19 ene 2027",
+  "nota": "Recibo Apple sáb 19 dic 3:35 PM (pedido MVS3JJ7Z29): Apple One Premium (mensual) $529.00, se renovará el 19 de enero de 2027. RENOVÓ sáb 19 dic ~10:40 AM: PayPal $529.00 MXN a Apple Services LATAM (recibo Gmail 1a28f2d6dc6c6a07). Antes: cobrado jue 19 nov ~10:40 AM PayPal $529 (recibo Gmail 1a1f4adf5c72a6c0)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1f4adf5c72a6c0",
+   "messageId": "1a1f4adf5c72a6c0"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1f4adf5c72a6c0"
+ },
+ {
+  "id": "u-icloud6",
+  "servicio": "iCloud+ 6 TB",
+  "monto": 499,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "21 ene 2027",
+  "nota": "RENOVÓ lun 21 dic: recibo de Apple 8:19 PM (pedido MVS3JQ7YYS) iCloud+ con 6 TB (mensual) $499.00 vía PayPal; se renovará el 21 de enero de 2027 · antes: Apple avisó lun 16 nov 12:00 AM (Mérida): se renueva $499.00 el 21 nov; subiste de plan el 21 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a29ab7070b79d3a",
+   "messageId": "1a29b8c454ef3bd5"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a29ab7070b79d3a"
+ },
+ {
+  "id": "u-casa-uv",
+  "servicio": "UV Index Widget Worldwide Pro (Apple · casamendicutiensenat)",
+  "monto": 453,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "21 ago 2027",
+  "nota": "$24.99 USD ≈ $453 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · renovó 23 ago 2026 (recibo Apple)",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a02fc8abcb83e04",
+   "messageId": "1a02fc8abcb83e04"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a02fc8abcb83e04"
+ },
+ {
+  "id": "u-apple-bill-449-1116",
+  "servicio": "Cargo Apple.com/BILL (sin recibo que lo identifique)",
+  "monto": 449,
+  "moneda": "MXN",
+  "cadencia": "s/d",
+  "mensual": false,
+  "proxima": "s/d",
+  "nota": "Scotiabank TDC ••••1586 cargo $449.00 en APPLE.COM/BILL lun 16 nov 12:02 AM (alerta Hotmail + copia Gmail). No llegó un recibo de Apple por $449; a esa hora solo hay: Whitepaper.mx $265 (compra 15 nov), Ultra Successful prueba gratis 1 semana (renueva $265 el 22 nov), e iCloud+ 6 TB aviso de renovación $499 el 21 nov. No es el Apple One Premier (ese está en $529 y renueva el 19 nov).",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1e2f2db23bdc20",
+   "messageId": "1a1e2f2db23bdc20"
+  },
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACaYK4pQAAAA="
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1e2f2db23bdc20"
+ },
+ {
+  "id": "u-loora",
+  "servicio": "Loora AI (cuenta Apple ige.carrillopalma)",
+  "monto": 399,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": false,
+  "proxima": "20 nov",
+  "nota": "Apple avisó dom 15 nov 11:41 AM: Loora AI Monthly $399.00/mes, renueva 20 nov (cuenta Apple ige.carrillopalma)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0c068dcfdcfa11",
+   "messageId": "1a0c2413aa41d07d"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0c068dcfdcfa11"
+ },
+ {
+  "id": "u-vogue-apple",
+  "servicio": "Vogue – Yearly Subscription (Apple · Hotmail)",
+  "monto": 399,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "5 dic",
+  "nota": "Apple avisó lun 30 nov 12:46 PM: se renueva automáticamente el 05/12/2026 por $399.00/año. Para evitar el cargo, cancelar al menos un día antes.",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJsJI2dAAA"
+  }
+ },
+ {
+  "id": "u-casa-chatgpt",
+  "servicio": "ChatGPT Plus (Apple · casamendicutiensenat)",
+  "monto": 398,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "28 ene 2027",
+  "nota": "$19.99 USD ≈ $398 MXN · FIX Banxico $19.8885 (29 dic) · RENOVÓ mié 30 dic: PayPal $19.99 USD a Apple Services 3:21 AM (Gmail casa 1a2c6414541f85b6) y recibo Apple 7:23 AM Order MQFJ33GDJZ «ChatGPT Plus (mensual) Se renovará el enero 28, 2027» · no confundir con ChatGPT Pro 100 $1,989 que renueva el 7 ene",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a2c71eb11affce7",
+   "messageId": "1a2c71eb11affce7"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a2c71eb11affce7"
+ },
+ {
+  "id": "u-casa-peacock",
+  "servicio": "Peacock Premium Plus (Google Play · casamendicutiensenat)",
+  "monto": 396.82,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "28 ene 2027",
+  "nota": "RENOVÓ dom 27 dic 8:09 PM Mérida (recibo Google Play, fecha del recibo 28 dic 2:09 AM GMT): Peacock Premium Plus $19.99 USD/mes ≈ $396.82 MXN con FIX Banxico 19.851 del 24 dic · Amex-2005 · orden GPA.3322-5730-7593-43876..53 · casamendicutiensenat@gmail.com",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a2ba6925dc7ae7c",
+   "messageId": "1a2ba6925dc7ae7c"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a2ba6925dc7ae7c"
+ },
+ {
+  "id": "u-healthsync",
+  "servicio": "Health Sync license for Withings (AppyHapps · Google Play)",
+  "monto": 371.05,
+  "moneda": "MXN",
+  "cadencia": "trimestral",
+  "mensual": false,
+  "proxima": "~17 feb 2027",
+  "nota": "RENOVÓ HOY mar 17 nov 1:28 PM: recibo Google Play GPA.3341-3518-3357-34659..0 por $20.00/3 meses (IVA $2.76 incl.; el recibo no indica moneda: se tomó USD × FIX 18.5525 ≈ $371.05 MXN) · Mastercard-1894",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1eafb90bedf0d9",
+   "messageId": "1a1eafb90bedf0d9"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1eafb90bedf0d9"
+ },
+ {
+  "id": "u-grokbot-apple-1208",
+  "servicio": "Grok Bot Premium (Apple · X Corp.)",
+  "monto": 355,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "8 ene 2027",
+  "nota": "NUEVA · Apple confirmó mar 8 dic 6:26 PM (Gmail mau5588): oferta $355.00 durante 1 mes desde 08/12/2026; precio de renovación $709.00 al mes a partir del 08/01/2027 · recordatorio Apple jue 24 dic 3:59 PM (Gmail mau5588 y Hotmail): Premium (1 mes) $709.00/mes vence el 8 de enero · Apple «Tu compra reciente» 6:31 PM: compra de Grok Bot en un dispositivo no usado antes",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2583194c49fe45",
+   "messageId": "1a258361563e5630"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2583194c49fe45"
+ },
+ {
+  "id": "u-casa-max",
+  "servicio": "HBO Max Standard (Google Play · casamendicutiensenat)",
+  "monto": 341.46,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "17 dic",
+  "nota": "RENOVÓ ayer mar 17 nov 3:59 PM: $18.49 USD × FIX Banxico 18.4677 ≈ $341.46 MXN · casamendicutiensenat@gmail.com · recibo Google Play + PayPal $18.49 USD (id 7VD433085E5965525) · paga con PayPal mau5588@gmail.com · antes 17 oct",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a1eb85a91853f5c",
+   "messageId": "1a1eb85a91853f5c"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a1eb85a91853f5c"
+ },
+ {
+  "id": "u-casa-hulu",
+  "servicio": "Hulu + Disney+ + Starz (PayPal · casamendicutiensenat)",
+  "monto": 330,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "21 ene 2027",
+  "nota": "COBRÓ lun 21 dic 8:08 AM: recibo PayPal (casamendicutiensenat) $18.22 USD a AMEX ••1015 (PAYPAL *HULU). $18.22 USD ≈ $330 MXN · tipo de cambio Banxico $18.1343 · NUEVA · casamendicutiensenat@gmail.com · cobro 21 sep $18.22 (Hulu/Disney+/Starz line items); mes anterior $15.87",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a0c44c604a8b54c",
+   "messageId": "1a0c44c604a8b54c"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a0c44c604a8b54c"
+ },
+ {
+  "id": "u-jefit",
+  "servicio": "JEFIT Elite (Google Play · PayPal)",
+  "monto": 299,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "8 dic",
+  "nota": "renovó HOY dom 8 nov, 9:00 AM Google Play + PayPal $299.00 MXN (GPA.3366-6745-7951-40273..47, IVA $41.24, PayPal txn 476179696G1236015) · próxima 8 dic",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1bbad3f1561e0c",
+   "messageId": "1a1bbad3f1561e0c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1bbad3f1561e0c"
+ },
+ {
+  "id": "u-lumo",
+  "servicio": "Lumosity Premium (Apple)",
+  "monto": 299,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "10 nov (vence, sin renovación automática)",
+  "nota": "Apple avisó el 25 oct que vence el 10 nov",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a174a36cfbb0bab",
+   "messageId": "1a174a36cfbb0bab"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a174a36cfbb0bab"
+ },
+ {
+  "id": "u-windy",
+  "servicio": "Windy Premium (Apple)",
+  "monto": 299,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "24 sep 2027",
+  "nota": "renovó 24 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0d575d3f9bd4e5",
+   "messageId": "1a0d575d3f9bd4e5"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0d575d3f9bd4e5"
+ },
+ {
+  "id": "u-dancehit",
+  "servicio": "DanceHit: Bailes con IA Weekly (Apple · ige.carrillopalma)",
+  "monto": 299,
+  "moneda": "MXN",
+  "cadencia": "semanal",
+  "mensual": false,
+  "proxima": "25 nov",
+  "nota": "Apple recibo mié 18 nov 3:28 PM (Hotmail, pedido MNY6Z1TVN2, DanceHit Subscriptions Weekly; cuenta ige.carrillopalma): cobro semanal renovado; próximo ~25 nov (monto exacto en el recibo; vigente $299/sem) · antes: Apple avisó vie 13 nov 11:40 AM (Hotmail): se renueva desde 18/11/2026 por $299.00/semana (antes $99.00). · $99.00 MXN/semana · Apple renovación 7:40 PM (desde 04/11/2026) + factura 4 nov pedido MNY6Y7KGZD · cuenta ige.carrillopalma · se renovará mié 11 nov · dirigido a Rodolfo",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1ae83afbf5df0e",
+   "messageId": "1a1ae83afbf5df0e"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1ae83afbf5df0e"
+ },
+ {
+  "id": "u-casa-paramount",
+  "servicio": "Paramount+ Premium (Google Play · casamendicutiensenat)",
+  "monto": 278,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "25 ene",
+  "nota": "RENOVÓ vie 25 dic 10:50 PM Mérida (11:50 PM EST): recibo Google Play, Paramount+ Premium $13.99 USD/mes ≈ $278 MXN (FIX Banxico 24 dic $19.851), Amex-2005 · casamendicutiensenat@gmail.com · antes renovó 26 sep",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a2b0afe393a4f6b",
+   "messageId": "1a2b0afe393a4f6b"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a2b0afe393a4f6b"
+ },
+ {
+  "id": "u-substack-whitepaper",
+  "servicio": "Substack Whitepaper.mx (Apple · Hotmail)",
+  "monto": 265,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "15 dic",
+  "nota": "Sigue vigente. Apple recordó lun 30 nov 12:46 PM (Hotmail) que Whitepaper.mx (Monthly) $265.00/mes vence el 15 de diciembre. Para renovar u obtener detalles, revisar la suscripción en Apple. Alta: Apple confirmó lun 16 nov ~12:00 AM (Mérida).",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1e2e22802ff36f",
+   "messageId": "1a1e2e22802ff36f"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1e2e22802ff36f"
+ },
+ {
+  "id": "u-substack-ultra",
+  "servicio": "Substack Ultra Successful (Apple · Hotmail)",
+  "monto": 265,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "22 ene 2027",
+  "nota": "RENOVÓ mar 22 dic: alerta ScotiaWeb 3:58 PM, cargo automático $265.00 en APPLE.COM/BILL con TDC terminación 1586 (la renovación prevista para el 22/12/2026). Recibo de Apple mar 22 dic 9:42 PM: Substack Ultra Successful (mensual) $265.00, Visa ••••1586, pedido MVS3JTJ5GS; se renueva el 22/01/2027. Cobro anterior: dom 22 nov, recibo Apple 10:57 PM por $265.00, pedido MVS3G0TYBH. Próxima renovación mensual: 22 ene 2027.",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a206c46029314df",
+   "messageId": "1a206c46029314df"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a206c46029314df"
+ },
+ {
+  "id": "u-starlink",
+  "servicio": "Starlink (Hotmail)",
+  "monto": 255,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "13 dic",
+  "nota": "Starlink avisó jue 12 nov 9:39 PM: pago automático programado 13 nov, saldo MXN 255.00 (periodo 13 nov – 12 dic)",
+  "link": "https://outlook.live.com/mail/0/inbox"
+ },
+ {
+  "id": "u-spotify",
+  "servicio": "Spotify (PayPal)",
+  "monto": 239,
+  "moneda": "MXN",
+  "cadencia": "s/d",
+  "mensual": false,
+  "proxima": "s/d",
+  "nota": "último cobro jue 31 dic 2026, 10:08 PM vía PayPal: $239.00 MXN (antes sáb 31 oct)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2cf6f2cef0e19e",
+   "messageId": "1a2cf6f2cef0e19e"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2cf6f2cef0e19e"
+ },
+ {
+  "id": "u-hbomax",
+  "servicio": "HBO Max Estándar (Prime Video Channels · Hotmail)",
+  "monto": 239,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "22 nov",
+  "nota": "NUEVA · aviso Prime Video dom 15 nov 9:22 PM: renueva automático dom 22 nov 2026 por $239.00 MXN/mes; cancelable en primevideo.com/settings/channels antes de esa fecha",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1e26123d678968",
+   "messageId": "1a1e26123d678968"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1e26123d678968"
+ },
+ {
+  "id": "u-imprint",
+  "servicio": "Imprint: Learn Visually (Google Play · Polywise)",
+  "monto": 229,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "7 dic",
+  "nota": "cobrado sáb 7 nov ~4:41 PM EST Google Play $229/mes (GPA.3352-9941-8051-31002..33, IVA $31.59, Amex-1008) · ACTUALIZA pago: Google Play avisó 4:43 PM Amex-1008 vencida — actualizar método o se interrumpe",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b82c7c431a8c1",
+   "messageId": "1a1b82c7c431a8c1"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b82c7c431a8c1"
+ },
+ {
+  "id": "u-msgp",
+  "servicio": "Microsoft 365 Family vía Google Play (PayPal)",
+  "monto": 224.99,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "15 dic",
+  "nota": "RENOVÓ dom 15 nov 7:26 PM: recibo Google Play GPA.3348-6292-3729-73699..59 por $224.99/mes (incluye IVA $31.03), pagado con PayPal mau5588@gmail.com; PayPal a Google Payment $224.99 MXN (7:26 PM). Antes figuraba como $38.99 (promo/trial).",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1e1f675ecdbf56",
+   "messageId": "1a1e1f675ecdbf56"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1e1f675ecdbf56"
+ },
+ {
+  "id": "u-casa-ytpremium-1212",
+  "servicio": "YouTube Premium (Apple · casamendicutiensenat)",
+  "monto": 209,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "s/d (cobro vía Apple; sin recibo de Apple aún)",
+  "nota": "NUEVA · YouTube dio la bienvenida sáb 12 dic 9:10 AM (Gmail casamendicutiensenat): MX$209.00/mes más impuestos, facturado por Apple, pedido 590002964022990 · casamendicutiensenat@gmail.com",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a26acddb38a07bb",
+   "messageId": "1a26acddb38a07bb"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a26acddb38a07bb"
+ },
+ {
+  "id": "u-flightradar24-1219",
+  "servicio": "Flightradar24 Plan Silver (Apple · anual)",
+  "monto": 199,
+  "moneda": "MXN",
+  "cadencia": "anual",
+  "mensual": false,
+  "proxima": "11 dic 2027",
+  "nota": "Recibo Apple sáb 19 dic 5:37 PM (pedido MVS3HS4LXW): Flightradar24 | Flight Tracker, Plan Silver anual $199.00, se renueva el 11/12/2027.",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a290ab10ab40dcf",
+   "messageId": "1a2903bbd9172fc5"
+  }
+ },
+ {
+  "id": "u-with",
+  "servicio": "Withings+ (Apple)",
+  "monto": 199,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "11 dic",
+  "nota": "Cobrado mié 11 nov: PayPal recibo $199.00 MXN a Apple Services LATAM (6 PM UTC = 12:15 PM Mérida); próxima renovación ~11 dic",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1adade468b12e4",
+   "messageId": "1a1adade468b12e4"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1adade468b12e4"
+ },
+ {
+  "id": "u-ultrahuman-max-1220",
+  "servicio": "Ultrahuman Max (Apple)",
+  "monto": 199,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "20 ene 2027",
+  "nota": "NUEVA dom 20 dic 9:42 PM: Apple «Tu suscripción está confirmada» · oferta introductoria gratis por 1 mes desde el 20/12/2026 · renovación $199.00 al mes a partir del 20/01/2027 (se renueva sola hasta cancelar; cancelar al menos un día antes) · mismo día 9:42 PM Tesla avisó que diste acceso a Ultrahuman a tu cuenta de Tesla",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a296b13f9475b88",
+   "messageId": "1a296b13f9475b88"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a296b13f9475b88"
+ },
+ {
+  "id": "u-icloud2",
+  "servicio": "iCloud+ 2 TB (cuenta mendicuti@hotmail.com)",
+  "monto": 179,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "20 ene 2027",
+  "nota": "Apple avisó sáb 14 nov 1:29 PM: renueva automático 20 nov por $179.00/mes (2 TB) · PayPal cobró $179.00 MXN a Apple Services LATAM dom 20 dic 5:29 AM (txn 8B4513205G331961C); el recibo no nombra el plan, el monto coincide con iCloud+ 2 TB · recibo de Apple dom 20 dic 6:44 PM: iCloud+ con 2 TB (mensual) $179.00, se renovará el 20 ene 2027",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1db88e6b9b9a15",
+   "messageId": "1a1db88e6b9b9a15"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1db88e6b9b9a15"
+ },
+ {
+  "id": "u-m365",
+  "servicio": "Microsoft 365 Family (Apple)",
+  "monto": 169,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "27 ene 2027",
+  "nota": "RENOVÓ jue 1 ene 2027 (recibo Apple MVS3K6FF9K, 3:00 AM sáb 2 ene): $169.00 MXN en Visa ••••1586 (Apple Pay); se renueva el 27/01/2027. · Apple avisó anteayer lun 21 dic 2:52 PM (Hotmail): Microsoft 365 Family (1 mes) $169.00/mes se renueva automáticamente el 27/12/2026. · Antes: Cobrado vie 6 nov ~9:09 AM Apple+PayPal $169 (parte del recibo $668 ORDER MVS3BJM7FX; el resto $499 fue Super Chat IAP) · renovó 27 nov 2026",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAAQYgAA"
+  },
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b167eb2284c7c",
+   "messageId": "1a1b167eb2284c7c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b167eb2284c7c"
+ },
+ {
+  "id": "u-ytm",
+  "servicio": "YouTube Music Premium (Apple)",
+  "monto": 169,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "7 dic",
+  "nota": "⚠ sáb 12 dic 3:23 PM: Apple emitió una NOTA DE CRÉDITO (reembolso) de -$147.19 MXN por «YouTube Music (mensual)» (Hotmail, pedido MVS3HF4W7Zr1) y PayPal registró hoy 12:48 PM un pago de $19.00 a Apple Services LATAM (Id. 8GA89106DX227124S; concepto no indicado) · el mismo día se activó YouTube Premium en casamendicutiensenat · ya no asumas el cobro del 7 dic como vigente · antes: cobrado sáb 7 nov ~11:02 AM PayPal $169 MXN → Apple Services LATAM (Id. 3V2232889H986533X); recibo Apple oficial 5:01 PM Order MVS3DLJ2LH Document 772215901909 Renews 7 December 2026 $169.00; próxima 7 dic · antes cobrado 7 oct",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b6f618417c19e",
+   "messageId": "1a1b593939381532"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b6f618417c19e"
+ },
+ {
+  "id": "u-scribd",
+  "servicio": "Scribd (PayPal)",
+  "monto": 149,
+  "moneda": "MXN",
+  "cadencia": "s/d",
+  "mensual": false,
+  "proxima": "13 dic (aprox., mensual)",
+  "nota": "último cobro vie 13 nov 1:30 PM ($149.00 MXN, recibo PayPal Id. 0JG6782453507683J); antes 13 oct y 13 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1d663724476281",
+   "messageId": "1a1d663724476281"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1d663724476281"
+ },
+ {
+  "id": "u-tesla-conect",
+  "servicio": "Tesla Conectividad Premium (Model Y)",
+  "monto": 149,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "18 dic",
+  "nota": "RENOVÓ mié 18 nov 4:48 PM (correo Tesla Hotmail): periodo 18 nov–18 dic, $149/mes sin impuestos, tarjeta terminación 9516 · antes: Tesla avisó vie 13 nov 6:02 AM que renueva en 5 días (18 nov) · renovada dom 18 oct, 4:48 PM (correo Tesla): periodo 18 oct–18 nov, $149/mes sin impuestos, tarjeta terminación 9516",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a13523ff4701419",
+   "messageId": "1a13523ff4701419"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a13523ff4701419"
+ },
+ {
+  "id": "u-primev-paramount",
+  "servicio": "Paramount+ (canal Prime Video · Hotmail)",
+  "monto": 149,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "18 dic",
+  "nota": "Aviso de Prime Video vie 11 dic 9:02 PM (Hotmail): Paramount+ se renovará el 18 dic 2026 por un mes más, 149,00 MXN (antes aviso 11 nov)",
+  "link": "https://outlook.live.com/mail/0/inbox"
+ },
+ {
+  "id": "u-netflix-extra",
+  "servicio": "Netflix miembro extra (PayPal)",
+  "monto": 142.62,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "s/d",
+  "nota": "$7.66 USD × FIX 18.6192 ≈ $142.62 MXN · autorizado jue 19 nov 8:58 PM (PayPal); cupo de miembro extra",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1f6e49e8063ad3",
+   "messageId": "1a1f6e49e8063ad3"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1f6e49e8063ad3"
+ },
+ {
+  "id": "u-oura",
+  "servicio": "Oura (PayPal)",
+  "monto": 135,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "6 ene 2027",
+  "nota": "Oura avisó dom 27 dic 7:31 AM (Gmail mau5588 + Hotmail): el 6 de enero de 2027 se procesará el pago de $135.00 MXN (más impuestos) de la siguiente cuota mensual (6 ene – 5 feb 2027); para evitarlo, cancelar al menos un día antes en el Centro de Suscripciones. Antes: cobrado vie 6 nov 4:29 AM PayPal $135.00 MXN (txn 32W51808T6741321A)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b06851705a44b",
+   "messageId": "1a1b06851705a44b"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b06851705a44b"
+ },
+ {
+  "id": "u-substack",
+  "servicio": "Substack “Predictive History” (Apple)",
+  "monto": 135,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "12 ene 2027",
+  "nota": "RENOVÓ sáb 19 dic: recibo Apple 5:37 PM (pedido MVS3HS4LXW, total $543.00 con Flightradar24 y YouTube Premium): Substack Predictive History (mensual) $135.00, se renueva el 12/01/2027 · Apple Hotmail renovación vie 6 nov ~3:47 PM: Predictive History Monthly $135.00/mes renueva desde 12 nov 2026 — cancela ≥1 día antes si no · aviso previo era 12 oct",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoAA1pgAA"
+  },
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1109d681b2f2eb",
+   "messageId": "1a1109d681b2f2eb"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1109d681b2f2eb"
+ },
+ {
+  "id": "u-gopro-quik-1221",
+  "servicio": "GoPro Quik (Apple · cuenta ige.carrillopalma)",
+  "monto": 129,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "12 ene 2027",
+  "nota": "Cobrado lun 21 dic 4:26 PM: recibo de Apple (pedido MNY72YVF3N, total $168.00) · Subscribe to GoPro (mensual) $129.00, se renueva el 12/01/2027 · pagado con PayPal",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a29ab7070b79d3a",
+   "messageId": "1a29ab7070b79d3a"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a29ab7070b79d3a"
+ },
+ {
+  "id": "u-ipv",
+  "servicio": "IPVanish VPN (PayPal)",
+  "monto": 4.49,
+  "moneda": "USD",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "lun 1 feb 2027",
+  "nota": "cobrado hoy vie 1 ene 2027 ($4.49 USD por PayPal, 9:33 PM)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d476128d72e5c",
+   "messageId": "1a2d476128d72e5c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d476128d72e5c"
+ },
+ {
+  "id": "u-yt-chapucero",
+  "servicio": "YouTube: Membresía de El Chapucero (Apple)",
+  "monto": 89,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "28 ene 2027",
+  "nota": "Cobrado jue 1 ene 2027 en recibo Apple MVS3K6FF9K ($89.00 MXN, Visa ••••1586). · NUEVA · Apple confirmó lun 28 dic 10:50 PM (Hotmail) la Membresía de El Chapucero, plan Plata, $89.00/mes; compra 28/12/2026; se renueva sola desde el 28/01/2027. YouTube avisó lo mismo a las 10:49 PM (Gmail mau5588).",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJwgSw7wAA"
+  },
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2c021fbe5a1e29",
+   "messageId": "1a2c021fbe5a1e29"
+  },
+  "link": "https://outlook.live.com/mail/0/inbox"
+ },
+ {
+  "id": "u-google-one-59",
+  "servicio": "Google One",
+  "monto": 59,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "2 feb 2027",
+  "nota": "Cobrado hoy sáb 2 ene 6:45 AM: $59.00 MXN en Costco Banamex ••••4862 (Banamex notificaciones, aut. 843593).",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2d66f31fc1e060",
+   "messageId": "1a2d66f31fc1e060"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d66f31fc1e060"
+ },
+ {
+  "id": "u-hayu",
+  "servicio": "Hayu (PayPal)",
+  "monto": 52.99,
+  "moneda": "GBP",
+  "cadencia": "s/d",
+  "mensual": false,
+  "proxima": "s/d",
+  "nota": "cobro 9 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0884f3ca7d2e70",
+   "messageId": "1a0884f3ca7d2e70"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0884f3ca7d2e70"
+ },
+ {
+  "id": "u-ytmember",
+  "servicio": "YouTube: Membresía de Diego Ruzzarin (Apple)",
+  "monto": 49,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "15 ene 2027",
+  "nota": "RENOVÓ sáb 19 dic 3:37 PM: recibo Apple (Gmail mau5588/Hotmail, pedido MVS3J3FLB8) Membresía de Diego Ruzzarin «Capital Humano 1 (Mensual)» $49.00 vía PayPal; se renueva el 15/01/2027. Antes: aviso de renovación de Apple mié 9 dic, 6:26 PM (renueva el 15 dic, $49/mes) · cancélala en Ajustes › Suscripciones si ya no la quieres",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a12165d491aa26c",
+   "messageId": "1a12165d491aa26c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a12165d491aa26c"
+ },
+ {
+  "id": "u-g100",
+  "servicio": "Google 100 GB (cuenta Apple ige.carrillopalma)",
+  "monto": 39,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "21 ene 2027",
+  "nota": "RENOVÓ lun 21 dic 4:26 PM: recibo de Apple (pedido MNY72YVF3N, total $168.00 con GoPro Quik) · 100 GB (mensual) $39.00, se renueva el 21/01/2027 (cuenta Apple ige.carrillopalma, pagado con PayPal) · antes: Apple avisó lun 16 nov 11:41 AM (correo Gmail): Google 100 GB por mes $39.00/mes se renueva el 21/11/2026 (cuenta Apple ige.carrillopalma) · PayPal pagó $39.00 MXN a Google sáb 14 nov 1:04 PM (Id. 3VS50842U3214721U); el recibo no dice producto, probable este plan · antes: factura 1 oct",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1db7281943319e",
+   "messageId": "1a1db7281943319e"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1db7281943319e"
+ },
+ {
+  "id": "u-instagram-plus",
+  "servicio": "Instagram Plus (Apple · Eduardo)",
+  "monto": 39,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "11 ene",
+  "nota": "Apple cobró vie 11 dic 5:53 PM: Instagram Plus (Mensual) $39.00 vía PayPal · se renueva el 11/01/2027 · eduardo.mendicuti@icloud.com",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn--ZgAAA"
+  },
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1ae83afbf5df0e",
+   "messageId": "1a1ae9ba665816a0"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1ae9ba665816a0"
+ },
+ {
+  "id": "u-m365-basic-gplay",
+  "servicio": "Microsoft 365 Basic (OneDrive) vía Google Play (PayPal)",
+  "monto": 38.99,
+  "moneda": "MXN",
+  "cadencia": "mensual",
+  "mensual": true,
+  "proxima": "s/d (mensual; el recibo no da la próxima fecha)",
+  "nota": "RENOVÓ ayer vie 25 dic 7:20 PM: recibo Google Play GPA.3379-4187-1707-08003..62 «Microsoft 365 Basic Subscription - Monthly (Microsoft OneDrive)» $38.99/mes (incluye IVA $5.38), pagado con PayPal mau5588@gmail.com; PayPal a Google $38.99 MXN 7:20 PM. Distinta de Microsoft 365 Family vía Google Play ($224.99).",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2afef5cf1c65a3",
+   "messageId": "1a2afef5cf1c65a3"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2afef5cf1c65a3"
+ },
+ {
+  "id": "u-soundiiz",
+  "servicio": "Soundiiz Premium (PayPal)",
+  "monto": 4.5,
+  "moneda": "EUR",
+  "cadencia": "s/d",
+  "mensual": false,
+  "proxima": "s/d",
+  "nota": "COBRÓ jue 31 dic 2026, 8:48 PM vía PayPal: €4.50 EUR (Soundiiz Premium Subscription).",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2cf25ca943f0ef",
+   "messageId": "1a2cf25ca943f0ef"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2cf25ca943f0ef"
+ },
+ {
+  "id": "u-audible",
+  "servicio": "Audible",
+  "monto": null,
+  "moneda": "MXN",
+  "cadencia": "s/d",
+  "mensual": false,
+  "proxima": "s/d",
+  "nota": "aviso de renovación automática 4 oct",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1078ad6b716a07",
+   "messageId": "1a1078ad6b716a07"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1078ad6b716a07"
+ },
+ {
+  "id": "u-norton",
+  "servicio": "Norton vía Google Play",
+  "monto": null,
+  "moneda": "MXN",
+  "cadencia": "s/d",
+  "mensual": false,
+  "proxima": "s/d",
+  "nota": "renovó 23 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0d0066d793e6f8",
+   "messageId": "1a0d0066d793e6f8"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0d0066d793e6f8"
+ }
 ];
 
 const PAQUETES = [
-  {
-    "id": "p-ml-owala-smoothsip-20261208",
-    "tienda": "Mercado Libre",
-    "pedido": "2000020064834516",
-    "paqueteria": "Mercado Libre",
-    "guia": "sin guía todavía",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-10T15:19:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "Mercado Libre #2000020064834516 · Owala Smoothsip Slider 20 oz termo (Give Me The Tea) · Entregado jue 10 dic ~3:19 PM · Mérida (Campestre) · sin guía todavía.",
-    "det": "Reportado por Personal/Joy mar 8 dic: pedido Mercado Libre 2000020064834516, Owala Smoothsip Slider 20 oz termo, color Give Me The Tea, destino Mérida (Campestre), estado «En preparación», llega jue 10 dic 2026, sin número de guía. No se encontró correo de Mercado Libre de esta compra en Gmail mau5588, casamendicutiensenat ni Hotmail. Actualización Joy mié 9 dic 12:48 PM: pasó a «En camino»; último movimiento: llegó al centro de distribución de Cuautitlán Izcalli el mié 9 dic 1:23 AM; sigue llegando jue 10 dic, sin guía. Actualización Joy jue 10 dic 12:51 PM: sigue en camino; ventana de entrega hoy jue 10 dic entre 2:30 y 6:00 PM (hora de Mérida); sin guía. Actualización jue 10 dic 3:56 PM: correo de Mercado Libre (3:19 PM) «Llegó tu compra, ¡que la disfrutes!»: entregado. · Paquetería: Mercado Libre · Guía: sin guía todavía",
-    "link": "https://myaccount.mercadolibre.com.mx/post-purchase/my-purchases/2000020064834516/status?packId=2000020064834516&orderId=2000020064834516",
-    "src": "Correo Mercado Libre 10 dic 3:19 PM (Hotmail)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-dhl-5116180005-celular-20261207",
-    "tienda": "Amanda Paquetería (Cruce Laredo)",
-    "pedido": "—",
-    "paqueteria": "DHL Express",
-    "guia": "5116180005",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-08T10:49:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "DHL Express 5116180005 · Amanda Paquetería Cruce Laredo · «CELULAR» 1.0 kg · Nuevo Laredo → Mérida · EXPRESS DOMESTIC 12:00 · ETA mar 8 dic antes de 12:00 ENTREGADO hoy mar 8 dic 10:49 AM (reporte Personal/Joy, sin confirmar por correo).",
-    "det": "Reportado por Joy lun 7 dic 3:21 PM Mérida: guía creada, recolección programada, aún no recolectado. Mar 8 dic: reporte de Personal/Joy dice entregado 10:49 AM Mérida. No hay correo de DHL en Gmail mau5588, casamendicutiensenat ni Hotmail; el rastreo público de DHL bloquea consultas automáticas. · Paquetería: DHL Express · Guía: 5116180005",
-    "link": "https://www.dhl.com/mx-es/home/rastreo.html?tracking-id=5116180005",
-    "src": "Joy 7 dic 3:21 PM",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-nierbo-tabletas-20261203",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-7914023-6627466",
-    "paqueteria": "—",
-    "guia": "Pedido 701-7914023-6627466 / shipmentId NkpD4DT5p (tabletas) y Nqpt4DT5p (caja registradora)",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-08T12:38:15-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "Amazon.com.mx #701-7914023-6627466 · NIERBO 48 pzas. juguete de caja registradora ($451.24) + tabletas de limpieza para cafetera espresso (24, blanco, $179) · confirmado jue 3 dic 11:01 PM · llega mar 8 dic · Mérida, Yucatán. El mismo pedido ($1,529.24 en total) trae la gorra 47 NY Yankees ($899) que también llega mar 8 dic. Enviado sáb 5 dic (mail 11:21 AM y 11:24 AM), llega mar 8 dic. Los 3 envíos del pedido llegan mar 8 dic. ENTREGADO hoy mar 8 dic ~12:38 PM (los 3 productos: gorra, NIERBO y tabletas).",
-    "det": "Correo auto-confirm@amazon.com.mx (Gmail mau5588, reenvío de Hotmail) jue 3 dic 11:01 PM Mérida. Pedido n.º 701-7914023-6627466, dos envíos a MAURICIO - MÉRIDA, YUCATÁN. Este envío: NIERBO 48 Piezas Juguete de Caja Registradora, 1 u., $451.24, y Tabletas de Limpieza para Máquinas de Café Espresso (24, Blanco), 1 u., $179; el mail dice «Llega el martes» (8 dic). El otro envío del mismo pedido es la gorra 47 NY Yankees ($899), llega el miércoles 9 dic. Total del pedido $1,529.24 MXN. Sin guía. Reportado por Entreteinment vie 4 dic ~12:50 PM; verificado en Gmail mau5588. Mar 8 dic: «En proceso de entrega» 11:45 AM y «Entregado» 12:38 PM (order-update@amazon.com.mx, Gmail mau5588, pedido 701-7914023-6627466, entregado directamente a un residente). · Paquetería: — · Guía: Pedido 701-7914023-6627466 / shipmentId NkpD4DT5p (tabletas) y Nqpt4DT5p (caja registradora)",
-    "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-7914023-6627466",
-    "src": "Entreteinment 4 dic 12:50 + mail Amazon.com.mx (Gmail mau5588)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-gorra-yankees-20261203",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-7914023-6627466",
-    "paqueteria": "—",
-    "guia": "Pedido 701-7914023-6627466 / shipmentId Nfpf4DT5p",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-08T12:38:15-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "Amazon.com.mx #701-7914023-6627466 · 47 Gorra NY Yankees Peacoat Clean Up MLB Ajustable para Hombre y Mujer (1 u.) · $899 · confirmado jue 3 dic 11:01 PM · llega mar 8 dic · Mérida, Yucatán. El mismo pedido trae otros 2 envíos (NIERBO + tabletas de limpieza; $1,529.24 el pedido completo) que llega mar 8 dic. Enviado sáb 5 dic 11:17 AM, llega mar 8 dic. Los 3 envíos (gorra, tabletas de limpieza, NIERBO) llegan mar 8 dic. ENTREGADO hoy mar 8 dic ~12:38 PM (los 3 productos: gorra, NIERBO y tabletas).",
-    "det": "Correo auto-confirm@amazon.com.mx (Gmail mau5588, reenvío de Hotmail) jue 3 dic 11:01 PM Mérida. El asunto no traía número de pedido; al leer el cuerpo quedó el n.º 701-7914023-6627466, dos envíos a MAURICIO - MÉRIDA, YUCATÁN. Esta entrada (antes sin número de pedido) se fusionó con ese pedido: 47 Gorra NY Yankees Peacoat Clean Up MLB, 1 u., $899, «Llega el miércoles» (9 dic). El otro envío del mismo pedido (NIERBO $451.24 + tabletas $179) llega mar 8 dic y va en p-amazonmx-nierbo-tabletas-20261203. Total del pedido $1,529.24 MXN. Sin guía. Reportado por Entreteinment vie 4 dic ~12:50 PM; verificado en Gmail mau5588. Mar 8 dic: «En proceso de entrega» 11:45 AM y «Entregado» 12:38 PM (order-update@amazon.com.mx, Gmail mau5588, pedido 701-7914023-6627466, entregado directamente a un residente). · Paquetería: — · Guía: Pedido 701-7914023-6627466 / shipmentId Nfpf4DT5p",
-    "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-7914023-6627466",
-    "src": "Entreteinment 4 dic 12:50 + mail Amazon.com.mx (Gmail mau5588)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-dhl-5598595041",
-    "tienda": "Amanda Paquetería (Nuevo Laredo)",
-    "pedido": "DHL 5598595041",
-    "paqueteria": "DHL Express",
-    "guia": "5598595041",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-04T18:36:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "DHL Express 5598595041 · ropa (camisas) y un accesorio para celular (3 kg) · Amanda Mellisa Treviño Sánchez, Nuevo Laredo → Mérida (Campestre) · recolectado jue 3 dic 3:39 PM, procesado en Nuevo Laredo 5:11 PM, salió de la estación DHL jue 5:47 PM · hoy vie 4 dic 1:07 PM en Mérida con mensajero para entrega, llega hoy al final del día.",
-    "det": "Lectura EN VIVO jue 3 dic 8:28 PM (Mérida) en dhl.com/mx-es (Chrome del box, sin bloqueo): «Envío ha salido de una estación DHL», NUEVO LAREDO – MÉXICO, última actualización jue 3 dic 5:47 PM (UTC-06:00). Envío doméstico Express, pieza JD014600012964070565, 3 kg, destino Mérida (Campestre). Eventos: 2:32 PM retiro programado · 3:39 PM retirado/recolectado · 5:11 PM procesado en Nuevo Laredo · 5:47 PM salió de la estación. Entrega estimada: vie 4 dic 2026, al final del día. Sin evento nuevo después de las 5:47 PM. · LECTURA EN VIVO vie 4 dic ~3:36 PM (Mérida) dhl.com/mx-es: «Envío en ruta con un mensajero para su entrega», última actualización vie 4 dic 1:07 PM, MERIDA - YUCATAN; entrega estimada hoy al final del día. Sin correo de entregado aún. · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en dhl.com/mx-es: «Envío entregado», última actualización vie 4 dic de 2026, 6:36 p.m. (UTC -06:00), MERIDA - YUCATAN,YN - MEXICO. Entrega de hace más de 3 días: se cierra sin volver a avisar. · Paquetería: DHL Express · Guía: 5598595041",
-    "link": "https://www.dhl.com/mx-es/home/rastreo.html?tracking-id=5598595041&submit=1",
-    "src": "Entreteinment (DHL)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-waterwipes-planea-20261214",
-    "tienda": "Amazon.com.mx (Planea y Ahorra)",
-    "pedido": "702-4416697-7926642",
-    "paqueteria": "—",
-    "guia": "sin guía",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-14T15:46:00-06:00",
-    "eta": "2026-12-14",
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": "ok",
-    "txt": "Amazon Planea y Ahorra · WaterWipes · entrega programada lun 14 dic · se puede administrar o saltar hasta dom 6 dic.",
-    "det": "Reportado por Entreteinment 2 dic 12:52 PM Mérida desde el correo de Amazon. · Paquetería: — · Guía: sin guía",
-    "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=702-4416697-7926642&packageIndex=0&shipmentId=NHkjZmqBg",
-    "src": "Entreteinment (mail Amazon)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-crzyoga-20261201",
-    "tienda": "Amazon.com.mx",
-    "pedido": "702-6108596-3697059",
-    "paqueteria": "—",
-    "guia": "Pedido 702-6108596-3697059 / shipmentId NfsPB9dRp",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-07T13:00:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "Amazon.com.mx #702-6108596-3697059 · 2 CRZ YOGA Breeze Comfy Golf Pants ($799) · se demoró: ahora llega mar 8 dic (se esperaba dom 6 dic) · Mérida, Yucatán. En proceso de entrega hoy lun 7 dic (pedido 702-6108596-3697059).",
-    "det": "Correo order-update@amazon.com.mx dom 6 dic 5:03 PM: «Se demoró tu paquete. Ahora llegando el martes. Previamente esperado para el 6 de diciembre.» Pedido 702-6108596-3697059, shipmentId NfsPB9dRp. · Paquetería: — · Guía: Pedido 702-6108596-3697059 / shipmentId NfsPB9dRp",
-    "link": "https://www.amazon.com.mx/progress-tracker/package?orderId=702-6108596-3697059&packageIndex=0&shipmentId=NfsPB9dRp",
-    "src": "Mail Amazon.com.mx (Gmail mau5588 / Outlook) + mail «Enviado» sáb 5 dic 4:09 AM (reporte Entreteinment)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-dhl-8450271336",
-    "tienda": "Amanda Paquetería (Nuevo Laredo)",
-    "pedido": "DHL 8450271336",
-    "paqueteria": "DHL Express",
-    "guia": "8450271336",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-11-24T11:03:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "DHL Express 8450271336 · audífonos y ropa (1 pieza, 4.5 kg) · Amanda Treviño, Nuevo Laredo → Mérida · retiro programado, llega mar 24 nov antes de 12:00.",
-    "det": "Reportado por Entreteinment lun 23 nov 2:57 PM Mérida. Express Domestic 12:00, pieza JD014600012940313318, destino Mauricio, Mérida CP 97120. Estado DHL: Retiro programado, todavía sin recoger. · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en dhl.com/mx-es: «Envío entregado», última actualización mar 24 nov de 2026, 11:03 a.m. (UTC -06:00), MERIDA - YUCATAN,YN - MEXICO. Entrega de hace más de 3 días: se cierra sin volver a avisar. · Paquetería: DHL Express · Guía: 8450271336",
-    "link": "https://www.dhl.com/mx-es/home/rastreo.html?tracking-id=8450271336",
-    "src": "Entreteinment (DHL)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-telmex-059470654",
-    "tienda": "Telmex",
-    "pedido": "059470654",
-    "paqueteria": "QualityPost (QPN)",
-    "guia": "000003496117",
-    "destino": "Mérida",
-    "estado": "📦 Enviado (mail sáb 21 nov ~2:31 PM, en Spam de Gmail mau5588) · módem Telmex · Mérida · sin ETA",
-    "fecha_estado": "2026-11-21T14:31:04-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "urg": "amarillo",
-    "txt": "Telmex · Módem nuevo, folio 059470654, línea 9999446330 — MÉRIDA · QualityPost (QPN) guía 000003496117 · mail sáb 21 nov ~2:31 PM (Gmail mau5588, en Spam; no se movió) · sin ETA · rastreo del mail: https://tmx.telmex.com/a/a0QbHx6 (la página de QualityPost pide captcha; aún sin estado de paquetería)",
-    "det": "Gmail mau5588 «¡Pronto recibirás tu nuevo Módem Telmex!» sáb 21 nov, 2:31 PM (hora Mérida; informacion@aviso.telmex.com), etiquetado SPAM (no se movió): Estimado Cliente: ¡Pronto recibirás tu nuevo Módem Telmex! Folio: 059470654. Número Telmex: 9999446330. Mensajería: QPN. Número guía: 000003496117. «Rastrea tu envío aquí»: https://tmx.telmex.com/a/a0QbHx6. El mail no trae ETA ni un estado de paquetería. La página de rastreo de QualityPost pide captcha, así que aún no hay estatus del carrier. No aparece en Hotmail ni en Gmail casamendicutiensenat. · Paquetería: QualityPost (QPN) · Guía: 000003496117",
-    "link": "https://tmx.telmex.com/a/a0QbHx6",
-    "src": "Gmail mau5588 (Spam)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amz-us-112-1779504",
-    "tienda": "Amazon.com",
-    "pedido": "112-1779504-4977025",
-    "paqueteria": "Amazon",
-    "guia": "Sin guía de paquetería (el mail de envío no trae número de guía)",
-    "destino": "Mérida",
-    "estado": "🚚 Enviado (mail mar 10 nov 9:25 AM) · sin mail de entrega · Laredo TX",
-    "fecha_estado": "2026-11-10T09:25:03-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "urg": "verde",
-    "txt": "Amazon.com #112-1779504-4977025 · producto de audio $20.56 — LAREDO · ENVIADO mar 10 nov 9:25 AM · sin mail de entrega",
-    "det": "Entreteinment/mail lun 9 nov ~5:43 PM: pedido Amazon.com 112-1779504-4977025 (audio $20.56); aún no enviado; ETA mié 11 nov. Destino Laredo. · Amazon «Enviado 1 producto: Audio» mar 10 nov, 9:25 AM: paquete enviado, llega mañana (mié 11 nov); Amanda - LAREDO, TX; total 20.56 USD · Revisión mail sáb 21, 1:20 PM (hora Mérida): sigue sin mail de entrega (el aviso de envío decía «llega mañana» = mié 11 nov; esa ETA ya pasó y no hay correo de entregado). · Paquetería: Amazon · Guía: Sin guía de paquetería (el mail de envío no trae número de guía)",
-    "link": "https://www.amazon.com/progress-tracker/package?_encoding=UTF8&orderId=112-1779504-4977025&packageIndex=0&shipmentId=NtwnDZy8t",
-    "src": "Entreteinment/mail",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-dhl-3366208075",
-    "tienda": "REFRIGUZMAN S.A. de C.V.",
-    "pedido": "No indicado (ref. remitente N/A)",
-    "paqueteria": "DHL Express",
-    "guia": "3366208075",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-10-14T18:17:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "DHL Express guía 3366208075 de REFRIGUZMAN — estaba para el mié 14 oct (con firma) y al lun 19, 10:12 AM sigue sin correo de entregado. Rastréalo",
-    "det": "Hotmail «DHL On Demand Delivery» mié 14 oct, 1:33 PM: Su Entrega Se Realizará Hoy. Guía 3366208075 de REFRIGUZMAN S.A. DE C.V., programada para entrega HOY antes del final del día; se requiere firma. Dirección C 3A 244 /36 Y PROL. MONTEJO, Campestre, Mérida 97120. Antes: en camino mar 13, 12:21 PM · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en dhl.com/mx-es: «Envío entregado», última actualización mié 14 oct de 2026, 6:17 p.m. (UTC -06:00), MERIDA - YN - MEXICO. Entrega de hace más de 3 días: se cierra sin volver a avisar. · Paquetería: DHL Express · Guía: 3366208075",
-    "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTE0AAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
-    "src": "Hotmail",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-halovida-20261206",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-4751207-6037864",
-    "paqueteria": "—",
-    "guia": "Pedido 701-4751207-6037864 / shipmentId NWBlBvQ8C",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-07T13:00:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "Amazon.com.mx #701-4751207-6037864 · HALOVIDA cepillo desenredante ($218) · enviado lun 7 dic 2:06 AM · llega hoy lun 7 dic · Mérida, Yucatán. El mismo pedido ($488 total) trae el cepillo Olivia Garden Finger Brush ($270), que llega vie 11 dic.",
-    "det": "Correo auto-confirm@amazon.com.mx dom 6 dic 1:38 PM. Pedido 701-4751207-6037864, 2 envíos a MAURICIO - MERIDA. Total 488 MXN. · Paquetería: — · Guía: Pedido 701-4751207-6037864 / shipmentId NWBlBvQ8C",
-    "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-4751207-6037864&packageIndex=0&shipmentId=NWBlBvQ8C",
-    "src": "mail Amazon.com.mx «Pedido» dom 6 dic 1:38 PM (Gmail mau5588 / Hotmail)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-oliviagarden-20261206",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-4751207-6037864",
-    "paqueteria": "—",
-    "guia": "Pedido 701-4751207-6037864 / shipmentId NftvwD6qX",
-    "destino": "Mérida",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-10T17:39:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "Amazon.com.mx #701-4751207-6037864 · Olivia Garden Finger Brush Curved & Vented Paddle Brush (S) · Entregado jue 10 dic 5:39 PM · Mérida.",
-    "det": "Correo Amazon «Enviado» jue 10 dic 2:38 AM (Hotmail/Gmail mau5588): «Llega hoy». Actualización 4:20 PM: correo Amazon «En proceso de entrega». Actualización 5:39 PM: correo Amazon «Entregado: Olivia Garden Finger Brush». · Paquetería: — · Guía: Pedido 701-4751207-6037864 / shipmentId NftvwD6qX",
-    "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-4751207-6037864&packageIndex=0&shipmentId=NftvwD6qX",
-    "src": "Correo Amazon 10 dic 5:39 PM (Hotmail/Gmail mau5588)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-whickd-00218",
-    "tienda": "WHICKD (Squarespace)",
-    "pedido": "#00218",
-    "paqueteria": "UPS",
-    "guia": "1ZK964G10313634918",
-    "destino": "Laredo TX (casa de Amanda)",
-    "estado": "✅ Entregado",
-    "fecha_estado": "2026-12-16T15:40:00-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": true,
-    "cancelado": false,
-    "activo": false,
-    "urg": null,
-    "txt": "WHICKD #00218 · A3 Tablecross · UPS 1ZK964G10313634918 · Laredo TX (casa de Amanda) · en reparto, entrega hoy 16 dic antes de 9 PM (lectura UPS 3:28 PM).",
-    "det": "Pedido hecho sáb 12 dic 10:48 AM; cargo Scotiabank $2,680.95. · Lectura UPS mié 16 dic ~3:28 PM (Mérida), pedida por Mauricio en el chat: en reparto en Laredo, entrega hoy antes de 9 PM; cargado en el vehículo 7:31 AM, salió a entrega 10:06 AM. Ya se le informó a Mauricio. · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en ups.com: «Entregado» mié 16 dic 2026 3:40 PM, «Entregado a LAREDO, TX, US»; UPS Ground. Ni el rastreo ni la prueba de entrega dicen quién recibió o firmó. No llegó correo de entrega. · Paquetería: UPS · Guía: 1ZK964G10313634918",
-    "link": "https://www.ups.com/track?tracknum=1ZK964G10313634918",
-    "src": "UPS rastreo público (navegador), 17 dic ~1:20 PM",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-cloe-1683271120408-20261213",
-    "tienda": "Cloe (cloe.com.mx)",
-    "pedido": "1683271120408-01",
-    "paqueteria": "—",
-    "guia": "sin guía todavía",
-    "destino": "Mérida",
-    "estado": "🛒 Pedido confirmado y pago aprobado dom 13 dic ~5:29 PM; pendiente de envío",
-    "fecha_estado": "2026-12-13T17:29:51-06:00",
-    "eta": null,
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "urg": null,
-    "txt": "Cloe #1683271120408-01 · Oe x Pink Panther Bolso Statement Piece · $2,000 MXN (PayPal) · Mérida (Campestre) · sin guía aún.",
-    "det": "Correos de Cloe (Hotmail) 13 dic 5:29 PM: orden confirmada y pago aprobado; recibo PayPal $2,000 a CLOE MODA SA DE CV. · Paquetería: — · Guía: sin guía todavía",
-    "link": "https://www.cloe.com.mx/",
-    "src": "Correo Cloe 13 dic 5:29 PM",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-xxzu-cargador-20261214",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-1663287-1435405",
-    "paqueteria": "—",
-    "guia": "Pedido 701-1663287-1435405 / shipmentId NxFY1z1t5",
-    "destino": "Mérida",
-    "estado": "📦 Enviado (mail Amazon mié 16 dic 2:33 AM, Mérida) · «Llegando entre las 8 a. m. y las 9 p. m.» (el mail no dice el día)",
-    "fecha_estado": "2026-12-16T02:33:54-06:00",
-    "eta": "entre 8 a. m. y 9 p. m. (día no indicado en el mail)",
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "urg": null,
-    "txt": "Amazon.com.mx #701-1663287-1435405 · XXZU Cargador Inalámbrico Magnético 3 en 1 · $399.98 · Enviado mié 16 dic 2:33 AM · llegando entre 8 a. m. y 9 p. m. (día no indicado) · Mérida.",
-    "det": "Correos Amazon dom 13 dic 10:51 PM (Hotmail/Gmail): «Tu código para pagar en efectivo» y confirmación de pedido. Se enviará después de recibir el pago. Actualización: correo Amazon «Enviado: XXZU Cargador Inalámbrico...» mié 16 dic 2:33 AM (Gmail mau5588 y Hotmail): «¡Tu paquete fue enviado!», «Llegando entre las 8 a. m. y las 9 p. m.», MAURICIO - MERIDA, YUCATAN. Pago recibido lun 14 dic 2:28 PM. · Paquetería: — · Guía: Pedido 701-1663287-1435405 / shipmentId NxFY1z1t5",
-    "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-1663287-1435405&packageIndex=0&shipmentId=NxFY1z1t5",
-    "src": "Correo Amazon «Enviado» 16 dic 2:33 AM",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-amazonmx-afnan-20261215",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-5878658-5423422",
-    "paqueteria": "Amazon",
-    "guia": "Pedido 701-5878658-5423422 / shipmentId NsFDKGrrq",
-    "destino": "Mérida",
-    "llega_hoy": true,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "ultima_revision": "2026-12-18T13:14:56-06:00",
-    "estado": "📦 Enviado (mail Amazon vie 18 dic 4:19 AM, Mérida) · «Llega hoy» vie 18 dic (antes decía jueves)",
-    "fecha_estado": "2026-12-18T04:19:36-06:00",
-    "eta": "vie 18 dic («Llega hoy»)",
-    "urg": null,
-    "txt": "Amazon.com.mx #701-5878658-5423422 · Afnan Agua de Perfume EDP 9PM para Hombres, 100 ml · $431 MXN · enviado vie 18 dic 4:19 AM · llega hoy vie 18 dic · Mérida, Yucatán. El mismo pedido trae Bluey 2 Pack de Camisetas, que llega el domingo.",
-    "det": "Correo Amazon «Pedido: “Bluey 2 Pack de Camisetas...” y 1 producto más» mar 15 dic 8:47 PM (Gmail mau5588 / Hotmail). Dos envíos a MAURICIO - MERIDA, YUCATAN. Correo Amazon «Enviado: “Afnan Agua de Perfume EDP...”» vie 18 dic 4:19 AM (Mérida): «¡Tu paquete fue enviado!», encabezado «Llega hoy», shipmentId NsFDKGrrq. El mail dice: «Cobramos a tu método de pago alternativo ya que el pago original falló.» Sin número de guía de paquetería. · Paquetería: Amazon · Guía: Pedido 701-5878658-5423422 / shipmentId NsFDKGrrq",
-    "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-5878658-5423422&packageIndex=0&shipmentId=NsFDKGrrq",
-    "src": "Correo Amazon «Enviado» 18 dic 4:19 AM (Gmail mau5588 / Hotmail)"
-  },
-  {
-    "id": "p-amazonmx-bluey-camisetas-20261215",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-5878658-5423422",
-    "paqueteria": "—",
-    "guia": "sin guía todavía",
-    "destino": "Mérida",
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "ultima_revision": "2026-12-18T13:14:56-06:00",
-    "estado": "🛒 Pedido confirmado mar 15 dic 8:47 PM (Mérida) · llega el domingo",
-    "fecha_estado": "2026-12-15T20:47:35-06:00",
-    "eta": "domingo (según mail: «Llega el domingo»)",
-    "urg": null,
-    "txt": "Amazon.com.mx #701-5878658-5423422 · Bluey 2 Pack de Camisetas para Niños, 3 años · $538.64 MXN · llega el domingo · Mérida, Yucatán.",
-    "det": "Correo Amazon «Pedido: “Bluey 2 Pack de Camisetas...” y 1 producto más» mar 15 dic 8:47 PM (Gmail mau5588 / Hotmail). Segundo envío del pedido, total $969.64. · Paquetería: — · Guía: sin guía todavía",
-    "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-5878658-5423422",
-    "src": "Correo Amazon 15 dic 8:47 PM"
-  },
-  {
-    "id": "p-amazonmx-juguetes-montessori-20261215",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-0943738-1684250",
-    "paqueteria": "—",
-    "guia": "sin guía todavía",
-    "destino": "Mérida",
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "ultima_revision": "2026-12-18T13:14:56-06:00",
-    "estado": "⚠️ Pago rechazado: pedido en espera (mail Amazon mar 15 dic 8:51 PM, Mérida) · pide actualizar método de pago · llegaba el viernes",
-    "fecha_estado": "2026-12-15T20:51:56-06:00",
-    "eta": "viernes (según mail: «Llega el viernes»), sujeto a que se resuelva el pago",
-    "urg": "pago",
-    "txt": "Amazon.com.mx #701-0943738-1684250 · 10 en 1 Juguetes Montessori · $649 MXN · pedido en espera por pago rechazado · Mérida, Yucatán.",
-    "det": "Correo Amazon «Pedido: “10 en 1 Juguetes...”» mar 15 dic 8:51 PM, «Llega el viernes». A las 8:51 PM, correo «Pago rechazado: Actualiza tu información para que podamos enviar tu pedido»: «Tu pedido está en espera porque tu pago fue rechazado». Recordatorio del mismo aviso mié 16 dic 8:51 PM (Gmail mau5588 y Hotmail), mismo pedido 701-0943738-1684250, sigue en espera por pago rechazado; sin cambio de estado. Otro recordatorio del mismo aviso jue 17 dic 8:51 PM (Gmail mau5588 y Hotmail), mismo pedido 701-0943738-1684250, sigue en espera por pago rechazado; sin cambio de estado. · Paquetería: — · Guía: sin guía todavía",
-    "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-0943738-1684250",
-    "src": "Correos Amazon 15 dic 8:51 PM; recordatorio 16 dic 8:51 PM"
-  },
-  {
-    "id": "p-apple-w1678820903",
-    "tienda": "Apple Store (apple.com/mx)",
-    "paqueteria": "FedEx",
-    "guia": "553153132285",
-    "destino": "Mérida",
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "urg": null,
-    "ultima_revision": "2026-12-18T13:14:56-06:00",
-    "pedido": "W1678820903",
-    "estado": "🚚 Enviado (mail Apple jue 17 dic 9:23 PM, Mérida) · FedEx 553153132285 · entrega jue 24 dic por envío estándar",
-    "fecha_estado": "2026-12-17T21:23:38-06:00",
-    "eta": "jue 24 dic (envío estándar)",
-    "txt": "Apple Store W1678820903 · Apple TV 4K · $6,299 MXN · Mérida (Campestre) · enviado jue 17 dic 9:23 PM · FedEx 553153132285 · entrega jue 24 dic por envío estándar.",
-    "det": "Correo Apple Store «Estamos procesando tu pedido W1678820903» mié 16 dic 10:56 PM (Mérida), recibido en Gmail mau5588 y Hotmail (reenvío de Hotmail). Pedido del 16/12/2026. Envío 1: En stock, Entrega: Jue 24 Dic por Envío estándar. Apple TV 4K, 1 u., $6,299.00. Dirección de envío: Mauricio Mendicuti, c 3a 244 Campestre, Mérida, YUC 97120. Pago Mastercard. Correo Apple «Tu envío va en camino. Pedido núm. W1678820903» jue 17 dic 9:23 PM (Mérida): «Tus artículos están en camino», entrega 24 dic 2026 por envío estándar, transporte FedEx, número de rastreo 553153132285. · Paquetería: FedEx · Guía: 553153132285",
-    "link": "https://store.apple.com/xc/mx/vieworder/W1678820903/mau5588@hotmail.com/",
-    "src": "Correo Apple de envío 17 dic 9:23 PM (Gmail mau5588 / Hotmail)"
-  },
-  {
-    "id": "p-apple-w1653172578",
-    "tienda": "Apple Store (apple.com/mx)",
-    "paqueteria": "FedEx",
-    "guia": "553153132150",
-    "destino": "Mérida",
-    "llega_hoy": false,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "urg": null,
-    "ultima_revision": "2026-12-18T13:14:56-06:00",
-    "pedido": "W1653172578",
-    "estado": "🚚 Enviado (mail Apple jue 17 dic 9:23 PM, Mérida) · FedEx 553153132150 · entrega jue 24 dic por envío estándar",
-    "fecha_estado": "2026-12-17T21:23:38-06:00",
-    "eta": "jue 24 dic (envío estándar)",
-    "txt": "Apple Store W1653172578 · Kit de almohadillas para Beats 360 (Performance Knit azul marino) · $949 MXN · Mérida (Campestre) · enviado jue 17 dic 9:23 PM · FedEx 553153132150 · entrega jue 24 dic por envío estándar.",
-    "det": "Correo Apple Store «Estamos procesando tu pedido W1653172578» mié 16 dic 11:00 PM (Mérida), recibido en Gmail mau5588 y Hotmail (reenvío de Hotmail). Pedido del 16/12/2026. Envío 1: En stock, Entrega: Jue 24 Dic por Envío estándar. Kit de almohadillas para Beats 360 — Almohadillas Performance Knit azul marino para audífonos y diadema, 1 u., $949.00. Dirección de envío: Mauricio Mendicuti, Calle 3A 244 Campestre, Mérida, YUC 97120. Pago Mastercard. El correo menciona «Mensaje de regalo digital». Correo Apple «El regalo que pediste está en camino. Pedido núm. W1653172578» jue 17 dic 9:23 PM (Mérida): «Tus artículos están en camino», entrega 24 dic 2026 por envío estándar, transporte FedEx, número de rastreo 553153132150. · Paquetería: FedEx · Guía: 553153132150",
-    "link": "https://store.apple.com/xc/mx/vieworder/W1653172578/mau5588@hotmail.com/",
-    "src": "Correo Apple de envío 17 dic 9:23 PM (Gmail mau5588 / Hotmail)"
-  },
-  {
-    "id": "p-amazonmx-skala-20261217",
-    "tienda": "Amazon.com.mx",
-    "pedido": "701-0418782-8479415",
-    "paqueteria": "Amazon",
-    "guia": "Pedido 701-0418782-8479415 / shipmentId NhF8S0mGq",
-    "destino": "Mérida",
-    "estado": "📦 Enviado (mail Amazon vie 18 dic 3:08 AM, Mérida) · «Llega hoy» vie 18 dic",
-    "fecha_estado": "2026-12-18T03:08:35-06:00",
-    "eta": "vie 18 dic («Llega hoy»)",
-    "llega_hoy": true,
-    "entregado": false,
-    "cancelado": false,
-    "activo": true,
-    "urg": null,
-    "txt": "Amazon.com.mx #701-0418782-8479415 · Skala Frutastic Sandía Crema de Tratamiento y Leave-In para Rizos 1kg · $179.51 MXN · enviado vie 18 dic 3:08 AM · llega hoy vie 18 dic · Mérida, Yucatán.",
-    "det": "Correo Amazon «Pedido: “Skala Frutastic Sandía...”» jue 17 dic 3:06 PM (Mérida), de Amazon.com.mx a mau5588@hotmail.com, visto en Gmail mau5588 y Hotmail. Pedido n.º 701-0418782-8479415. 1 × Skala Frutastic Sandía Crema de Tratamiento y Leave-In para Rizos 1kg, 179.51 MXN. Total 179.51 MXN. Destino MAURICIO - MERIDA, YUCATAN. El mail dice «Llega mañana». Sin guía. Correo Amazon «Enviado: “Skala Frutastic Sandía...”» vie 18 dic 3:08 AM (Mérida): «¡Tu paquete fue enviado!», encabezado «Llega hoy», destino MAURICIO - MERIDA, YUCATAN, shipmentId NhF8S0mGq. Sin número de guía de paquetería. · Paquetería: Amazon · Guía: Pedido 701-0418782-8479415 / shipmentId NhF8S0mGq",
-    "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-0418782-8479415&packageIndex=0&shipmentId=NhF8S0mGq",
-    "src": "Correo Amazon «Enviado» 18 dic 3:08 AM (Gmail mau5588 / Hotmail)",
-    "ultima_revision": "2026-12-18T13:14:56-06:00"
-  },
-  {
-    "id": "p-ebay-iphone-cancel-1120",
-    "urg": "amarillo",
-    "activo": true,
-    "estado": "❌ Cancelado por el vendedor · reembolso en camino",
-    "txt": "eBay: iPhone 18 Pro Max 512GB (pedido 03-15469-30236) — el vendedor canceló hoy vie 20 nov (3:50 PM); reembolso $1,463.35 USD vía PayPal/eBay a más tardar hoy",
-    "det": "Correos eBay «Order … has been canceled» y PayPal «Su reembolso de eBay Commerce Inc. está en camino» (Gmail + Hotmail, ~3:50 PM). Ya no llega este pedido.",
-    "gmail": {
-      "cuenta": "mau5588@gmail.com",
-      "conector": "user-Gmail",
-      "threadId": "1a1f9c93343c6ec7",
-      "messageId": "1a1f9c93343c6ec7"
-    }
-  },
-  {
-    "id": "p-xreal-aura-1117",
-    "urg": "amarillo",
-    "activo": true,
-    "estado": "🚚 Enviado · UPS «We Have Your Package» · Ontario, CA · ETA sáb 21 nov 2:00–6:00 PM",
-    "txt": "XREAL AURA pre-orden #MG58783 · 16GB RAM + 512GB / M (IPD 60-66mm) — LAREDO, TX · UPS Ground 1Z6V540V4299402955 · We Have Your Package · Arrived at Facility, Ontario, CA (17 nov 7:03 PM hora local) · ETA sáb 21 nov 2:00–6:00 PM · requiere firma",
-    "det": "Mail XREAL US Shop mar 17 ~7:29 PM; label 16 nov 10:47 PM; shipped 16 nov; sin excepciones. (Sustituido en paquetes.json por p-xreal-mg58783.)",
-    "gmail": {
-      "cuenta": "mau5588@gmail.com",
-      "conector": "user-Gmail",
-      "threadId": "1a1ec45b294e325a",
-      "messageId": "1a1ec45b294e325a"
-    },
-    "outlook": {
-      "cuenta": "mau5588@hotmail.com",
-      "conector": "user-Outlook-xai",
-      "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJpgxTEwAA"
-    },
-    "link": "https://www.ups.com/track?loc=en_US&tracknum=1Z6V540V4299402955",
-    "src": "XREAL US Shop / UPS"
-  },
-  {
-    "id": "p-ebay-beats-1117",
-    "urg": "verde",
-    "activo": false,
-    "estado": "✅ Entregado",
-    "txt": "eBay: Beats Powerbeats Fit (Amazing Wireless, UPS) — ENTREGADO ayer mar 17 nov 12:10 PM",
-    "det": "eBay «PACKAGE DELIVERED» 12:43 PM y UPS «Package Delivered» 12:15 PM (Gmail/Hotmail): dejado 12:10 PM; revisa que esté en casa",
-    "gmail": {
-      "cuenta": "mau5588@gmail.com",
-      "conector": "user-Gmail",
-      "threadId": "1a1ead21188d8cf4",
-      "messageId": "1a1ead21188d8cf4"
-    },
-    "hasta": "2026-11-17T23:59:00-06:00"
-  },
-  {
-    "id": "p-amz-microondas-1117",
-    "urg": "verde",
-    "activo": true,
-    "estado": "✅ Entregado",
-    "txt": "Amazon.com.mx: mabe Horno de microondas… ENTREGADO (aviso hoy jue 19 nov, 1:01 PM; enviado desde mar 17 nov)",
-    "det": "Aviso «Entregado» en Gmail mau5588 y Hotmail; revisa que esté en casa",
-    "gmail": {
-      "cuenta": "mau5588@gmail.com",
-      "conector": "user-Gmail",
-      "threadId": "1a1ea2b98aec76b2",
-      "messageId": "1a1ea2b98aec76b2"
-    }
-  },
-  {
-    "id": "p-amz-bercol-1112",
-    "urg": "verde",
-    "activo": false,
-    "estado": "✅ Entregado hoy mié 18 nov ~2:21 PM",
-    "txt": "Amazon.com.mx: BERCOL – Foco recargable de… ENTREGADO hoy mié 18 nov (aviso Amazon «Entregado» 2:21 PM; enviado el 12 nov)",
-    "det": "Aviso «Enviado» en Hotmail y copia en Gmail; Amazon «Entregado» en Hotmail/Gmail 2:21 PM · March avisó por WhatsApp 2:04 PM que llegaba hoy",
-    "outlook": {
-      "cuenta": "mau5588@hotmail.com",
-      "conector": "user-Outlook-xai",
-      "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJo34xVAAA"
-    },
-    "link": "https://outlook.live.com/mail/0/inbox",
-    "src": "Hotmail"
-  },
-  {
-    "id": "p-zara-1013",
-    "urg": "verde",
-    "activo": true,
-    "estado": "📦 Entrega 1 OK · falta 2",
-    "txt": "Zara pedido 54487780251 — entrega 1 de 3 ENTREGADA (aviso Hotmail 4:52 PM; 5 artículos); falta entrega 2 (1 artículo $2,799, jue 15–mar 20)",
-    "det": "Aviso entrega Hotmail 4:52 PM; entrega 2 en camino (correo lun 12, 10:27 PM)",
-    "gmail": {
-      "cuenta": "mau5588@gmail.com",
-      "conector": "user-Gmail",
-      "threadId": "1a13778283a0acf7",
-      "messageId": "1a13778283a0acf7"
-    },
-    "outlook": {
-      "cuenta": "mau5588@hotmail.com",
-      "conector": "user-Outlook-xai",
-      "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZDMT6wAAAA="
-    },
-    "link": "https://mail.google.com/mail/u/0/#inbox/1a13778283a0acf7",
-    "src": "Hotmail"
-  },
-  {
-    "id": "p-ibesky-1008",
-    "urg": "verde",
-    "activo": false,
-    "estado": "✅ Entregado",
-    "txt": "Amazon: iBesky banda de nailon (1 pieza) — entregado jue 8 oct ~1:15 PM",
-    "det": "Outlook: “Entregado: iBesky Banda de nailón…” jue 8 oct, 1:15 PM · pedido 701-3082197-9385839",
-    "outlook": {
-      "cuenta": "mau5588@hotmail.com",
-      "conector": "user-Outlook-xai",
-      "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY2w0pUAAAA="
-    },
-    "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY2w0pUAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
-    "src": "Hotmail",
-    "hasta": "2026-10-08T23:59:00-06:00"
-  },
-  {
-    "id": "p-bento2",
-    "urg": "verde",
-    "activo": true,
-    "estado": "↩️ Devuelto · reembolso",
-    "txt": "Amazon: 5 “Caja Bento de 3 capas” — ya no llegan",
-    "det": "El transportista le devolvió el paquete a Amazon; reembolso emitido de $1,752.75 (mié 7 oct, 10:56 PM) · puede tardar hasta 15 días naturales en verse en tu Master Card · pedido 701-6949454-1033851",
-    "outlook": {
-      "cuenta": "mau5588@hotmail.com",
-      "conector": "user-Outlook-xai",
-      "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY1MdcIAAAA="
-    },
-    "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY1MdcIAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
-    "src": "Outlook"
-  },
-  {
-    "id": "p-trade",
-    "urg": "rojo",
-    "activo": true,
-    "estado": "📮 Por enviar",
-    "txt": "Apple Trade In: no han recibido tu Mac mini M4",
-    "det": "Pedido W1586694951 — envíalo o cancela; el valor de canje vence 14 días después de recibir el nuevo",
-    "gmail": {
-      "cuenta": "mau5588@gmail.com",
-      "conector": "user-Gmail",
-      "threadId": "1a106c973123f7ef",
-      "messageId": "1a106c973123f7ef"
-    },
-    "link": "https://mail.google.com/mail/u/0/#inbox/1a106c973123f7ef",
-    "src": "Gmail"
+ {
+  "id": "p-ml-owala-smoothsip-20261208",
+  "tienda": "Mercado Libre",
+  "pedido": "2000020064834516",
+  "paqueteria": "Mercado Libre",
+  "guia": "sin guía todavía",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-10T15:19:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "Mercado Libre #2000020064834516 · Owala Smoothsip Slider 20 oz termo (Give Me The Tea) · Entregado jue 10 dic ~3:19 PM · Mérida (Campestre) · sin guía todavía.",
+  "det": "Reportado por Personal/Joy mar 8 dic: pedido Mercado Libre 2000020064834516, Owala Smoothsip Slider 20 oz termo, color Give Me The Tea, destino Mérida (Campestre), estado «En preparación», llega jue 10 dic 2026, sin número de guía. No se encontró correo de Mercado Libre de esta compra en Gmail mau5588, casamendicutiensenat ni Hotmail. Actualización Joy mié 9 dic 12:48 PM: pasó a «En camino»; último movimiento: llegó al centro de distribución de Cuautitlán Izcalli el mié 9 dic 1:23 AM; sigue llegando jue 10 dic, sin guía. Actualización Joy jue 10 dic 12:51 PM: sigue en camino; ventana de entrega hoy jue 10 dic entre 2:30 y 6:00 PM (hora de Mérida); sin guía. Actualización jue 10 dic 3:56 PM: correo de Mercado Libre (3:19 PM) «Llegó tu compra, ¡que la disfrutes!»: entregado. · Paquetería: Mercado Libre · Guía: sin guía todavía",
+  "link": "https://myaccount.mercadolibre.com.mx/post-purchase/my-purchases/2000020064834516/status?packId=2000020064834516&orderId=2000020064834516",
+  "src": "Correo Mercado Libre 10 dic 3:19 PM (Hotmail)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-dhl-5116180005-celular-20261207",
+  "tienda": "Amanda Paquetería (Cruce Laredo)",
+  "pedido": "—",
+  "paqueteria": "DHL Express",
+  "guia": "5116180005",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-08T10:49:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "DHL Express 5116180005 · Amanda Paquetería Cruce Laredo · «CELULAR» 1.0 kg · Nuevo Laredo → Mérida · EXPRESS DOMESTIC 12:00 · ETA mar 8 dic antes de 12:00 ENTREGADO hoy mar 8 dic 10:49 AM (reporte Personal/Joy, sin confirmar por correo).",
+  "det": "Reportado por Joy lun 7 dic 3:21 PM Mérida: guía creada, recolección programada, aún no recolectado. Mar 8 dic: reporte de Personal/Joy dice entregado 10:49 AM Mérida. No hay correo de DHL en Gmail mau5588, casamendicutiensenat ni Hotmail; el rastreo público de DHL bloquea consultas automáticas. · Paquetería: DHL Express · Guía: 5116180005",
+  "link": "https://www.dhl.com/mx-es/home/rastreo.html?tracking-id=5116180005",
+  "src": "Joy 7 dic 3:21 PM",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-nierbo-tabletas-20261203",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-7914023-6627466",
+  "paqueteria": "—",
+  "guia": "Pedido 701-7914023-6627466 / shipmentId NkpD4DT5p (tabletas) y Nqpt4DT5p (caja registradora)",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-08T12:38:15-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "Amazon.com.mx #701-7914023-6627466 · NIERBO 48 pzas. juguete de caja registradora ($451.24) + tabletas de limpieza para cafetera espresso (24, blanco, $179) · confirmado jue 3 dic 11:01 PM · llega mar 8 dic · Mérida, Yucatán. El mismo pedido ($1,529.24 en total) trae la gorra 47 NY Yankees ($899) que también llega mar 8 dic. Enviado sáb 5 dic (mail 11:21 AM y 11:24 AM), llega mar 8 dic. Los 3 envíos del pedido llegan mar 8 dic. ENTREGADO hoy mar 8 dic ~12:38 PM (los 3 productos: gorra, NIERBO y tabletas).",
+  "det": "Correo auto-confirm@amazon.com.mx (Gmail mau5588, reenvío de Hotmail) jue 3 dic 11:01 PM Mérida. Pedido n.º 701-7914023-6627466, dos envíos a MAURICIO - MÉRIDA, YUCATÁN. Este envío: NIERBO 48 Piezas Juguete de Caja Registradora, 1 u., $451.24, y Tabletas de Limpieza para Máquinas de Café Espresso (24, Blanco), 1 u., $179; el mail dice «Llega el martes» (8 dic). El otro envío del mismo pedido es la gorra 47 NY Yankees ($899), llega el miércoles 9 dic. Total del pedido $1,529.24 MXN. Sin guía. Reportado por Entreteinment vie 4 dic ~12:50 PM; verificado en Gmail mau5588. Mar 8 dic: «En proceso de entrega» 11:45 AM y «Entregado» 12:38 PM (order-update@amazon.com.mx, Gmail mau5588, pedido 701-7914023-6627466, entregado directamente a un residente). · Paquetería: — · Guía: Pedido 701-7914023-6627466 / shipmentId NkpD4DT5p (tabletas) y Nqpt4DT5p (caja registradora)",
+  "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-7914023-6627466",
+  "src": "Entreteinment 4 dic 12:50 + mail Amazon.com.mx (Gmail mau5588)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-gorra-yankees-20261203",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-7914023-6627466",
+  "paqueteria": "—",
+  "guia": "Pedido 701-7914023-6627466 / shipmentId Nfpf4DT5p",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-08T12:38:15-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "Amazon.com.mx #701-7914023-6627466 · 47 Gorra NY Yankees Peacoat Clean Up MLB Ajustable para Hombre y Mujer (1 u.) · $899 · confirmado jue 3 dic 11:01 PM · llega mar 8 dic · Mérida, Yucatán. El mismo pedido trae otros 2 envíos (NIERBO + tabletas de limpieza; $1,529.24 el pedido completo) que llega mar 8 dic. Enviado sáb 5 dic 11:17 AM, llega mar 8 dic. Los 3 envíos (gorra, tabletas de limpieza, NIERBO) llegan mar 8 dic. ENTREGADO hoy mar 8 dic ~12:38 PM (los 3 productos: gorra, NIERBO y tabletas).",
+  "det": "Correo auto-confirm@amazon.com.mx (Gmail mau5588, reenvío de Hotmail) jue 3 dic 11:01 PM Mérida. El asunto no traía número de pedido; al leer el cuerpo quedó el n.º 701-7914023-6627466, dos envíos a MAURICIO - MÉRIDA, YUCATÁN. Esta entrada (antes sin número de pedido) se fusionó con ese pedido: 47 Gorra NY Yankees Peacoat Clean Up MLB, 1 u., $899, «Llega el miércoles» (9 dic). El otro envío del mismo pedido (NIERBO $451.24 + tabletas $179) llega mar 8 dic y va en p-amazonmx-nierbo-tabletas-20261203. Total del pedido $1,529.24 MXN. Sin guía. Reportado por Entreteinment vie 4 dic ~12:50 PM; verificado en Gmail mau5588. Mar 8 dic: «En proceso de entrega» 11:45 AM y «Entregado» 12:38 PM (order-update@amazon.com.mx, Gmail mau5588, pedido 701-7914023-6627466, entregado directamente a un residente). · Paquetería: — · Guía: Pedido 701-7914023-6627466 / shipmentId Nfpf4DT5p",
+  "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-7914023-6627466",
+  "src": "Entreteinment 4 dic 12:50 + mail Amazon.com.mx (Gmail mau5588)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-dhl-5598595041",
+  "tienda": "Amanda Paquetería (Nuevo Laredo)",
+  "pedido": "DHL 5598595041",
+  "paqueteria": "DHL Express",
+  "guia": "5598595041",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-04T18:36:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "DHL Express 5598595041 · ropa (camisas) y un accesorio para celular (3 kg) · Amanda Mellisa Treviño Sánchez, Nuevo Laredo → Mérida (Campestre) · recolectado jue 3 dic 3:39 PM, procesado en Nuevo Laredo 5:11 PM, salió de la estación DHL jue 5:47 PM · hoy vie 4 dic 1:07 PM en Mérida con mensajero para entrega, llega hoy al final del día.",
+  "det": "Lectura EN VIVO jue 3 dic 8:28 PM (Mérida) en dhl.com/mx-es (Chrome del box, sin bloqueo): «Envío ha salido de una estación DHL», NUEVO LAREDO – MÉXICO, última actualización jue 3 dic 5:47 PM (UTC-06:00). Envío doméstico Express, pieza JD014600012964070565, 3 kg, destino Mérida (Campestre). Eventos: 2:32 PM retiro programado · 3:39 PM retirado/recolectado · 5:11 PM procesado en Nuevo Laredo · 5:47 PM salió de la estación. Entrega estimada: vie 4 dic 2026, al final del día. Sin evento nuevo después de las 5:47 PM. · LECTURA EN VIVO vie 4 dic ~3:36 PM (Mérida) dhl.com/mx-es: «Envío en ruta con un mensajero para su entrega», última actualización vie 4 dic 1:07 PM, MERIDA - YUCATAN; entrega estimada hoy al final del día. Sin correo de entregado aún. · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en dhl.com/mx-es: «Envío entregado», última actualización vie 4 dic de 2026, 6:36 p.m. (UTC -06:00), MERIDA - YUCATAN,YN - MEXICO. Entrega de hace más de 3 días: se cierra sin volver a avisar. · Paquetería: DHL Express · Guía: 5598595041",
+  "link": "https://www.dhl.com/mx-es/home/rastreo.html?tracking-id=5598595041&submit=1",
+  "src": "Entreteinment (DHL)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-waterwipes-planea-20261214",
+  "tienda": "Amazon.com.mx (Planea y Ahorra)",
+  "pedido": "702-4416697-7926642",
+  "paqueteria": "—",
+  "guia": "sin guía",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-14T15:46:00-06:00",
+  "eta": "2026-12-14",
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": "ok",
+  "txt": "Amazon Planea y Ahorra · WaterWipes · entrega programada lun 14 dic · se puede administrar o saltar hasta dom 6 dic.",
+  "det": "Reportado por Entreteinment 2 dic 12:52 PM Mérida desde el correo de Amazon. · Paquetería: — · Guía: sin guía",
+  "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=702-4416697-7926642&packageIndex=0&shipmentId=NHkjZmqBg",
+  "src": "Entreteinment (mail Amazon)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-crzyoga-20261201",
+  "tienda": "Amazon.com.mx",
+  "pedido": "702-6108596-3697059",
+  "paqueteria": "—",
+  "guia": "Pedido 702-6108596-3697059 / shipmentId NfsPB9dRp",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-07T13:00:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "Amazon.com.mx #702-6108596-3697059 · 2 CRZ YOGA Breeze Comfy Golf Pants ($799) · se demoró: ahora llega mar 8 dic (se esperaba dom 6 dic) · Mérida, Yucatán. En proceso de entrega hoy lun 7 dic (pedido 702-6108596-3697059).",
+  "det": "Correo order-update@amazon.com.mx dom 6 dic 5:03 PM: «Se demoró tu paquete. Ahora llegando el martes. Previamente esperado para el 6 de diciembre.» Pedido 702-6108596-3697059, shipmentId NfsPB9dRp. · Paquetería: — · Guía: Pedido 702-6108596-3697059 / shipmentId NfsPB9dRp",
+  "link": "https://www.amazon.com.mx/progress-tracker/package?orderId=702-6108596-3697059&packageIndex=0&shipmentId=NfsPB9dRp",
+  "src": "Mail Amazon.com.mx (Gmail mau5588 / Outlook) + mail «Enviado» sáb 5 dic 4:09 AM (reporte Entreteinment)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-dhl-8450271336",
+  "tienda": "Amanda Paquetería (Nuevo Laredo)",
+  "pedido": "DHL 8450271336",
+  "paqueteria": "DHL Express",
+  "guia": "8450271336",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-11-24T11:03:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "DHL Express 8450271336 · audífonos y ropa (1 pieza, 4.5 kg) · Amanda Treviño, Nuevo Laredo → Mérida · retiro programado, llega mar 24 nov antes de 12:00.",
+  "det": "Reportado por Entreteinment lun 23 nov 2:57 PM Mérida. Express Domestic 12:00, pieza JD014600012940313318, destino Mauricio, Mérida CP 97120. Estado DHL: Retiro programado, todavía sin recoger. · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en dhl.com/mx-es: «Envío entregado», última actualización mar 24 nov de 2026, 11:03 a.m. (UTC -06:00), MERIDA - YUCATAN,YN - MEXICO. Entrega de hace más de 3 días: se cierra sin volver a avisar. · Paquetería: DHL Express · Guía: 8450271336",
+  "link": "https://www.dhl.com/mx-es/home/rastreo.html?tracking-id=8450271336",
+  "src": "Entreteinment (DHL)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-telmex-059470654",
+  "tienda": "Telmex",
+  "pedido": "059470654",
+  "paqueteria": "QualityPost (QPN)",
+  "guia": "000003496117",
+  "destino": "Mérida",
+  "estado": "📦 Enviado (mail sáb 21 nov ~2:31 PM, en Spam de Gmail mau5588) · módem Telmex · Mérida · sin ETA",
+  "fecha_estado": "2026-11-21T14:31:04-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "urg": "amarillo",
+  "txt": "Telmex · Módem nuevo, folio 059470654, línea 9999446330 — MÉRIDA · QualityPost (QPN) guía 000003496117 · mail sáb 21 nov ~2:31 PM (Gmail mau5588, en Spam; no se movió) · sin ETA · rastreo del mail: https://tmx.telmex.com/a/a0QbHx6 (la página de QualityPost pide captcha; aún sin estado de paquetería)",
+  "det": "Gmail mau5588 «¡Pronto recibirás tu nuevo Módem Telmex!» sáb 21 nov, 2:31 PM (hora Mérida; informacion@aviso.telmex.com), etiquetado SPAM (no se movió): Estimado Cliente: ¡Pronto recibirás tu nuevo Módem Telmex! Folio: 059470654. Número Telmex: 9999446330. Mensajería: QPN. Número guía: 000003496117. «Rastrea tu envío aquí»: https://tmx.telmex.com/a/a0QbHx6. El mail no trae ETA ni un estado de paquetería. La página de rastreo de QualityPost pide captcha, así que aún no hay estatus del carrier. No aparece en Hotmail ni en Gmail casamendicutiensenat. · Paquetería: QualityPost (QPN) · Guía: 000003496117",
+  "link": "https://tmx.telmex.com/a/a0QbHx6",
+  "src": "Gmail mau5588 (Spam)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amz-us-112-1779504",
+  "tienda": "Amazon.com",
+  "pedido": "112-1779504-4977025",
+  "paqueteria": "Amazon",
+  "guia": "Sin guía de paquetería (el mail de envío no trae número de guía)",
+  "destino": "Mérida",
+  "estado": "🚚 Enviado (mail mar 10 nov 9:25 AM) · sin mail de entrega · Laredo TX",
+  "fecha_estado": "2026-11-10T09:25:03-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "urg": "verde",
+  "txt": "Amazon.com #112-1779504-4977025 · producto de audio $20.56 — LAREDO · ENVIADO mar 10 nov 9:25 AM · sin mail de entrega",
+  "det": "Entreteinment/mail lun 9 nov ~5:43 PM: pedido Amazon.com 112-1779504-4977025 (audio $20.56); aún no enviado; ETA mié 11 nov. Destino Laredo. · Amazon «Enviado 1 producto: Audio» mar 10 nov, 9:25 AM: paquete enviado, llega mañana (mié 11 nov); Amanda - LAREDO, TX; total 20.56 USD · Revisión mail sáb 21, 1:20 PM (hora Mérida): sigue sin mail de entrega (el aviso de envío decía «llega mañana» = mié 11 nov; esa ETA ya pasó y no hay correo de entregado). · Paquetería: Amazon · Guía: Sin guía de paquetería (el mail de envío no trae número de guía)",
+  "link": "https://www.amazon.com/progress-tracker/package?_encoding=UTF8&orderId=112-1779504-4977025&packageIndex=0&shipmentId=NtwnDZy8t",
+  "src": "Entreteinment/mail",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-dhl-3366208075",
+  "tienda": "REFRIGUZMAN S.A. de C.V.",
+  "pedido": "No indicado (ref. remitente N/A)",
+  "paqueteria": "DHL Express",
+  "guia": "3366208075",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-10-14T18:17:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "DHL Express guía 3366208075 de REFRIGUZMAN — estaba para el mié 14 oct (con firma) y al lun 19, 10:12 AM sigue sin correo de entregado. Rastréalo",
+  "det": "Hotmail «DHL On Demand Delivery» mié 14 oct, 1:33 PM: Su Entrega Se Realizará Hoy. Guía 3366208075 de REFRIGUZMAN S.A. DE C.V., programada para entrega HOY antes del final del día; se requiere firma. Dirección C 3A 244 /36 Y PROL. MONTEJO, Campestre, Mérida 97120. Antes: en camino mar 13, 12:21 PM · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en dhl.com/mx-es: «Envío entregado», última actualización mié 14 oct de 2026, 6:17 p.m. (UTC -06:00), MERIDA - YN - MEXICO. Entrega de hace más de 3 días: se cierra sin volver a avisar. · Paquetería: DHL Express · Guía: 3366208075",
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTE0AAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-halovida-20261206",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-4751207-6037864",
+  "paqueteria": "—",
+  "guia": "Pedido 701-4751207-6037864 / shipmentId NWBlBvQ8C",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-07T13:00:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "Amazon.com.mx #701-4751207-6037864 · HALOVIDA cepillo desenredante ($218) · enviado lun 7 dic 2:06 AM · llega hoy lun 7 dic · Mérida, Yucatán. El mismo pedido ($488 total) trae el cepillo Olivia Garden Finger Brush ($270), que llega vie 11 dic.",
+  "det": "Correo auto-confirm@amazon.com.mx dom 6 dic 1:38 PM. Pedido 701-4751207-6037864, 2 envíos a MAURICIO - MERIDA. Total 488 MXN. · Paquetería: — · Guía: Pedido 701-4751207-6037864 / shipmentId NWBlBvQ8C",
+  "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-4751207-6037864&packageIndex=0&shipmentId=NWBlBvQ8C",
+  "src": "mail Amazon.com.mx «Pedido» dom 6 dic 1:38 PM (Gmail mau5588 / Hotmail)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-oliviagarden-20261206",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-4751207-6037864",
+  "paqueteria": "—",
+  "guia": "Pedido 701-4751207-6037864 / shipmentId NftvwD6qX",
+  "destino": "Mérida",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-10T17:39:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "Amazon.com.mx #701-4751207-6037864 · Olivia Garden Finger Brush Curved & Vented Paddle Brush (S) · Entregado jue 10 dic 5:39 PM · Mérida.",
+  "det": "Correo Amazon «Enviado» jue 10 dic 2:38 AM (Hotmail/Gmail mau5588): «Llega hoy». Actualización 4:20 PM: correo Amazon «En proceso de entrega». Actualización 5:39 PM: correo Amazon «Entregado: Olivia Garden Finger Brush». · Paquetería: — · Guía: Pedido 701-4751207-6037864 / shipmentId NftvwD6qX",
+  "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-4751207-6037864&packageIndex=0&shipmentId=NftvwD6qX",
+  "src": "Correo Amazon 10 dic 5:39 PM (Hotmail/Gmail mau5588)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-whickd-00218",
+  "tienda": "WHICKD (Squarespace)",
+  "pedido": "#00218",
+  "paqueteria": "UPS",
+  "guia": "1ZK964G10313634918",
+  "destino": "Laredo TX (casa de Amanda)",
+  "estado": "✅ Entregado",
+  "fecha_estado": "2026-12-16T15:40:00-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": true,
+  "cancelado": false,
+  "activo": false,
+  "urg": null,
+  "txt": "WHICKD #00218 · A3 Tablecross · UPS 1ZK964G10313634918 · Laredo TX (casa de Amanda) · en reparto, entrega hoy 16 dic antes de 9 PM (lectura UPS 3:28 PM).",
+  "det": "Pedido hecho sáb 12 dic 10:48 AM; cargo Scotiabank $2,680.95. · Lectura UPS mié 16 dic ~3:28 PM (Mérida), pedida por Mauricio en el chat: en reparto en Laredo, entrega hoy antes de 9 PM; cargado en el vehículo 7:31 AM, salió a entrega 10:06 AM. Ya se le informó a Mauricio. · Lectura en el navegador jue 17 dic ~1:20 PM (Mérida) en ups.com: «Entregado» mié 16 dic 2026 3:40 PM, «Entregado a LAREDO, TX, US»; UPS Ground. Ni el rastreo ni la prueba de entrega dicen quién recibió o firmó. No llegó correo de entrega. · Paquetería: UPS · Guía: 1ZK964G10313634918",
+  "link": "https://www.ups.com/track?tracknum=1ZK964G10313634918",
+  "src": "UPS rastreo público (navegador), 17 dic ~1:20 PM",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-cloe-1683271120408-20261213",
+  "tienda": "Cloe (cloe.com.mx)",
+  "pedido": "1683271120408-01",
+  "paqueteria": "—",
+  "guia": "sin guía todavía",
+  "destino": "Mérida",
+  "estado": "🛒 Pedido confirmado y pago aprobado dom 13 dic ~5:29 PM; pendiente de envío",
+  "fecha_estado": "2026-12-13T17:29:51-06:00",
+  "eta": null,
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "urg": null,
+  "txt": "Cloe #1683271120408-01 · Oe x Pink Panther Bolso Statement Piece · $2,000 MXN (PayPal) · Mérida (Campestre) · sin guía aún.",
+  "det": "Correos de Cloe (Hotmail) 13 dic 5:29 PM: orden confirmada y pago aprobado; recibo PayPal $2,000 a CLOE MODA SA DE CV. · Paquetería: — · Guía: sin guía todavía",
+  "link": "https://www.cloe.com.mx/",
+  "src": "Correo Cloe 13 dic 5:29 PM",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-xxzu-cargador-20261214",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-1663287-1435405",
+  "paqueteria": "—",
+  "guia": "Pedido 701-1663287-1435405 / shipmentId NxFY1z1t5",
+  "destino": "Mérida",
+  "estado": "📦 Enviado (mail Amazon mié 16 dic 2:33 AM, Mérida) · «Llegando entre las 8 a. m. y las 9 p. m.» (el mail no dice el día)",
+  "fecha_estado": "2026-12-16T02:33:54-06:00",
+  "eta": "entre 8 a. m. y 9 p. m. (día no indicado en el mail)",
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "urg": null,
+  "txt": "Amazon.com.mx #701-1663287-1435405 · XXZU Cargador Inalámbrico Magnético 3 en 1 · $399.98 · Enviado mié 16 dic 2:33 AM · llegando entre 8 a. m. y 9 p. m. (día no indicado) · Mérida.",
+  "det": "Correos Amazon dom 13 dic 10:51 PM (Hotmail/Gmail): «Tu código para pagar en efectivo» y confirmación de pedido. Se enviará después de recibir el pago. Actualización: correo Amazon «Enviado: XXZU Cargador Inalámbrico...» mié 16 dic 2:33 AM (Gmail mau5588 y Hotmail): «¡Tu paquete fue enviado!», «Llegando entre las 8 a. m. y las 9 p. m.», MAURICIO - MERIDA, YUCATAN. Pago recibido lun 14 dic 2:28 PM. · Paquetería: — · Guía: Pedido 701-1663287-1435405 / shipmentId NxFY1z1t5",
+  "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-1663287-1435405&packageIndex=0&shipmentId=NxFY1z1t5",
+  "src": "Correo Amazon «Enviado» 16 dic 2:33 AM",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-amazonmx-afnan-20261215",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-5878658-5423422",
+  "paqueteria": "Amazon",
+  "guia": "Pedido 701-5878658-5423422 / shipmentId NsFDKGrrq",
+  "destino": "Mérida",
+  "llega_hoy": true,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "ultima_revision": "2026-12-18T13:14:56-06:00",
+  "estado": "📦 Enviado (mail Amazon vie 18 dic 4:19 AM, Mérida) · «Llega hoy» vie 18 dic (antes decía jueves)",
+  "fecha_estado": "2026-12-18T04:19:36-06:00",
+  "eta": "vie 18 dic («Llega hoy»)",
+  "urg": null,
+  "txt": "Amazon.com.mx #701-5878658-5423422 · Afnan Agua de Perfume EDP 9PM para Hombres, 100 ml · $431 MXN · enviado vie 18 dic 4:19 AM · llega hoy vie 18 dic · Mérida, Yucatán. El mismo pedido trae Bluey 2 Pack de Camisetas, que llega el domingo.",
+  "det": "Correo Amazon «Pedido: “Bluey 2 Pack de Camisetas...” y 1 producto más» mar 15 dic 8:47 PM (Gmail mau5588 / Hotmail). Dos envíos a MAURICIO - MERIDA, YUCATAN. Correo Amazon «Enviado: “Afnan Agua de Perfume EDP...”» vie 18 dic 4:19 AM (Mérida): «¡Tu paquete fue enviado!», encabezado «Llega hoy», shipmentId NsFDKGrrq. El mail dice: «Cobramos a tu método de pago alternativo ya que el pago original falló.» Sin número de guía de paquetería. · Paquetería: Amazon · Guía: Pedido 701-5878658-5423422 / shipmentId NsFDKGrrq",
+  "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-5878658-5423422&packageIndex=0&shipmentId=NsFDKGrrq",
+  "src": "Correo Amazon «Enviado» 18 dic 4:19 AM (Gmail mau5588 / Hotmail)"
+ },
+ {
+  "id": "p-amazonmx-bluey-camisetas-20261215",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-5878658-5423422",
+  "paqueteria": "—",
+  "guia": "sin guía todavía",
+  "destino": "Mérida",
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "ultima_revision": "2026-12-18T13:14:56-06:00",
+  "estado": "🛒 Pedido confirmado mar 15 dic 8:47 PM (Mérida) · llega el domingo",
+  "fecha_estado": "2026-12-15T20:47:35-06:00",
+  "eta": "domingo (según mail: «Llega el domingo»)",
+  "urg": null,
+  "txt": "Amazon.com.mx #701-5878658-5423422 · Bluey 2 Pack de Camisetas para Niños, 3 años · $538.64 MXN · llega el domingo · Mérida, Yucatán.",
+  "det": "Correo Amazon «Pedido: “Bluey 2 Pack de Camisetas...” y 1 producto más» mar 15 dic 8:47 PM (Gmail mau5588 / Hotmail). Segundo envío del pedido, total $969.64. · Paquetería: — · Guía: sin guía todavía",
+  "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-5878658-5423422",
+  "src": "Correo Amazon 15 dic 8:47 PM"
+ },
+ {
+  "id": "p-amazonmx-juguetes-montessori-20261215",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-0943738-1684250",
+  "paqueteria": "—",
+  "guia": "sin guía todavía",
+  "destino": "Mérida",
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "ultima_revision": "2026-12-18T13:14:56-06:00",
+  "estado": "⚠️ Pago rechazado: pedido en espera (mail Amazon mar 15 dic 8:51 PM, Mérida) · pide actualizar método de pago · llegaba el viernes",
+  "fecha_estado": "2026-12-15T20:51:56-06:00",
+  "eta": "viernes (según mail: «Llega el viernes»), sujeto a que se resuelva el pago",
+  "urg": "pago",
+  "txt": "Amazon.com.mx #701-0943738-1684250 · 10 en 1 Juguetes Montessori · $649 MXN · pedido en espera por pago rechazado · Mérida, Yucatán.",
+  "det": "Correo Amazon «Pedido: “10 en 1 Juguetes...”» mar 15 dic 8:51 PM, «Llega el viernes». A las 8:51 PM, correo «Pago rechazado: Actualiza tu información para que podamos enviar tu pedido»: «Tu pedido está en espera porque tu pago fue rechazado». Recordatorio del mismo aviso mié 16 dic 8:51 PM (Gmail mau5588 y Hotmail), mismo pedido 701-0943738-1684250, sigue en espera por pago rechazado; sin cambio de estado. Otro recordatorio del mismo aviso jue 17 dic 8:51 PM (Gmail mau5588 y Hotmail), mismo pedido 701-0943738-1684250, sigue en espera por pago rechazado; sin cambio de estado. · Paquetería: — · Guía: sin guía todavía",
+  "link": "https://www.amazon.com.mx/your-orders/order-details?orderID=701-0943738-1684250",
+  "src": "Correos Amazon 15 dic 8:51 PM; recordatorio 16 dic 8:51 PM"
+ },
+ {
+  "id": "p-apple-w1678820903",
+  "tienda": "Apple Store (apple.com/mx)",
+  "paqueteria": "FedEx",
+  "guia": "553153132285",
+  "destino": "Mérida",
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "urg": null,
+  "ultima_revision": "2026-12-18T13:14:56-06:00",
+  "pedido": "W1678820903",
+  "estado": "🚚 Enviado (mail Apple jue 17 dic 9:23 PM, Mérida) · FedEx 553153132285 · entrega jue 24 dic por envío estándar",
+  "fecha_estado": "2026-12-17T21:23:38-06:00",
+  "eta": "jue 24 dic (envío estándar)",
+  "txt": "Apple Store W1678820903 · Apple TV 4K · $6,299 MXN · Mérida (Campestre) · enviado jue 17 dic 9:23 PM · FedEx 553153132285 · entrega jue 24 dic por envío estándar.",
+  "det": "Correo Apple Store «Estamos procesando tu pedido W1678820903» mié 16 dic 10:56 PM (Mérida), recibido en Gmail mau5588 y Hotmail (reenvío de Hotmail). Pedido del 16/12/2026. Envío 1: En stock, Entrega: Jue 24 Dic por Envío estándar. Apple TV 4K, 1 u., $6,299.00. Dirección de envío: Mauricio Mendicuti, c 3a 244 Campestre, Mérida, YUC 97120. Pago Mastercard. Correo Apple «Tu envío va en camino. Pedido núm. W1678820903» jue 17 dic 9:23 PM (Mérida): «Tus artículos están en camino», entrega 24 dic 2026 por envío estándar, transporte FedEx, número de rastreo 553153132285. · Paquetería: FedEx · Guía: 553153132285",
+  "link": "https://store.apple.com/xc/mx/vieworder/W1678820903/mau5588@hotmail.com/",
+  "src": "Correo Apple de envío 17 dic 9:23 PM (Gmail mau5588 / Hotmail)"
+ },
+ {
+  "id": "p-apple-w1653172578",
+  "tienda": "Apple Store (apple.com/mx)",
+  "paqueteria": "FedEx",
+  "guia": "553153132150",
+  "destino": "Mérida",
+  "llega_hoy": false,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "urg": null,
+  "ultima_revision": "2026-12-18T13:14:56-06:00",
+  "pedido": "W1653172578",
+  "estado": "🚚 Enviado (mail Apple jue 17 dic 9:23 PM, Mérida) · FedEx 553153132150 · entrega jue 24 dic por envío estándar",
+  "fecha_estado": "2026-12-17T21:23:38-06:00",
+  "eta": "jue 24 dic (envío estándar)",
+  "txt": "Apple Store W1653172578 · Kit de almohadillas para Beats 360 (Performance Knit azul marino) · $949 MXN · Mérida (Campestre) · enviado jue 17 dic 9:23 PM · FedEx 553153132150 · entrega jue 24 dic por envío estándar.",
+  "det": "Correo Apple Store «Estamos procesando tu pedido W1653172578» mié 16 dic 11:00 PM (Mérida), recibido en Gmail mau5588 y Hotmail (reenvío de Hotmail). Pedido del 16/12/2026. Envío 1: En stock, Entrega: Jue 24 Dic por Envío estándar. Kit de almohadillas para Beats 360 — Almohadillas Performance Knit azul marino para audífonos y diadema, 1 u., $949.00. Dirección de envío: Mauricio Mendicuti, Calle 3A 244 Campestre, Mérida, YUC 97120. Pago Mastercard. El correo menciona «Mensaje de regalo digital». Correo Apple «El regalo que pediste está en camino. Pedido núm. W1653172578» jue 17 dic 9:23 PM (Mérida): «Tus artículos están en camino», entrega 24 dic 2026 por envío estándar, transporte FedEx, número de rastreo 553153132150. · Paquetería: FedEx · Guía: 553153132150",
+  "link": "https://store.apple.com/xc/mx/vieworder/W1653172578/mau5588@hotmail.com/",
+  "src": "Correo Apple de envío 17 dic 9:23 PM (Gmail mau5588 / Hotmail)"
+ },
+ {
+  "id": "p-amazonmx-skala-20261217",
+  "tienda": "Amazon.com.mx",
+  "pedido": "701-0418782-8479415",
+  "paqueteria": "Amazon",
+  "guia": "Pedido 701-0418782-8479415 / shipmentId NhF8S0mGq",
+  "destino": "Mérida",
+  "estado": "📦 Enviado (mail Amazon vie 18 dic 3:08 AM, Mérida) · «Llega hoy» vie 18 dic",
+  "fecha_estado": "2026-12-18T03:08:35-06:00",
+  "eta": "vie 18 dic («Llega hoy»)",
+  "llega_hoy": true,
+  "entregado": false,
+  "cancelado": false,
+  "activo": true,
+  "urg": null,
+  "txt": "Amazon.com.mx #701-0418782-8479415 · Skala Frutastic Sandía Crema de Tratamiento y Leave-In para Rizos 1kg · $179.51 MXN · enviado vie 18 dic 3:08 AM · llega hoy vie 18 dic · Mérida, Yucatán.",
+  "det": "Correo Amazon «Pedido: “Skala Frutastic Sandía...”» jue 17 dic 3:06 PM (Mérida), de Amazon.com.mx a mau5588@hotmail.com, visto en Gmail mau5588 y Hotmail. Pedido n.º 701-0418782-8479415. 1 × Skala Frutastic Sandía Crema de Tratamiento y Leave-In para Rizos 1kg, 179.51 MXN. Total 179.51 MXN. Destino MAURICIO - MERIDA, YUCATAN. El mail dice «Llega mañana». Sin guía. Correo Amazon «Enviado: “Skala Frutastic Sandía...”» vie 18 dic 3:08 AM (Mérida): «¡Tu paquete fue enviado!», encabezado «Llega hoy», destino MAURICIO - MERIDA, YUCATAN, shipmentId NhF8S0mGq. Sin número de guía de paquetería. · Paquetería: Amazon · Guía: Pedido 701-0418782-8479415 / shipmentId NhF8S0mGq",
+  "link": "https://www.amazon.com.mx/progress-tracker/package?_encoding=UTF8&orderId=701-0418782-8479415&packageIndex=0&shipmentId=NhF8S0mGq",
+  "src": "Correo Amazon «Enviado» 18 dic 3:08 AM (Gmail mau5588 / Hotmail)",
+  "ultima_revision": "2026-12-18T13:14:56-06:00"
+ },
+ {
+  "id": "p-ebay-iphone-cancel-1120",
+  "urg": "amarillo",
+  "activo": true,
+  "estado": "❌ Cancelado por el vendedor · reembolso en camino",
+  "txt": "eBay: iPhone 18 Pro Max 512GB (pedido 03-15469-30236) — el vendedor canceló hoy vie 20 nov (3:50 PM); reembolso $1,463.35 USD vía PayPal/eBay a más tardar hoy",
+  "det": "Correos eBay «Order … has been canceled» y PayPal «Su reembolso de eBay Commerce Inc. está en camino» (Gmail + Hotmail, ~3:50 PM). Ya no llega este pedido.",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1f9c93343c6ec7",
+   "messageId": "1a1f9c93343c6ec7"
   }
+ },
+ {
+  "id": "p-xreal-aura-1117",
+  "urg": "amarillo",
+  "activo": true,
+  "estado": "🚚 Enviado · UPS «We Have Your Package» · Ontario, CA · ETA sáb 21 nov 2:00–6:00 PM",
+  "txt": "XREAL AURA pre-orden #MG58783 · 16GB RAM + 512GB / M (IPD 60-66mm) — LAREDO, TX · UPS Ground 1Z6V540V4299402955 · We Have Your Package · Arrived at Facility, Ontario, CA (17 nov 7:03 PM hora local) · ETA sáb 21 nov 2:00–6:00 PM · requiere firma",
+  "det": "Mail XREAL US Shop mar 17 ~7:29 PM; label 16 nov 10:47 PM; shipped 16 nov; sin excepciones. (Sustituido en paquetes.json por p-xreal-mg58783.)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1ec45b294e325a",
+   "messageId": "1a1ec45b294e325a"
+  },
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJpgxTEwAA"
+  },
+  "link": "https://www.ups.com/track?loc=en_US&tracknum=1Z6V540V4299402955",
+  "src": "XREAL US Shop / UPS"
+ },
+ {
+  "id": "p-ebay-beats-1117",
+  "urg": "verde",
+  "activo": false,
+  "estado": "✅ Entregado",
+  "txt": "eBay: Beats Powerbeats Fit (Amazing Wireless, UPS) — ENTREGADO ayer mar 17 nov 12:10 PM",
+  "det": "eBay «PACKAGE DELIVERED» 12:43 PM y UPS «Package Delivered» 12:15 PM (Gmail/Hotmail): dejado 12:10 PM; revisa que esté en casa",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1ead21188d8cf4",
+   "messageId": "1a1ead21188d8cf4"
+  },
+  "hasta": "2026-11-17T23:59:00-06:00"
+ },
+ {
+  "id": "p-amz-microondas-1117",
+  "urg": "verde",
+  "activo": true,
+  "estado": "✅ Entregado",
+  "txt": "Amazon.com.mx: mabe Horno de microondas… ENTREGADO (aviso hoy jue 19 nov, 1:01 PM; enviado desde mar 17 nov)",
+  "det": "Aviso «Entregado» en Gmail mau5588 y Hotmail; revisa que esté en casa",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1ea2b98aec76b2",
+   "messageId": "1a1ea2b98aec76b2"
+  }
+ },
+ {
+  "id": "p-amz-bercol-1112",
+  "urg": "verde",
+  "activo": false,
+  "estado": "✅ Entregado hoy mié 18 nov ~2:21 PM",
+  "txt": "Amazon.com.mx: BERCOL – Foco recargable de… ENTREGADO hoy mié 18 nov (aviso Amazon «Entregado» 2:21 PM; enviado el 12 nov)",
+  "det": "Aviso «Enviado» en Hotmail y copia en Gmail; Amazon «Entregado» en Hotmail/Gmail 2:21 PM · March avisó por WhatsApp 2:04 PM que llegaba hoy",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJo34xVAAA"
+  },
+  "link": "https://outlook.live.com/mail/0/inbox",
+  "src": "Hotmail"
+ },
+ {
+  "id": "p-zara-1013",
+  "urg": "verde",
+  "activo": true,
+  "estado": "📦 Entrega 1 OK · falta 2",
+  "txt": "Zara pedido 54487780251 — entrega 1 de 3 ENTREGADA (aviso Hotmail 4:52 PM; 5 artículos); falta entrega 2 (1 artículo $2,799, jue 15–mar 20)",
+  "det": "Aviso entrega Hotmail 4:52 PM; entrega 2 en camino (correo lun 12, 10:27 PM)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a13778283a0acf7",
+   "messageId": "1a13778283a0acf7"
+  },
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZDMT6wAAAA="
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a13778283a0acf7",
+  "src": "Hotmail"
+ },
+ {
+  "id": "p-ibesky-1008",
+  "urg": "verde",
+  "activo": false,
+  "estado": "✅ Entregado",
+  "txt": "Amazon: iBesky banda de nailon (1 pieza) — entregado jue 8 oct ~1:15 PM",
+  "det": "Outlook: “Entregado: iBesky Banda de nailón…” jue 8 oct, 1:15 PM · pedido 701-3082197-9385839",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY2w0pUAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY2w0pUAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail",
+  "hasta": "2026-10-08T23:59:00-06:00"
+ },
+ {
+  "id": "p-bento2",
+  "urg": "verde",
+  "activo": true,
+  "estado": "↩️ Devuelto · reembolso",
+  "txt": "Amazon: 5 “Caja Bento de 3 capas” — ya no llegan",
+  "det": "El transportista le devolvió el paquete a Amazon; reembolso emitido de $1,752.75 (mié 7 oct, 10:56 PM) · puede tardar hasta 15 días naturales en verse en tu Master Card · pedido 701-6949454-1033851",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY1MdcIAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY1MdcIAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Outlook"
+ },
+ {
+  "id": "p-trade",
+  "urg": "rojo",
+  "activo": true,
+  "estado": "📮 Por enviar",
+  "txt": "Apple Trade In: no han recibido tu Mac mini M4",
+  "det": "Pedido W1586694951 — envíalo o cancela; el valor de canje vence 14 días después de recibir el nuevo",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a106c973123f7ef",
+   "messageId": "1a106c973123f7ef"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a106c973123f7ef",
+  "src": "Gmail"
+ }
 ];
+
 const PAQUETES_NOTA = "Sáb 31, 12:01 AM: Amazon avisó por Hotmail «Entregado: Vitalwalk - Cinta de Correr» (la caminadora del pedido 701-2207732-6549866): revisa que sí esté en casa. Vie 30, 1:37 PM: pediste en Amazon los Beats Studio Pro ($4,499, pedido 701-8166365-8045003), llegan el lunes 2 nov. Vie 30, 10:33 AM: Amazon confirmó la CANCELACIÓN del disfraz inflable de calabaza (pedido 701-8971043-8597032, $616.11), que se había retrasado al 8 nov. 10:53 AM: Amazon avisó que ya se envió el AquaTru (pedido 701-6722111-8125032; el pedido decía 17–18 nov). Jue 29: el traje inflable Spooktacular se entregó a las 9:37 PM y el aparador de Mercado Libre a las 8:18 AM. DHL 6704857994 (Amazon) entregado mar 3 nov 2:44 PM en Mérida (rastreo DHL). La silla Kepwqi estaba EN REPARTO el mar 3 nov (correo Amazon 6:46 AM). XREAL AURA #MG58783 ya salió (UPS Ground 1Z6V540V4299402955, Ontario CA, ETA sáb 21 nov 2:00–6:00 PM, requiere firma). DHL 3366208075 (REFRIGUZMAN) sin aviso de entrega.";
 
-/* 💼 TRABAJO / NEGOCIO (correos corah.com.mx sí; grupos de WhatsApp excluidos no se incluyen) */
 const TRABAJO = [
-  { id:"t-1130-0743-morcillo", urg:"amarillo", txt:"O. Freddy Castillo: falta que le contestes el descuento adicional de Rafael Morcillo (5% o 3.5%; el total con 20% es $2,608,990.73). El sáb 28 le dijiste que se lo comentabas a tu papá y le escribías; en el chat no hay decisión. Freddy dijo que él jamás le habló del 25%.", det:"sáb 28 nov, 10:09–10:32 AM · WhatsApp · verificado lun 30 nov 7:43 AM", src:"WhatsApp" },
-  { id:"t-1120-0910-nomina-freddy", urg:"verde", txt:"Freddy Castillo mandó a Lizeth la nómina de esta semana (adjunto NOM 1121 ALUMINEROS.xlsx) y pide el apoyo a Ana Manzanilla, pagándole su sueldo como enfermedad desde que venció su última incapacidad hasta que le llegue la incapacidad permanente — lo autorizaste tú", det:"vie 20 nov, 9:10 AM · Gmail mau5588 (vas en copia) · FYI, sin acción tuya", gmail:GM("1a1f981f654501bf","1a1f981f654501bf"), link:G("1a1f981f654501bf"), src:"Gmail" },
-  { id:"t-1111-1427-pago-saul", urg:"verde", txt:"cnavarro (Corah) mandó el comprobante «PAGO HERRAMAX - SAUL ALFONSO CERVERA LOPEZ 111126» a Freelance (cc ipasos@alumayab) — nueva entrega de hoy; el correo no trae monto en el cuerpo (PDF adjunto)", det:"mié 11 nov, 2:27 PM · Gmail mau5588 · FYI, sin acción tuya", gmail:GM("1a1cc4b8e6209d1f","1a1cc4b8e6209d1f"), link:G("1a1cc4b8e6209d1f"), src:"Gmail" },
-  { id:"t-1109-0824-corah-sueldo", urg:"amarillo", txt:"RH Corah (Noemi Ku): pregunta si sigue la contratación de Emmanuel Mosqueda (Vidrios) y cuál es el sueldo del taller", det:"lun 9 nov, 8:24 AM · Gmail · sin responder", gmail:GM("1a1b73ae19cef246","1a1c0b27bcb22ae7"), link:G("1a1b73ae19cef246"), src:"Gmail" },
-
-  { id:"t-1107-1217-vacante-vidrios", urg:"verde", txt:"RH Corah (Noemi Ku): resultado Eneagrama del candidato Emmanuel Mosqueda para vacante de Vidrios — ✅ respondiste 1:15 PM «Mil gracias, me gustó mucho el perfil»", det:"sáb 7 nov, 12:17 PM · PDF adjunto", gmail:GM("1a1b73ae19cef246","1a1b73ae19cef246"), link:G("1a1b73ae19cef246"), src:"Gmail" },
-  { id:"t-1106-1152-inventario", urg:"rojo", txt:"Bodega Circuito: SOBRE INVENTARIO (amarillo = ya se devolvió)", det:"vie 6 nov, 11:52 AM · Gmail · adjunto", gmail:GM("1a1b1fdc785c8c7f","1a1b1fdc785c8c7f"), link:G("1a1b1fdc785c8c7f"), src:"Gmail" },
-  { id:"t-1106-0935-poot", urg:"rojo", txt:"Daniel Poot: autorizar rebajas auto clientes A (Herramax/CORAH)", det:"vie 6 nov, 9:35–9:38 AM · 5 clientes 12–15% + Daniel Calderón", gmail:GM("1a1b1805e335631d","1a1b18333415cf8c"), link:G("1a1b1805e335631d"), src:"Gmail" },
-  { id:"t-1106-1027-rene-telas", urg:"verde", txt:"René: cobro de las telas — ✅ el mié 25 nov en Herramax Mejora continua dijo «Ya se paso a cobro lo de las telas Daniel» y que las iba a volver a contar", det:"vie 6 nov, 10:19 AM · actualizado lun 30 nov 7:43 AM · WhatsApp Herramax Mejora continua", src:"WhatsApp" },
-  { id:"t-1027-0911-info-semanal", urg:"amarillo", txt:"Bodega Circuito mandó el archivo «info.semanal» (adjunto) para que lo revises", det:"mar 27 oct, 9:11 AM · Gmail", gmail:GM("1a17deab99371ba4","1a17deab99371ba4"), link:G("1a17deab99371ba4") },
-  { id:"t-1026-1814-reporte-junta", urg:"amarillo", txt:"Nabile Mangas mandó el «REPORTE JUNTA 27 DE OCT 26» para la junta de hoy", det:"lun 26 oct, 6:14 PM · Gmail", gmail:GM("1a17ab54e482faba","1a17ab54e482faba"), link:G("1a17ab54e482faba") },
-  { id:"t-1026-1603-rebote-almacen", urg:"verde", txt:"Tu correo a René Mejía (lun 26, 4:02 PM) rebotó para almacen.bodega2@herramax.com.mx (dirección no existe); hoy 9:51 AM lo reenviaste a bodega.circuito2", det:"Gmail · aviso de rebote lun 26, 4:03 PM", gmail:GM("1a17a3d1d80df528","1a17e0f4394008b3"), link:G("1a17a3d1d80df528") },
-  { id:"t-1023-1007-berel-deposito", urg:"amarillo", txt:"Berel Península (Álvaro Rosas) respondió a Freddy sobre la DEVOLUCIÓN DE DEPÓSITO — sin leer", det:"vie 23 oct, 10:07 AM · Gmail (tú en copia)", gmail:GM("1a155795c1d98880","1a16984359208cf1"), link:G("1a155795c1d98880") },
-  { id:"t-1024-1113-conteo-ajuste", urg:"verde", txt:"Tatiana López (costos) mandó los comprobantes del ajuste de conteo del Almacén 1 que pidió Bodega Circuito", det:"sáb 24 oct, 11:13 AM · Gmail", gmail:GM("1a16ae451dc1b7f4","1a16ee6f98b3cc2a"), link:G("1a16ae451dc1b7f4") },
-  { id:"t-1015-1349-pago-saul", urg:"verde", txt:"cnavarro (Corah) mandó el comprobante «PAGO HERRAMAX - SAUL ALFONSO CERVERA LOPEZ 151026» a Freelance", det:"jue 15 oct, 1:49 PM · responde a las facturas de redes sociales Herramax, VDS y diseño de portada de agenda (Freelance, sáb 10) · PDF adjunto, el correo no trae monto · cc ipasos@alumayab · FYI", gmail:GM("1a1411d1cbe91ece","1a1411d1cbe91ece"), link:G("1a1411d1cbe91ece"), src:"Gmail" },
-  { id:"t-faltas-1015", urg:"verde", txt:"Danny Poot → Lizeth: lista de faltas de empleados Herramax tienda", det:"llegó jue 15 oct ~12:40 PM · p. ej. Yazmín Guadalupe Cauich Matú: sáb 10 y lun 12 (2 días de vacaciones) y jue 15 permiso · vas en copia, sin acción tuya", gmail:GM("1a140ccda49ce196","1a140ccda49ce196"), link:G("1a140ccda49ce196"), src:"Gmail" },
-  { id:"t-lizeth", urg:"rojo", txt:"Lizeth (RH): incidencias Herramax tienda, semana 41 (28 sep – 4 oct)", det:"Cruce RH: descuentos por faltas/permisos $2,367.82 · retardos $0.00. Correo sin leer del lun 5 oct, 10:58 AM.", gmail:GM("1a10ccdd83480a4c","1a10d00def49cb7d"), link:G("1a10ccdd83480a4c"), link2:SEM41_SHEET, link2txt:"hoja Sem41", src:"Gmail" },
-  { id:"t-lonas-1008", urg:"verde", txt:"Herramax: lonas para las 3 camionetas (piso de venta) — autorizadas", det:"Nabil las pidió el mié 7 oct, 4:21 PM; jbarredo respondió 7:28 PM “Si adelante, mañana nos vemos en la tienda con la persona que maquila las lonas” (o sea el jue 8 oct). Te copiaron; no te piden nada. En WhatsApp (Herramax Mejora continua) también salió: Manuel y Rolando no tienen lona y a Alejandro no le queda. Correo sin leer.", gmail:GM("1a118750e572e76c","1a119200c2e10b15"), link:G("1a118750e572e76c"), src:"Gmail" },
-  { id:"t-connor", urg:"rojo", txt:"Michael Connor (aluminiero canadiense): llamada HOY lun 12 oct; falta la hora", det:"WhatsApp: “Monday is perfect” sáb 10, 7:30 PM; sin mensajes nuevos; correo vie 2 oct con WhatsApp +1 (672) 200-9523", gmail:GM("1a0f4876b25d73ca","1a0fdedc6ebe539c"), link:G("1a0f4876b25d73ca"), src:"Gmail" },
-  { id:"t-freddy", urg:"amarillo", txt:"Freddy Castillo: “NÓMINA”", det:"vie 2 oct (antes: “NÓMINA CORRECTA” 25 sep)", gmail:GM("1a0fd613e0fc650b","1a0fd613e0fc650b"), link:G("1a0fd613e0fc650b"), src:"Gmail" },
-  { id:"t-horas",  urg:"amarillo", txt:"Lizeth: “RE: HORAS EXTRAS”", det:"vie 2 oct", gmail:GM("1a0fd67786dc380d","1a0fd937a0b53d58"), link:G("1a0fd67786dc380d"), src:"Gmail" },
-  { id:"t-devol",  urg:"amarillo", txt:"Autorización de devolución de 9 m de película (clave 154400000)", det:"dpoot@corah · vie 2 oct", gmail:GM("1a0fd16383854ca3","1a0fd16383854ca3"), link:G("1a0fd16383854ca3"), src:"Gmail" },
-  { id:"t-cancel", urg:"amarillo", txt:"Herramax: “CANCELADOS Y N.C.” (notas de crédito)", det:"rmejia · vie 2 oct", gmail:GM("1a0fddf91e6eb7f2","1a0fddf91e6eb7f2"), link:G("1a0fddf91e6eb7f2"), src:"Gmail" },
-  { id:"t-costos", urg:"verde", txt:"Tatiana (costos): entradas de material y validaciones SLT", det:"4 correos · mié 30 sep", gmail:GM("1a0f4bbb13c05186","1a0f4c3741cad15c"), link:G("1a0f4bbb13c05186"), src:"Gmail" },
-  { id:"t-fact1",  urg:"verde", txt:"Factura No. 100401 de Plaza Dorada (XML + PDF)", det:"jue 1 oct · monto s/d", gmail:GM("1a0f8dedcae4d068","1a0f8dedcae4d068"), link:G("1a0f8dedcae4d068"), src:"Gmail" },
-  { id:"t-fact2",  urg:"verde", txt:"Factura de Grupo Megamedia", det:"lun 28 sep · monto s/d", gmail:GM("1a0ea3f6b07409b2","1a0ea3f6b07409b2"), link:G("1a0ea3f6b07409b2"), src:"Gmail" },
-  { id:"t-fact3",  urg:"verde", txt:"DSI corporativo: factura INV/2026/00843 a Armadora Mexicana de Aluminio", det:"lun 21 sep · monto s/d", gmail:GM("1a0c4fa69907f4ae","1a0c4fa69907f4ae"), link:G("1a0c4fa69907f4ae"), src:"Gmail" },
-  { id:"t-faltas-1009", urg:"verde", txt:"Danny Poot → Lizeth: lista de faltas de empleados Herramax", det:"vie 9 oct, ~9:37 AM · p. ej. Denver Jhovany Aké sáb 3 (suspendido un día) y Danny Poot jue 8 (½ día) · vas en copia", gmail:GM("1a1214fe84ae6f24","1a1214fe84ae6f24"), link:G("1a1214fe84ae6f24"), src:"Gmail" },
-  { id:"t-gbp-1009", urg:"verde", txt:"Google Business “Vidrios y Aluminios Circuito”: 130 personas vieron el perfil en septiembre (agosto: 122)", det:"reporte mensual · vie 9 oct, 2:00 AM", gmail:GM("1a11fadcf1be6c4e","1a11fadcf1be6c4e"), link:G("1a11fadcf1be6c4e"), src:"Gmail" }
+ {
+  "id": "t-1130-0743-morcillo",
+  "urg": "amarillo",
+  "txt": "O. Freddy Castillo: falta que le contestes el descuento adicional de Rafael Morcillo (5% o 3.5%; el total con 20% es $2,608,990.73). El sáb 28 le dijiste que se lo comentabas a tu papá y le escribías; en el chat no hay decisión. Freddy dijo que él jamás le habló del 25%.",
+  "det": "sáb 28 nov, 10:09–10:32 AM · WhatsApp · verificado lun 30 nov 7:43 AM",
+  "src": "WhatsApp"
+ },
+ {
+  "id": "t-1120-0910-nomina-freddy",
+  "urg": "verde",
+  "txt": "Freddy Castillo mandó a Lizeth la nómina de esta semana (adjunto NOM 1121 ALUMINEROS.xlsx) y pide el apoyo a Ana Manzanilla, pagándole su sueldo como enfermedad desde que venció su última incapacidad hasta que le llegue la incapacidad permanente — lo autorizaste tú",
+  "det": "vie 20 nov, 9:10 AM · Gmail mau5588 (vas en copia) · FYI, sin acción tuya",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1f981f654501bf",
+   "messageId": "1a1f981f654501bf"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1f981f654501bf",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-1111-1427-pago-saul",
+  "urg": "verde",
+  "txt": "cnavarro (Corah) mandó el comprobante «PAGO HERRAMAX - SAUL ALFONSO CERVERA LOPEZ 111126» a Freelance (cc ipasos@alumayab) — nueva entrega de hoy; el correo no trae monto en el cuerpo (PDF adjunto)",
+  "det": "mié 11 nov, 2:27 PM · Gmail mau5588 · FYI, sin acción tuya",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1cc4b8e6209d1f",
+   "messageId": "1a1cc4b8e6209d1f"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1cc4b8e6209d1f",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-1109-0824-corah-sueldo",
+  "urg": "amarillo",
+  "txt": "RH Corah (Noemi Ku): pregunta si sigue la contratación de Emmanuel Mosqueda (Vidrios) y cuál es el sueldo del taller",
+  "det": "lun 9 nov, 8:24 AM · Gmail · sin responder",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b73ae19cef246",
+   "messageId": "1a1c0b27bcb22ae7"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b73ae19cef246",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-1107-1217-vacante-vidrios",
+  "urg": "verde",
+  "txt": "RH Corah (Noemi Ku): resultado Eneagrama del candidato Emmanuel Mosqueda para vacante de Vidrios — ✅ respondiste 1:15 PM «Mil gracias, me gustó mucho el perfil»",
+  "det": "sáb 7 nov, 12:17 PM · PDF adjunto",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b73ae19cef246",
+   "messageId": "1a1b73ae19cef246"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b73ae19cef246",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-1106-1152-inventario",
+  "urg": "rojo",
+  "txt": "Bodega Circuito: SOBRE INVENTARIO (amarillo = ya se devolvió)",
+  "det": "vie 6 nov, 11:52 AM · Gmail · adjunto",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b1fdc785c8c7f",
+   "messageId": "1a1b1fdc785c8c7f"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b1fdc785c8c7f",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-1106-0935-poot",
+  "urg": "rojo",
+  "txt": "Daniel Poot: autorizar rebajas auto clientes A (Herramax/CORAH)",
+  "det": "vie 6 nov, 9:35–9:38 AM · 5 clientes 12–15% + Daniel Calderón",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1b1805e335631d",
+   "messageId": "1a1b18333415cf8c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1b1805e335631d",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-1106-1027-rene-telas",
+  "urg": "verde",
+  "txt": "René: cobro de las telas — ✅ el mié 25 nov en Herramax Mejora continua dijo «Ya se paso a cobro lo de las telas Daniel» y que las iba a volver a contar",
+  "det": "vie 6 nov, 10:19 AM · actualizado lun 30 nov 7:43 AM · WhatsApp Herramax Mejora continua",
+  "src": "WhatsApp"
+ },
+ {
+  "id": "t-1027-0911-info-semanal",
+  "urg": "amarillo",
+  "txt": "Bodega Circuito mandó el archivo «info.semanal» (adjunto) para que lo revises",
+  "det": "mar 27 oct, 9:11 AM · Gmail",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a17deab99371ba4",
+   "messageId": "1a17deab99371ba4"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a17deab99371ba4"
+ },
+ {
+  "id": "t-1026-1814-reporte-junta",
+  "urg": "amarillo",
+  "txt": "Nabile Mangas mandó el «REPORTE JUNTA 27 DE OCT 26» para la junta de hoy",
+  "det": "lun 26 oct, 6:14 PM · Gmail",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a17ab54e482faba",
+   "messageId": "1a17ab54e482faba"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a17ab54e482faba"
+ },
+ {
+  "id": "t-1026-1603-rebote-almacen",
+  "urg": "verde",
+  "txt": "Tu correo a René Mejía (lun 26, 4:02 PM) rebotó para almacen.bodega2@herramax.com.mx (dirección no existe); hoy 9:51 AM lo reenviaste a bodega.circuito2",
+  "det": "Gmail · aviso de rebote lun 26, 4:03 PM",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a17a3d1d80df528",
+   "messageId": "1a17e0f4394008b3"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a17a3d1d80df528"
+ },
+ {
+  "id": "t-1023-1007-berel-deposito",
+  "urg": "amarillo",
+  "txt": "Berel Península (Álvaro Rosas) respondió a Freddy sobre la DEVOLUCIÓN DE DEPÓSITO — sin leer",
+  "det": "vie 23 oct, 10:07 AM · Gmail (tú en copia)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a155795c1d98880",
+   "messageId": "1a16984359208cf1"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a155795c1d98880"
+ },
+ {
+  "id": "t-1024-1113-conteo-ajuste",
+  "urg": "verde",
+  "txt": "Tatiana López (costos) mandó los comprobantes del ajuste de conteo del Almacén 1 que pidió Bodega Circuito",
+  "det": "sáb 24 oct, 11:13 AM · Gmail",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a16ae451dc1b7f4",
+   "messageId": "1a16ee6f98b3cc2a"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a16ae451dc1b7f4"
+ },
+ {
+  "id": "t-1015-1349-pago-saul",
+  "urg": "verde",
+  "txt": "cnavarro (Corah) mandó el comprobante «PAGO HERRAMAX - SAUL ALFONSO CERVERA LOPEZ 151026» a Freelance",
+  "det": "jue 15 oct, 1:49 PM · responde a las facturas de redes sociales Herramax, VDS y diseño de portada de agenda (Freelance, sáb 10) · PDF adjunto, el correo no trae monto · cc ipasos@alumayab · FYI",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1411d1cbe91ece",
+   "messageId": "1a1411d1cbe91ece"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1411d1cbe91ece",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-faltas-1015",
+  "urg": "verde",
+  "txt": "Danny Poot → Lizeth: lista de faltas de empleados Herramax tienda",
+  "det": "llegó jue 15 oct ~12:40 PM · p. ej. Yazmín Guadalupe Cauich Matú: sáb 10 y lun 12 (2 días de vacaciones) y jue 15 permiso · vas en copia, sin acción tuya",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a140ccda49ce196",
+   "messageId": "1a140ccda49ce196"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a140ccda49ce196",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-lizeth",
+  "urg": "rojo",
+  "txt": "Lizeth (RH): incidencias Herramax tienda, semana 41 (28 sep – 4 oct)",
+  "det": "Cruce RH: descuentos por faltas/permisos $2,367.82 · retardos $0.00. Correo sin leer del lun 5 oct, 10:58 AM.",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a10ccdd83480a4c",
+   "messageId": "1a10d00def49cb7d"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a10ccdd83480a4c",
+  "link2": "https://docs.google.com/spreadsheets/d/1KQ6xPrrVTK2FmnDnIMlP9axWC9hybtby8PsKeW_SjIU/edit",
+  "link2txt": "hoja Sem41",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-lonas-1008",
+  "urg": "verde",
+  "txt": "Herramax: lonas para las 3 camionetas (piso de venta) — autorizadas",
+  "det": "Nabil las pidió el mié 7 oct, 4:21 PM; jbarredo respondió 7:28 PM “Si adelante, mañana nos vemos en la tienda con la persona que maquila las lonas” (o sea el jue 8 oct). Te copiaron; no te piden nada. En WhatsApp (Herramax Mejora continua) también salió: Manuel y Rolando no tienen lona y a Alejandro no le queda. Correo sin leer.",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a118750e572e76c",
+   "messageId": "1a119200c2e10b15"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a118750e572e76c",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-connor",
+  "urg": "rojo",
+  "txt": "Michael Connor (aluminiero canadiense): llamada HOY lun 12 oct; falta la hora",
+  "det": "WhatsApp: “Monday is perfect” sáb 10, 7:30 PM; sin mensajes nuevos; correo vie 2 oct con WhatsApp +1 (672) 200-9523",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0f4876b25d73ca",
+   "messageId": "1a0fdedc6ebe539c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0f4876b25d73ca",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-freddy",
+  "urg": "amarillo",
+  "txt": "Freddy Castillo: “NÓMINA”",
+  "det": "vie 2 oct (antes: “NÓMINA CORRECTA” 25 sep)",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0fd613e0fc650b",
+   "messageId": "1a0fd613e0fc650b"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0fd613e0fc650b",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-horas",
+  "urg": "amarillo",
+  "txt": "Lizeth: “RE: HORAS EXTRAS”",
+  "det": "vie 2 oct",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0fd67786dc380d",
+   "messageId": "1a0fd937a0b53d58"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0fd67786dc380d",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-devol",
+  "urg": "amarillo",
+  "txt": "Autorización de devolución de 9 m de película (clave 154400000)",
+  "det": "dpoot@corah · vie 2 oct",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0fd16383854ca3",
+   "messageId": "1a0fd16383854ca3"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0fd16383854ca3",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-cancel",
+  "urg": "amarillo",
+  "txt": "Herramax: “CANCELADOS Y N.C.” (notas de crédito)",
+  "det": "rmejia · vie 2 oct",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0fddf91e6eb7f2",
+   "messageId": "1a0fddf91e6eb7f2"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0fddf91e6eb7f2",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-costos",
+  "urg": "verde",
+  "txt": "Tatiana (costos): entradas de material y validaciones SLT",
+  "det": "4 correos · mié 30 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0f4bbb13c05186",
+   "messageId": "1a0f4c3741cad15c"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0f4bbb13c05186",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-fact1",
+  "urg": "verde",
+  "txt": "Factura No. 100401 de Plaza Dorada (XML + PDF)",
+  "det": "jue 1 oct · monto s/d",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0f8dedcae4d068",
+   "messageId": "1a0f8dedcae4d068"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0f8dedcae4d068",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-fact2",
+  "urg": "verde",
+  "txt": "Factura de Grupo Megamedia",
+  "det": "lun 28 sep · monto s/d",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0ea3f6b07409b2",
+   "messageId": "1a0ea3f6b07409b2"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0ea3f6b07409b2",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-fact3",
+  "urg": "verde",
+  "txt": "DSI corporativo: factura INV/2026/00843 a Armadora Mexicana de Aluminio",
+  "det": "lun 21 sep · monto s/d",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0c4fa69907f4ae",
+   "messageId": "1a0c4fa69907f4ae"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0c4fa69907f4ae",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-faltas-1009",
+  "urg": "verde",
+  "txt": "Danny Poot → Lizeth: lista de faltas de empleados Herramax",
+  "det": "vie 9 oct, ~9:37 AM · p. ej. Denver Jhovany Aké sáb 3 (suspendido un día) y Danny Poot jue 8 (½ día) · vas en copia",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1214fe84ae6f24",
+   "messageId": "1a1214fe84ae6f24"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1214fe84ae6f24",
+  "src": "Gmail"
+ },
+ {
+  "id": "t-gbp-1009",
+  "urg": "verde",
+  "txt": "Google Business “Vidrios y Aluminios Circuito”: 130 personas vieron el perfil en septiembre (agosto: 122)",
+  "det": "reporte mensual · vie 9 oct, 2:00 AM",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a11fadcf1be6c4e",
+   "messageId": "1a11fadcf1be6c4e"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a11fadcf1be6c4e",
+  "src": "Gmail"
+ }
 ];
 
-/* ✈️ VIAJES Y EVENTOS */
-const EVENTOS = [
-];
+const EVENTOS = [];
 
-const EVENTOS_NOTA = "Sáb 21 nov 12:55 PM calendario re-leído: sin cambios (hoy Mercado 9 AM y vuelo Puebla 11:37 AM ya pasaron; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani; jue 26 Pagar TC varias + Arely 2 PM). Antes: Jue 19 nov 9:52 PM calendario re-leído: sin cambios (vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Jue 19 nov 6:55 PM calendario re-leído: sin cambios (vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Jue 19 nov 6:00 PM calendario re-leído: sin cambios (vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM). Antes: Jue 19 nov 1:58 PM calendario re-leído: sin cambios (hoy Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Jue 19 nov 9:58 AM calendario re-leído: sin cambios (Scotiabank 9 AM ya pasó; hoy Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Mié 18 nov 8:56 PM calendario re-leído: sin cambios (jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM). Antes: Mié 18 nov 6:50 PM calendario re-leído: sin cambios (jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM). Antes: Mié 18 nov 5:58 PM calendario re-leído: sin cambios (hoy Plata y Unani ya pasaron; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Mié 18 nov 8:55 AM calendario re-leído: sin cambios (hoy Plata 9 AM + Unani 12 PM; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Mié 18 nov 7:55 AM calendario re-leído: sin cambios (hoy Plata 9 AM + Unani 12 PM; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Mar 17 nov 6:08 PM calendario re-leído: sin cambios. Antes: Mar 17 nov 4:55 PM calendario re-leído: sin cambios. Antes: Mar 17 nov 3:52 PM calendario re-leído: sin cambios (mié 18 Plata 9 AM + Unani 12 PM; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla; lun 23 Unani; mar 24 carteras a Gabri). Antes: Mar 17 nov 2:55 PM calendario re-leído: sin cambios (mié 18 Plata 9 AM + Unani 12 PM). Antes: Mar 17 nov 7:57 AM calendario re-leído: sin cambios (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Lun 16 nov 10:55 PM calendario re-leído: sin cambios (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani; mar 24 carteras a Gabri). Antes: Lun 16 nov 9:53 PM calendario re-leído: sin cambios. Antes: Lun 16 nov 8:52 PM calendario re-leído: sin eventos nuevos (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani). Antes: Lun 16 nov 7:56 PM calendario re-leído: sin eventos nuevos (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani). Antes: Lun 16 nov 4:50 PM calendario re-leído: sin eventos nuevos (Unani de hoy ya pasó; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani). Antes: Lun 16 nov 3:58 PM calendario re-leído: sin eventos nuevos. Antes: Lun 16 nov 2:57 PM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos; Unani de hoy ya pasó (12–2 PM); mié 18 Plata 9 AM + Unani 12:00; jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256 Puebla 11:37 AM; lun 23 Unani. Antes: Lun 16 nov 11:57 AM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos (hoy Unani 12:00–2:00 PM; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla; lun 23 Unani). Antes: Lun 16 nov 10:55 AM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos (hoy Unani 12:00–2:00 PM; mié 18 Plata 9 AM + Unani 12:00; jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256 Puebla 11:37 AM; lun 23 Unani). Antes: Lun 16 nov 9:05 AM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos vs 7:52 AM. Hoy Unani – Clase dinámica con asesores 12:00–2:00 PM; mié 18 Pagar TC Plata 9:00 AM (vence el 20) + Unani en vivo con David Duarte 12:00–2:00 PM; jue 19 Pagar TC Scotiabank 9:00 AM (vence el 21) + Arely (ahorro/pago + foto cada hora) 2:00 PM; vie 20 Pagar TC Santander J 9:00 AM (vence el 22); sáb 21 Pagar TC Mercado 9:00 AM (vence el 23) + vuelo VB 9256 Mérida→Puebla 11:37 AM–1:25 PM. Antes: Lun 16 nov 7:52 AM calendario re-leído: sin cambios (hoy Unani 12:00 PM; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 10:55 PM calendario re-leído: sin cambios (lun 16 Unani 12:00 PM; mié 18 Plata + Unani 12:00 PM). Antes: Dom 15 nov 9:57 PM calendario re-leído: sin cambios (lun 16 Unani 12:00 PM; mié 18 Plata + Unani 12:00 PM). Antes: Dom 15 nov 8:54 PM calendario re-leído: sin cambios (lun 16 Unani 12:00 PM). Antes: Dom 15 nov 7:52 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 6:56 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani). Antes: Dom 15 nov 4:57 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 3:53 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 1:55 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 12:53 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 11:52 AM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani). Antes: Dom 15 nov 10:55 AM calendario re-leído: sin cambios (pasó Urgente 10 AM; lun 16 Unani; mié 18 Plata + Unani). Antes: Dom 15 nov 9:59 AM calendario re-leído: sin cambios. Antes: Sáb 14 nov 9:52 PM calendario re-leído: sin cambios. Antes: Sáb 14 nov 8:50 PM calendario re-leído: sin cambios (dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Sáb 14 nov 6:55 PM calendario re-leído: sin cambios. Antes: Sáb 14 nov 5:58 PM calendario re-leído: sin cambios. Antes: Sáb 14 nov 4:53 PM calendario re-leído: sin cambios; (4:03 PM igual); dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla. Antes: Sáb 14 nov 3:03 PM calendario re-leído: sin eventos nuevos; dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla. Antes: Sáb 14 nov 1:57 PM calendario re-leído: nuevo en calendario sáb 21 Pagar TC Mercado 9 AM y vuelo a Puebla VB 9256 11:37 AM; dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J. Antes: Sáb 14 nov 12:58 PM calendario re-leído: sin eventos nuevos; dom 15 Pagar TC Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J. Antes: Sáb 14 nov 10:55 AM calendario re-leído: sin eventos nuevos; los avisos de hoy 9:00 AM (Mifel/Totalplay) ya pasaron; dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely. Antes: Vie 13 nov 3:56 PM calendario re-leído: sin cambios. Antes (11:57 AM) re-leído: sin eventos nuevos; el aviso de hoy 9:00 AM (Tesla Santander) ya pasó; sáb 14 Mifel/Totalplay; dom 15 Open + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely."
+const EVENTOS_NOTA = "Sáb 21 nov 12:55 PM calendario re-leído: sin cambios (hoy Mercado 9 AM y vuelo Puebla 11:37 AM ya pasaron; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani; jue 26 Pagar TC varias + Arely 2 PM). Antes: Jue 19 nov 9:52 PM calendario re-leído: sin cambios (vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Jue 19 nov 6:55 PM calendario re-leído: sin cambios (vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Jue 19 nov 6:00 PM calendario re-leído: sin cambios (vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM). Antes: Jue 19 nov 1:58 PM calendario re-leído: sin cambios (hoy Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Jue 19 nov 9:58 AM calendario re-leído: sin cambios (Scotiabank 9 AM ya pasó; hoy Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Mié 18 nov 8:56 PM calendario re-leído: sin cambios (jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM). Antes: Mié 18 nov 6:50 PM calendario re-leído: sin cambios (jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla 11:37 AM). Antes: Mié 18 nov 5:58 PM calendario re-leído: sin cambios (hoy Plata y Unani ya pasaron; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla; lun 23 Unani; mar 24 carteras a Gabri; mié 25 Unani). Antes: Mié 18 nov 8:55 AM calendario re-leído: sin cambios (hoy Plata 9 AM + Unani 12 PM; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Mié 18 nov 7:55 AM calendario re-leído: sin cambios (hoy Plata 9 AM + Unani 12 PM; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Mar 17 nov 6:08 PM calendario re-leído: sin cambios. Antes: Mar 17 nov 4:55 PM calendario re-leído: sin cambios. Antes: Mar 17 nov 3:52 PM calendario re-leído: sin cambios (mié 18 Plata 9 AM + Unani 12 PM; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla; lun 23 Unani; mar 24 carteras a Gabri). Antes: Mar 17 nov 2:55 PM calendario re-leído: sin cambios (mié 18 Plata 9 AM + Unani 12 PM). Antes: Mar 17 nov 7:57 AM calendario re-leído: sin cambios (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Lun 16 nov 10:55 PM calendario re-leído: sin cambios (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani; mar 24 carteras a Gabri). Antes: Lun 16 nov 9:53 PM calendario re-leído: sin cambios. Antes: Lun 16 nov 8:52 PM calendario re-leído: sin eventos nuevos (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani). Antes: Lun 16 nov 7:56 PM calendario re-leído: sin eventos nuevos (mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani). Antes: Lun 16 nov 4:50 PM calendario re-leído: sin eventos nuevos (Unani de hoy ya pasó; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256; lun 23 Unani). Antes: Lun 16 nov 3:58 PM calendario re-leído: sin eventos nuevos. Antes: Lun 16 nov 2:57 PM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos; Unani de hoy ya pasó (12–2 PM); mié 18 Plata 9 AM + Unani 12:00; jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256 Puebla 11:37 AM; lun 23 Unani. Antes: Lun 16 nov 11:57 AM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos (hoy Unani 12:00–2:00 PM; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla; lun 23 Unani). Antes: Lun 16 nov 10:55 AM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos (hoy Unani 12:00–2:00 PM; mié 18 Plata 9 AM + Unani 12:00; jue 19 Scotiabank 9 AM + Arely 2 PM; vie 20 Santander J; sáb 21 Mercado + vuelo VB 9256 Puebla 11:37 AM; lun 23 Unani). Antes: Lun 16 nov 9:05 AM calendario re-leído (Google Calendar primary mau5588@gmail.com, valores): sin eventos nuevos vs 7:52 AM. Hoy Unani – Clase dinámica con asesores 12:00–2:00 PM; mié 18 Pagar TC Plata 9:00 AM (vence el 20) + Unani en vivo con David Duarte 12:00–2:00 PM; jue 19 Pagar TC Scotiabank 9:00 AM (vence el 21) + Arely (ahorro/pago + foto cada hora) 2:00 PM; vie 20 Pagar TC Santander J 9:00 AM (vence el 22); sáb 21 Pagar TC Mercado 9:00 AM (vence el 23) + vuelo VB 9256 Mérida→Puebla 11:37 AM–1:25 PM. Antes: Lun 16 nov 7:52 AM calendario re-leído: sin cambios (hoy Unani 12:00 PM; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 10:55 PM calendario re-leído: sin cambios (lun 16 Unani 12:00 PM; mié 18 Plata + Unani 12:00 PM). Antes: Dom 15 nov 9:57 PM calendario re-leído: sin cambios (lun 16 Unani 12:00 PM; mié 18 Plata + Unani 12:00 PM). Antes: Dom 15 nov 8:54 PM calendario re-leído: sin cambios (lun 16 Unani 12:00 PM). Antes: Dom 15 nov 7:52 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 6:56 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani). Antes: Dom 15 nov 4:57 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 3:53 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 1:55 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 12:53 PM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Dom 15 nov 11:52 AM calendario re-leído: sin cambios (lun 16 Unani; mié 18 Plata + Unani). Antes: Dom 15 nov 10:55 AM calendario re-leído: sin cambios (pasó Urgente 10 AM; lun 16 Unani; mié 18 Plata + Unani). Antes: Dom 15 nov 9:59 AM calendario re-leído: sin cambios. Antes: Sáb 14 nov 9:52 PM calendario re-leído: sin cambios. Antes: Sáb 14 nov 8:50 PM calendario re-leído: sin cambios (dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla). Antes: Sáb 14 nov 6:55 PM calendario re-leído: sin cambios. Antes: Sáb 14 nov 5:58 PM calendario re-leído: sin cambios. Antes: Sáb 14 nov 4:53 PM calendario re-leído: sin cambios; (4:03 PM igual); dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla. Antes: Sáb 14 nov 3:03 PM calendario re-leído: sin eventos nuevos; dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J; sáb 21 Mercado + vuelo Puebla. Antes: Sáb 14 nov 1:57 PM calendario re-leído: nuevo en calendario sáb 21 Pagar TC Mercado 9 AM y vuelo a Puebla VB 9256 11:37 AM; dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J. Antes: Sáb 14 nov 12:58 PM calendario re-leído: sin eventos nuevos; dom 15 Pagar TC Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely; vie 20 Santander J. Antes: Sáb 14 nov 10:55 AM calendario re-leído: sin eventos nuevos; los avisos de hoy 9:00 AM (Mifel/Totalplay) ya pasaron; dom 15 Open 9 AM + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely. Antes: Vie 13 nov 3:56 PM calendario re-leído: sin cambios. Antes (11:57 AM) re-leído: sin eventos nuevos; el aviso de hoy 9:00 AM (Tesla Santander) ya pasó; sáb 14 Mifel/Totalplay; dom 15 Open + Urgente tía 10 AM; lun 16 Unani; mié 18 Plata + Unani; jue 19 Scotiabank + Arely.";
 
-/* 📄 DOCUMENTOS RECIENTES (Google Drive) */
 const DOCUMENTOS = [
-  { id:"d-nom1017", tipo:"📗", txt:"NOM 1017 ALUMINEROS.xlsx", det:"Excel · subido sáb 17 oct, 9:18 AM (nómina aluminieros, corte 17-oct-26) · también Nominas_Consolidadas_2023-2026.xlsx actualizado a la misma hora", link:"https://drive.google.com/file/d/1YBwRdy-zBxaWpI9iDNIj3c7ZwWIsjNuX/view" },
-  { id:"d-cgoct", tipo:"📗", txt:"Control_Gastos_Octubre_2026.xlsx", det:"Excel · editado lun 19 oct, 3:33 PM · 10 tarjetas · total sin intereses $212,057.53 · sobrante del mes $23,503.33", link:"https://drive.google.com/file/d/1HrxPwYc1u6PqGWiWJ2MTnhYHNAssPeT5/view" },
-  { id:"d-scotia", tipo:"📄", txt:"Scotia_Singular_8664_corte_03-oct-2026.pdf", det:"PDF · subido mar 6 oct, 2:03 PM", link:"https://drive.google.com/file/d/1CkQEzl6aCmiKmdftqAuCkwQXdiyaGazH/view" },
-  { id:"d-sem41", tipo:"📊", txt:"Asistencias_Tienda_Sem41_Cruce_RH", det:"Hoja · mod. lun 5 oct · acumulado oct: $2,367.82 faltas/permisos", link:SEM41_SHEET },
-  { id:"d-tc",    tipo:"📊", txt:"TC (tarjetas: cortes, vencimientos y saldos)", det:"Hoja · mod. lun 19 oct, 3:20 PM (Plata y Scotiabank → $0; Santander J y Mercado → nov) · sin cambios al mar 20, 9:56 AM", link:TC_SHEET },
-  { id:"d-bitu",  tipo:"📝", txt:"Bitácora Academia Unani", det:"Doc · mod. lun 5 oct", link:"https://docs.google.com/document/d/1v8VI65r-YJ_CPXTddMt3o2PX9bk3VrdwEMs1PWJ-Owo/edit" },
-  { id:"d-bitu2", tipo:"📝", txt:"Bitácora Unani", det:"Doc · mod. lun 5 oct", link:"https://docs.google.com/document/d/1rR8Ix-rK_knoBMWsI1RtfOaT0gPSDF4x55ycSYh8Ln0/edit" },
-  { id:"d-erika", tipo:"📊", txt:"Erika Lopez Gener", det:"Hoja · mod. lun 5 oct", link:"https://docs.google.com/spreadsheets/d/1M7PgVMhEt-1fnynjz_foAKTW0Y4Okf4qk7PWj9892a8/edit" },
-  { id:"d-avance",tipo:"📗", txt:"Avance1.xlsx", det:"Excel · mod. lun 5 oct", link:"https://drive.google.com/file/d/1-DZcC7r9nF14aREFGi532MeGKGXfaCCi/view" },
-  { id:"d-herra", tipo:"📁", txt:"Carpeta HERRAMAX (“Última junta de este sep”)", det:"Carpeta · mod. lun 5 oct", link:"https://drive.google.com/drive/folders/1c-2jkHjK5qWgkJJJi2So505t0u2Qk5-q" },
-  { id:"d-revwa", tipo:"📄", txt:"revision-whatsapp-2026-10-05-1108.md", det:"Nota · lun 5 oct, 11:08 AM", link:"https://drive.google.com/file/d/1hLaGDJ8XpVmoi_ZgQjU9YyKvX8Go8ZMd/view" },
-  { id:"d-agenda",tipo:"📄", txt:"verificacion-chief-agenda-2026-10-05.md", det:"Nota · lun 5 oct", link:"https://drive.google.com/file/d/1n_DF8-TId3sMqbtqQ6pNVXcrhLJmP2R_/view" }
+ {
+  "id": "d-nom1017",
+  "tipo": "📗",
+  "txt": "NOM 1017 ALUMINEROS.xlsx",
+  "det": "Excel · subido sáb 17 oct, 9:18 AM (nómina aluminieros, corte 17-oct-26) · también Nominas_Consolidadas_2023-2026.xlsx actualizado a la misma hora",
+  "link": "https://drive.google.com/file/d/1YBwRdy-zBxaWpI9iDNIj3c7ZwWIsjNuX/view"
+ },
+ {
+  "id": "d-cgoct",
+  "tipo": "📗",
+  "txt": "Control_Gastos_Octubre_2026.xlsx",
+  "det": "Excel · editado lun 19 oct, 3:33 PM · 10 tarjetas · total sin intereses $212,057.53 · sobrante del mes $23,503.33",
+  "link": "https://drive.google.com/file/d/1HrxPwYc1u6PqGWiWJ2MTnhYHNAssPeT5/view"
+ },
+ {
+  "id": "d-scotia",
+  "tipo": "📄",
+  "txt": "Scotia_Singular_8664_corte_03-oct-2026.pdf",
+  "det": "PDF · subido mar 6 oct, 2:03 PM",
+  "link": "https://drive.google.com/file/d/1CkQEzl6aCmiKmdftqAuCkwQXdiyaGazH/view"
+ },
+ {
+  "id": "d-sem41",
+  "tipo": "📊",
+  "txt": "Asistencias_Tienda_Sem41_Cruce_RH",
+  "det": "Hoja · mod. lun 5 oct · acumulado oct: $2,367.82 faltas/permisos",
+  "link": "https://docs.google.com/spreadsheets/d/1KQ6xPrrVTK2FmnDnIMlP9axWC9hybtby8PsKeW_SjIU/edit"
+ },
+ {
+  "id": "d-tc",
+  "tipo": "📊",
+  "txt": "TC (tarjetas: cortes, vencimientos y saldos)",
+  "det": "Hoja · mod. lun 19 oct, 3:20 PM (Plata y Scotiabank → $0; Santander J y Mercado → nov) · sin cambios al mar 20, 9:56 AM",
+  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit"
+ },
+ {
+  "id": "d-bitu",
+  "tipo": "📝",
+  "txt": "Bitácora Academia Unani",
+  "det": "Doc · mod. lun 5 oct",
+  "link": "https://docs.google.com/document/d/1v8VI65r-YJ_CPXTddMt3o2PX9bk3VrdwEMs1PWJ-Owo/edit"
+ },
+ {
+  "id": "d-bitu2",
+  "tipo": "📝",
+  "txt": "Bitácora Unani",
+  "det": "Doc · mod. lun 5 oct",
+  "link": "https://docs.google.com/document/d/1rR8Ix-rK_knoBMWsI1RtfOaT0gPSDF4x55ycSYh8Ln0/edit"
+ },
+ {
+  "id": "d-erika",
+  "tipo": "📊",
+  "txt": "Erika Lopez Gener",
+  "det": "Hoja · mod. lun 5 oct",
+  "link": "https://docs.google.com/spreadsheets/d/1M7PgVMhEt-1fnynjz_foAKTW0Y4Okf4qk7PWj9892a8/edit"
+ },
+ {
+  "id": "d-avance",
+  "tipo": "📗",
+  "txt": "Avance1.xlsx",
+  "det": "Excel · mod. lun 5 oct",
+  "link": "https://drive.google.com/file/d/1-DZcC7r9nF14aREFGi532MeGKGXfaCCi/view"
+ },
+ {
+  "id": "d-herra",
+  "tipo": "📁",
+  "txt": "Carpeta HERRAMAX (“Última junta de este sep”)",
+  "det": "Carpeta · mod. lun 5 oct",
+  "link": "https://drive.google.com/drive/folders/1c-2jkHjK5qWgkJJJi2So505t0u2Qk5-q"
+ },
+ {
+  "id": "d-revwa",
+  "tipo": "📄",
+  "txt": "revision-whatsapp-2026-10-05-1108.md",
+  "det": "Nota · lun 5 oct, 11:08 AM",
+  "link": "https://drive.google.com/file/d/1hLaGDJ8XpVmoi_ZgQjU9YyKvX8Go8ZMd/view"
+ },
+ {
+  "id": "d-agenda",
+  "tipo": "📄",
+  "txt": "verificacion-chief-agenda-2026-10-05.md",
+  "det": "Nota · lun 5 oct",
+  "link": "https://drive.google.com/file/d/1n_DF8-TId3sMqbtqQ6pNVXcrhLJmP2R_/view"
+ }
 ];
 
-/* 🔐 SEGURIDAD Y CUENTAS (se ignoró phishing: casinos, préstamos, MyChart falso, MyCloudStorage, Mercadona) */
 const SEGURIDAD = [
-  {"id": "x-1231-1755-plaud-incidente", "urg": "amarillo", "txt": "Plaud avisó el jue 31 dic a las 5:55 PM que ciertos archivos de tu espacio personal de Plaud se vieron afectados por un incidente de ciberseguridad: el 15 dic detectaron actividad no autorizada en una parte limitada de su almacenamiento AWS. Dicen que no hay evidencia de uso indebido y que los dispositivos siguen seguros.", "det": "jue 31 dic, 5:55 PM Mérida (Hotmail, sin leer) · revisa el aviso en https://security.plaud.ai/notice", "outlook": {"cuenta": "mau5588@hotmail.com", "conector": "user-Outlook", "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACcIDQUAAAAA="}, "src": "Hotmail"},
-  {"id": "x-1226-1024-hsbc-banca", "urg": "amarillo", "txt": "HSBC: el sáb 26 dic, entre 10:24 y 10:26 AM, la Banca por Internet se bloqueó por varios intentos fallidos, luego se cambió la contraseña, hubo un inicio de sesión en un navegador no verificado y ese navegador quedó verificado como de confianza.", "det": "sáb 26 dic, 10:24–10:26 AM Mérida (Gmail mau5588, sin leer) · si no fuiste tú, llama a HSBC al 55 5721 1753", "gmail": {"cuenta": "mau5588@gmail.com", "conector": "user-Gmail", "threadId": "1a2b32b2d21d965a", "messageId": "1a2b32b2d21d965a"}, "link": "https://mail.google.com/mail/u/0/#inbox/1a2b32b2d21d965a", "src": "Gmail mau5588"},
-  { id:"x-1208-2114-findmy-amex", urg:"rojo", txt:"Anoche mar 8 dic 9:14 PM: Find My se desactivó en «Iphone Mendi 2» y «Apple Watch de Mauricio», y en el mismo minuto AMEX terminación 6007 fue eliminada de Apple Pay. Sin Find My, el iPhone pierde la cobertura de robo y pérdida de AppleCare.", det:"mar 8 dic, 9:14 PM Mérida (Gmail mau5588, sin leer) · antes, 3:33 PM, tu cuenta de Apple inició sesión en iCloud en un iPhone 18 Pro Max · si no fuiste tú, revisa tus dispositivos y reactiva Find My; AMEX 800-504-0400", gmail:GM("1a258cb7e4d8b661","1a258cb9f29bb099"), link:G("1a258cb7e4d8b661"), src:"Gmail mau5588" },
-  { id:"x-1208-1707-telcel-sim", urg:"amarillo", txt:"Telcel: el cambio de SIM del celular 9994495540 se realizó exitosamente (orden 100022304824628).", det:"mar 8 dic, 5:07 PM Mérida (Gmail mau5588, leído) · si no pediste ese cambio de SIM, llama a Telcel *111", gmail:GM("1a257ea562eec823","1a257ea562eec823"), link:G("1a257ea562eec823"), src:"Gmail mau5588" },
-  { id:"x-1108-0618-buro-scotia", urg:"amarillo", txt:"Buró de Crédito: reportaron un nuevo crédito Scotiabank ••••1586 (apertura 23 oct 2026, saldo $0.00)", det:"dom 8 nov, 6:18 AM (Hotmail + copia Gmail) · si pediste esa tarjeta, FYI; si no, revisa Alertas Buró y llama a Scotiabank", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoi5JKQAA"), gmail:GM("1a1bb18bda6a90ff","1a1bb18bda6a90ff"), link:G("1a1bb18bda6a90ff"), src:"Hotmail+Gmail" },
-  { id:"x-1107-1820-paramount-lewes", urg:"amarillo", txt:"Paramount+: nuevo inicio de sesión desde Android TV en LEWES, DE, US", det:"sáb 7 nov, 6:20 PM Mérida (Hotmail) · si no fuiste tú ni alguien de la casa, cambia la contraseña y cierra sesiones en todos los dispositivos (parecido al aviso de Disney+ Houston del 25 oct)", src:"Hotmail", link:"https://outlook.live.com/mail/0/inbox" },
-  { id:"x-1105-1032-fb-tuxtla", urg:"rojo", txt:"Facebook/Meta: 2º inicio de sesión inusual cerca de Tuxtla Gutiérrez en dispositivo nuevo (~10:31 AM · Chrome iOS · iPhone 17 Pro Max). Si no fuiste tú, asegúrala desde la app", det:"Hotmail security@facebookmail.com jue 5 nov 10:32 AM · distinto del aviso ~9:11 cerca de Mérida", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_qMAAA"), link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_qMAAA&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail" },
-  { id:"x-1105-0911-fb-merida", urg:"rojo", txt:"Facebook/Meta: inicio de sesión inusual cerca de Mérida en dispositivo nuevo (~9:10–9:11 AM). Si no fuiste tú ni un bot/compu tuya, asegúrala desde la app (no desde ligas)", det:"Hotmail security@facebookmail.com + WhatsApp Facebook 9:10 · ronda WA 9:22", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_edwAA"), link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_edwAA&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail+WA" },
-  { id:"x-1101-1535-yale-bloqueo", urg:"rojo", txt:"Yale: la cerradura YDF 30/40 A se BLOQUEÓ temporalmente por reiterados intentos fallidos", det:"dom 1 nov, 3:35 PM (3 avisos, Hotmail + Gmail) · si no fuiste tú ni alguien de casa, revisa el historial en la app Yale y quién estuvo en la puerta", gmail:GM("1a19909b73273420","1a19909e14c2eccd"), link:G("1a19909b73273420"), src:"Gmail" },
-  { id:"x-1101-0805-cuota-falso", urg:"amarillo", txt:"Otro correo FALSO en Hotmail: «Cuota de almacenamiento superada — tu cuenta y todos los datos serán eliminados»", det:"dom 1 nov, 8:05 AM (Hotmail, carpeta de no deseado) · remitente de dominio raro (.tv); no abras enlaces, bórralo", src:"Hotmail" },
-  { id:"x-1101-falsos-hotmail", urg:"amarillo", txt:"Dos correos FALSOS en Hotmail desde anoche: uno de «cuenta en la nube bloqueada» y otro de «¡HAS GANADO! Caja Mercadona»", det:"dom 1 nov · phishing de dominios raros; no abras enlaces ni des datos", src:"Hotmail" },
-  { id:"x-1030-1736-cloudstorage-falso", urg:"amarillo", txt:"Correo FALSO de «Cloud Storage» (CloudDisabledStorage@cloudstorage.com): dice que bloquearon tu cuenta y que borrarán tus fotos mañana 31.10.2026", det:"el vie 30 oct, 5:36 PM (Hotmail) · es phishing (no viene de Apple ni de Google); no abras enlaces ni pagues nada", src:"Hotmail" },
-  { id:"x-1030-0829-netflix-falso", urg:"amarillo", txt:"Correo FALSO de «Netflix» (tullighruth@tugceyasak.com): «Your payment was unsuccessful», dice que hay problemas con tu forma de pago", det:"el vie 30 oct, 8:29 AM (Hotmail) · no viene de Netflix y el asunto viene escrito al revés; no abras enlaces ni des datos de tarjeta. Mismo remitente mandó otro spam a las 8:19 AM", src:"Hotmail" },
-  { id:"x-1029-1158-yale-bloqueo", urg:"rojo", txt:"Yale: la cerradura YDF 30/40 A se BLOQUEÓ temporalmente por reiterados intentos fallidos", det:"el jue 29 oct, 11:58 AM (Hotmail + Gmail) · a las 12:01 PM avisó otra vez batería baja · si no fuiste tú ni alguien de casa, revisa el historial en la app Yale", link:G("1a1865c108a1c1b5"), src:"Hotmail + Gmail" },
-  { id:"x-1028-1721-ig-tizimin", urg:"amarillo", txt:"Instagram: nuevo inicio de sesión en mau5588 desde Chrome en Mac OS X (ubicación aprox. Tizimín, Yucatán)", det:"mié 28 oct, 5:21 PM (Hotmail, copia en Gmail) · si fuiste tú o un asistente en la Mac, FYI; si no, cambia la contraseña de Instagram desde la app", gmail:GM("1a184d1c20ffa776","1a184d1c20ffa776"), link:G("1a184d1c20ffa776"), src:"Hotmail" },
-  { id:"x-1025-1242-disney-houston", urg:"rojo", txt:"Disney+: nuevo inicio de sesión desde Android TV en Houston, US, y 4 códigos de acceso único pedidos (12:38–12:43 PM)", det:"el dom 25 oct (Hotmail) · si no fuiste tú ni alguien de casa, restablece la contraseña y revisa los dispositivos en Disney+", link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJmOmNkQAA&exvsurl=1&viewmodel=ReadMessageItem" },
-  { id:"x-1024-1653-fb-llave", urg:"rojo", txt:"Facebook: «Alguien acaba de crear una llave de acceso para tu cuenta». Si no fuiste tú, toca «No fui yo»", det:"sáb 24 oct, 4:53 PM (Hotmail, copia en Gmail; también en el chat de Facebook en WhatsApp) · viene de notification@facebookmail.com; revísalo desde la app de Facebook, no desde enlaces", gmail:GM("1a1701f498aa97fa","1a1701f498aa97fa"), outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJmDYMRQAA"), link:G("1a1701f498aa97fa"), src:"Hotmail" },
-  { id:"x-1022-1055-ig-tuxtla", urg:"amarillo", txt:"Instagram: nuevo inicio de sesión en mau5588 desde Chrome en Mac OS X (ubicación aprox. Tuxtla Gutiérrez)", det:"jue 22 oct, 10:55 AM (Hotmail) · si fuiste tú o un asistente en la Mac, FYI; si no, cambia la contraseña de Instagram. El 14 oct Facebook también marcó Tuxtla", src:"Hotmail" },
-  { id:"x-1019-2000-yale-bloqueo", urg:"rojo", txt:"Yale: la cerradura YDF 30/40 A se BLOQUEÓ temporalmente por reiterados intentos fallidos", det:"lun 19 oct, 8:00 PM (Hotmail) · si no fuiste tú ni alguien de casa, revisa el historial en la app Yale y quién estuvo en la puerta; esa misma cerradura avisó batería baja a las 7:39 AM", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJlEpdwwAA"), link:"https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJlEpdwwAA&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail" },
-  { id:"x-1016-1339-amex-falso", urg:"amarillo", txt:"Otro correo de “AMEX” desde un dominio ajeno (info@frane.aledobre.com): “Estrena The Platinum Credit Card American Express con cashback de hasta $10,000”", det:"vie 16 oct, 1:39 PM y otra vez sáb 17, 7:54 AM («Haz crecer tu negocio… Business Platinum») (Hotmail) · mismo remitente falso del lun 12; no viene de American Express. No abras enlaces ni des datos de tarjeta", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJkZWrkAAA"), src:"Hotmail" },
-  { id:"x-1016-0915-fb-whoop", urg:"verde", txt:"Facebook vuelve a pedirte activar la «protección avanzada» con llave de acceso, y WHOOP avisó un inicio de sesión nuevo (9:23 AM, MX)", det:"vie 16 oct, 9:15–9:23 AM (Hotmail) · el de WHOOP coincide con la lectura de salud del agente Personal; Facebook viene de security@facebookmail.com: actívala desde la app, no desde enlaces", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJkZWf0QAA"), src:"Hotmail" },
-  { id:"x-1015-2148-x-linux", urg:"amarillo", txt:"X: nuevo inicio de sesión en @mau5588 desde ChromeDesktop on Linux (ubicación aprox. Playa del Carmen, Q. Roo)", det:"jue 15 oct, 4:35 PM · si fuiste tú (box/asistente), FYI; si no, revisa la cuenta. También hubo login Mac ~4:24 PM", outlook:OUTM("AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJkZVDbQAA"), src:"Hotmail" },
-  { id:"x-1015-1253-logins", urg:"verde", txt:"Inicios de sesión del jue 15: OpenAI/ChatGPT Web 12:02 PM (ubicación aproximada «Cancún»), Whoop 12:07 PM, código Withings 12:02 PM y Google «macOS obtuvo acceso» a casamendicutiensenat 11:59 AM", det:"jue 15 oct · coinciden con las lecturas de los asistentes en tu Mac mini (ChatGPT, salud). Si no fuiste tú ni ellos, revisa esas cuentas. Los códigos no se publican aquí", gmail:GM("1a140bb2ee0a64e3","1a140bb2ee0a64e3"), link:G("1a140bb2ee0a64e3"), gmail2:GMCASA("1a140b8217bc7409","1a140b8217bc7409"), link2:GCASA("1a140b8217bc7409"), link2txt:"Google Casa", src:"Gmail+Hotmail" },
-  { id:"x-1014-1855-findmy", urg:"rojo", txt:"Apple: se DESACTIVÓ Buscar (Find My) en «Iphone Mendi», «Mauricio's Apple Watch», «Apple Watch 3» y «Apple Watch de Mauricio»", det:"mié 14 oct, 6:42 PM (Hotmail + copia Gmail) · ya no se pueden localizar ni borrar a distancia. Si fuiste tú (cambio/reseteo de iPhone), todo bien; si no, cambia la contraseña del Apple ID y revisa dispositivos", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGEAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGEAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail+Gmail" },
-  { id:"x-1014-1855-amex-applepay", urg:"amarillo", txt:"American Express: tu tarjeta terminación 446007 (AMEX ••••6007) fue eliminada de Apple Pay", det:"mié 14 oct, 6:42 PM · mismo minuto que el aviso de Find My; si no fuiste tú, llama a AMEX", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGIAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGIAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail" },
-  { id:"x-1014-1855-appletv-casa", urg:"verde", txt:"Apple: la cuenta casamendicutiensenat@gmail.com inició sesión en iCloud en un Apple TV", det:"mié 14 oct, 6:34 PM · si fue en casa, todo bien; si no, revisa la cuenta", gmail:GMCASA("1a13cfb68c5395a8","1a13cfb68c5395a8"), link:GCASA("1a13cfb68c5395a8"), src:"Gmail Casa" },
-  { id:"x-1014-1500-fb-tuxtla", urg:"rojo", txt:"Facebook: alguien inició sesión en tu cuenta cerca de Tuxtla Gutiérrez en un dispositivo nuevo", det:"mié 14 oct, 2:46 PM (Hotmail) · si no fuiste tú, entra a Facebook › Centro de cuentas › Contraseña y seguridad, cierra esa sesión y cambia la contraseña", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFEAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFEAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail" },
-  { id:"x-1014-1500-rappi", urg:"amarillo", txt:"Rappi: inicio de sesión en un dispositivo nuevo con tu cuenta mau5588@hotmail.com", det:"mié 14 oct, 2:46 PM (mismo minuto que el aviso de Facebook) · si no fuiste tú, cierra sesiones en la app Rappi y revisa tu RappiCard", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFAAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFAAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail+Gmail" },
-  { id:"x-msft-spacexai-1012", urg:"amarillo", txt:"Microsoft: SpaceXAI se conectó a tu cuenta mau5588@hotmail.com", det:"lun 12 oct, ~4:00 PM · si no fuiste tú, quita el acceso en account.microsoft.com › Apps; llegó a Gmail y Hotmail", gmail:GM("1a13221fcf8396d0","1a13221fcf8396d0"), link:G("1a13221fcf8396d0"), src:"Hotmail→Gmail" },
-  { id:"x-amex-falso-1012", urg:"verde", txt:"Correo de “American Express” en tu Hotmail desde un dominio ajeno (info@frane.aledobre.com): “$5,000 M.N. de cashback hoy” (Gold Elite)", det:"lun 12 oct, 2:31 PM · no viene de un dominio de American Express; no des datos ni tarjeta desde ese correo", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY-xWVsAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY%2FxWVsAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail" },
-  { id:"x-netflix-phish-1012", urg:"amarillo", txt:"Correo FALSO de “Netflix” en tu Hotmail (“Your account is on hold… update payment”)", det:"lun 12 oct, 12:39 PM · remitente pawprintgya.com.ar (no es Netflix) y asunto escrito al revés: es phishing. No abras el enlace ni pongas tu tarjeta; Netflix se paga normal por PayPal", outlook:OUTM("AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY-xWVcAAAA="), link:"https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY%2FxWVcAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem", src:"Hotmail" },
-  { id:"x-fb-proteccion-1011", urg:"verde", txt:"Facebook te pide activar la “protección avanzada” con una llave de acceso (a tu Hotmail)", det:"dom 11 oct, 8:39 AM · viene de security@facebookmail.com; actívala desde la app de Facebook, no desde enlaces", gmail:GM("1a12b67e335e788d","1a12b67e335e788d"), link:G("1a12b67e335e788d"), src:"Gmail" },
-  { id:"x-casa-meta-1010", urg:"amarillo", txt:"Meta: inicio de sesión en un dispositivo nuevo y solicitud de restablecer de fábrica un dispositivo Meta (cuenta casamendicutiensenat@gmail.com)", det:"sáb 10 oct, 9:25–9:31 PM: código de acceso, aviso de inicio de sesión nuevo y “Factory Reset Notification”. Si fuiste tú (lentes/visor Meta), todo bien; si no, cambia la contraseña de Meta y revisa los dispositivos", gmail:GMCASA("1a129046f3415d51","1a129046f3415d51"), link:GCASA("1a129046f3415d51"), src:"Gmail Casa" },
-  { id:"x-casa-macos-1010", urg:"verde", txt:"Google: alerta de seguridad de casamendicutiensenat@gmail.com — inicio de sesión desde macOS (copia a tu Hotmail de recuperación)", det:"sáb 10 oct, 10:02 AM · si fuiste tú en la Mac, todo bien; si no, revisa la actividad de esa cuenta", gmail:GM("1a1268d079cb32e3","1a1268d079cb32e3"), link:G("1a1268d079cb32e3"), src:"Gmail" },
-  { id:"x-asos-1011", urg:"verde", txt:"ASOS: confirma que en el incidente del 6 oct un tercero vio nombres y datos de contacto de clientes (a tu correo de CORAH)", det:"dom 11 oct, 4:37 AM · dicen que no se accedió a tarjetas ni contraseñas y que no tienes que hacer nada; desconfía de mensajes o llamadas que digan ser de ASOS", gmail:GM("1a12a9eb55c66f10","1a12a9eb55c66f10"), link:G("1a12a9eb55c66f10"), src:"Gmail" },
-  { id:"x-google", urg:"rojo", txt:"Google: alerta crítica — bloquearon un inicio de sesión con TU contraseña", det:"mié 30 sep · cambia la contraseña de Google y revisa la actividad de la cuenta", gmail:GM("1a0f424223c2aa13","1a0f424223c2aa13"), link:G("1a0f424223c2aa13"), src:"Gmail" },
-  { id:"x-tcsheet",urg:"amarillo", txt:"Tu hoja “TC” en Drive guarda usuarios y claves en texto", det:"Muévelas a un gestor de contraseñas (llavero de iCloud / 1Password) y bórralas de la hoja", link:TC_SHEET, src:"Drive" },
-  { id:"x-bancos", urg:"amarillo", txt:"Altas bancarias: tarjetas de terceros en Santander SuperMóvil (29 sep) y destinatario STP en BBVA (30 sep)", det:"Confirma que fuiste tú", gmail:GM("1a0ef31df4c3df3d","1a0ef31df4c3df3d"), link:G("1a0ef31df4c3df3d"), gmail2:GM("1a0f497e5688f62e","1a0f497e5688f62e"), link2:G("1a0f497e5688f62e"), link2txt:"BBVA", src:"Gmail" },
-  { id:"x-casa-grok", urg:"verde", txt:"Google: “Grok was granted access” a casamendicutiensenat@gmail.com (copia a tu Hotmail de recuperación)", det:"mar 6 oct, 11:52 AM · si fue al conectar esa cuenta ese día, todo bien; si no, revisa la actividad", gmail:GM("1a112588fb2dfc77","1a112588fb2dfc77"), link:G("1a112588fb2dfc77"), src:"Gmail" },
-  { id:"x-withings", urg:"verde", txt:"Withings: la sesión ya está ABIERTA en la Mac mini (lun 12, 10:40 PM); los códigos de inicio de sesión del lun 12 (5:43 PM y 6:26–6:27 PM) eran re-logins del agente Personal", det:"Si no fuiste tú ni el agente, ignóralos. Último peso 134.6 kg lun 12 oct 6:22 PM. Códigos no se publican aquí", gmail:GM("1a1307e30a33a1d2","1a132a80b2665502"), link:G("1a1307e30a33a1d2"), src:"Gmail" },
-    { id:"x-ultra",  urg:"verde", txt:"Ultrahuman: link para iniciar sesión (lun 12, 8:38 PM, Gmail y Hotmail)", det:"Lo pidió el agente Personal al reconectar; la cuenta mau5588@hotmail.com entra pero sin datos (última sync 21 may) — quizá el anillo usa otro correo. Si no lo pediste, ignóralo", gmail:GM("1a133208a518f542","1a133208a518f542"), link:G("1a133208a518f542"), src:"Gmail" },
-  { id:"x-xai",    urg:"verde", txt:"x.ai: inicio de sesión nuevo", det:"lun 5 oct, 9:30 AM", gmail:GM("1a10cafc5d272131","1a10cafc5d272131"), link:G("1a10cafc5d272131"), src:"Gmail" },
-  { id:"x-openai", urg:"verde", txt:"OpenAI: inicio de sesión nuevo", det:"dom 4 oct, 12:17 AM", gmail:GM("1a1058f505fe281d","1a1058f505fe281d"), link:G("1a1058f505fe281d"), src:"Gmail" },
-  { id:"x-claude", urg:"verde", txt:"Google: compartiste datos de tu cuenta con Claude", det:"lun 5 oct · también typesafe.ai y Plaud el 28 sep", gmail:GM("1a10ce64df72b902","1a10ce64df72b902"), link:G("1a10ce64df72b902"), src:"Gmail" },
-  { id:"x-whoop",  urg:"verde", txt:"Whoop: alerta de inicio de sesión (¿fuiste tú?)", det:"lun 12 oct, 9:32 AM + avisos previos 28/30 sep", gmail:GM("1a130be9078decfa","1a130be9078decfa"), link:G("1a130be9078decfa"), src:"Gmail" },
-  { id:"x-buro",   urg:"verde", txt:"Buró de Crédito: bienvenida / cuenta nueva", det:"lun 28 sep", gmail:GM("1a0e8f033b43416b","1a0e8f033b43416b"), link:G("1a0e8f033b43416b"), src:"Gmail" },
-  { id:"x-debito", urg:"verde", txt:"Santander: tarjeta de débito entregada en sucursal", det:"mié 30 sep", gmail:GM("1a0f38b8dfd13558","1a0f38b8dfd13558"), link:G("1a0f38b8dfd13558"), src:"Gmail" },
-  { id:"x-oura",   urg:"verde", txt:"Oura: cambio de términos (desde 4 nov)", det:"sáb 3 oct", gmail:GM("1a1024df04282804","1a1024df04282804"), link:G("1a1024df04282804"), src:"Gmail" }
+ {
+  "id": "x-1231-1755-plaud-incidente",
+  "urg": "amarillo",
+  "txt": "Plaud avisó el jue 31 dic a las 5:55 PM que ciertos archivos de tu espacio personal de Plaud se vieron afectados por un incidente de ciberseguridad: el 15 dic detectaron actividad no autorizada en una parte limitada de su almacenamiento AWS. Dicen que no hay evidencia de uso indebido y que los dispositivos siguen seguros.",
+  "det": "jue 31 dic, 5:55 PM Mérida (Hotmail, sin leer) · revisa el aviso en https://security.plaud.ai/notice",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACcIDQUAAAAA="
+  },
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1226-1024-hsbc-banca",
+  "urg": "amarillo",
+  "txt": "HSBC: el sáb 26 dic, entre 10:24 y 10:26 AM, la Banca por Internet se bloqueó por varios intentos fallidos, luego se cambió la contraseña, hubo un inicio de sesión en un navegador no verificado y ese navegador quedó verificado como de confianza.",
+  "det": "sáb 26 dic, 10:24–10:26 AM Mérida (Gmail mau5588, sin leer) · si no fuiste tú, llama a HSBC al 55 5721 1753",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a2b32b2d21d965a",
+   "messageId": "1a2b32b2d21d965a"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2b32b2d21d965a",
+  "src": "Gmail mau5588"
+ },
+ {
+  "id": "x-1208-2114-findmy-amex",
+  "urg": "rojo",
+  "txt": "Anoche mar 8 dic 9:14 PM: Find My se desactivó en «Iphone Mendi 2» y «Apple Watch de Mauricio», y en el mismo minuto AMEX terminación 6007 fue eliminada de Apple Pay. Sin Find My, el iPhone pierde la cobertura de robo y pérdida de AppleCare.",
+  "det": "mar 8 dic, 9:14 PM Mérida (Gmail mau5588, sin leer) · antes, 3:33 PM, tu cuenta de Apple inició sesión en iCloud en un iPhone 18 Pro Max · si no fuiste tú, revisa tus dispositivos y reactiva Find My; AMEX 800-504-0400",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a258cb7e4d8b661",
+   "messageId": "1a258cb9f29bb099"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a258cb7e4d8b661",
+  "src": "Gmail mau5588"
+ },
+ {
+  "id": "x-1208-1707-telcel-sim",
+  "urg": "amarillo",
+  "txt": "Telcel: el cambio de SIM del celular 9994495540 se realizó exitosamente (orden 100022304824628).",
+  "det": "mar 8 dic, 5:07 PM Mérida (Gmail mau5588, leído) · si no pediste ese cambio de SIM, llama a Telcel *111",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a257ea562eec823",
+   "messageId": "1a257ea562eec823"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a257ea562eec823",
+  "src": "Gmail mau5588"
+ },
+ {
+  "id": "x-1108-0618-buro-scotia",
+  "urg": "amarillo",
+  "txt": "Buró de Crédito: reportaron un nuevo crédito Scotiabank ••••1586 (apertura 23 oct 2026, saldo $0.00)",
+  "det": "dom 8 nov, 6:18 AM (Hotmail + copia Gmail) · si pediste esa tarjeta, FYI; si no, revisa Alertas Buró y llama a Scotiabank",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJoi5JKQAA"
+  },
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1bb18bda6a90ff",
+   "messageId": "1a1bb18bda6a90ff"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1bb18bda6a90ff",
+  "src": "Hotmail+Gmail"
+ },
+ {
+  "id": "x-1107-1820-paramount-lewes",
+  "urg": "amarillo",
+  "txt": "Paramount+: nuevo inicio de sesión desde Android TV en LEWES, DE, US",
+  "det": "sáb 7 nov, 6:20 PM Mérida (Hotmail) · si no fuiste tú ni alguien de la casa, cambia la contraseña y cierra sesiones en todos los dispositivos (parecido al aviso de Disney+ Houston del 25 oct)",
+  "src": "Hotmail",
+  "link": "https://outlook.live.com/mail/0/inbox"
+ },
+ {
+  "id": "x-1105-1032-fb-tuxtla",
+  "urg": "rojo",
+  "txt": "Facebook/Meta: 2º inicio de sesión inusual cerca de Tuxtla Gutiérrez en dispositivo nuevo (~10:31 AM · Chrome iOS · iPhone 17 Pro Max). Si no fuiste tú, asegúrala desde la app",
+  "det": "Hotmail security@facebookmail.com jue 5 nov 10:32 AM · distinto del aviso ~9:11 cerca de Mérida",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_qMAAA"
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_qMAAA&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1105-0911-fb-merida",
+  "urg": "rojo",
+  "txt": "Facebook/Meta: inicio de sesión inusual cerca de Mérida en dispositivo nuevo (~9:10–9:11 AM). Si no fuiste tú ni un bot/compu tuya, asegúrala desde la app (no desde ligas)",
+  "det": "Hotmail security@facebookmail.com + WhatsApp Facebook 9:10 · ronda WA 9:22",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_edwAA"
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJn-_edwAA&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail+WA"
+ },
+ {
+  "id": "x-1101-1535-yale-bloqueo",
+  "urg": "rojo",
+  "txt": "Yale: la cerradura YDF 30/40 A se BLOQUEÓ temporalmente por reiterados intentos fallidos",
+  "det": "dom 1 nov, 3:35 PM (3 avisos, Hotmail + Gmail) · si no fuiste tú ni alguien de casa, revisa el historial en la app Yale y quién estuvo en la puerta",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a19909b73273420",
+   "messageId": "1a19909e14c2eccd"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a19909b73273420",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-1101-0805-cuota-falso",
+  "urg": "amarillo",
+  "txt": "Otro correo FALSO en Hotmail: «Cuota de almacenamiento superada — tu cuenta y todos los datos serán eliminados»",
+  "det": "dom 1 nov, 8:05 AM (Hotmail, carpeta de no deseado) · remitente de dominio raro (.tv); no abras enlaces, bórralo",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1101-falsos-hotmail",
+  "urg": "amarillo",
+  "txt": "Dos correos FALSOS en Hotmail desde anoche: uno de «cuenta en la nube bloqueada» y otro de «¡HAS GANADO! Caja Mercadona»",
+  "det": "dom 1 nov · phishing de dominios raros; no abras enlaces ni des datos",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1030-1736-cloudstorage-falso",
+  "urg": "amarillo",
+  "txt": "Correo FALSO de «Cloud Storage» (CloudDisabledStorage@cloudstorage.com): dice que bloquearon tu cuenta y que borrarán tus fotos mañana 31.10.2026",
+  "det": "el vie 30 oct, 5:36 PM (Hotmail) · es phishing (no viene de Apple ni de Google); no abras enlaces ni pagues nada",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1030-0829-netflix-falso",
+  "urg": "amarillo",
+  "txt": "Correo FALSO de «Netflix» (tullighruth@tugceyasak.com): «Your payment was unsuccessful», dice que hay problemas con tu forma de pago",
+  "det": "el vie 30 oct, 8:29 AM (Hotmail) · no viene de Netflix y el asunto viene escrito al revés; no abras enlaces ni des datos de tarjeta. Mismo remitente mandó otro spam a las 8:19 AM",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1029-1158-yale-bloqueo",
+  "urg": "rojo",
+  "txt": "Yale: la cerradura YDF 30/40 A se BLOQUEÓ temporalmente por reiterados intentos fallidos",
+  "det": "el jue 29 oct, 11:58 AM (Hotmail + Gmail) · a las 12:01 PM avisó otra vez batería baja · si no fuiste tú ni alguien de casa, revisa el historial en la app Yale",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1865c108a1c1b5",
+  "src": "Hotmail + Gmail"
+ },
+ {
+  "id": "x-1028-1721-ig-tizimin",
+  "urg": "amarillo",
+  "txt": "Instagram: nuevo inicio de sesión en mau5588 desde Chrome en Mac OS X (ubicación aprox. Tizimín, Yucatán)",
+  "det": "mié 28 oct, 5:21 PM (Hotmail, copia en Gmail) · si fuiste tú o un asistente en la Mac, FYI; si no, cambia la contraseña de Instagram desde la app",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a184d1c20ffa776",
+   "messageId": "1a184d1c20ffa776"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a184d1c20ffa776",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1025-1242-disney-houston",
+  "urg": "rojo",
+  "txt": "Disney+: nuevo inicio de sesión desde Android TV en Houston, US, y 4 códigos de acceso único pedidos (12:38–12:43 PM)",
+  "det": "el dom 25 oct (Hotmail) · si no fuiste tú ni alguien de casa, restablece la contraseña y revisa los dispositivos en Disney+",
+  "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC%2FEWg0Aof3vgknoP0WBBFWLsa8ZigAJmOmNkQAA&exvsurl=1&viewmodel=ReadMessageItem"
+ },
+ {
+  "id": "x-1024-1653-fb-llave",
+  "urg": "rojo",
+  "txt": "Facebook: «Alguien acaba de crear una llave de acceso para tu cuenta». Si no fuiste tú, toca «No fui yo»",
+  "det": "sáb 24 oct, 4:53 PM (Hotmail, copia en Gmail; también en el chat de Facebook en WhatsApp) · viene de notification@facebookmail.com; revísalo desde la app de Facebook, no desde enlaces",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1701f498aa97fa",
+   "messageId": "1a1701f498aa97fa"
+  },
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJmDYMRQAA"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1701f498aa97fa",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1022-1055-ig-tuxtla",
+  "urg": "amarillo",
+  "txt": "Instagram: nuevo inicio de sesión en mau5588 desde Chrome en Mac OS X (ubicación aprox. Tuxtla Gutiérrez)",
+  "det": "jue 22 oct, 10:55 AM (Hotmail) · si fuiste tú o un asistente en la Mac, FYI; si no, cambia la contraseña de Instagram. El 14 oct Facebook también marcó Tuxtla",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1019-2000-yale-bloqueo",
+  "urg": "rojo",
+  "txt": "Yale: la cerradura YDF 30/40 A se BLOQUEÓ temporalmente por reiterados intentos fallidos",
+  "det": "lun 19 oct, 8:00 PM (Hotmail) · si no fuiste tú ni alguien de casa, revisa el historial en la app Yale y quién estuvo en la puerta; esa misma cerradura avisó batería baja a las 7:39 AM",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJlEpdwwAA"
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJlEpdwwAA&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1016-1339-amex-falso",
+  "urg": "amarillo",
+  "txt": "Otro correo de “AMEX” desde un dominio ajeno (info@frane.aledobre.com): “Estrena The Platinum Credit Card American Express con cashback de hasta $10,000”",
+  "det": "vie 16 oct, 1:39 PM y otra vez sáb 17, 7:54 AM («Haz crecer tu negocio… Business Platinum») (Hotmail) · mismo remitente falso del lun 12; no viene de American Express. No abras enlaces ni des datos de tarjeta",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJkZWrkAAA"
+  },
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1016-0915-fb-whoop",
+  "urg": "verde",
+  "txt": "Facebook vuelve a pedirte activar la «protección avanzada» con llave de acceso, y WHOOP avisó un inicio de sesión nuevo (9:23 AM, MX)",
+  "det": "vie 16 oct, 9:15–9:23 AM (Hotmail) · el de WHOOP coincide con la lectura de salud del agente Personal; Facebook viene de security@facebookmail.com: actívala desde la app, no desde enlaces",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJkZWf0QAA"
+  },
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1015-2148-x-linux",
+  "urg": "amarillo",
+  "txt": "X: nuevo inicio de sesión en @mau5588 desde ChromeDesktop on Linux (ubicación aprox. Playa del Carmen, Q. Roo)",
+  "det": "jue 15 oct, 4:35 PM · si fuiste tú (box/asistente), FYI; si no, revisa la cuenta. También hubo login Mac ~4:24 PM",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AAkALgAAAAAAHYQDEapmEc2byACqAC-EWg0Aof3vgknoP0WBBFWLsa8ZigAJkZVDbQAA"
+  },
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1015-1253-logins",
+  "urg": "verde",
+  "txt": "Inicios de sesión del jue 15: OpenAI/ChatGPT Web 12:02 PM (ubicación aproximada «Cancún»), Whoop 12:07 PM, código Withings 12:02 PM y Google «macOS obtuvo acceso» a casamendicutiensenat 11:59 AM",
+  "det": "jue 15 oct · coinciden con las lecturas de los asistentes en tu Mac mini (ChatGPT, salud). Si no fuiste tú ni ellos, revisa esas cuentas. Los códigos no se publican aquí",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a140bb2ee0a64e3",
+   "messageId": "1a140bb2ee0a64e3"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a140bb2ee0a64e3",
+  "gmail2": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a140b8217bc7409",
+   "messageId": "1a140b8217bc7409"
+  },
+  "link2": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a140b8217bc7409",
+  "link2txt": "Google Casa",
+  "src": "Gmail+Hotmail"
+ },
+ {
+  "id": "x-1014-1855-findmy",
+  "urg": "rojo",
+  "txt": "Apple: se DESACTIVÓ Buscar (Find My) en «Iphone Mendi», «Mauricio's Apple Watch», «Apple Watch 3» y «Apple Watch de Mauricio»",
+  "det": "mié 14 oct, 6:42 PM (Hotmail + copia Gmail) · ya no se pueden localizar ni borrar a distancia. Si fuiste tú (cambio/reseteo de iPhone), todo bien; si no, cambia la contraseña del Apple ID y revisa dispositivos",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGEAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGEAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail+Gmail"
+ },
+ {
+  "id": "x-1014-1855-amex-applepay",
+  "urg": "amarillo",
+  "txt": "American Express: tu tarjeta terminación 446007 (AMEX ••••6007) fue eliminada de Apple Pay",
+  "det": "mié 14 oct, 6:42 PM · mismo minuto que el aviso de Find My; si no fuiste tú, llama a AMEX",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGIAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTGIAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1014-1855-appletv-casa",
+  "urg": "verde",
+  "txt": "Apple: la cuenta casamendicutiensenat@gmail.com inició sesión en iCloud en un Apple TV",
+  "det": "mié 14 oct, 6:34 PM · si fue en casa, todo bien; si no, revisa la cuenta",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a13cfb68c5395a8",
+   "messageId": "1a13cfb68c5395a8"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a13cfb68c5395a8",
+  "src": "Gmail Casa"
+ },
+ {
+  "id": "x-1014-1500-fb-tuxtla",
+  "urg": "rojo",
+  "txt": "Facebook: alguien inició sesión en tu cuenta cerca de Tuxtla Gutiérrez en un dispositivo nuevo",
+  "det": "mié 14 oct, 2:46 PM (Hotmail) · si no fuiste tú, entra a Facebook › Centro de cuentas › Contraseña y seguridad, cierra esa sesión y cambia la contraseña",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFEAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFEAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-1014-1500-rappi",
+  "urg": "amarillo",
+  "txt": "Rappi: inicio de sesión en un dispositivo nuevo con tu cuenta mau5588@hotmail.com",
+  "det": "mié 14 oct, 2:46 PM (mismo minuto que el aviso de Facebook) · si no fuiste tú, cierra sesiones en la app Rappi y revisa tu RappiCard",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFAAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACZGUTFAAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail+Gmail"
+ },
+ {
+  "id": "x-msft-spacexai-1012",
+  "urg": "amarillo",
+  "txt": "Microsoft: SpaceXAI se conectó a tu cuenta mau5588@hotmail.com",
+  "det": "lun 12 oct, ~4:00 PM · si no fuiste tú, quita el acceso en account.microsoft.com › Apps; llegó a Gmail y Hotmail",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a13221fcf8396d0",
+   "messageId": "1a13221fcf8396d0"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a13221fcf8396d0",
+  "src": "Hotmail→Gmail"
+ },
+ {
+  "id": "x-amex-falso-1012",
+  "urg": "verde",
+  "txt": "Correo de “American Express” en tu Hotmail desde un dominio ajeno (info@frane.aledobre.com): “$5,000 M.N. de cashback hoy” (Gold Elite)",
+  "det": "lun 12 oct, 2:31 PM · no viene de un dominio de American Express; no des datos ni tarjeta desde ese correo",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY-xWVsAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY%2FxWVsAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-netflix-phish-1012",
+  "urg": "amarillo",
+  "txt": "Correo FALSO de “Netflix” en tu Hotmail (“Your account is on hold… update payment”)",
+  "det": "lun 12 oct, 12:39 PM · remitente pawprintgya.com.ar (no es Netflix) y asunto escrito al revés: es phishing. No abras el enlace ni pongas tu tarjeta; Netflix se paga normal por PayPal",
+  "outlook": {
+   "cuenta": "mau5588@hotmail.com",
+   "conector": "user-Outlook-xai",
+   "messageId": "AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY-xWVcAAAA="
+  },
+  "link": "https://outlook.live.com/owa/?ItemID=AQMkADAwATYwMAItODBjNS1mMmNkLTAwAi0wMAoARgAAAzZ4Xx8jjnFNoJky3WjkmW0HAKH974JJ6D9FgQRVi7GvGYoAAAIBDAAAAKH974JJ6D9FgQRVi7GvGYoACY%2FxWVcAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+  "src": "Hotmail"
+ },
+ {
+  "id": "x-fb-proteccion-1011",
+  "urg": "verde",
+  "txt": "Facebook te pide activar la “protección avanzada” con una llave de acceso (a tu Hotmail)",
+  "det": "dom 11 oct, 8:39 AM · viene de security@facebookmail.com; actívala desde la app de Facebook, no desde enlaces",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a12b67e335e788d",
+   "messageId": "1a12b67e335e788d"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a12b67e335e788d",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-casa-meta-1010",
+  "urg": "amarillo",
+  "txt": "Meta: inicio de sesión en un dispositivo nuevo y solicitud de restablecer de fábrica un dispositivo Meta (cuenta casamendicutiensenat@gmail.com)",
+  "det": "sáb 10 oct, 9:25–9:31 PM: código de acceso, aviso de inicio de sesión nuevo y “Factory Reset Notification”. Si fuiste tú (lentes/visor Meta), todo bien; si no, cambia la contraseña de Meta y revisa los dispositivos",
+  "gmail": {
+   "cuenta": "casamendicutiensenat@gmail.com",
+   "conector": "user-Gmail--casamendicutiensenat",
+   "threadId": "1a129046f3415d51",
+   "messageId": "1a129046f3415d51"
+  },
+  "link": "https://mail.google.com/mail/?authuser=casamendicutiensenat@gmail.com#all/1a129046f3415d51",
+  "src": "Gmail Casa"
+ },
+ {
+  "id": "x-casa-macos-1010",
+  "urg": "verde",
+  "txt": "Google: alerta de seguridad de casamendicutiensenat@gmail.com — inicio de sesión desde macOS (copia a tu Hotmail de recuperación)",
+  "det": "sáb 10 oct, 10:02 AM · si fuiste tú en la Mac, todo bien; si no, revisa la actividad de esa cuenta",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1268d079cb32e3",
+   "messageId": "1a1268d079cb32e3"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1268d079cb32e3",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-asos-1011",
+  "urg": "verde",
+  "txt": "ASOS: confirma que en el incidente del 6 oct un tercero vio nombres y datos de contacto de clientes (a tu correo de CORAH)",
+  "det": "dom 11 oct, 4:37 AM · dicen que no se accedió a tarjetas ni contraseñas y que no tienes que hacer nada; desconfía de mensajes o llamadas que digan ser de ASOS",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a12a9eb55c66f10",
+   "messageId": "1a12a9eb55c66f10"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a12a9eb55c66f10",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-google",
+  "urg": "rojo",
+  "txt": "Google: alerta crítica — bloquearon un inicio de sesión con TU contraseña",
+  "det": "mié 30 sep · cambia la contraseña de Google y revisa la actividad de la cuenta",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0f424223c2aa13",
+   "messageId": "1a0f424223c2aa13"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0f424223c2aa13",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-tcsheet",
+  "urg": "amarillo",
+  "txt": "Tu hoja “TC” en Drive guarda usuarios y claves en texto",
+  "det": "Muévelas a un gestor de contraseñas (llavero de iCloud / 1Password) y bórralas de la hoja",
+  "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit",
+  "src": "Drive"
+ },
+ {
+  "id": "x-bancos",
+  "urg": "amarillo",
+  "txt": "Altas bancarias: tarjetas de terceros en Santander SuperMóvil (29 sep) y destinatario STP en BBVA (30 sep)",
+  "det": "Confirma que fuiste tú",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0ef31df4c3df3d",
+   "messageId": "1a0ef31df4c3df3d"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0ef31df4c3df3d",
+  "gmail2": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0f497e5688f62e",
+   "messageId": "1a0f497e5688f62e"
+  },
+  "link2": "https://mail.google.com/mail/u/0/#inbox/1a0f497e5688f62e",
+  "link2txt": "BBVA",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-casa-grok",
+  "urg": "verde",
+  "txt": "Google: “Grok was granted access” a casamendicutiensenat@gmail.com (copia a tu Hotmail de recuperación)",
+  "det": "mar 6 oct, 11:52 AM · si fue al conectar esa cuenta ese día, todo bien; si no, revisa la actividad",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a112588fb2dfc77",
+   "messageId": "1a112588fb2dfc77"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a112588fb2dfc77",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-withings",
+  "urg": "verde",
+  "txt": "Withings: la sesión ya está ABIERTA en la Mac mini (lun 12, 10:40 PM); los códigos de inicio de sesión del lun 12 (5:43 PM y 6:26–6:27 PM) eran re-logins del agente Personal",
+  "det": "Si no fuiste tú ni el agente, ignóralos. Último peso 134.6 kg lun 12 oct 6:22 PM. Códigos no se publican aquí",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1307e30a33a1d2",
+   "messageId": "1a132a80b2665502"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1307e30a33a1d2",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-ultra",
+  "urg": "verde",
+  "txt": "Ultrahuman: link para iniciar sesión (lun 12, 8:38 PM, Gmail y Hotmail)",
+  "det": "Lo pidió el agente Personal al reconectar; la cuenta mau5588@hotmail.com entra pero sin datos (última sync 21 may) — quizá el anillo usa otro correo. Si no lo pediste, ignóralo",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a133208a518f542",
+   "messageId": "1a133208a518f542"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a133208a518f542",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-xai",
+  "urg": "verde",
+  "txt": "x.ai: inicio de sesión nuevo",
+  "det": "lun 5 oct, 9:30 AM",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a10cafc5d272131",
+   "messageId": "1a10cafc5d272131"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a10cafc5d272131",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-openai",
+  "urg": "verde",
+  "txt": "OpenAI: inicio de sesión nuevo",
+  "det": "dom 4 oct, 12:17 AM",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1058f505fe281d",
+   "messageId": "1a1058f505fe281d"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1058f505fe281d",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-claude",
+  "urg": "verde",
+  "txt": "Google: compartiste datos de tu cuenta con Claude",
+  "det": "lun 5 oct · también typesafe.ai y Plaud el 28 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a10ce64df72b902",
+   "messageId": "1a10ce64df72b902"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a10ce64df72b902",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-whoop",
+  "urg": "verde",
+  "txt": "Whoop: alerta de inicio de sesión (¿fuiste tú?)",
+  "det": "lun 12 oct, 9:32 AM + avisos previos 28/30 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a130be9078decfa",
+   "messageId": "1a130be9078decfa"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a130be9078decfa",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-buro",
+  "urg": "verde",
+  "txt": "Buró de Crédito: bienvenida / cuenta nueva",
+  "det": "lun 28 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0e8f033b43416b",
+   "messageId": "1a0e8f033b43416b"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0e8f033b43416b",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-debito",
+  "urg": "verde",
+  "txt": "Santander: tarjeta de débito entregada en sucursal",
+  "det": "mié 30 sep",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a0f38b8dfd13558",
+   "messageId": "1a0f38b8dfd13558"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a0f38b8dfd13558",
+  "src": "Gmail"
+ },
+ {
+  "id": "x-oura",
+  "urg": "verde",
+  "txt": "Oura: cambio de términos (desde 4 nov)",
+  "det": "sáb 3 oct",
+  "gmail": {
+   "cuenta": "mau5588@gmail.com",
+   "conector": "user-Gmail",
+   "threadId": "1a1024df04282804",
+   "messageId": "1a1024df04282804"
+  },
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a1024df04282804",
+  "src": "Gmail"
+ }
 ];
 
-
-
-/* 🔥 URGENTES — lo más importante (tema único, sin repetir) */
 const URGENTES = [
+ {
+  "id": "cd-uef91bca261ca5f7ff06b99ca89cb6973",
+  "txt": "🤖 Revisar la presentación de 11 láminas para la junta del martes 5, conseguir la venta final de diciembre (meta provisional 44.5 M) y revisar el lunes el material de las 5 promociones con faltante. — Claude Duet · Presentación de Herramax para la junta del martes 5 · Lista para revisar, metas provisionales (sáb 2 ene 2027, 1:27 AM Mérida).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-02 · lectura sáb 2 ene 2027, 7:06 AM Mérida",
+  "fecha": "2027-01-02",
+  "sec": "urgente",
+  "urg": "rojo",
+  "src": "Trabajin · Claude Duet",
+  "link": null
+ },
+ {
+  "id": "cd-u3d140ad21453487d7f81ad3d291848f5",
+  "txt": "🤖 Revisar el libro de Herramax del 18 de diciembre y usar la columna AH (Pedido con mínimo) para el pedido; los mínimos suman 13,204 y 226 artículos ahora piden más (respaldo guardado en carpeta HERRAMAX). — Claude Duet · Cerrar los faltantes de poca venta en Herramax · Terminado, listo para revisar (sáb 2 ene 2027, 1:25 AM Mérida).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-02 · lectura sáb 2 ene 2027, 7:06 AM Mérida",
+  "fecha": "2027-01-02",
+  "sec": "urgente",
+  "urg": "rojo",
+  "src": "Trabajin · Claude Duet",
+  "link": null
+ },
+ {
+  "id": "cd-ue36df15475419b9be251786ebf2bd198",
+  "txt": "🤖 Reemplazar el consolidado de ventas antes del martes 5 de enero a las 8:00 AM; Claude dejará cada lunes a las 9:11 AM la presentación de la junta y los acuerdos (lo demás del plan sigue como propuesta). — Claude Duet · Organizar tu trabajo con Claude y Grok Bot · Plan entregado (sáb 2 ene 2027, 12:39 AM Mérida).",
+  "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-02 · lectura sáb 2 ene 2027, 7:06 AM Mérida",
+  "fecha": "2027-01-02",
+  "sec": "urgente",
+  "urg": "rojo",
+  "src": "Trabajin · Claude Duet",
+  "link": "https://claude.ai/artifact/AJUeDKxsRaPFKG2SS54r3q"
+ },
  {
   "id": "cd-Resumen-matutino-20270101",
   "txt": "🤖 Pedir hoy la venta final de diciembre, de la que salen las metas 2027 del lunes 4, y mandar los acuerdos al equipo mañana sábado 2; confirmar si llegó el material que falta de un pedido pagado de diciembre, y revisar asuntos personales con fecha del 2 al 4 de enero. — Claude Duet · Resumen de la mañana · Entregado (vie 1 ene 2027, 8:01 AM Mérida; act. 8:03 AM).",
@@ -14854,13 +19376,8 @@ const URGENTES = [
  }
 ];
 
-/* 📌 HIGH_STANDARD — fijo al tope de URGENTE. Las rutinas horarias NO lo reescriben ni meten sus ids en HECHOS.
-   Se oculta solo al vencer `hasta`. build.js / mejoras_extra.js lo fusionan al inicio de URGENTES y el tope maxUrg no lo corta. */
 const HIGH_STANDARD = [];
 
-/* 🔴 URGENTES_MANUAL — notas dichas a mano. Fuente permanente: urgentes_manual.json.
-   build.js las sincroniza aquí y las fusiona en URGENTES (urgManExtra + prune).
-   Las rutinas horarias NO deben borrar este arreglo ni meter sus ids en HECHOS. */
 const URGENTES_MANUAL = [
   {
     "id": "u-1116-2030-arely-pago",
@@ -14873,918 +19390,697 @@ const URGENTES_MANUAL = [
   }
 ];
 
-const HECHOS = [
-  "w-1226-1005-sweethome-areli-perros",
-  "r-etelvina-merida",
-  "c-1212-2118-scotia-oxxo",
-  "c-1209-1223-plata-login",
-  "c-1209-1141-freddy-caja-ahorro",
-  "c-1209-1030-herramax-herraje-alumayab",
-  "c-1208-1823-tesla-llave",
-  "tc-pago-2005-2026-12-10",
-  "tc-pago-9387-2026-12-01",
-  "tc-pago-5072-2026-12-02",
-  "tc-pago-9142-2026-12-04",
-  "tc-pago-5670-2026-12-06",
-  "tc-pago-4862-2026-12-07",
-  "w-1205-1228-inbursa",
-  "w-1209-1005-fredy-ahorro",
-  "w-1202-1000-calidad-herramax",
-  "w-1204-1431-actinver",
-  "w-1209-1221-va-seminario",
-  "w-1203-1840-arely-noahorro",
-  "w-1207-1529-amanda",
-  "w-1202-0714-paquete-terraza",
-  "w-1209-liz-cajachica",
-  "w-1204-2027-mauyjuan",
-  "w-1203-1259-alpina-maquila",
-  "w-1205-1228-etelvina",
-  "w-1207-0932-freddy",
-  "w-1207-1023-giovanni",
-  "w-1207-1012-hector",
-  "c-1118-1702-openbank-vencido",
-  "c-1119-1840-profuturo",
-  "c-1117-1220-openbank-limite",
-  "c-1113-1001-bancoplata-pago",
-  "c-1110-1104-freelance-facturas",
-  "c-1106-0953-telmex-recibo",
-  "c-1121-1453-scotia-slowbar",
-  "c-1201-1038-ups-fn",
-  "c-1120-1550-ebay-cancelado",
-  "c-1117-1047-ebay-beats-reparto",
-  "c-1106-1152-sobre-inventario",
-  "c-1106-0935-poot-descuentos",
-  "c-1120-1551-klar-linea",
-  "c-1105-1546-apple-imprint",
-  "c-1119-2054-netflix-extra",
-  "c-1113-2305-openbank-9516",
-  "c-1107-1207-amz-morton",
-  "c-1106-2200-amz-aquatru",
-  "c-1205-0959-sap-ariba-started",
-  "c-1205-0934-rene-transferencias",
-  "tc-amexp",
-  "tc-bbva",
-  "tc-sig",
-  "p-dhl-5598595041",
-  "p-dhl-8450271336",
-  "p-telmex-059470654",
-  "p-amazonmx-waterwipes-planea-20261214",
-  "m-1127-1044-amex-inbursa",
-  "m-1129-1044-semana",
-  "m-1202-1106-inbursa-credito",
-  "m-1202-1202-nissan-remolque",
-  "m-1203-1106-aguinaldos",
-  "m-1203-2001-viernes4",
-  "m-1204-0946-faltas-nomina",
-  "m-1204-1106-ebay-subasta",
-  "m-1205-0946-whoop-login",
-  "m-1125-iphone-ebay",
-  "m-1206-1137-bbva-cheque",
-  "m-1207-nomina-3dec",
-  "m-1207-paquetes",
-  "m-1207-netflix-disp",
-  "m-1208-1303-bbva-llamada",
-  "w-1209-1233-fredy-direccion",
-  "tc-pago-6603-2026-12-03",
-  "r-1203-aeromex",
-  "w-1204-1628-reunion",
-  "w-1202-1100-papa-linea",
-  "w-1205-0829-veronica",
-  "r-1205-vogue",
-  "r-1202-nrfinance",
-  "r-1107-1155-ytm-cobro",
-  "u-1204-1930-rosali",
-  "u-1204-1312-calderon",
-  "u-1204-1826-gabs-repelente",
-  "u-1204-1613-reunion",
-  "u-1204-1431-actinver",
-  "v-renta-1101",
-  "v-vol-1102",
-  "v-amexp-1027",
-  "v-sig-1128",
-  "v-telmex",
-  "x-1105-1032-fb-tuxtla",
-  "x-1105-0911-fb-merida",
-  "x-1101-1535-yale-bloqueo",
-  "x-1029-1158-yale-bloqueo",
-  "x-1025-1242-disney-houston",
-  "x-1024-1653-fb-llave",
-  "x-1019-2000-yale-bloqueo",
-  "x-google",
-  "x-1108-0618-buro-scotia",
-  "x-1107-1820-paramount-lewes",
-  "x-1101-0805-cuota-falso",
-  "x-1101-falsos-hotmail",
-  "x-1030-1736-cloudstorage-falso",
-  "x-1030-0829-netflix-falso",
-  "x-1028-1721-ig-tizimin",
-  "x-1022-1055-ig-tuxtla",
-  "c-1122-1542-telmex-nov",
-  "c-1201-1951-nrfm-pago",
-  "c-1117-2044-openbank-hoy",
-  "c-1117-0005-openbank-hoy",
-  "c-1202-0842-ebay-usps",
-  "c-1121-1255-ebay-iphone-compra",
-  "c-1201-1130-hsbc-5670",
-  "c-1127-1005-freddy-nomina-vac",
-  "c-1130-0421-giuseppe-vds",
-  "c-1123-0700-scotia-fashionnova",
-  "c-1110-0836-lizeth-comisiones",
-  "c-1126-0846-tatiana-vtc",
-  "w-1203-1035-va-riel3",
-  "w-1202-1745-freddy-poot",
-  "w-1203-2001-march-viernes",
-  "w-1203-1500-angeles-nomina",
-  "t-1106-1027-rene-telas",
-  "u-1116-2030-arely-pago",
-  "c-1121-1247-totalplay-paypal",
-  "c-1109-1118-rh-incidencias",
-  "c-1113-1546-banamex-4120",
-  "c-1118-1648-tesla-conect-renov",
-  "c-1114-1956-banamex-6831",
-  "c-1111-1557-lizeth-gracias",
-  "c-1115-0646-mifel-actualizacion",
-  "c-1112-1057-tatiana-entrada",
-  "c-1116-0924-banamex-dep",
-  "c-1117-1041-banamex-3404",
-  "w-1109-1341-liz-cajachica",
-  "w-1108-0822-gotas",
-  "c-1117-1119-santander-deposito",
-  "w-1116-0832-miriam-bibiana",
-  "w-1108-1022-amazon",
-  "c-1117-1119-santander-30000",
-  "w-1107-2030-vero",
-  "w-1110-1727-areli-help",
-  "w-1122-1839-familia",
-  "w-1116-1223-paca",
-  "c-1119-1149-telcel-pago",
-  "c-1118-1323-juan-cda",
-  "w-1109-0828-jorge-audio",
-  "w-1111-1029-lizzeth",
-  "w-1116-0924-klar",
-  "w-1116-1132-mary",
-  "c-1116-1325-liverpool-reembolso",
-  "c-1123-0457-apple-substack",
-  "c-1112-0733-amex-platinum-edc",
-  "c-1109-0824-corah-sueldo",
-  "w-1116-1631-saul",
-  "w-1113-0801-gema",
-  "w-1109-1527-zamen-maleta",
-  "u-1107-1025-mejora-hora",
-  "u-1107-1126-gina-plan",
-  "r-1118-0900-plata",
-  "u-grok",
-  "u-1107-0855-manuf-material",
-  "p-zara-1013",
-  "p-amz-morton-1107",
-  "u-1109-0931-scotia-consultorio",
-  "u-1109-0931-gio-stock",
-  "u-1109-1000-calidad-herramax",
-  "u-1109-0828-jorge-audio",
-  "u-1107-1025-gio-stock",
-  "u-1106-2255-material-pago",
-  "u-1107-0415-wa-ayusa",
-  "u-1107-0415-rectificar",
-  "u-1106-2255-amex",
-  "r-fix-1106",
-  "u-1106-2255-danny",
-  "w-1103-1527-herramax-mejora",
-  "w-1103-1122-va-plaza",
-  "u-1103-1122-va-ines",
-  "w-1103-0822-va-calderon",
-  "w-1103-0822-gaby-leal",
-  "u-1103-0922-dhl-firma",
-  "u-1101-1535-yale",
-  "u-1030-1726-yale",
-  "u-1029-1523-herrajes-archivado",
-  "u-1029-1158-yale",
-  "c-1101-1535-yale-bloqueo",
-  "c-1030-1726-yale-atascada",
-  "c-1029-1158-yale-bloqueo",
-  "c-1102-0817-claudia-banco",
-  "c-1029-2218-disney-login",
-  "s-1014-1500-login",
-  "c-1014-1052-xreal",
-  "c-1014-1052-amex-edo",
-  "c-1014-0856-amazon-diaper",
-  "c-1014-0805-disney",
-  "c-1013-1858-appleone",
-  "c-comisiones-1012",
-  "c-tradein-1013",
-  "c-herramax-promos-1009",
-  "c-1014-1400-icloud-eddie",
-  "w-1101-1523-roddolfo-codigo",
-  "u-1101-1523-roddolfo-codigo",
-  "w-1101-1523-ronda",
-  "w-1101-1425-eladio-pib",
-  "w-1101-1425-ronda",
-  "w-1101-1425-roddolfo-vpn",
-  "w-1031-1330-arely-bano",
-  "w-1031-1427-ronda",
-  "s-1031-1455-candy",
-  "s-1031-1455-arely",
-  "u-1029-1128-jorge-lavador",
-  "u-1029-0930-va-jesus",
-  "u-1028-1431-miriam-efectivo",
-  "w-1029-0930-va-jesus",
-  "w-1028-1431-miriam-efectivo",
-  "s-1029-0957-jesus",
-  "s-1029-0855-miriam",
-  "u-1027-1825-mercadolibre",
-  "w-1027-1825-mercadolibre",
-  "s-1028-1855-mercadolibre",
-  "u-1028-1131-fatima-firmas",
-  "u-1028-1028-herramax-calidad",
-  "r-1026-herramax-calidad",
-  "w-1027-1527-mary-prestamo",
-  "c-1025-1242-disney-houston",
-  "u-1027-1227-erika",
-  "w-1027-1227-erika-llamar",
-  "u-1027-1028-liz-600",
-  "u-1027-1028-giovanni-stock",
-  "w-1026-1430-giovanni-inventario",
-  "u-1024-1029-giovanni-archivo",
-  "w-1024-1922-jose-sabido",
-  "w-1024-1922-vero-bolsa",
-  "w-1024-1728-ronda",
-  "w-1022-1727-roddolfo",
-  "w-1023-1528-vac-medida",
-  "w-1023-1229-analau",
-  "w-1023-1229-ronda",
-  "w-1023-1126-nabile",
-  "w-1021-2023-matchvero",
-  "r-1021-mercado",
-  "u-1020-1520-jorgeb",
-  "u-1019-2055-yale",
-  "w-zamen-1008",
-  "w-sara-rifa",
-  "r-isai",
-  "c-nrf",
-  "c-trade",
-  "c-amazon",
-  "c-unani",
-  "c-subs",
-  "c-audible",
-  "c-edocta",
-  "c-login",
-  "c-plata",
-  "w-areli",
-  "w-gabriel",
-  "w-vero",
-  "w-esperando",
-  "s-inbursa",
-  "s-nrf",
-  "s-pastilla",
-  "s-areli",
-  "s-angeles",
-  "s-solar",
-  "u2",
-  "u3",
-  "u5",
-  "u6",
-  "f-nrf",
-  "f-nrf2",
-  "f-hsbc",
-  "w-inbursa",
-  "v-hsbc",
-  "v-inbursa",
-  "v-nrf",
-  "c-google",
-  "u1",
-  "u8",
-  "s-pdf",
-  "u7",
-  "r-plinio8",
-  "w-dany",
-  "w-vac",
-  "w-angeles",
-  "w-giovanni",
-  "w-klar",
-  "u9",
-  "c-lizeth",
-  "t-lizeth",
-  "u11",
-  "r-amexp",
-  "v-amexp",
-  "w-fernando",
-  "s-herrajes",
-  "w-yatziri",
-  "r-mjbday",
-  "t-freddy",
-  "w-technsports-1007",
-  "r-rhom",
-  "r-plinio7",
-  "w-ginna-1007",
-  "r-leticia-1008",
-  "r-chatarra-1008",
-  "r-tortas",
-  "w-leticia-1008",
-  "u-1008-chatarra",
-  "c-withings-1008",
-  "w-giovanni-diego-1008",
-  "w-musa",
-  "w-memorae",
-  "w-jenny-predial-1007",
-  "w-sweet-owalas-1007",
-  "w-arely-jueves-1008",
-  "w-ginna-1008b",
-  "w-vero-1008",
-  "w-eddie-1008",
-  "w-fredy-1008",
-  "w-plata-1008",
-  "w-rappi-1008",
-  "w-impresion-1008",
-  "w-josue-1007",
-  "w-miriam",
-  "w-alex-1007b",
-  "w-yatziri-josue-1007",
-  "w-vac-espejo-1007",
-  "w-nol-1007",
-  "c-amex6007",
-  "u-1008-giovanni",
-  "u-1008-ginna",
-  "r-eddie",
-  "r-diana",
-  "c-amz-ibesky-1008",
-  "c-amzreemb-1007",
-  "c-apple-1007",
-  "u-1008-arely",
-  "s-1008-1448-giovanni",
-  "s-1008-1448-ginna",
-  "u-1009-0825-ginna",
-  "u-1009-0825-google",
-  "u-1009-0825-amexp",
-  "u-1009-0825-nrf",
-  "w-ginna-monte-1008",
-  "s-1009-0925-amexp",
-  "w-marisol-1008",
-  "u-1009-1015-giovanni",
-  "u-1009-0825-citij",
-  "u-1009-0825-cfe",
-  "u-1009-0825-trade",
-  "u-1009-0825-angeles",
-  "c-openbank-1009",
-  "c-cfe-1008",
-  "c-amz-problema-1008",
-  "w-giovanni-oscar-1009",
-  "w-veronica-inv-1009",
-  "w-angeles-vidrios-1008",
-  "w-vac-material-1008",
-  "w-nol-comensales-1008",
-  "s-1009-1155-giovanni",
-  "s-1009-1155-citij",
-  "s-1009-1155-angeles",
-  "s-1009-1155-veronica",
-  "v-citij-1008",
-  "v-apple7",
-  "r-citij-1008",
-  "p-trade",
-  "u-1010-arely",
-  "u-1010-telcel",
-  "r-telcel",
-  "w-josue-spark-1009",
-  "w-vac-roce-1009",
-  "p-bento2",
-  "c-freelancemid-1010",
-  "r-areli-1010",
-  "w-arely-resp-1008",
-  "w-arely-salud-1009",
-  "v-telcel",
-  "w-mauyjuan-papi-1010",
-  "u-1010-ortopedia",
-  "w-amazon-pedido-1008",
-  "s-1011-1152-paquete",
-  "u-1012-0911-plat",
-  "u-1012-0911-arely",
-  "u-1012-0911-ortopedia",
-  "u-1012-0911-angeles",
-  "u-1012-0911-sensor",
-  "r-arelypago-1012",
-  "c-netflix-paypal-1012",
-  "c-apple-recibo-1012",
-  "c-nomina-angeles-1009",
-  "c-meta-cancel-1011",
-  "c-amz-senecesli-1011",
-  "c-paramount-pv-1011",
-  "c-paypal-apple-1011",
-  "c-rappi-edc-1011",
-  "c-tesla-fsd-1011",
-  "s-1012-0911-plat",
-  "s-1012-0911-arely",
-  "s-1012-0911-ortopedia",
-  "s-1012-0911-sensor",
-  "w-1012-sensor",
-  "w-1012-angeles-lista",
-  "w-1012-ortopedia",
-  "w-1012-veronica",
-  "w-1012-nacho",
-  "w-1012-arely-hablar",
-  "w-1012-amazon",
-  "w-1012-tesla-app",
-  "w-1012-rc",
-  "w-1012-viva-pablo",
-  "w-1012-liz-deuda",
-  "w-1012-giovanni",
-  "w-1012-ginna",
-  "w-1012-areli-manejo",
-  "w-1012-miriam",
-  "w-1012-jenny",
-  "w-1012-josue-audio",
-  "v-caminoreal-0917",
-  "e-arcos-0926",
-  "e-ortopedia-1012",
-  "w-1012-1610-surtido",
-  "s-1012-1650-michael",
-  "s-1012-1650-comisiones",
-  "s-1012-1650-calderon",
-  "s-1012-1650-angeles",
-  "s-1012-1650-erika",
-  "s-1012-1650-buenfin",
-  "s-1012-1650-manana",
-  "s-1012-1650-salud",
-  "u-1012-1610-michael",
-  "u-1012-1610-calderon",
-  "u-1012-1610-cumbres",
-  "u-1012-1610-comisiones",
-  "u-1012-1610-vacpuerta",
-  "u-1012-1610-buenfin",
-  "u-1012-1610-unani",
-  "u-1012-1610-inbursa",
-  "u-1012-1915-michael",
-  "r-michael-1012",
-  "w-1012-1610-michael",
-  "t-connor",
-  "s-1012-1920-michael",
-  "w-1013-2148-juan-tc",
-  "r-1013-2148-juan-tc",
-  "t-dsi-1009",
-  "u-1014-1052-berel",
-  "u-1014-1052-angeles",
-  "r-1014-1131-arely-abre",
-  "r-1014-1131-angelzupo",
-  "r-1014-1250-fredy-armadora",
-  "r-1013-1334-dany",
-  "r-1014-1052-berel",
-  "r-1014-1052-fatima",
-  "w-1014-1131-arely-abre",
-  "w-1014-1250-fredy-armadora",
-  "w-1014-1131-angelzupo",
-  "w-1013-1334-dany",
-  "s-1014-1250-arely",
-  "s-1014-1250-fredy",
-  "s-1014-1250-angel",
-  "u-1014-1131-arely-abre",
-  "u-1014-1250-dany",
-  "u-1014-1250-angelzupo",
-  "r-1014-1052-veronica",
-  "u-1014-1250-fredy",
-  "w-1014-1052-berel",
-  "w-1014-1052-fatima",
-  "w-1014-1052-veronica",
-  "s-1014-1555-login",
-  "u-1014-1855-findmy",
-  "u-1014-1500-login",
-  "u-1014-1950-domo",
-  "u-1014-2155-paca-lagos",
-  "s-1015-0915-seguridad",
-  "s-1015-0915-salvador",
-  "r-1014-1730-domo",
-  "w-1014-1730-domo",
-  "r-1014-2155-paca-lagos",
-  "w-1014-2155-paca-lagos",
-  "x-1014-1855-findmy",
-  "c-1014-1842-findmy",
-  "x-1014-1855-amex-applepay",
-  "x-1014-1500-fb-tuxtla",
-  "x-1014-1500-rappi",
-  "r-1015-salvador",
-  "f-salv",
-  "u-1015-1015-berel-cancel",
-  "u-1015-1648-matchveronica",
-  "r-1015-1648-matchveronica",
-  "w-1015-1622-matchveronica-err",
-  "s-1015-1755-matchveronica",
-  "w-1015-1722-gabriel",
-  "s-1016-0950-cumplealex",
-  "r-1016-1058-yazmin",
-  "c-1016-1040-yazmin-lizeth",
-  "c-1015-1950-yazmin",
-  "s-1016-1058-yazmin",
-  "w-1013-1334-bertha",
-  "p-amz-disfraz-1016",
-  "p-amz-siafu-1014",
-  "w-1016-0928-cumplealex-err",
-  "r-1016-0950-cumplealex",
-  "r-1015-dhl",
-  "r-totalplay-1016",
-  "r-1019-gema",
-  "r-1019-tiagaby",
-  "c-1013-1401-buenfin",
-  "c-dhl-1013",
-  "w-1015-1722-grety",
-  "w-1015-1622-ferrara",
-  "w-1013-1235-nabile-buenfin",
-  "s-1019-1255-dhl",
-  "s-1019-1255-buenfin",
-  "s-1019-1255-deducible",
-  "u-1019-1012-grety",
-  "u-1019-1012-ortopedia",
-  "u-1019-1012-klar",
-  "s-1019-1555-gema",
-  "s-1019-1555-ortopedia",
-  "w-1019-1319-gema",
-  "r-1015-1755-grety",
-  "r-1015-1648-klar",
-  "w-1015-1622-klar",
-  "c-1019-2000-yale-bloqueo",
-  "p-dhl-3366208075",
-  "u-1019-1012-dhl",
-  "r-1015-1158-amazon-hoy",
-  "r-1021-cumple-natalia",
-  "r-1021-unani",
-  "w-1021-1130-sweethome",
-  "w-1021-1100-berel",
-  "w-1021-1024-anapaola",
-  "w-1021-0926-berel",
-  "c-1021-1333-amz-caminadora",
-  "c-1021-1340-apple-loora",
-  "c-1021-0941-duolingo",
-  "c-1020-1327-x-xai-login",
-  "s-1021-2050-vero",
-  "s-1021-arely-sale",
-  "s-1021-2050-areli",
-  "s-1021-2050-gabriel",
-  "w-1023-1126-valorum",
-  "w-1023-1126-juan",
-  "w-1024-1029-arely-abre",
-  "u-1024-1029-arely-abre",
-  "w-1024-1227-mario-recibos",
-  "u-1024-1227-mario-recibos",
-  "w-1023-1330-nabile-banderas",
-  "r-1024-1400-familia",
-  "u-1027-0834-giovanni",
-  "u-1024-1653-fb-llave",
-  "u-1024-0823-juan-compu",
-  "u-1023-1830-juan-idea",
-  "u-1023-1728-danny",
-  "u-1023-1622-zoclos",
-  "u-1023-1622-chan",
-  "u-1023-1548-lizzeth-llamada",
-  "u-1023-1505-liz-efectivo",
-  "u-1023-1150-rene-mueble",
-  "u-1022-0924-viniles",
-  "w-1027-0834-giovanni",
-  "w-1024-1029-giovanni-archivo",
-  "w-1026-1730-danny-dinero",
-  "w-1023-1728-danny",
-  "w-1026-0829-rene-aparador",
-  "w-1023-1126-rene-mueble",
-  "r-1026-0826-rene-aparador",
-  "w-1024-1728-fb-llave",
-  "w-1024-0823-juan-compu",
-  "w-1023-1830-juan-idea",
-  "w-1023-1622-zoclos",
-  "w-1023-1622-chan",
-  "w-1023-1528-lizzeth",
-  "w-1102-1027-mauyjuan-error",
-  "e-1013-bertha-1103",
-  "r-fix-1104",
-  "r-1105-arely-ahorro",
-  "r-1105-applecare",
-  "r-1105-viva-regreso",
-  "r-fix-1105",
-  "w-1207-1357-liz",
-  "w-1207-1107-redes",
-  "w-1204-2126-nol",
-  "w-1205-0829-gabs-nol",
-  "r-1217-concierto-manzanero",
-  "p-ebay-iphone-cancel-1120",
-  "p-amz-microondas-1117",
-  "p-xreal-aura-1117",
-  "w-1204-1524-nol",
-  "tc-pago-3494-2026-12-16",
-  "tc-pago-9516-2026-12-16"
-];
-
-/* athletedata.health — Analíticas + Ejercicio de hoy (11 dic 2026, leído ~10:30 AM vía Personal). Copia de referencia: el build incrusta athletedata.json. */
-const ATHLETEDATA = {
-  "fuente": "athletedata.health",
-  "via": "Personal (Chess)",
-  "leido": "vie 11 dic 2026, ~10:30 AM (hora de Mérida)",
-  "leido_iso": "2026-12-11T10:30:00-06:00",
-  "sync": "sincronizado hace 3 min al leer",
-  "resumen": [
-    {
-      "k": "ctl",
-      "label": "Forma física · CTL",
-      "valor": "23",
-      "sub": "último año de 5 a 50",
-      "nota": "~159 TSS/sem mantiene CTL",
-      "dir": "up",
-      "ind": "↑ subir",
-      "tono": "amber",
-      "sem": "amarillo",
-      "flecha": "↑ subir",
-      "ideal": "≥30–40",
-      "ideal_nota": "mantener ~159 TSS/sem"
-    },
-    {
-      "k": "atl",
-      "label": "Fatiga · ATL",
-      "valor": "15",
-      "sub": "7 días móviles",
-      "nota": "",
-      "dir": "ok",
-      "ind": "✓ bajo / controlado",
-      "tono": "green",
-      "sem": "amarillo",
-      "flecha": "↑ subir suave",
-      "ideal": "18–30",
-      "ideal_nota": "subir forma sin sobrecarga (0.8–1.3× CTL)"
-    },
-    {
-      "k": "tsb",
-      "label": "Forma · TSB",
-      "valor": "+5",
-      "sub": "Fresco · 11 dic",
-      "nota": "días óptimos +5 a +25",
-      "dir": "ok",
-      "ind": "✓ en rango",
-      "tono": "green",
-      "sem": "verde",
-      "flecha": "✓ en rango",
-      "ideal": "-10 a +5",
-      "ideal_nota": "entrenando · +5 a +25 fresco"
-    },
-    {
-      "k": "tss7",
-      "label": "Carga · 7d · TSS",
-      "valor": "95",
-      "sub": "últimos 7 días",
-      "nota": "~159 mantiene CTL",
-      "dir": "up",
-      "ind": "↑ subir",
-      "tono": "amber",
-      "sem": "rojo",
-      "flecha": "↑ subir",
-      "ideal": "160–200/sem",
-      "ideal_nota": "~159 mantiene CTL"
-    },
-    {
-      "k": "vol7",
-      "label": "Volumen · 7d",
-      "valor": "4 h",
-      "sub": "12 sesiones",
-      "nota": "",
-      "dir": "up",
-      "ind": "↑ subir",
-      "tono": "amber",
-      "sem": "amarillo",
-      "flecha": "↑ subir",
-      "ideal": "5–6 h/sem",
-      "ideal_nota": "plan 5.3 h"
-    },
-    {
-      "k": "peso",
-      "label": "Peso",
-      "valor": "129.6 kg",
-      "sub": "última lectura",
-      "nota": "",
-      "dir": "down",
-      "ind": "↓ bajar",
-      "tono": "coral",
-      "sem": "rojo",
-      "flecha": "↓ bajar",
-      "ideal": "bajar gradual",
-      "ideal_nota": "tendencia ↓"
-    }
+const CONTROL_SEP = {
+ "archivo": "Control_Gastos_Septiembre_2026.xlsx",
+ "link": "https://docs.google.com/spreadsheets/d/15srdGI_B2e90Xk6JZ6UurCl7d8BW5xjd/edit",
+ "editado": "dom 4 oct",
+ "kpis": [
+  [
+   "💸 Total gastado (13 categorías)",
+   738159.13
   ],
-  "hoy": [
-    {
-      "titulo": "Preparación athletedata",
-      "valor": "55/100",
-      "pct": 55,
-      "etiqueta": "Suave",
-      "barra": "naranja",
-      "dir": "up",
-      "ind": "↑ subir",
-      "tono": "amber",
-      "metricas": [
-        {
-          "label": "HRV",
-          "valor": "30 ms",
-          "sub": "11 dic",
-          "dir": "up",
-          "ind": "↑ subir",
-          "tono": "amber",
-          "sem": "rojo",
-          "flecha": "↑ subir",
-          "ideal": "≥45 ms",
-          "ideal_nota": "subir sobre tu base"
-        },
-        {
-          "label": "RHR",
-          "valor": "67 bpm",
-          "sub": "11 dic",
-          "dir": "down",
-          "ind": "↓ bajar",
-          "tono": "coral",
-          "sem": "amarillo",
-          "flecha": "↓ bajar",
-          "ideal": "<60 bpm",
-          "ideal_nota": ""
-        },
-        {
-          "label": "Deuda de sueño",
-          "valor": "2 h 14 min",
-          "sub": "4 noches",
-          "dir": "down",
-          "ind": "↓ bajar",
-          "tono": "coral",
-          "sem": "rojo",
-          "flecha": "↓ bajar",
-          "ideal": "0 h (<30 min)",
-          "ideal_nota": ""
-        }
-      ],
-      "sem": "amarillo",
-      "flecha": "↑ subir",
-      "ideal": "≥75/100",
-      "ideal_nota": ""
-    },
-    {
-      "titulo": "Indicador de carga",
-      "valor": "7/100",
-      "pct": 7,
-      "etiqueta": "Baja",
-      "barra": "gradiente",
-      "dir": "ok",
-      "ind": "✓ baja (puede subir moderadamente)",
-      "tono": "green",
-      "metricas": [
-        {
-          "label": "Factores principales",
-          "valor": "",
-          "sub": "Menos sueño de lo habitual y balance de carga"
-        }
-      ],
-      "sem": "amarillo",
-      "flecha": "↑ subir moderado",
-      "ideal": "25–65/100",
-      "ideal_nota": "zona productiva"
-    },
-    {
-      "titulo": "Balance de carga",
-      "valor": "0.78",
-      "etiqueta": "Poco entrenado",
-      "sub": "Ratio de carga 0.8–1.3 seguro",
-      "dir": "up",
-      "ind": "↑ subir hacia 0.8–1.3",
-      "tono": "amber",
-      "deportes": [
-        {
-          "label": "Caminata",
-          "pct": 52
-        },
-        {
-          "label": "Otro",
-          "pct": 48
-        }
-      ],
-      "sem": "amarillo",
-      "flecha": "↑ subir",
-      "ideal": "0.8–1.3",
-      "ideal_nota": "rango seguro"
-    }
+  [
+   "🧾 Total a pagar del ciclo (sin intereses)",
+   437018.18
   ],
-  "plan": {
-    "objetivo": "Forma física general (“Better shape and higher VO2max”)",
-    "hoy": {
-      "fecha": "vie 11 dic 2026",
-      "estado": "planificado · pendiente",
-      "titulo": "Caminata aeróbica 50 min",
-      "tipo": "Caminata",
-      "carga_objetivo": 25,
-      "bloques": [
-        {
-          "min": "10 min",
-          "txt": "calentamiento en Z1",
-          "zona": "<143 bpm"
-        },
-        {
-          "min": "30 min",
-          "txt": "constantes en Z2",
-          "zona": "143–157 bpm"
-        },
-        {
-          "min": "10 min",
-          "txt": "vuelta a la calma en Z1",
-          "zona": "<143 bpm"
-        }
-      ],
-      "coach": "Bloque 1 (semana 1): sesión aeróbica suave tras las 7.0 h y 162 de carga de la semana pasada, manteniendo el pulso controlado."
-    },
-    "zonas": [
-      {
-        "z": "Z1",
-        "rango": "<143"
-      },
-      {
-        "z": "Z2",
-        "rango": "143–157"
-      },
-      {
-        "z": "Z3",
-        "rango": "157–165"
-      },
-      {
-        "z": "Z4",
-        "rango": "165–174"
-      },
-      {
-        "z": "Z5",
-        "rango": ">174"
-      }
-    ],
-    "zonas_nota": "LTHR est. 176 bpm",
-    "progreso": [
-      {
-        "label": "Fácil (Z1–Z2)",
-        "valor": "0 min",
-        "extra": "+35 planificados",
-        "meta": "meta 120–150 min"
-      },
-      {
-        "label": "Intenso (Z4+)",
-        "valor": "0 min",
-        "extra": "",
-        "meta": "meta 10–30 min"
-      },
-      {
-        "label": "Fuerza",
-        "valor": "0 sesiones",
-        "extra": "",
-        "meta": "meta 60–90 min"
-      }
-    ],
-    "semana": {
-      "titulo": "Resto de la semana (7–13 dic)",
-      "dias": [
-        {
-          "dia": "Sáb 12",
-          "txt": "Trote suave por intervalos",
-          "dur": "35 min"
-        },
-        {
-          "dia": "Dom 13",
-          "txt": "Caminata larga aeróbica",
-          "dur": "75 min"
-        }
-      ]
-    },
-    "proxima": {
-      "titulo": "Próxima semana (14–20 dic · 5.3 h)",
-      "dias": [
-        {
-          "dia": "Lun",
-          "txt": "Descanso",
-          "dur": ""
-        },
-        {
-          "dia": "Mar",
-          "txt": "Carrera larga trote-caminata",
-          "dur": "45 min"
-        },
-        {
-          "dia": "Mié",
-          "txt": "Caminata recuperación",
-          "dur": "45 min"
-        },
-        {
-          "dia": "Jue",
-          "txt": "Caminata intervalos Z3",
-          "dur": "55 min"
-        },
-        {
-          "dia": "Vie",
-          "txt": "Caminata aeróbica",
-          "dur": "55 min"
-        },
-        {
-          "dia": "Sáb",
-          "txt": "Trote suave intervalos",
-          "dur": "40 min"
-        },
-        {
-          "dia": "Dom",
-          "txt": "Caminata larga aeróbica",
-          "dur": "80 min"
-        }
-      ]
-    }
+  [
+   "🔻 Pago mínimo total del ciclo",
+   49283.71
+  ],
+  [
+   "💼 Ingresos fijos / mes",
+   145785.71
+  ],
+  [
+   "🏠 Egresos fijos / mes",
+   102691
+  ],
+  [
+   "➕ Neto mensual (ingresos − egresos)",
+   43094.71
+  ],
+  [
+   "📆 MSI a pagar en octubre",
+   177422.71
+  ],
+  [
+   "⚠️ Sobrante final del mes (hoja Resumen)",
+   -191764.44
+  ]
+ ],
+ "categorias": [
+  [
+   "Otros",
+   397213.35,
+   54
+  ],
+  [
+   "Viajes / Aerolíneas",
+   98644.04,
+   3
+  ],
+  [
+   "Meses sin intereses (mensualidad)",
+   83305.04,
+   12
+  ],
+  [
+   "Seguros",
+   73323.79,
+   3
+  ],
+  [
+   "Suscripciones / Digital",
+   28940.37,
+   50
+  ],
+  [
+   "Amazon",
+   18859.35,
+   18
+  ],
+  [
+   "Rappi (delivery)",
+   15020.82,
+   21
+  ],
+  [
+   "Restaurantes / Comida",
+   11354.06,
+   13
+  ],
+  [
+   "Electrónica / Apple",
+   6889.66,
+   4
+  ],
+  [
+   "Café / Snack",
+   2301,
+   1
+  ],
+  [
+   "Compras Mercado Libre / Pago",
+   1833.15,
+   1
+  ],
+  [
+   "OXXO / Conveniencia",
+   313,
+   4
+  ],
+  [
+   "Farmacia",
+   161.5,
+   1
+  ]
+ ],
+ "ingresos": [
+  [
+   "Rentas herencia",
+   70000
+  ],
+  [
+   "Comisión",
+   35000
+  ],
+  [
+   "Salario",
+   19285.71
+  ],
+  [
+   "Casa Santa Fe",
+   10000
+  ],
+  [
+   "Comisión",
+   7500
+  ],
+  [
+   "Herencia mamá",
+   4000
+  ]
+ ],
+ "pendientes": [
+  {
+   "id": "cgo-amex6007",
+   "fecha": "Sáb 31 oct",
+   "tarjeta": "AmEx **46007 = AMEX ••••6007 de la hoja TC (Control de OCTUBRE la llama «AmEx Platinum»)",
+   "monto": 82248.32,
+   "minimo": 8750,
+   "nota": "corte 11 oct · agregado al Control_Gastos_Octubre mié 14, 9:38 AM · la hoja TC dice saldo $30,500 y límite 28 oct · NO es la PLATINUM AMEX de $36,700",
+   "urg": "amarillo"
   },
-  "semaforo_nota": "Semáforo según rangos de referencia de entrenamiento (carga/forma estilo TrainingPeaks-Coggan) y los rangos que muestra athletedata."
+  {
+   "id": "cgo-rappi",
+   "fecha": "Vie 30 oct",
+   "tarjeta": "RappiCard Banorte **7806 (Control de OCTUBRE)",
+   "monto": 6357.58,
+   "minimo": 962.5,
+   "nota": "corte 10 oct · agregado al Control_Gastos_Octubre el lun 12 oct, 11:36 AM · la hoja TC dice $6,500 y límite 28 oct",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-amex42005",
+   "fecha": "Sáb 31 oct",
+   "tarjeta": "AmEx Platinum **42005 (Juan Zamorano F., Mau adicional — Control de OCTUBRE)",
+   "monto": 32622.68,
+   "minimo": 10578.56,
+   "nota": "periodo 28 sep–27 oct · agregada al Control_Gastos_Octubre mié 28, 12:49 PM (regla AmEx: pago 31 oct) · parece la PLATINUM AMEX de la hoja TC (corte $32,700, pago 7 nov) · NO es la AMEX ••••6007",
+   "urg": "amarillo"
+  },
+  {
+   "id": "cgo-vol3189",
+   "fecha": "Sáb 31 oct",
+   "tarjeta": "Volaris INVEX Platino **3189 (Control de OCTUBRE)",
+   "monto": 59830.27,
+   "minimo": 5000,
+   "nota": "agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · el estado de cuenta INVEX decía límite lun 2 nov; el Control la paga el 31 oct (regla Volaris)",
+   "urg": "amarillo"
+  },
+  {
+   "id": "cgo-vol4110",
+   "fecha": "Sáb 31 oct",
+   "tarjeta": "Volaris INVEX 2.0 Platino **4110 (Control de OCTUBRE)",
+   "monto": 33017.43,
+   "minimo": 3612.5,
+   "nota": "agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · pago 31 oct (regla Volaris)",
+   "urg": "amarillo"
+  },
+  {
+   "id": "cgo-costco4862",
+   "fecha": "Jue 5 nov",
+   "tarjeta": "Costco Banamex **4862 (Control de OCTUBRE)",
+   "monto": 22291.86,
+   "minimo": 1940,
+   "nota": "agregada al Control_Gastos_Octubre el lun 19, 3:33 PM",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-inb9142",
+   "fecha": "Mié 4 nov",
+   "tarjeta": "Inbursa Clásica **9142 (tarjeta nueva, Control de OCTUBRE)",
+   "monto": 2300.12,
+   "minimo": 2300.12,
+   "nota": "agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · la Inbursa de la hoja TC termina en 0713",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-walm5072",
+   "fecha": "Lun 2 nov",
+   "tarjeta": "Walmart INVEX Clásica **5072 (Control de OCTUBRE)",
+   "monto": 2000.34,
+   "minimo": 495,
+   "nota": "agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · la hoja TC dice límite 29 oct",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-hsbc5670",
+   "fecha": "Mar 3 nov",
+   "tarjeta": "HSBC Viva Plus **5670 (Control de OCTUBRE)",
+   "monto": 1475.93,
+   "minimo": 1475.93,
+   "nota": "agregada al Control_Gastos_Octubre el lun 19, 3:33 PM · la hoja TC dice límite 1 nov",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-scotia",
+   "fecha": "Vie 23 oct",
+   "tarjeta": "Scotiabank Singular WE **8664 (Control de OCTUBRE)",
+   "monto": 2535.68,
+   "minimo": 2535.68,
+   "nota": "corte 3 oct · tu hoja TC la marca PAGADA (lun 19, 2:51 PM, saldo $0)",
+   "urg": "verde",
+   "probPagada": true
+  },
+  {
+   "id": "cg-aerom",
+   "fecha": "Sáb 3 oct",
+   "tarjeta": "Aeroméxico Horizon **6603 (Juan)",
+   "monto": 53517.42,
+   "minimo": 4013.81,
+   "nota": "fecha límite ya pasó · el archivo no marca si se pagó",
+   "urg": "rojo"
+  },
+  {
+   "id": "cg-hsbc",
+   "probPagada": true,
+   "fecha": "Dom 4 oct",
+   "tarjeta": "HSBC Viva Plus **5670",
+   "monto": 1475.93,
+   "minimo": 1475.93,
+   "nota": "ya pasó · ojo: el correo de HSBC dice $8,345.62 con límite 4 oct",
+   "urg": "rojo"
+  },
+  {
+   "id": "cg-walm",
+   "probPagada": true,
+   "fecha": "Lun 5 oct",
+   "tarjeta": "Walmart INVEX Clásica **5072 (Juan)",
+   "monto": 2356.49,
+   "minimo": 495,
+   "nota": "venció lun 5 oct · tu hoja TC lo marca con saldo $0",
+   "urg": "rojo"
+  },
+  {
+   "id": "cg-costco",
+   "probPagada": true,
+   "fecha": "Mar 6 oct",
+   "tarjeta": "Costco Banamex **4862",
+   "monto": 44957.13,
+   "minimo": 1940,
+   "nota": "venció mar 6 oct · tu hoja TC lo marca con saldo $0",
+   "urg": "rojo"
+  },
+  {
+   "id": "cg-amexj",
+   "fecha": "Lun 12 oct",
+   "tarjeta": "AmEx Platinum **42005 (Juan)",
+   "monto": 27088.54,
+   "minimo": 4063.28,
+   "nota": "el archivo dice “paga 30-sep”",
+   "urg": "amarillo"
+  },
+  {
+   "id": "cg-bnmx-1017pag",
+   "fecha": "Vie 16 oct",
+   "tarjeta": "Banamex Platinum **3494",
+   "monto": 57277.34,
+   "minimo": 11770,
+   "nota": "depósito SPEI de $47,000 el sáb 17, 11:14 AM (aviso Banamex): cubre el mínimo con un día de atraso · faltarían ~$10,277.34 para no generar intereses",
+   "urg": "amarillo"
+  },
+  {
+   "id": "cgo-scotia8664-nov",
+   "fecha": "Lun 23 nov",
+   "tarjeta": "Scotiabank Singular WE **8664 (Control de NOVIEMBRE)",
+   "monto": 9452.96,
+   "minimo": 6250,
+   "nota": "periodo 4 oct–3 nov · agregada al Control_Gastos_Noviembre (modificado mar 10 nov 10:53 AM)",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-scotia1586-nov",
+   "fecha": "Lun 30 nov",
+   "tarjeta": "Scotiabank Singular Infinite **1586 (tarjeta nueva, Control de NOVIEMBRE)",
+   "monto": 9374.48,
+   "minimo": 9374.48,
+   "nota": "periodo 23 oct–8 nov · agregada al Control_Gastos_Noviembre (modificado mar 10 nov 10:53 AM)",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-plata9109",
+   "fecha": "Lun 23 nov",
+   "tarjeta": "Plata Card **9109 (Control de OCTUBRE)",
+   "monto": 9774.78,
+   "minimo": 950,
+   "nota": "corte 22 oct · agregada al Control_Gastos_Octubre el mar 27, 11:14 AM · la hoja TC dice corte $9,775, saldo $1,375 y límite 20 nov",
+   "urg": "verde"
+  },
+  {
+   "id": "cgo-open9516",
+   "fecha": "Mar 17 nov",
+   "tarjeta": "Openbank Santander **9516 (Control de OCTUBRE)",
+   "monto": 2527,
+   "minimo": 2500,
+   "nota": "corte 26 oct · agregada al Control_Gastos_Octubre el mar 27, 11:14 AM · la hoja TC dice corte $2,600, saldo $2,250 y límite 17 nov",
+   "urg": "verde"
+  },
+  {
+   "id": "cg-plata",
+   "fecha": "~22 oct",
+   "tarjeta": "Plata Card **9109",
+   "monto": 4401.06,
+   "minimo": 950,
+   "nota": "fecha aproximada en el archivo · tu hoja TC marca Plata PAGADA (lun 19, 2:51 PM)",
+   "urg": "verde",
+   "probPagada": true
+  }
+ ],
+ "porAgregar": [
+  [
+   "Mercado Pago **88179992",
+   "Mauricio",
+   "~13 sep",
+   "ya debió salir"
+  ],
+  [
+   "Scotia Travel **9387",
+   "Juan",
+   "~11 sep",
+   "ya debió salir"
+  ]
+ ],
+ "noviembre": "📒 lun 23 nov 5:32 AM re-leído Control_Gastos_Noviembre_2026.xlsx (Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado 22 nov 12:23 AM): TOTAL A PAGAR $183,930.22 · sobrante final del mes $2,776.84 · mensualidad disponible $213,600 · MSI de noviembre aún no cargados −$69,987.65. Sin cambio de archivo desde la madrugada del 22. · antes: 📒 mié 18 nov 12:55 PM re-leído Control_Gastos_Noviembre_2026.xlsx (Drive modificado mié 18 nov 9:35 AM; resumen total a pagar sin cambios visibles) · antes: 📒 mar 17 nov 6:08 PM re-revisado Control_Gastos_Noviembre_2026.xlsx (modificado 11 nov 9:13 PM, sin cambios; existe Control_Gastos_Diciembre_2026.xlsx modificado hoy 5:53 PM) · antes: 📒 mar 17 nov 12:52 PM re-revisado Control_Gastos_Noviembre_2026.xlsx (modificado 11 nov 9:13 PM, sin cambios) · antes: 📒 mar 17 nov 7:57 AM re-revisado Control_Gastos_Noviembre_2026.xlsx (modificado 11 nov 9:13 PM, sin cambios) · antes: Control_Gastos_Noviembre_2026.xlsx VALORES re-leídos lun 16 nov 8:53 PM (sin cambios; modificado 11 nov 9:13 PM) · antes VALORES leídos lun 16 nov 9:05 AM (Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado mié 11 nov 9:13 PM Mérida / 2026-11-12T03:13:52Z, sin cambio en el resumen): total a pagar para no generar intereses $75,317.51 · mensualidad disponible $213,600 · MSI nov de cortes aún no cargados −$117,425.20 · neto mensual $43,094.71 · sobrante final del mes $63,952.00 · Noviembre aún parcial (total pagado nov $75,317.51). Pagos en el archivo: Banamex Platinum **3494 $16,120.04 (límite 17 nov), Openbank **9516 $2,527 (17 nov), Plata **9109 $9,774.78 (23 nov), Scotia **8664 $9,452.96 (23 nov), Scotia Infinite **1586 $9,374.48 (30 nov). Antes: 📒 Control_Gastos_Noviembre_2026.xlsx FRESCO (Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado HOY mar 10 nov 10:53 AM Mérida (Drive 2026-11-10T16:53:06Z), leído 10:58 AM; re-leído mié 11 nov 9:57 PM (Drive modificado 9:13 PM) sin cambio en el resumen: total $75,317.51 · sobrante final $63,952.00. Antes: se agregaron Scotiabank WE **8664 $9,452.96 (mín $6,250, límite 23 nov) y Scotiabank Singular Infinite **1586 $9,374.48 (mín $9,374.48, límite 30 nov)): 9 tarjetas que se pagan en noviembre · total $75,317.51 para no generar intereses · Walmart **5072 $2,000.34 (2 nov), HSBC **5670 $1,475.93 (3 nov), Inbursa **9142 $2,300.12 (4 nov), Costco **4862 $22,291.86 (5 nov), Banamex Platinum **3494 $16,120.04 (17 nov), Openbank **9516 $2,527 (17 nov), Plata **9109 $9,774.78 (23 nov). Gasto por mes de pago Nov $75,317.51 (parcial; faltan AmEx/Volaris corte nov que pagan 30-nov). CARTERASMAME $205,640.67. <a href=\"https://drive.google.com/file/d/1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg/view\" target=\"_blank\" rel=\"noopener\">abrir Control nov ↗</a>",
+ "octubre": "📒 Control_Gastos_Octubre_2026.xlsx (Drive, guardado mié 28 oct, 1:53 PM: se agregó en Resumen la tabla «Gasto por ciclo» con el total a pagar por mes: mayo $281,743.93, junio $417,964.71, julio $470,106.82, agosto $483,132.65, septiembre $437,018.18 y octubre $256,981.99, este último parcial porque faltan LikeU, Scotia Travel, Aeroméxico, Mercado Pago y Banamex **3494; montos de tarjetas sin cambios) · antes: (Drive, editado mié 28 oct, 12:49 PM: se agregó AmEx Platinum **42005 de Juan, $32,622.68, mín. $10,578.56, pago sáb 31 oct; antes, mar 27, Plata **9109 y Openbank **9516) ya trae 13 tarjetas: Scotia Singular WE **8664 $2,535.68 (vie 23 oct); RappiCard Banorte **7806 $6,357.58 (mín. $962.50, vie 30 oct); AmEx **46007 $82,248.32 (mín. $8,750; el archivo la llama «AmEx Platinum», es la AMEX ••••6007 de la hoja TC); Volaris **3189 $59,830.27 (mín. $5,000) y Volaris **4110 $33,017.43 (mín. $3,612.50), las tres el sáb 31 oct; Walmart **5072 $2,000.34 (lun 2 nov); HSBC **5670 $1,475.93 (mar 3 nov); Inbursa **9142 (nueva) $2,300.12 (mié 4 nov); Costco **4862 $22,291.86 (mín. $1,940, jue 5 nov); Openbank **9516 $2,527 (mín. $2,500, mar 17 nov); Plata **9109 $9,774.78 (mín. $950, lun 23 nov) y Home Depot **8700 $0 (saldo a favor $1,143.14). AmEx **42005 $32,622.68 (sáb 31 oct). Suma de las 13 para no generar intereses: $256,981.99 (el archivo no trae el total ni el sobrante calculados en esta lectura). Siguen en la hoja PENDIENTES: Santander LikeU **8728, Scotia Travel **9387, Aeroméxico **6603, Mercado Pago y Banamex Platinum **3494. <a href=\"https://drive.google.com/file/d/1HrxPwYc1u6PqGWiWJ2MTnhYHNAssPeT5/view\" target=\"_blank\" rel=\"noopener\">abrir Control oct ↗</a>"
+};
+
+const TARJETAS_TC = {
+ "link": "https://docs.google.com/spreadsheets/d/1Dro8qc3SM1SRV93KK0NRl4APLwNyNUEYJHVjCZuSRwM/edit",
+ "hoy": "2026-11-18",
+ "finSemana": "2026-11-22",
+ "leida": "lun 23 nov 9:56 AM (hoja TC Sheet1 A1:H30 re-leída: sin cambios; Control_Gastos sin cambios; Control_Gastos Nov modif. 22 nov 12:23 AM, sin cambios desde la lectura de 7:53 AM) · vie 20 nov 12:01 PM (Control_Gastos_Noviembre re-leído: Drive id 1EnIUu7-U23qtACfdLk1jV8jRsInPpSqg, modificado 18 nov 9:35 AM, 93469 bytes, sin cambios vs jue 19) · jue 19 nov 3:55 PM (hoja TC re-leída A1:H30 sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM: sin cambios) · jue 19 nov 1:58 PM (hoja TC re-leída A1:H30: montos sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM: sin cambios) · jue 19 nov 12:55 PM (hoja TC modif. 9:38 AM verificada por metadatos Drive: sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM: sin cambios) · jue 19 nov 9:58 AM (hoja TC modif. 9:38 AM re-leída: montos sin cambios; Control_Gastos Nov modif. 18 nov 9:35 AM re-leído: sin cambios) · mié 18 nov 8:56 PM (hoja TC modif. 11:49 AM re-leída: sin cambios; Control_Gastos Nov modif. 9:35 AM re-leído: sin cambios) · mié 18 nov 6:50 PM (hoja TC modif. 11:49 AM re-leída: sin cambios; Control_Gastos Nov modif. 9:35 AM sin cambios) · mié 18 nov 5:58 PM (hoja TC modif. 11:49 AM Sheet1 re-leída: sin cambios) · mié 18 nov 11:57 AM (hoja TC modif. 11:49 AM Sheet1 re-leída: Citibanamex Juan Saldo $3,650 Due 8 dic; Telcel nueva fila Due 28 nov; Totalplay Due 16 dic; resto sin cambios) · mar 17 nov 6:08 PM (hoja TC Sheet1 re-leída: sin cambios) · mar 17 nov 3:52 PM (hoja TC modif. 3:44 PM: Plata y Scotiabank ya con saldo $0 y Due a diciembre; Signature SC $9,500 Due 28 nov; Mercado corte $7,200) · mar 17 nov 12:52 PM (hoja TC Sheet1 modif. 11:35 AM: sin cambios) · mar 17 nov 7:57 AM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 10:55 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 9:53 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 8:52 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 7:56 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 4:50 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 3:58 PM (hoja TC Sheet1 valores re-leídos: sin cambios) · lun 16 nov 11:57 AM (hoja TC modificada 10 nov 10:36 AM, sin cambios) · lun 16 nov 10:55 AM (Sheet1 valores re-leídos: sin cambios vs 9:05) · lun 16 nov 9:05 AM (Sheet1 valores re-leídos: Telcel venció 10 nov, 2 filas sin monto; Mifel hoy saldo $0; Totalplay hoy sin monto; Open $2,600 el 17; Plata $9,800 el 20; Scotiabank $9,500 el 21; Santander J el 22 saldo $0; Mercado el 23 saldo $0) · lun 16 nov 7:52 AM (hoja TC modificada 10 nov 10:36 AM, sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM, metadatos Drive leídos) · dom 15 nov 8:54 PM (hoja TC modificada 10 nov 10:36 AM, sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM, metadatos Drive leídos) · dom 15 nov 1:55 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · dom 15 nov 7:57 AM (hoja TC Sheet1 re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 5:58 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 4:03 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 3:03 PM (hoja TC Sheet1 re-leída: sin cambios; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 12:58 PM (hoja TC Sheet1 re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · sáb 14 nov 10:51 AM (hoja TC Sheet1 A–I re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · vie 13 nov 8:57 PM (hoja TC Sheet1 re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · vie 13 nov 3:56 PM (hoja TC Sheet1 A–I re-leída: sin cambios, modificada 10 nov 10:36 AM; Control_Gastos_Noviembre sin cambio desde 11 nov 9:13 PM) · dom 8 nov ~10:58 AM (hoja TC A–I re-leída: 30 filas, sin cambios vs 9:54; PLATINUM AMEX override $32,700 vencía ayer sáb 7 / Saldo $0 Corte $32,700 Due sheet 7 dic; Open $2,600 Due 17 nov; Plata $9,800 Due 20 nov; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic) · dom 8 nov ~7:54 AM (hoja TC A–I re-leída: 30 filas, sin cambios vs 11:00 PM; PLATINUM AMEX override $32,700 vencía ayer sáb 7 / Saldo $0 Due sheet 7 dic; Open $2,600 Due 17 nov; Plata $9,800 Due 20 nov; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic) · sáb 7 nov ~11:00 PM (hoja TC A–I re-leída: sin cambios vs 9:01; 30 filas; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · sáb 7 nov ~9:01 PM (hoja TC A–I re-leída: sin cambios vs 7:57; 30 filas; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · sáb 7 nov ~7:57 PM (hoja TC A–J re-leída: sin cambios vs 6:52; 30 filas; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · sáb 7 nov ~6:00 PM (hoja TC A–J re-leída: sin cambios vs 4:54; PLATINUM AMEX override $32,700 vence hoy 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · vie 6 nov ~10:55 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo $0 Due sheet 7 dic; Volaris INVEX Saldo $0 Due 28 nov; Juan Citi Saldo $0 Due 8 dic; Platinum $16,121 Due 13 dic; Tesla $15k Due 15 dic; Open $2,600; Plata $9,800) · vie 6 nov ~8:50 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo hoja $0; Juan Citi Saldo $0 próximo 8 dic; Platinum $16,121; Tesla $15k; Open $2,600; Plata $9,800) · vie 6 nov ~6:55 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo hoja $0; Juan Citi Saldo $0 próximo 8 dic; Platinum $16,121; Tesla $15k; Open $2,600; Plata $9,800) · vie 6 nov ~4:53 PM (hoja TC A–J re-leída: PLATINUM AMEX override $32,700 vence 7 nov Saldo hoja $0; Juan Citi Saldo $0 próximo 8 dic; Platinum $16,121 el 13 dic; Tesla $15,000 el 15 dic; Open $2,600; Plata $9,800; Banamex depósito $16,200 hoy a **494 ≈ Control nov Banamex Platinum) · vie 6 nov ~12:55 PM (hoja TC Sheet1 re-leída: PLATINUM AMEX $32,700 vence 7; Citi Juan $3,650 vence 8; Platinum $16,121 el 13; Te",
+ "colFecha": "columna C “Due day” = fecha límite de pago",
+ "totalesHoja": {
+  "cortes": 253211,
+  "saldo": 161225,
+  "digital": 92950,
+  "efectivo": 57636
+ },
+ "filas": [
+  {
+   "id": "tc-scotia",
+   "banco": "Scotiabank",
+   "ult4": "",
+   "corteDia": 3,
+   "limite": "2026-12-21",
+   "corte": 9500,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC mar 17 nov 3:51 PM (modif. 3:44 PM): Scotiabank Saldo $0, Due pasó al 21 dic (pagada; transferencia ScotiaWeb $9,500 a las 3:42 PM)"
+  },
+  {
+   "id": "tc-sig",
+   "banco": "Signature SC",
+   "ult4": "0713",
+   "corteDia": 8,
+   "limite": "2026-11-28",
+   "corte": 9500,
+   "saldo": 9500,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC mar 17 nov 3:51 PM (modif. 3:44 PM): fila nueva «Signature SC» corte día 8, Saldo $9,500, Due 28 nov (misma terminación 0713 que Inbursa; revisa si es otra tarjeta)"
+  },
+  {
+   "id": "tc-hd",
+   "banco": "Home Depot",
+   "ult4": "",
+   "corteDia": 9,
+   "limite": "2026-11-28",
+   "corte": null,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja mar 27, 11:42 AM: ya pasó al 28 nov, saldo $0 · Control oct: nada a pagar (saldo a favor $1,143.14)"
+  },
+  {
+   "id": "tc-rappi",
+   "banco": "Rappi",
+   "ult4": "7806",
+   "corteDia": 10,
+   "limite": "2026-11-28",
+   "corte": 6500,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja mar 27, 2:54 PM: ya pasó al 28 nov con saldo $0 (pagada) · Control oct: RappiCard Banorte **7806 $6,357.58"
+  },
+  {
+   "id": "tc-santj",
+   "banco": "Santander (Juan)",
+   "ult4": "8728",
+   "corteDia": 11,
+   "limite": "2026-12-22",
+   "corte": 37000,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": 37000,
+   "nota": "hoja TC mar 17 nov 3:51 PM: Santander J Due pasó al 22 dic (sin saldo anotado)"
+  },
+  {
+   "id": "tc-scotj",
+   "banco": "Scotia (Juan)",
+   "ult4": "9387",
+   "corteDia": 11,
+   "limite": "2026-11-28",
+   "corte": 2000,
+   "saldo": 0,
+   "digital": 2000,
+   "efectivo": null,
+   "nota": "hoja mar 27, 2:54 PM: ya pasó al 28 nov, saldo $0"
+  },
+  {
+   "id": "tc-amex",
+   "banco": "AMEX",
+   "ult4": "6007",
+   "corteDia": 11,
+   "limite": "2026-12-28",
+   "corte": 71200.29,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC dom 29 nov ~11:15 PM: Corte $71,200.29 / Saldo $0 / Due 28 dic · PAGADA (Mauricio, 29 nov) · distinta de PLATINUM AMEX"
+  },
+  {
+   "id": "tc-walmart",
+   "banco": "Walmart",
+   "ult4": "",
+   "corteDia": 12,
+   "limite": "2026-11-29",
+   "corte": 2100,
+   "saldo": 0,
+   "digital": 2100,
+   "efectivo": null,
+   "nota": "hoja mar 27, 2:54 PM: siguiente límite 29 nov, corte $2,100, saldo $0"
+  },
+  {
+   "id": "tc-volj",
+   "banco": "Volaris (Juan)",
+   "ult4": "4533",
+   "corteDia": 12,
+   "limite": "2026-11-28",
+   "corte": 33500,
+   "saldo": 0,
+   "digital": 33500,
+   "efectivo": null,
+   "nota": "hoja editada mié 4 nov, 10:30 AM: saldo $0 y límite pasó al 28 nov (pagada)"
+  },
+  {
+   "id": "tc-vol",
+   "banco": "Volaris INVEX",
+   "ult4": "2962",
+   "corteDia": 12,
+   "limite": "2026-11-28",
+   "corte": 59850,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC 10:50: Saldo $0 Due 28 nov (antes pendiente $35,452 due 2 nov — hoja limpió saldo; bajo Pagadas salvo Hecho previo)"
+  },
+  {
+   "id": "tc-merc",
+   "banco": "Mercado Pago",
+   "ult4": "",
+   "corteDia": 13,
+   "limite": "2026-12-23",
+   "corte": 7200,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": 1600,
+   "nota": "hoja TC mar 17 nov 3:51 PM: Mercado Saldo $0, Corte $7,200, Due 23 dic"
+  },
+  {
+   "id": "tc-inbj",
+   "banco": "Inbursa (Juan)",
+   "ult4": "",
+   "corteDia": 13,
+   "limite": "2026-11-28",
+   "corte": 28500,
+   "saldo": 0,
+   "digital": 28500,
+   "efectivo": null,
+   "nota": "hoja mar 27, 2:54 PM: ya pasó al 28 nov, saldo $0"
+  },
+  {
+   "id": "tc-inb",
+   "banco": "Inbursa",
+   "ult4": "0713",
+   "corteDia": 14,
+   "limite": "2026-12-01",
+   "corte": 2400,
+   "saldo": 0,
+   "digital": 2400,
+   "efectivo": null,
+   "nota": "hoja leída dom 1 nov, 6:35 PM: saldo $0 (pagada), próximo límite 1 dic"
+  },
+  {
+   "id": "tc-hsbcj",
+   "banco": "HSBC (Juan)",
+   "ult4": "9904",
+   "corteDia": 14,
+   "limite": "2026-11-28",
+   "corte": null,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja mié 4 nov, 10:30 AM: límite pasó al 28 nov"
+  },
+  {
+   "id": "tc-tesla",
+   "banco": "Tesla Santander",
+   "ult4": "",
+   "corteDia": 15,
+   "limite": "2026-12-15",
+   "corte": 15000,
+   "saldo": 15000,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC 10:50: corte/saldo $15,000 Due 15 dic"
+  },
+  {
+   "id": "tc-hsbc",
+   "banco": "HSBC",
+   "ult4": "",
+   "corteDia": 15,
+   "limite": "2026-12-01",
+   "corte": null,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja editada dom 1 nov, 6:46 PM: límite pasó al 1 dic, saldo sigue en $1,500"
+  },
+  {
+   "id": "tc-costco",
+   "banco": "Costco",
+   "ult4": "862",
+   "corteDia": 16,
+   "limite": "2026-12-03",
+   "corte": 22300,
+   "saldo": 0,
+   "digital": 6800,
+   "efectivo": null,
+   "nota": "PAGADA mié 4 nov 2026: $22,300 a Costco Banamex **862 (Banamex 10:24 AM) · pagos_tc monto $0 · próximo límite 3 dic"
+  },
+  {
+   "id": "tc-citij",
+   "banco": "Citibanamex (Juan)",
+   "ult4": "",
+   "corteDia": 21,
+   "limite": "2026-12-08",
+   "corte": 3650,
+   "saldo": 3650,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC mié 18 nov 11:57 AM (modif. 11:49 AM): Corte $3,650 / Saldo $3,650 Due 8 dic — pendiente"
+  },
+  {
+   "id": "tc-plata",
+   "banco": "Plata",
+   "ult4": "",
+   "corteDia": 22,
+   "limite": "2026-12-20",
+   "corte": 9800,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC mar 17 nov 3:51 PM (modif. 3:44 PM): Plata Saldo $0, Due pasó al 20 dic (pagada) · Control nov Plata **9109 $9,774.78"
+  },
+  {
+   "id": "tc-bbva",
+   "banco": "BBVA Casa",
+   "ult4": "",
+   "corteDia": 24,
+   "limite": "2026-11-30",
+   "corte": null,
+   "saldo": null,
+   "digital": 18100,
+   "efectivo": null,
+   "nota": "hoja mar 27, 2:54 PM: límite 30 nov, plan digital $18,100 (sin corte ni saldo anotados)"
+  },
+  {
+   "id": "tc-mifel",
+   "banco": "Mifel (mía)",
+   "ult4": "",
+   "corteDia": 25,
+   "limite": "2026-12-16",
+   "corte": null,
+   "saldo": 0,
+   "digital": null,
+   "efectivo": null
+  },
+  {
+   "id": "tc-plat",
+   "banco": "Platinum",
+   "ult4": "",
+   "corteDia": 26,
+   "limite": "2026-12-13",
+   "corte": 16121,
+   "saldo": 16121,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC 11:56: corte/saldo $16,121 · Due day 13 dic · Control nov Banamex **3494 $16,120.04 pago 17 nov · distinta de PLATINUM AMEX"
+  },
+  {
+   "id": "tc-open",
+   "banco": "Open",
+   "ult4": "",
+   "corteDia": 26,
+   "limite": "2026-12-17",
+   "corte": 2600,
+   "saldo": 0,
+   "digital": 2600,
+   "efectivo": null,
+   "nota": "hoja TC mar 17 nov 3:51 PM: Open Saldo $0, Due 17 dic · Control nov Openbank **9516 $2,527"
+  },
+  {
+   "id": "tc-amexp",
+   "banco": "AMEX Platinum",
+   "ult4": "",
+   "corteDia": 27,
+   "limite": "2026-11-07",
+   "corte": 32700,
+   "saldo": 32700,
+   "digital": null,
+   "efectivo": null,
+   "nota": "hoja TC 7:54 AM: Corte $32,700 / Saldo $0 / Due sheet 7 dic — OVERRIDE pendiente (vencía sáb 7 nov) hasta Hecho — NO fusionar con AMEX ••••6007"
+  }
+ ],
+ "otros": [
+  {
+   "txt": "Telmex",
+   "limite": "2026-10-08",
+   "nota": "monto s/d"
+  },
+  {
+   "txt": "Telcel",
+   "limite": "2026-11-28",
+   "nota": "hoja mié 18 nov 11:57 AM: nueva fila con límite 28 nov (monto s/d) · anterior PAGADA sáb 31 oct, 12:12 PM: $1,548.99 con ****6603 (correo Telcel, folio 803243)"
+  },
+  {
+   "txt": "Totalplay",
+   "limite": "2026-12-16",
+   "nota": "hoja mié 18 nov: Due 16 dic · pero Totalplay Cobranza avisó 8:53 AM de fecha límite de $1,469.82 (WhatsApp) · octubre PAGADO lun 19 ~9:20 AM PayPal $1,469.82 · la hoja TC ya trae el siguiente 16 nov"
+  },
+  {
+   "txt": "Coche Kix NR",
+   "limite": "2026-11-29",
+   "nota": "noviembre PAGADO dom 1 nov, 8:16 PM: $4,182.23 (NR Finance, ref. E0019685840) · hoja TC ya al 29 nov"
+  },
+  {
+   "txt": "Renta",
+   "limite": "2026-12-01",
+   "monto": 13600,
+   "nota": "hoja mié 4 nov, 10:30 AM: ya pasó al 1 dic (noviembre cubierta)"
+  }
+ ],
+ "conflictos": [
+  "PLATINUM AMEX (corte 27): la hoja TC (mié 28, 12:48 PM) dice corte $32,700, saldo −$4,000 y pago 7 nov; el Control de octubre (editado mié 28, 12:49 PM) agregó «AmEx Platinum **42005» (Juan Zamorano F., Mau adicional), periodo 28 sep–27 oct, $32,622.68 para no generar intereses, mín. $10,578.56, con pago sáb 31 oct (regla AmEx). Parece la misma tarjeta; tú dijiste que se paga el 7 nov — si quieres ir a la segura, págala el 31. Sigue siendo distinta de AMEX ••••6007.",
+  "HSBC **5670: el correo de HSBC (mié 28, 12:29 PM) pide $6,845.62 con límite mar 3 nov; la hoja TC dice $1,500 al dom 1 nov y el Control de octubre $1,475.93 al mar 3 nov. Revisa el monto real en la app.",
+  "Banamex Platinum **494: corte 25 sep, límite vie 16 oct, mínimo $11,770.00; el sáb 17 a las 11:14 AM entró un depósito SPEI de $47,000 (aviso Banamex). Control sep («Banamex Platinum **3494») decía $57,277.34 para no generar intereses, así que faltarían ~$10,277.34. En la hoja TC la «Platinum» (corte 26) dice $10,300 con límite 13 nov; si es la misma tarjeta, los montos no cuadran.",
+  "AMEX ••••6007: la hoja TC (mar 27, 2:54 PM) dice corte $80,500, saldo $40,500 y límite 28 oct; el Control de octubre (editado mié 14, 9:38 AM) dice «AmEx Platinum **46007», corte 11 oct, $82,248.32 para no generar intereses (mín. $8,750) y pago el sáb 31 oct. Págala el 28 para ir a la segura. Sigue siendo distinta de PLATINUM AMEX ($36,700).",
+  "Scotiabank: la hoja TC dice límite 21 oct; el Control de octubre (estado de cuenta Scotia Singular **8664, corte 3 oct) dice vie 23 oct. Págala el 21 para ir a la segura.",
+  "Inbursa: la hoja TC (terminación 0713) trae saldo $2,400 al 1 nov, pero en WhatsApp quedó pendiente el mínimo de Inbursa *9142 ($1,454.06, vencido 4 oct) — parecen tarjetas distintas.",
+  "Platinum (corte 26, límite 13 oct, $10,300) vs Control sep “Banamex Platinum **3494” ($57,277.34, límite ~15 oct): si es la misma tarjeta, los montos no cuadran.",
+  "Volaris: desde mar 27, 11:42 AM la hoja TC ya trae la ••••2962 con $59,850 (límite 2 nov) y la 4533 (Juan) con corte $33,500 y saldo $0; antes las dos estaban en $0; el Control de octubre (editado lun 19, 3:33 PM) ya carga **3189 $59,830.27 (mín. $5,000) y **4110 $33,017.43 (mín. $3,612.50), las dos con pago sáb 31 oct (el estado de cuenta INVEX de la **3189 decía límite lun 2 nov). Revisa si son las de la hoja con otro número y anota los saldos.",
+  "Aeroméxico **6603 (Juan) $53,517.42 con límite 3 oct (Control sep) no aparece en la hoja TC."
+ ],
+ "conflictosPagadas": [
+  "AMEX Platinum (corte 27, límite 7 oct, $36,700): la marcaste Hecho el mar 6 oct, 4:49 PM; el Control sep tiene aparte “AmEx **42005 (Juan)” ($27,088.54, límite 12 oct, “paga 30-sep”).",
+  "Walmart: Control de gastos sep dice **5072 (Juan) $2,356.49 (mín. $495) con límite 5 oct; la hoja TC ya tiene el siguiente límite (29 oct, corte $5,200) y saldo $0 → parece pagado, confírmalo.",
+  "Costco: Control sep dice **4862 $44,957.13 con límite 6 oct; la hoja TC: siguiente límite 3 nov, corte $6,800, saldo $0 → montos muy distintos; confirma que el de $44,957.13 ya se pagó.",
+  "HSBC: Control sep dice **5670 $1,475.93 con límite 4 oct; el correo de HSBC dice $8,345.62 con límite 4 oct; la hoja TC: siguiente límite 1 nov, corte $1,500, saldo $1,500 (mar 27, 2:56 PM)."
+ ]
 };
 
 window.DASH_DATA = { ATHLETEDATA, HECHOS, META, SOLAR, RECORDATORIOS, CORREOS, WHATSAPP, SUGERENCIAS, SALUD, FINANZAS, SUSCRIPCIONES, PAQUETES, PAQUETES_NOTA, TRABAJO, EVENTOS, EVENTOS_NOTA, DOCUMENTOS, SEGURIDAD, URGENTES, HIGH_STANDARD, URGENTES_MANUAL, CONTROL_SEP, TARJETAS_TC };
-})();
