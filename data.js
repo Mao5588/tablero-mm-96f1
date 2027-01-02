@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 5:12 PM",
+ "updated": "Actualizado 6:06 PM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -83,7 +83,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "vie 8 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Inbursa Juan.",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida) · event kgig3eblkutq2t99d0hjemuj34_20270108T150000Z",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida) · event kgig3eblkutq2t99d0hjemuj34_20270108T150000Z",
   "hasta": "2027-01-08T09:30:00-06:00"
  },
  {
@@ -91,7 +91,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "vie 8 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Telcel (día 10).",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
   "hasta": "2027-01-08T09:30:00-06:00"
  },
  {
@@ -126,7 +126,7 @@ const RECORDATORIOS = [
   "cuando": "jue 7 ene · 2:00 PM",
   "hasta": "2027-01-07T14:15:00-06:00",
   "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
   "urg": "verde"
  },
  {
@@ -209,7 +209,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -217,7 +217,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mié 6 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
   "hasta": "2027-01-06T09:30:00-06:00"
  },
  {
@@ -258,7 +258,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "mar 5 ene 2027 9:00 AM",
   "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
   "hasta": "2027-01-05T09:30:00-06:00"
  },
  {
@@ -266,7 +266,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "14 dic 2026 – 12 ene 2027",
   "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
   "hasta": "2027-01-13T00:00:00-06:00"
  },
  {
@@ -282,7 +282,7 @@ const RECORDATORIOS = [
   "urg": "verde",
   "dia": "lun 4 ene · 9:35–11:53 AM",
   "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído vie 1 ene 2:10 PM (hora de Mérida)",
+  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
   "hasta": "2027-01-04T12:00:00-06:00"
  },
  {
@@ -5370,6 +5370,9 @@ const CORREOS = [
 
 /* 3) COMPROMISOS EN WHATSAPP */
 const WHATSAPP = [
+ {"id":"w-0101-1757-saul-fin-de-semana","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Saul Cervera Merca","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:26–6:00 PM","txt":"Pendiente: Saul Cervera Merca: sigue sin cerrarse el plan del fin de semana (la negrita, sb u otra cosa). Saul dijo a las 5:41 PM «ahorita que venga ya checamos entonces»; tú contestaste a las 5:56 PM y mandaste un sticker a las 6:00 PM.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-03T23:59:00-06:00","prio":true},
+ {"id":"w-0101-1756-cumple-alex","urg":"amarillo","fecha":"2027-01-01","whatsapp":{"chat":"Cumple alex","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:35–5:56 PM","txt":"Pendiente: Cumple alex: Mary y Match planean decoración y regalitos con tema Toy Story. Mary dijo que los dulceros se compran en mayorero y se embolsan; Meta AI pidió presupuesto para proponer regalitos. No se ve fecha ni hora confirmada del cumpleaños.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-08T23:59:00-06:00","prio":true},
+ {"id":"w-0101-1750-ana-paola-agendado","urg":"verde","fecha":"2027-01-01","whatsapp":{"chat":"Ana Paola","verificado":true,"nota":"nombre exacto según Chief"},"dia":"hoy vie 1 ene · 5:50 PM","txt":"Ana Paola escribió «Alo! Perfecto agendado» y reaccionaste con ❤️. En lo leído no se ve fecha, hora ni lugar de lo agendado.","det":"wa-hourly-2027-01-01-1724.md (terminó 6:05 PM, hora de Mérida)","hasta":"2027-01-08T23:59:00-06:00"},
  {
   "id": "w-0101-1403-club-privee-falta-algo",
   "prio": true,
@@ -13462,39 +13465,39 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
- {
-  "id": "s-0101-1712-club-privee",
-  "txt": "Hoy responde en Club privee a Verónica, que a las 2:03 PM preguntó «Falta algo ?» antes de ir a casa de tía; el grupo planea cenar en la playa a las 5–6 PM."
- },
- {
-  "id": "s-0101-1712-mary",
-  "txt": "Hoy viernes 1 de enero falta acordar hora y lugar para ver a Mary; su último mensaje fue «Acabo de despertar» a las 12:35 PM."
- },
- {
-  "id": "s-0101-1712-pagos-vencidos",
-  "txt": "Revisa los pagos que vencieron el jueves 31 dic y siguen por pagar en Control de Gastos: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
- },
- {
-  "id": "s-0101-1712-hsbc",
-  "txt": "Mañana sábado 2 de enero vence la HSBC Viva Plus ••••9904 ($3,090.57); el domingo 3 vencen Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93). March también avisó que Costco vence el domingo 3."
- },
- {
-  "id": "s-0101-1712-alex",
-  "txt": "Mañana sábado 2 de enero quedó con Alex Santiago a las 6:30; él contestó «Va, va», pero no se aclaró si es AM o PM."
- },
- {
-  "id": "s-0101-1712-venta-final",
-  "txt": "Hoy pide la venta final de diciembre, de la que dependen las metas 2027 del lunes 4; mañana sábado 2 manda al equipo los acuerdos de enero, según Claude Duet."
- },
- {
-  "id": "s-0101-1712-sabado",
-  "txt": "Mañana sábado 2 de enero está la playa todo el día; también siguen Armando en Alpina, el seminario mayor y la revisión del domo en C. 43 216, San Antonio Cucul, esta última sin confirmar."
- },
- {
-  "id": "s-0101-1712-sueno",
-  "txt": "Esta noche procura acostarte antes de la 1:00 AM: según Ultrahuman anoche te acostaste a la 1:48 AM y dormiste 9 h 29 min."
- }
-];
+  {
+   "id": "s-0101-1806-hsbc",
+   "txt": "Mañana sábado 2 de enero vence la HSBC Viva Plus ••••9904 ($3,090.57) según Control de Gastos de enero; es el único pago de tarjeta de ese archivo con vencimiento mañana."
+  },
+  {
+   "id": "s-0101-1806-vencidos",
+   "txt": "Antes de salir mañana a la playa, revisa los pagos del jueves 31 dic que Control de Gastos sigue mostrando por pagar: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
+  },
+  {
+   "id": "s-0101-1806-saul",
+   "txt": "Esta noche o mañana define con Saul Cervera el plan del fin de semana: quedaron entre la negrita, el sb u otra opción, y él dijo a las 5:41 PM que ya lo revisarían."
+  },
+  {
+   "id": "s-0101-1806-alex",
+   "txt": "Confirma con Alex Santiago si la cita de mañana sábado 2 de enero a las 6:30 es en la mañana o en la tarde; también pendía escuchar su audio de 0:55 de las 4:34 PM."
+  },
+  {
+   "id": "s-0101-1806-cumple-alex",
+   "txt": "En Cumple alex siguen buscando regalitos con tema Toy Story: Mary dijo que los dulceros se compran en mayorero y se embolsan. Aparte, mañana sábado 2 de enero es el cumpleaños de Cinthia Lopez G."
+  },
+  {
+   "id": "s-0101-1806-trabajo",
+   "txt": "Pide hoy la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca mandar al equipo los acuerdos de enero y revisar con Yatz y Lizeth, a las 10:00 AM, la respuesta guardada para cotizaciones."
+  },
+  {
+   "id": "s-0101-1806-sabado",
+   "txt": "Mañana sábado 2 de enero tienen playa todo el día; recuerda el asador para el día de trabajo de VAC (Armando en Alpina y José Enrique-Emmanuel al seminario mayor) y confirma la visita al domo de C. 43 216, San Antonio Cucul."
+  },
+  {
+   "id": "s-0101-1806-sueno",
+   "txt": "Esta noche procura acostarte antes de la 1:00 AM, ya que mañana es día de playa. La noche pasada te acostaste a la 1:48 AM y dormiste 9 h 29 min, según Ultrahuman."
+  }
+ ];
 
 const SALUD = {
   avisos: [
