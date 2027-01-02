@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 8:08 PM",
+ "updated": "Actualizado 9:05 PM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -13458,38 +13458,34 @@ const WHATSAPP = [
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
  {
-  "id": "s-0101-2005-hsbc",
+  "id": "s-0101-2105-hsbc",
   "txt": "Deja listo esta noche el pago de la HSBC Viva Plus ••••9904, de $3,090.57, que vence mañana sábado 2 de enero. Para el domingo 3 quedan Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
  },
  {
-  "id": "s-0101-2005-costco",
+  "id": "s-0101-2105-costco",
   "txt": "Antes del domingo, revisa la fecha de pago de Costco: March avisó que vence el domingo 3 de enero, pero la nota de De March indica que el estado de cuenta dice martes 5."
  },
  {
-  "id": "s-0101-2005-venta",
+  "id": "s-0101-2105-venta",
   "txt": "Esta noche revisa y manda el mensaje pendiente para pedir la venta final de diciembre; de esa cifra dependen las metas 2027 del lunes 4. Mañana sábado envía al equipo los acuerdos de enero."
  },
  {
-  "id": "s-0101-2005-fin-semana",
+  "id": "s-0101-2105-fin-semana",
   "txt": "Cierra esta noche con Saul Cervera el plan del fin de semana y confirma con Alex Santiago si la cita de mañana sábado a las 6:30 es por la mañana o por la tarde."
  },
  {
-  "id": "s-0101-2005-sueter",
-  "txt": "Organiza para esta noche o mañana el paso por tu suéter rojo en casa de tu papá, que Verónica te guardó; mañana sábado tienes planeado estar en la playa todo el día."
- },
- {
-  "id": "s-0101-2005-sabado",
+  "id": "s-0101-2105-sabado",
   "txt": "Prepara esta noche el asador que VAC necesita mañana sábado 2 y la respuesta guardada para cotizaciones, que revisarás con Yatz y Lizeth a las 10:00 AM. Mañana también es el cumpleaños de Cinthia Lopez G."
  },
  {
-  "id": "s-0101-2005-movimientos",
-  "txt": "Aprovecha esta noche o mañana para verificar los movimientos del 30 de diciembre de Santander ($4,541.66), Openbank ($10,075.81) y Scotiabank ($917.40)."
+  "id": "s-0101-2105-sueter",
+  "txt": "Organiza para esta noche o mañana el paso por tu suéter rojo en casa de tu papá, que Verónica te guardó; mañana sábado tienes planeado estar en la playa todo el día."
  },
  {
-  "id": "s-0101-2005-sueno",
-  "txt": "Esta noche acuéstate antes de la 1:00 AM. Hoy Oura marcó disposición 83, Whoop recuperación 81% y Ultrahuman recuperación 85%; mañana es día de playa."
+  "id": "s-0101-2105-sueno",
+  "txt": "Esta noche acuéstate antes de la 1:00 AM. Hoy Ultrahuman marcó recuperación 84 y sueño 89 (9 h 29 m), y Whoop recuperación 81%."
  }
-];
+]
 
 const SALUD = {
   avisos: [
