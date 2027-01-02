@@ -8,7 +8,7 @@
 const META = {
  "nombre": "Mau",
  "fecha": "Viernes 1 de enero de 2027",
- "updated": "Actualizado 6:06 PM",
+ "updated": "Actualizado 8:08 PM",
  "filtro": "Solo pendientes; lo que ya marcaste/atendiste se oculta.",
  "ciudad": "Mérida",
  "ntfyTopic": "mm-dash-610df2ac31de195df08b959e"
@@ -60,16 +60,7 @@ const RECORDATORIOS = [
   "det": "Grupo Club privee, Verónica 1:31 PM (vía Chief)",
   "hasta": "2027-01-01T23:59:00-06:00"
  },
- {
-  "id": "r-0101-1700-playa-cena",
-  "prio": true,
-  "urg": "amarillo",
-  "dia": "Hoy vie 1 ene, 5–6 PM",
-  "txt": "Playa a cenar",
-  "det": "Grupo Club privee, Mary 1:17 PM (vía Chief)",
-  "hasta": "2027-01-01T23:59:00-06:00"
- },
- {
+  {
   "id": "r-0102-playa-dia",
   "prio": true,
   "urg": "verde",
@@ -79,21 +70,21 @@ const RECORDATORIOS = [
   "hasta": "2027-01-02T23:59:00-06:00"
  },
  {
-  "id": "r-0108-0900-tc-inbursa-juan",
-  "urg": "verde",
-  "dia": "vie 8 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Inbursa Juan.",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida) · event kgig3eblkutq2t99d0hjemuj34_20270108T150000Z",
-  "hasta": "2027-01-08T09:30:00-06:00"
- },
+ "id": "r-0108-0900-tc-inbursa-juan",
+ "urg": "verde",
+ "dia": "vie 8 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Inbursa Juan.",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event kgig3eblkutq2t99d0hjemuj34_20270108T150000Z",
+ "hasta": "2027-01-08T09:30:00-06:00"
+},
  {
-  "id": "r-0108-0900-tc-telcel",
-  "urg": "verde",
-  "dia": "vie 8 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Telcel (día 10).",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
-  "hasta": "2027-01-08T09:30:00-06:00"
- },
+ "id": "r-0108-0900-tc-telcel",
+ "urg": "verde",
+ "dia": "vie 8 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Telcel (día 10).",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event vhs6lc6nu5i3aft80nh70odavc_20270108T150000Z",
+ "hasta": "2027-01-08T09:30:00-06:00"
+},
  {
   "id": "r-0101-ver-mary",
   "prio": true,
@@ -122,13 +113,14 @@ const RECORDATORIOS = [
   "hasta": "2027-01-02T23:59:00-06:00"
  },
  {
-  "id": "r-0107-1400-arely-ahorro",
-  "cuando": "jue 7 ene · 2:00 PM",
-  "hasta": "2027-01-07T14:15:00-06:00",
-  "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
-  "urg": "verde"
- },
+ "id": "r-0107-1400-arely-ahorro",
+ "cuando": "jue 7 ene · 2:00 PM",
+ "hasta": "2027-01-07T14:15:00-06:00",
+ "txt": "Arely: pedir cuánto ahorra y cuánto se le paga + foto cada hora (calendario).",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event d4nimkt0mj1hr07b6if1fam7dg_20270107T200000Z",
+ "urg": "verde",
+ "dia": "jue 7 ene 2027 2:00 PM"
+},
  {
   "id": "r-1231-verificar-movs-30dic",
   "urg": "amarillo",
@@ -205,21 +197,21 @@ const RECORDATORIOS = [
   "hasta": "2027-01-06T23:59:00-06:00"
  },
  {
-  "id": "r-0106-0900-tc-juan-citibanamex",
-  "urg": "verde",
-  "dia": "mié 6 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
-  "hasta": "2027-01-06T09:30:00-06:00"
- },
+ "id": "r-0106-0900-tc-juan-citibanamex",
+ "urg": "verde",
+ "dia": "mié 6 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Juan Citibanamex (aviso 2 días antes; vence día 8).",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event 6b34bnv18bvbgs8rchm6hl6k28_20270106T150000Z",
+ "hasta": "2027-01-06T09:30:00-06:00"
+},
  {
-  "id": "r-0106-0900-tc-telmex",
-  "urg": "verde",
-  "dia": "mié 6 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
-  "hasta": "2027-01-06T09:30:00-06:00"
- },
+ "id": "r-0106-0900-tc-telmex",
+ "urg": "verde",
+ "dia": "mié 6 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — Telmex (aviso 2 días antes; vence día 8).",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event hv4badc82b0eqns88rej22csbs_20270106T150000Z",
+ "hasta": "2027-01-06T09:30:00-06:00"
+},
  {
   "id": "r-0101-hsbc-inbursa",
   "urg": "amarillo",
@@ -254,21 +246,21 @@ const RECORDATORIOS = [
   "hasta": "2027-01-15T23:59:00-06:00"
  },
  {
-  "id": "r-0105-0900-tc-platinum-amex",
-  "urg": "verde",
-  "dia": "mar 5 ene 2027 9:00 AM",
-  "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
-  "hasta": "2027-01-05T09:30:00-06:00"
- },
+ "id": "r-0105-0900-tc-platinum-amex",
+ "urg": "verde",
+ "dia": "mar 5 ene 2027 9:00 AM",
+ "txt": "Calendario: aviso Pagar TC — PLATINUM AMEX (aviso 2 días antes; vence día 7).",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event 46ql8med3rubfe60j22k9bgnd8_20270105T150000Z",
+ "hasta": "2027-01-05T09:30:00-06:00"
+},
  {
-  "id": "r-1229-unani-vacaciones",
-  "urg": "verde",
-  "dia": "14 dic 2026 – 12 ene 2027",
-  "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
-  "hasta": "2027-01-13T00:00:00-06:00"
- },
+ "id": "r-1229-unani-vacaciones",
+ "urg": "verde",
+ "dia": "14 dic 2026 – 12 ene 2027",
+ "txt": "Unani – Vacaciones del programa (14 dic 2026 – 12 ene 2027 aprox.; las fechas pueden cambiar).",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event cdlff4ioq49153d6p6otohmt9c",
+ "hasta": "2027-01-13T00:00:00-06:00"
+},
  {
   "id": "r-1229-renta-maria-perera",
   "prio": true,
@@ -278,13 +270,13 @@ const RECORDATORIOS = [
   "det": "WhatsApp de mar 29 dic (vía Chief 12:13 PM, hora de Mérida)"
  },
  {
-  "id": "r-0104-0935-vuelo-vb3068",
-  "urg": "verde",
-  "dia": "lun 4 ene · 9:35–11:53 AM",
-  "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
-  "det": "Google Calendar (principal) leído vie 1 ene 6:06 PM (hora de Mérida)",
-  "hasta": "2027-01-04T12:00:00-06:00"
- },
+ "id": "r-0104-0935-vuelo-vb3068",
+ "urg": "verde",
+ "dia": "lun 4 ene · 9:35–11:53 AM",
+ "txt": "Lun 4 ene 9:35–11:53 AM: Flight to Mérida (VB 3068).",
+ "det": "Google Calendar (principal) leído vie 1 ene 8:08 PM (hora de Mérida) · event a9sit1ait850ap1c37q8a4udas",
+ "hasta": "2027-01-04T12:00:00-06:00"
+},
  {
   "id": "r-1228-instalacion-veronica",
   "fecha": "2026-12-28",
@@ -13465,39 +13457,39 @@ const WHATSAPP = [
 
 /* 4) SUGERENCIAS */
 const SUGERENCIAS = [
-  {
-   "id": "s-0101-1906-hsbc",
-   "txt": "Mañana sábado 2 de enero vence la HSBC Viva Plus ••••9904 ($3,090.57) según Control de Gastos de enero; es el único pago de tarjeta de ese archivo con vencimiento mañana."
-  },
-  {
-   "id": "s-0101-1906-vencidos",
-   "txt": "Antes de salir mañana a la playa, revisa los pagos del jueves 31 dic que Control de Gastos sigue mostrando por pagar: Volaris INVEX ••••3189 ($54,269.16), AmEx Platinum ••••6007 ($28,304.04), Volaris INVEX 2.0 ••••4110 ($3,612.50) y Scotia Travel Oro ••••9387 ($1,615.00)."
-  },
-  {
-   "id": "s-0101-1906-saul",
-   "txt": "Esta noche o mañana define con Saul Cervera el plan del fin de semana: quedaron entre la negrita, el sb u otra opción, y él dijo a las 5:41 PM que ya lo revisarían."
-  },
-  {
-   "id": "s-0101-1906-alex",
-   "txt": "Confirma con Alex Santiago si la cita de mañana sábado 2 de enero a las 6:30 es en la mañana o en la tarde; también pendía escuchar su audio de 0:55 de las 4:34 PM."
-  },
-  {
-   "id": "s-0101-1906-cumple-alex",
-   "txt": "En Cumple alex siguen buscando regalitos con tema Toy Story: Mary dijo que los dulceros se compran en mayorero y se embolsan. Aparte, mañana sábado 2 de enero es el cumpleaños de Cinthia Lopez G."
-  },
-  {
-   "id": "s-0101-1906-trabajo",
-   "txt": "Pide hoy la venta final de diciembre, necesaria para las metas 2027 del lunes 4; mañana sábado 2 toca mandar al equipo los acuerdos de enero y revisar con Yatz y Lizeth, a las 10:00 AM, la respuesta guardada para cotizaciones."
-  },
-  {
-   "id": "s-0101-1906-sabado",
-   "txt": "Mañana sábado 2 de enero tienen playa todo el día; recuerda el asador para el día de trabajo de VAC (Armando en Alpina y José Enrique-Emmanuel al seminario mayor) y confirma la visita al domo de C. 43 216, San Antonio Cucul."
-  },
-  {
-   "id": "s-0101-1906-sueno",
-   "txt": "Esta noche procura acostarte antes de la 1:00 AM, ya que mañana es día de playa. La noche pasada te acostaste a la 1:48 AM y dormiste 9 h 29 min, según Ultrahuman."
-  }
- ];
+ {
+  "id": "s-0101-2005-hsbc",
+  "txt": "Deja listo esta noche el pago de la HSBC Viva Plus ••••9904, de $3,090.57, que vence mañana sábado 2 de enero. Para el domingo 3 quedan Aeroméxico Horizon ••••6603 ($22,607.46) y HSBC Viva Plus ••••5670 ($1,475.93)."
+ },
+ {
+  "id": "s-0101-2005-costco",
+  "txt": "Antes del domingo, revisa la fecha de pago de Costco: March avisó que vence el domingo 3 de enero, pero la nota de De March indica que el estado de cuenta dice martes 5."
+ },
+ {
+  "id": "s-0101-2005-venta",
+  "txt": "Esta noche revisa y manda el mensaje pendiente para pedir la venta final de diciembre; de esa cifra dependen las metas 2027 del lunes 4. Mañana sábado envía al equipo los acuerdos de enero."
+ },
+ {
+  "id": "s-0101-2005-fin-semana",
+  "txt": "Cierra esta noche con Saul Cervera el plan del fin de semana y confirma con Alex Santiago si la cita de mañana sábado a las 6:30 es por la mañana o por la tarde."
+ },
+ {
+  "id": "s-0101-2005-sueter",
+  "txt": "Organiza para esta noche o mañana el paso por tu suéter rojo en casa de tu papá, que Verónica te guardó; mañana sábado tienes planeado estar en la playa todo el día."
+ },
+ {
+  "id": "s-0101-2005-sabado",
+  "txt": "Prepara esta noche el asador que VAC necesita mañana sábado 2 y la respuesta guardada para cotizaciones, que revisarás con Yatz y Lizeth a las 10:00 AM. Mañana también es el cumpleaños de Cinthia Lopez G."
+ },
+ {
+  "id": "s-0101-2005-movimientos",
+  "txt": "Aprovecha esta noche o mañana para verificar los movimientos del 30 de diciembre de Santander ($4,541.66), Openbank ($10,075.81) y Scotiabank ($917.40)."
+ },
+ {
+  "id": "s-0101-2005-sueno",
+  "txt": "Esta noche acuéstate antes de la 1:00 AM. Hoy Oura marcó disposición 83, Whoop recuperación 81% y Ultrahuman recuperación 85%; mañana es día de playa."
+ }
+];
 
 const SALUD = {
   avisos: [
