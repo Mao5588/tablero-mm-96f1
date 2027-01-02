@@ -19099,6 +19099,15 @@ const SEGURIDAD = [
 
 const URGENTES = [
  {
+  "id": "cd-0102-0051-mac-device",
+  "txt": "🤖 Alerta de seguridad: se agregó el dispositivo «Claude Duet on Mac» (Mérida, Yucatán) a tu cuenta de Claude; si fuiste tú no requiere acción, si no lo reconoces revisa tus dispositivos en claude.ai/settings/account. — Claude Duet · Nuevo dispositivo de confianza · Alerta (sáb 2 ene 2027, 12:51 AM Mérida).",
+  "det": "Gmail mau5588 · Anthropic · 2 ene 2027 12:51 AM Mérida · id 1a2d52b4803528a8",
+  "fecha": "2027-01-02",
+  "sec": "urgente",
+  "urg": "rojo",
+  "link": "https://mail.google.com/mail/u/0/#inbox/1a2d52b4803528a8"
+ },
+ {
   "id": "cd-uef91bca261ca5f7ff06b99ca89cb6973",
   "txt": "🤖 Revisar la presentación de 11 láminas para la junta del martes 5, conseguir la venta final de diciembre (meta provisional 44.5 M) y revisar el lunes el material de las 5 promociones con faltante. — Claude Duet · Presentación de Herramax para la junta del martes 5 · Lista para revisar, metas provisionales (sáb 2 ene 2027, 1:27 AM Mérida).",
   "det": "Trabajin · Claude Duet – Novedades y tareas (Sheet1) · 2027-01-02 · lectura sáb 2 ene 2027, 7:06 AM Mérida",
